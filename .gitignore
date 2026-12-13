@@ -1,0 +1,23 @@
+# Python & 虚拟环境
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.venv-ytdlp/
+
+# 运行期缓存、暂存与生成产物（视需要决定是否保留部分词典/大纲）
+*.zip
+Archive/
+drama_lessons_src/
+drama_staging/
+drama_fetched/
+audio_cache/
+drama_cache/
+site_dist/
+
+# 系统与编辑器文件
+.DS_Store
+.idea/
+.vscode/
