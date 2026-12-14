@@ -1,32 +1,28 @@
 {
-  "count": 1,
-  "lessons": [
+  "levels": [
+    "level1",
+    "level2",
+    "level3",
+    "level4",
+    "level5"
+  ],
+  "items": [
     {
-      "id": "level2-t03-hobbies-weekend-cc7bc4",
-      "level": "level2",
-      "topic_no": 3,
-      "topic_title": {
-        "zh": "兴趣爱好与周末计划",
-        "en": "Hobbies & Weekend Plans"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "最好的我们",
-          "sv": "最好的我们"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "128:17",
-        "end_timestamp": "128:33",
-        "youtube_video_id": "3Xg3Q3ACGis",
-        "youtube_start_sec": 7697,
-        "youtube_end_sec": 7713,
-        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
-        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
-      },
-      "path": "level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
+      "id": "level1-t01-intro-642011",
+      "level": "level1",
+      "hsk_level": "HSK 1",
+      "topic_no": 1,
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "09:57",
+      "end_timestamp": "10:14",
+      "platform": "youtube",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=597s",
+      "output_path": "drama_fetched/level1/level1-t01-intro-642011/lesson.json"
     }
   ]
 }
