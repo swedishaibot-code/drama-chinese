@@ -6,7 +6,9 @@
   "topic_slug": "intro",
   "topic_title": {
     "zh": "初次见面与自我介绍",
-    "en": "First Meetings & Self-Introduction"
+    "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
+    "en": "First Meetings & Self-Introduction",
+    "sv": "First Meetings & Self-Introduction"
   },
   "level_label": {
     "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
@@ -110,7 +112,7 @@
       },
       "gender": "male",
       "zh": "62580000.com 他正好认识那家店的老板 VAVAVAVAAV",
-      "pinyin": "62580000.com  tā zhèng hǎo rèn shí nà jiā diàn de lǎo bǎn  VAVAVAVAAV",
+      "pinyin": "62580000.com tā zhèng hǎo rèn shí nà jiā diàn de lǎo bǎn VAVAVAVAAV",
       "en": "is the car I called. 62580000.com He happened to know the owner of that shop, VAVAVAVAAV, so he got",
       "sv": "är bilen jag ringde om. 62580000.com Han råkade känna ägaren till den butiken, VAVAVAVAAV, så han fick",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
@@ -167,8 +169,8 @@
       "gender": "male",
       "zh": "给你定婚纱",
       "pinyin": "gěi nǐ dìng hūn shā",
-      "en": ". Just one word from you and he went to America to order your wedding dress! That's amazing!",
-      "sv": ". Bara ett ord från dig och han åkte till Amerika för att beställa din brudklänning! Det är fantastiskt!",
+      "en": "to order your wedding dress!",
+      "sv": "för att beställa din brudklänning!",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 324.16,
       "end_sec": 325.16
@@ -181,8 +183,8 @@
       "gender": "female",
       "zh": "这也太好了吧",
       "pinyin": "zhè yě tài hǎo le ba",
-      "en": "to order your wedding dress! That's amazing!",
-      "sv": "för att beställa din brudklänning! Det är fantastiskt!",
+      "en": "That's amazing!",
+      "sv": "Det är fantastiskt!",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 325.4,
       "end_sec": 326.6
@@ -231,15 +233,33 @@
     "options": [
       {
         "en": "A. “所以提前一周拿到了”",
-        "sv": "A. “所以提前一周拿到了”"
+        "sv": "A. “所以提前一周拿到了”",
+        "zh": "",
+        "pinyin": "",
+        "explain": {
+          "en": "",
+          "sv": ""
+        }
       },
       {
         "en": "B. “这件事你先别声张，容我再想想。”",
-        "sv": "B. “这件事你先别声张，容我再想想。”"
+        "sv": "B. “这件事你先别声张，容我再想想。”",
+        "zh": "",
+        "pinyin": "",
+        "explain": {
+          "en": "",
+          "sv": ""
+        }
       },
       {
         "en": "C. “既然话都说到这份上了，我也就不瞒你了。”",
-        "sv": "C. “既然话都说到这份上了，我也就不瞒你了。”"
+        "sv": "C. “既然话都说到这份上了，我也就不瞒你了。”",
+        "zh": "",
+        "pinyin": "",
+        "explain": {
+          "en": "",
+          "sv": ""
+        }
       }
     ],
     "correct_index": 0,
