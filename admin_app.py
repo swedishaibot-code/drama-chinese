@@ -568,12 +568,18 @@ elif page == "🎥 剧集索引与生成":
         ]
         d_idx = st.selectbox("选择已索引剧集", range(len(dramas)), format_func=lambda i: drama_opts[i])
         selected_drama = dramas[d_idx]
-        prog = lg.get_drama_progress_summary(selected_drama, registry)
+        prog = lg.get_drama_progress_summary(selected_drama, registry) if hasattr(lg, "get_drama_progress_summary") else {}
+        if not isinstance(prog, dict):
+            prog = {}
+
+        pub_cnt = int(prog.get("published_count") or prog.get("published") or selected_drama.get("published_count") or 0)
+        stg_cnt = int(prog.get("staged_count") or prog.get("staged") or selected_drama.get("staged_count") or 0)
+        rem_tasks = list(prog.get("remaining_tasks") or prog.get("remaining") or selected_drama.get("remaining_tasks") or [])
 
         st.write(
-            f"进度统计：已发布 **{prog['published_count']}** 节 | "
-            f"暂存待审 **{prog['staged_count']}** 节 | "
-            f"剩余可建话题 **{len(prog['remaining_tasks'])}** 个"
+            f"进度统计：已发布 **{pub_cnt}** 节 | "
+            f"暂存待审 **{stg_cnt}** 节 | "
+            f"剩余可建话题 **{len(rem_tasks)}** 个"
         )
 
         g1, g2, g3 = st.columns([1.2, 1.5, 1])
@@ -609,8 +615,13 @@ elif page == "🎥 剧集索引与生成":
                     st.caption(lg_line)
 
         with gen_c2:
-            if st.button("⚡ 一键补全该剧全部剩余话题", disabled=not prog["remaining_tasks"]):
-                tasks = [(t["level"], int(t["topic_no"])) for t in prog["remaining_tasks"]]
+            if st.button("⚡ 一键补全该剧全部剩余话题", disabled=not rem_tasks):
+                tasks = []
+                for t in rem_tasks:
+                    if isinstance(t, dict):
+                        tasks.append((t["level"], int(t["topic_no"])))
+                    elif isinstance(t, (list, tuple)) and len(t) >= 2:
+                        tasks.append((str(t[0]), int(t[1])))
                 with st.spinner(f"正在批量生成 {len(tasks)} 个剩余话题草稿..."):
                     created = lg.build_staged_topics_for_drama(selected_drama, tasks, force=force_overwrite)
                 sync_targets = [
