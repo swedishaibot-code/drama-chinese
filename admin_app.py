@@ -609,6 +609,97 @@ def save_or_migrate_lesson(
     return new_path, new_lid, sync_targets
 
 
+def _generate_culture_tip_for_topic(
+    level_key: str,
+    topic_meta: dict[str, Any],
+    lesson_data: dict[str, Any],
+) -> dict[str, dict[str, str]]:
+    """
+    根据所选大类 (level) 与小类话题 (topic) 生成对应的文化贴士模板：
+    1. 优先尝试调用 lesson_generator 中的文化贴士生成函数（兼容不同版本签名）；
+    2. 若未暴露对应生成器，则基于大类/小类标题及当前剧集信息构造双语 (EN / SV) 文化贴士。
+    """
+    t_no = int(topic_meta.get("no") or 1)
+    t_zh = str(topic_meta.get("title_zh") or "").strip()
+    t_en = str(topic_meta.get("title_en") or "").strip()
+    t_sv = str(topic_meta.get("title_sv") or t_en).strip()
+
+    # 尝试调用 lesson_generator 中的潜在生成器
+    for fn_name in (
+        "build_culture_tip_for_topic",
+        "generate_culture_tip",
+        "make_culture_tip",
+        "get_topic_culture_tip",
+    ):
+        fn = getattr(lg, fn_name, None)
+        if callable(fn):
+            for call_args in (
+                (level_key, topic_meta, lesson_data),
+                (level_key, t_no, lesson_data.get("dialogue") or []),
+                (level_key, t_no),
+                (topic_meta,),
+            ):
+                try:
+                    res = fn(*call_args)
+                    if isinstance(res, dict) and ("title" in res or "body" in res):
+                        title_d = res.get("title") if isinstance(res.get("title"), dict) else {}
+                        body_d = res.get("body") if isinstance(res.get("body"), dict) else {}
+                        return {
+                            "title": {
+                                "en": str(title_d.get("en") or "").strip(),
+                                "sv": str(title_d.get("sv") or title_d.get("en") or "").strip(),
+                            },
+                            "body": {
+                                "en": str(body_d.get("en") or "").strip(),
+                                "sv": str(body_d.get("sv") or body_d.get("en") or "").strip(),
+                            },
+                        }
+                except TypeError:
+                    continue
+                except Exception:
+                    break
+
+    # 检查 topic_meta 是否自带 culture_tip 字段
+    if isinstance(topic_meta.get("culture_tip"), dict):
+        ct_m = topic_meta["culture_tip"]
+        title_d = ct_m.get("title") if isinstance(ct_m.get("title"), dict) else {}
+        body_d = ct_m.get("body") if isinstance(ct_m.get("body"), dict) else {}
+        if title_d.get("en") or body_d.get("en"):
+            return {
+                "title": {
+                    "en": str(title_d.get("en") or "").strip(),
+                    "sv": str(title_d.get("sv") or title_d.get("en") or "").strip(),
+                },
+                "body": {
+                    "en": str(body_d.get("en") or "").strip(),
+                    "sv": str(body_d.get("sv") or body_d.get("en") or "").strip(),
+                },
+            }
+
+    # 回退生成与当前所选大类/小类话题对应的双语文化贴士
+    cat_meta = (lg.CURRICULUM_CATALOG or {}).get(level_key) or {}
+    lvl_en = str(cat_meta.get("title_en") or cat_meta.get("name_en") or level_key).strip()
+    lvl_sv = str(cat_meta.get("title_sv") or cat_meta.get("name_sv") or lvl_en).strip()
+
+    title_en = f"Cultural Context: {t_en} ({t_zh})" if t_zh else f"Cultural Context: {t_en}"
+    title_sv = f"Kulturell kontext: {t_sv} ({t_zh})" if t_zh else f"Kulturell kontext: {t_sv}"
+
+    body_en = (
+        f'In Chinese social interactions around "{t_en}" ({t_zh}, {lvl_en}), '
+        f"speakers pay close attention to tone, relationship hierarchy, and implicit politeness. "
+        f"Notice how the characters in this scene choose their phrasing to maintain harmony and convey subtext naturally."
+    )
+    body_sv = (
+        f'I kinesiska vardagssituationer kring "{t_sv}" ({t_zh}, {lvl_sv}) '
+        f"lägger talare stor vikt vid tonfall, relationer och artighet mellan raderna. "
+        f"Lägg märke till hur karaktärerna i scenen väljer sina uttryck för att bevara harmoni och förmedla undertext naturligt."
+    )
+    return {
+        "title": {"en": title_en, "sv": title_sv},
+        "body": {"en": body_en, "sv": body_sv},
+    }
+
+
 # ==============================================================================
 # 3. 后台密码鉴权（可选，在 Streamlit Secrets 设置 ADMIN_PASSWORD 即自动启用）
 # ==============================================================================
@@ -1167,6 +1258,29 @@ if page == "📋 课程审核与发布":
             f"➡️ `{target_root}/{selected_new_level}/{preview_new_id}/`（并自动同步清理 GitHub 旧路径）。"
         )
 
+    # 可选按钮：按当前所选大类/小类一键刷新文化贴士（不自动覆盖，避免误删手工精校内容）
+    ct_preview_col1, ct_preview_col2 = st.columns([1.8, 2.2])
+    with ct_preview_col1:
+        if st.button(
+            "🔄 按当前所选大类/小类刷新文化贴士",
+            use_container_width=True,
+            key=f"refresh_ct_btn_{lesson_scope_key}",
+            help="仅在点击时根据上方选择的 Level 与 Topic 重新生成文化贴士标题与正文（EN/SV），不会自动覆盖已有内容。",
+        ):
+            new_ct = _generate_culture_tip_for_topic(selected_new_level, chosen_topic_meta, lesson_data)
+            st.session_state[f"{lesson_scope_key}_ct_title_en"] = new_ct["title"]["en"]
+            st.session_state[f"{lesson_scope_key}_ct_title_sv"] = new_ct["title"]["sv"]
+            st.session_state[f"{lesson_scope_key}_ct_en"] = new_ct["body"]["en"]
+            st.session_state[f"{lesson_scope_key}_ct_sv"] = new_ct["body"]["sv"]
+            st.session_state[f"{lesson_scope_key}_ct_refreshed_msg"] = (
+                f"已按 {selected_new_level} · #{int(chosen_topic_meta.get('no') or 1):02d} "
+                f"{chosen_topic_meta.get('title_zh', '')} 填充文化贴士，请在下方表单核对后点击「保存修改」。"
+            )
+            st.rerun()
+    with ct_preview_col2:
+        if st.session_state.get(f"{lesson_scope_key}_ct_refreshed_msg"):
+            st.info(st.session_state[f"{lesson_scope_key}_ct_refreshed_msg"])
+
     # 编辑表单
     with st.form("edit_lesson_form"):
         st.subheader("1️⃣ 剧集元数据与场景信息")
@@ -1226,13 +1340,18 @@ if page == "📋 课程审核与发布":
         ct_title = ct_obj.setdefault("title", {"en": "", "sv": ""})
         ct_body = ct_obj.setdefault("body", {"en": "", "sv": ""})
 
+        st.session_state.setdefault(f"{lesson_scope_key}_ct_title_en", str(ct_title.get("en") or ""))
+        st.session_state.setdefault(f"{lesson_scope_key}_ct_title_sv", str(ct_title.get("sv") or ""))
+        st.session_state.setdefault(f"{lesson_scope_key}_ct_en", str(ct_body.get("en") or ""))
+        st.session_state.setdefault(f"{lesson_scope_key}_ct_sv", str(ct_body.get("sv") or ""))
+
         ctt1, ctt2 = st.columns(2)
-        new_ct_title_en = ctt1.text_input("文化贴士标题 (EN)", value=str(ct_title.get("en") or ""), key=f"{lesson_scope_key}_ct_title_en")
-        new_ct_title_sv = ctt2.text_input("文化贴士标题 (SV)", value=str(ct_title.get("sv") or ""), key=f"{lesson_scope_key}_ct_title_sv")
+        new_ct_title_en = ctt1.text_input("文化贴士标题 (EN)", key=f"{lesson_scope_key}_ct_title_en")
+        new_ct_title_sv = ctt2.text_input("文化贴士标题 (SV)", key=f"{lesson_scope_key}_ct_title_sv")
 
         ct1, ct2 = st.columns(2)
-        new_ct_en = ct1.text_area("文化贴士正文 (EN)", value=str(ct_body.get("en") or ""), height=80, key=f"{lesson_scope_key}_ct_en")
-        new_ct_sv = ct2.text_area("文化贴士正文 (SV)", value=str(ct_body.get("sv") or ""), height=80, key=f"{lesson_scope_key}_ct_sv")
+        new_ct_en = ct1.text_area("文化贴士正文 (EN)", height=80, key=f"{lesson_scope_key}_ct_en")
+        new_ct_sv = ct2.text_area("文化贴士正文 (SV)", height=80, key=f"{lesson_scope_key}_ct_sv")
 
         quiz_obj = lesson_data.setdefault("quiz", {"question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
         q_en = st.text_input("测验题干 (EN)", value=str((quiz_obj.get("question") or {}).get("en") or ""), key=f"{lesson_scope_key}_q_en")
