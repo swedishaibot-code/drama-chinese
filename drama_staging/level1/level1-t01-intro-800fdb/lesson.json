@@ -6,7 +6,9 @@
   "topic_slug": "intro",
   "topic_title": {
     "zh": "初次见面与自我介绍",
-    "en": "First Meetings & Self-Introduction"
+    "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
+    "en": "First Meetings & Self-Introduction",
+    "sv": "First Meetings & Self-Introduction"
   },
   "level_label": {
     "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
@@ -19,7 +21,7 @@
       "en": "With You",
       "sv": "With You"
     },
-    "title_zh": "With You",
+    "title_zh": "最好的我们",
     "episode": 1,
     "timestamp": "25:44",
     "end_timestamp": "26:03",
@@ -110,7 +112,7 @@
       },
       "gender": "male",
       "zh": "就是简单 人简单 名字也简单",
-      "pinyin": "jiù shì jiǎn dān   rén jiǎn dān   míng zì yě jiǎn dān",
+      "pinyin": "jiù shì jiǎn dān rén jiǎn dān míng zì yě jiǎn dān",
       "en": "My friends call me Beta. This is Jian Dan. Simple name for a simple girl.",
       "sv": "Mina vänner kallar mig Beta. Det här är Jian Dan. Ett enkelt namn för en enkel tjej.",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
@@ -217,15 +219,33 @@
     "options": [
       {
         "en": "A. “我现在很忙，改天再说吧。”",
-        "sv": "A. “我现在很忙，改天再说吧。”"
+        "sv": "A. “我现在很忙，改天再说吧。”",
+        "zh": "",
+        "pinyin": "",
+        "explain": {
+          "en": "",
+          "sv": ""
+        }
       },
       {
         "en": "B. “这件事情跟我没有任何关系。”",
-        "sv": "B. “这件事情跟我没有任何关系。”"
+        "sv": "B. “这件事情跟我没有任何关系。”",
+        "zh": "",
+        "pinyin": "",
+        "explain": {
+          "en": "",
+          "sv": ""
+        }
       },
       {
         "en": "C. “我叫蒋年年”",
-        "sv": "C. “我叫蒋年年”"
+        "sv": "C. “我叫蒋年年”",
+        "zh": "",
+        "pinyin": "",
+        "explain": {
+          "en": "",
+          "sv": ""
+        }
       }
     ],
     "correct_index": 2,
