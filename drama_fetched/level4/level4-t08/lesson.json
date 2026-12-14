@@ -1,14 +1,14 @@
 {
-  "id": "level4-t01",
+  "id": "level4-t08",
   "level": "level4",
   "hsk_level": "HSK 1",
-  "topic_no": 1,
+  "topic_no": 8,
   "topic_slug": "intro",
   "topic_title": {
-    "zh": "古装称谓与礼仪入门",
-    "pinyin": "gǔ zhuāng chēng wèi yǔ lǐ yí rù mén",
-    "en": "Costume Drama Titles & Etiquette",
-    "sv": "Costume Drama Titles & Etiquette"
+    "zh": "婚姻现实与家庭责任",
+    "pinyin": "hūn yīn xiàn shí yǔ jiā tíng zé rèn",
+    "en": "Marriage Realities & Family Responsibility",
+    "sv": "Marriage Realities & Family Responsibility"
   },
   "level_label": {
     "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
@@ -54,12 +54,12 @@
   },
   "culture_tip": {
     "title": {
-      "en": "🏮 C-Drama Culture Note · First Meetings & Self-Introduction",
-      "sv": "🏮 Kulturanteckning · First Meetings & Self-Introduction"
+      "en": "Cultural Context: Marriage Realities & Family Responsibility (婚姻现实与家庭责任)",
+      "sv": "Kulturell kontext: Marriage Realities & Family Responsibility (婚姻现实与家庭责任)"
     },
     "body": {
-      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (初次见面与自我介绍): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
-      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (初次见面与自我介绍): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      "en": "In Chinese social interactions around \"Marriage Realities & Family Responsibility\" (婚姻现实与家庭责任, Level 4: Costume Drama Basics & Social Issues (HSK 5)), speakers pay close attention to tone, relationship hierarchy, and implicit politeness. Notice how the characters in this scene choose their phrasing to maintain harmony and convey subtext naturally.",
+      "sv": "I kinesiska vardagssituationer kring \"Marriage Realities & Family Responsibility\" (婚姻现实与家庭责任, Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)) lägger talare stor vikt vid tonfall, relationer och artighet mellan raderna. Lägg märke till hur karaktärerna i scenen väljer sina uttryck för att bevara harmoni och förmedla undertext naturligt."
     }
   },
   "dialogue": [
