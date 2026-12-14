@@ -1782,12 +1782,320 @@ elif page == "🎥 剧集索引与生成":
             f"剩余可建话题 **{len(rem_tasks)}** 个"
         )
 
-        g1, g2, g3 = st.columns([1.2, 1.5, 1])
-        lvl_choice = g1.selectbox("目标级别", list(lg.CURRICULUM_CATALOG.keys()))
-        topics_in_lvl = lg.CURRICULUM_CATALOG[lvl_choice].get("topics") or []
-        topic_map = {f"#{t['no']:02d} {t['title_zh']} ({t['title_en']})": int(t["no"]) for t in topics_in_lvl}
-        chosen_topic_labels = g2.multiselect("选择话题（可多选）", list(topic_map.keys()))
+        def _extract_subtitle_texts(drama_rec: Any) -> list[str]:
+            """尽可能从已索引剧集记录中提取字幕文本列表，用于评估与各话题的语义/关键词匹配度。"""
+            texts: list[str] = []
+            if not isinstance(drama_rec, dict):
+                return texts
+
+            def _collect_from_seq(seq: Any) -> None:
+                if not isinstance(seq, list):
+                    return
+                for item in seq:
+                    if isinstance(item, str):
+                        s = item.strip()
+                        if s:
+                            texts.append(s)
+                    elif isinstance(item, dict):
+                        for fld in ("text", "zh", "content", "line", "subtitle", "sub", "en", "sv"):
+                            val = item.get(fld)
+                            if isinstance(val, str) and val.strip():
+                                texts.append(val.strip())
+                                break
+
+            for k in ("zh_segments", "segments", "subtitles", "zh_subtitles", "zh_subs", "transcript", "captions", "lines", "dialogue"):
+                v = drama_rec.get(k)
+                if isinstance(v, list) and v:
+                    _collect_from_seq(v)
+                    if texts:
+                        return texts
+                elif isinstance(v, dict):
+                    for lk in ("zh", "zh-Hans", "zh-Hant", "cn", "chs", "cht"):
+                        if isinstance(v.get(lk), list) and v[lk]:
+                            _collect_from_seq(v[lk])
+                            if texts:
+                                return texts
+                    for lv in v.values():
+                        if isinstance(lv, list) and lv:
+                            _collect_from_seq(lv)
+                            if texts:
+                                return texts
+
+            for nk in ("episodes", "items", "data"):
+                nv = drama_rec.get(nk)
+                if isinstance(nv, list) and nv and isinstance(nv[0], dict):
+                    sub_t = _extract_subtitle_texts(nv[0])
+                    if sub_t:
+                        return sub_t
+                elif isinstance(nv, dict):
+                    for ev in nv.values():
+                        if isinstance(ev, dict):
+                            sub_t = _extract_subtitle_texts(ev)
+                            if sub_t:
+                                return sub_t
+            return texts
+
+        def _score_topic_match(
+            drama_rec: dict[str, Any],
+            lvl_key: str,
+            lvl_meta: dict[str, Any],
+            topic_meta: dict[str, Any],
+        ) -> tuple[int, str, list[str]]:
+            """
+            计算单条小类话题与当前剧集的匹配度评分（0~100）及推荐星级/标签。
+            优先调用 lesson_generator 中可能存在的评分/匹配函数；若无则基于字幕/剧名/关键词做多维匹配打分。
+            """
+            t_no = int(topic_meta.get("no") or 0)
+            for fn_name in (
+                "score_topic_match",
+                "compute_topic_match_score",
+                "evaluate_topic_candidate",
+                "match_topics_for_drama",
+            ):
+                fn = getattr(lg, fn_name, None)
+                if callable(fn):
+                    try:
+                        res = fn(drama_rec, lvl_key, topic_meta)
+                        if isinstance(res, dict) and "score" in res:
+                            sc = max(0, min(100, int(res.get("score") or 0)))
+                            reasons = list(res.get("reasons") or res.get("matched_keywords") or [])
+                            badge = (
+                                "🔥 强推荐" if sc >= 70
+                                else ("👍 较匹配" if sc >= 40
+                                else ("💡 可尝试" if sc >= 18 else "❄️ 低匹配"))
+                            )
+                            return sc, badge, reasons
+                        if isinstance(res, (int, float)):
+                            sc = max(0, min(100, int(res)))
+                            badge = (
+                                "🔥 强推荐" if sc >= 70
+                                else ("👍 较匹配" if sc >= 40
+                                else ("💡 可尝试" if sc >= 18 else "❄️ 低匹配"))
+                            )
+                            return sc, badge, []
+                    except Exception:
+                        pass
+
+            sub_texts = _extract_subtitle_texts(drama_rec)
+            corpus = "\n".join([
+                str(drama_rec.get("drama_zh") or ""),
+                str(drama_rec.get("youtube_title") or ""),
+                str(drama_rec.get("channel") or ""),
+                *sub_texts[:1500],
+            ])
+            corpus_l = corpus.lower()
+
+            t_zh = str(topic_meta.get("title_zh") or "").strip()
+            t_en = str(topic_meta.get("title_en") or "").strip()
+            lvl_zh = str(lvl_meta.get("title_zh") or lvl_meta.get("name_zh") or "").strip()
+            lvl_en = str(lvl_meta.get("title_en") or lvl_meta.get("name_en") or "").strip()
+
+            raw_kws: list[str] = []
+            for kw_fld in ("keywords", "tags", "scene_keywords", "zh_keywords"):
+                k_val = topic_meta.get(kw_fld)
+                if isinstance(k_val, list):
+                    raw_kws.extend([str(x).strip() for x in k_val if str(x).strip()])
+                elif isinstance(k_val, str) and k_val.strip():
+                    raw_kws.extend([x.strip() for x in re.split(r"[,，/、|]+", k_val) if x.strip()])
+
+            # 从中英文标题拆分出 2~4 字中文词组与英文词根
+            zh_terms = [w for w in re.split(r"[\s/、，,·()（）【】+-]+", t_zh) if len(w) >= 2]
+            for seg in zh_terms:
+                if len(seg) >= 4:
+                    for i in range(len(seg) - 1):
+                        pair = seg[i : i + 2]
+                        if pair not in zh_terms:
+                            raw_kws.append(pair)
+                raw_kws.append(seg)
+
+            en_terms = [w.lower() for w in re.findall(r"[A-Za-z]{3,}", t_en)]
+            matched_terms: list[str] = []
+            hit_points = 0.0
+
+            for kw in dict.fromkeys(raw_kws):
+                if len(kw) < 2:
+                    continue
+                cnt = corpus.count(kw) if re.search(r"[\u4e00-\u9fff]", kw) else corpus_l.count(kw.lower())
+                if cnt > 0:
+                    matched_terms.append(f"{kw}×{min(cnt, 99)}")
+                    hit_points += min(22.0, 8.0 + min(cnt, 10) * 1.4)
+
+            for ew in dict.fromkeys(en_terms):
+                if ew in corpus_l:
+                    matched_terms.append(ew)
+                    hit_points += 6.0
+
+            # 级别与剧集语境微调（有字幕且非零时给予基础可切分分）
+            sub_cnt = _count_drama_subtitles(drama_rec)
+            base_score = 12.0 if sub_cnt > 0 else 0.0
+            if lvl_zh and any(ch in corpus for ch in lvl_zh if "\u4e00" <= ch <= "\u9fff"):
+                base_score += 5.0
+            if lvl_en and any(tok.lower() in corpus_l for tok in re.findall(r"[A-Za-z]{4,}", lvl_en)):
+                base_score += 4.0
+
+            total_score = int(max(0, min(99, round(base_score + hit_points))))
+            if sub_cnt == 0:
+                total_score = 0
+
+            if total_score >= 65:
+                badge = "🔥 强推荐"
+            elif total_score >= 38:
+                badge = "👍 较匹配"
+            elif total_score >= 16:
+                badge = "💡 可尝试"
+            else:
+                badge = "❄️ 低匹配"
+
+            return total_score, badge, matched_terms[:6]
+
+        # 收集所有大类与小类话题的匹配度信息
+        all_levels_list = list((lg.CURRICULUM_CATALOG or {}).keys())
+        level_summaries: list[dict[str, Any]] = []
+        all_topic_rows: list[dict[str, Any]] = []
+
+        # 将 rem_tasks 规范化为可比对集合（若 rem_tasks 非空，视为“可建/未建话题”白名单；若 rem_tasks 为空但字幕充足，仍允许按匹配度筛选）
+        rem_task_pairs: set[tuple[str, int]] = set()
+        for t in rem_tasks:
+            if isinstance(t, dict) and t.get("level") is not None and t.get("topic_no") is not None:
+                rem_task_pairs.add((str(t["level"]), int(t["topic_no"])))
+            elif isinstance(t, (list, tuple)) and len(t) >= 2:
+                rem_task_pairs.add((str(t[0]), int(t[1])))
+
+        for l_key in all_levels_list:
+            l_meta = (lg.CURRICULUM_CATALOG or {}).get(l_key) or {}
+            l_zh = str(l_meta.get("title_zh") or l_meta.get("name_zh") or "").strip()
+            l_en = str(l_meta.get("title_en") or l_meta.get("name_en") or "").strip()
+            l_topics = list(l_meta.get("topics") or [])
+
+            scores_in_l: list[int] = []
+            viable_cnt_in_l = 0
+            for t_item in l_topics:
+                t_no = int(t_item.get("no") or 0)
+                t_zh = str(t_item.get("title_zh") or "").strip()
+                t_en = str(t_item.get("title_en") or "").strip()
+                sc, badge, hits = _score_topic_match(selected_drama, l_key, l_meta, t_item)
+                scores_in_l.append(sc)
+                in_rem = ((l_key, t_no) in rem_task_pairs) if rem_task_pairs else True
+                is_viable = (sc >= 16) and in_rem
+                if is_viable:
+                    viable_cnt_in_l += 1
+
+                all_topic_rows.append({
+                    "大类": f"{l_key}（{l_zh or l_en}）",
+                    "level_key": l_key,
+                    "话题编号": f"#{t_no:02d}",
+                    "topic_no": t_no,
+                    "小类话题": f"{t_zh} ({t_en})" if t_en else t_zh,
+                    "匹配度": sc,
+                    "推荐程度": badge,
+                    "可行性": "✅ 可建" if is_viable else ("⏸️ 已建/非剩余" if rem_task_pairs and not in_rem else "🚫 低匹配/无可能"),
+                    "is_viable": is_viable,
+                    "命中线索": "、".join(hits) if hits else "-",
+                })
+
+            max_sc = max(scores_in_l) if scores_in_l else 0
+            avg_sc = round(sum(scores_in_l) / len(scores_in_l), 1) if scores_in_l else 0.0
+            level_summaries.append({
+                "level_key": l_key,
+                "label": f"{l_key}（{l_zh or l_en}）— 最高匹配 {max_sc}% · 平均 {avg_sc}% · 可行 {viable_cnt_in_l}/{len(l_topics)}",
+                "max_score": max_sc,
+                "avg_score": avg_sc,
+                "viable_count": viable_cnt_in_l,
+                "total_count": len(l_topics),
+            })
+
+        # 按大类最高匹配度排序，让最契合当前剧集的大类排在前面
+        sorted_level_summaries = sorted(
+            level_summaries,
+            key=lambda x: (x["max_score"], x["avg_score"], x["viable_count"]),
+            reverse=True,
+        )
+        sorted_level_keys = [x["level_key"] for x in sorted_level_summaries]
+        level_label_map = {x["level_key"]: x["label"] for x in sorted_level_summaries}
+
+        st.markdown("#### 🎯 话题匹配度筛选与推荐程度")
+        f_col1, f_col2, f_col3 = st.columns([1.4, 1.3, 1.3])
+        filter_only_viable = f_col1.checkbox(
+            "过滤掉没有可能性的话题（仅保留可行/非低匹配话题）",
+            value=True,
+            help="开启后自动过滤低匹配度或不在剩余可建列表中的话题；取消勾选可查看全部 75 个话题。",
+        )
+        min_match_score = f_col2.slider(
+            "最低匹配度阈值 (%)",
+            min_value=0,
+            max_value=80,
+            value=15 if filter_only_viable else 0,
+            step=5,
+        )
+        sort_topics_by_score = f_col3.checkbox(
+            "按匹配度从高到低排序选项",
+            value=True,
+        )
+
+        g1, g2, g3 = st.columns([1.3, 1.5, 0.9])
+        lvl_choice = g1.selectbox(
+            "目标大类（已按匹配度排序）",
+            options=sorted_level_keys,
+            format_func=lambda k: level_label_map.get(k, k),
+        )
+
+        lvl_topic_rows = [r for r in all_topic_rows if r["level_key"] == lvl_choice]
+        if filter_only_viable:
+            filtered_rows = [r for r in lvl_topic_rows if r["is_viable"] and r["匹配度"] >= min_match_score]
+            # 若严格过滤后该大类为空，兜底保留本大类匹配度最高的前 3 个，避免用户无从选择
+            if not filtered_rows and lvl_topic_rows:
+                filtered_rows = sorted(lvl_topic_rows, key=lambda r: r["匹配度"], reverse=True)[:3]
+        else:
+            filtered_rows = [r for r in lvl_topic_rows if r["匹配度"] >= min_match_score]
+
+        if sort_topics_by_score:
+            filtered_rows = sorted(filtered_rows, key=lambda r: (-r["匹配度"], r["topic_no"]))
+        else:
+            filtered_rows = sorted(filtered_rows, key=lambda r: r["topic_no"])
+
+        topic_map = {
+            f"{r['推荐程度']} [{r['匹配度']}%] {r['话题编号']} {r['小类话题']}": r["topic_no"]
+            for r in filtered_rows
+        }
+        chosen_topic_labels = g2.multiselect(
+            f"选择话题（当前显示 {len(topic_map)} / {len(lvl_topic_rows)} 个，可多选）",
+            list(topic_map.keys()),
+        )
         force_overwrite = g3.checkbox("强制覆盖已存在草稿", value=True)
+
+        with st.expander(f"📊 查看全部 {len(all_topic_rows)} 个话题匹配度明细（含各大类与小类推荐程度）", expanded=False):
+            st.markdown("**各大类匹配度汇总**")
+            st.dataframe(
+                [
+                    {
+                        "大类": s["label"],
+                        "最高匹配度": f"{s['max_score']}%",
+                        "平均匹配度": f"{s['avg_score']}%",
+                        "可行话题数": f"{s['viable_count']} / {s['total_count']}",
+                    }
+                    for s in sorted_level_summaries
+                ],
+                width="stretch",
+                hide_index=True,
+            )
+            st.markdown("**全部小类话题匹配度排行**")
+            all_sorted_rows = sorted(all_topic_rows, key=lambda r: (-r["匹配度"], r["level_key"], r["topic_no"]))
+            st.dataframe(
+                [
+                    {
+                        "大类": r["大类"],
+                        "编号": r["话题编号"],
+                        "小类话题": r["小类话题"],
+                        "匹配度": f"{r['匹配度']}%",
+                        "推荐程度": r["推荐程度"],
+                        "可行性": r["可行性"],
+                        "命中线索": r["命中线索"],
+                    }
+                    for r in all_sorted_rows
+                ],
+                width="stretch",
+                hide_index=True,
+            )
 
         gen_c1, gen_c2 = st.columns(2)
         with gen_c1:
