@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-size='34' fill='white'%3E%E5%89%A7%3C/text%3E%3C/svg%3E">
+    <title>看剧学中文 · Drama Chinese</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1e3a8a;
+            --primary-light: #eff6ff;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --radius-lg: 16px;
+            --radius-md: 12px;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html {
+            -webkit-text-size-adjust: 100%;
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: max(12px, env(safe-area-inset-top))
+                     max(12px, env(safe-area-inset-right))
+                     max(28px, env(safe-area-inset-bottom))
+                     max(12px, env(safe-area-inset-left));
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1180px;
+            margin: 0 auto;
+        }
+
+        .brand-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 12px 16px;
+            border-radius: var(--radius-lg);
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+        }
+        .brand-zh {
+            font-size: clamp(18px, 2.5vw, 22px);
+            font-weight: 800;
+            color: var(--primary-dark);
+            line-height: 1.25;
+        }
+        .brand-sub {
+            font-size: clamp(12px, 1.6vw, 13px);
+            font-weight: 600;
+            color: var(--muted);
+            margin-top: 2px;
+        }
+        .lang-switch {
+            display: flex;
+            gap: 6px;
+            flex-shrink: 0;
+        }
+        .lang-btn {
+            min-height: 36px;
+            border: 1px solid var(--border);
+            background: #f8fafc;
+            color: var(--text);
+            padding: 6px 12px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .lang-btn:hover { border-color: #93c5fd; }
+        .lang-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+        /* 四级联动筛选器卡片 */
+        .selector-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 16px;
+            margin-bottom: 16px;
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+        }
+        .selector-top-bar {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+        .filter-summary {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--muted);
+        }
+        .filter-summary strong {
+            color: var(--primary);
+            font-weight: 800;
+        }
+        .reset-btn {
+            min-height: 32px;
+            padding: 4px 11px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: #f8fafc;
+            color: #334155;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .reset-btn:hover {
+            background: #eff6ff;
+            border-color: #93c5fd;
+            color: var(--primary);
+        }
+
+        /* 筛选器布局：Drama Title 独占最上面一行，其余三个在下面一列（手机端单列，平板/桌面端三列并排） */
+        .selector-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 12px;
+        }
+        .filter-field {
+            min-width: 0;
+        }
+        .filter-field-drama {
+            grid-column: 1 / -1;
+        }
+        .field-label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+        .field-count {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--primary);
+            background: var(--primary-light);
+            padding: 1px 7px;
+            border-radius: 99px;
+        }
+        select.drama-select {
+            width: 100%;
+            max-width: 100%;
+            min-height: 44px;
+            padding: 9px 12px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: #fff;
+            color: var(--text);
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        select.drama-select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+        }
+        .level-note {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 10px;
+            padding-top: 8px;
+            border-top: 1px dashed var(--border);
+        }
+
+        /* 课程头部横幅 */
+        .header-card {
+            background: linear-gradient(135deg, #1e3a8a, #2563eb);
+            color: white;
+            padding: clamp(18px, 3vw, 26px);
+            border-radius: var(--radius-lg);
+            margin-bottom: 16px;
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.18);
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 4px 11px;
+            border-radius: 99px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .header-card h1 {
+            font-size: clamp(19px, 2.8vw, 25px);
+            line-height: 1.35;
+            margin-bottom: 6px;
+        }
+        .header-sub { font-size: clamp(13px, 1.8vw, 15px); opacity: 0.94; margin-bottom: 8px; }
+        .meta { font-size: 12px; opacity: 0.9; word-break: break-word; }
+
+        /* 主体学习网格 */
+        .lesson-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 16px;
+            align-items: start;
+        }
+        .lesson-col {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            min-width: 0;
+        }
+
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: clamp(16px, 2.4vw, 22px);
+            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+        }
+        .section-title {
+            font-size: clamp(15px, 2vw, 17px);
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #1e293b;
+        }
+
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            background: #0f172a;
+            margin-bottom: 10px;
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        .video-fallback-link {
+            display: inline-flex;
+            align-items: center;
+            min-height: 36px;
+            font-size: 13px;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .video-fallback-link:hover { text-decoration: underline; }
+        .video-placeholder {
+            background: #f1f5f9;
+            border: 1px dashed #cbd5e1;
+            border-radius: var(--radius-md);
+            padding: 16px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .audio-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .audio-box {
+            background: var(--primary-light);
+            padding: 12px;
+            border-radius: var(--radius-md);
+        }
+        .audio-label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #1e40af;
+            margin-bottom: 6px;
+            display: block;
+        }
+        audio {
+            width: 100%;
+            height: 40px;
+            border-radius: 8px;
+        }
+
+        .controls {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .toggle-btn {
+            flex: 1;
+            min-height: 42px;
+            padding: 8px 12px;
+            border: 1px solid var(--primary);
+            background: white;
+            color: var(--primary);
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .toggle-btn.active { background: var(--primary); color: white; }
+
+        .dialogue-item {
+            padding: 13px 14px;
+            border-radius: var(--radius-md);
+            margin-bottom: 10px;
+            border-left: 4px solid #94a3b8;
+            background: #f8fafc;
+        }
+        .dialogue-item:last-child { margin-bottom: 0; }
+        .speaker-male { border-left-color: #0284c7; }
+        .speaker-female { border-left-color: #db2777; }
+        .speaker-tag { font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 4px; }
+        .pinyin-text { font-size: clamp(13px, 1.7vw, 14px); color: #2563eb; margin-bottom: 3px; }
+        .zh-text { font-size: clamp(16px, 2.2vw, 18px); font-weight: 600; color: #0f172a; margin-bottom: 4px; line-height: 1.5; }
+        .trans-text { font-size: clamp(13px, 1.7vw, 14px); color: #475569; font-style: italic; }
+        .hidden { display: none; }
+
+        .culture-box {
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            border-radius: var(--radius-md);
+            padding: 14px 16px;
+            font-size: 14px;
+            color: #78350f;
+            line-height: 1.65;
+        }
+
+        .vocab-card { border-bottom: 1px solid var(--border); padding: 12px 0; }
+        .vocab-card:first-child { padding-top: 2px; }
+        .vocab-card:last-child { border-bottom: none; padding-bottom: 0; }
+        .vocab-header { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; margin-bottom: 4px; }
+        .vocab-word { font-size: 17px; font-weight: 700; color: var(--primary-dark); }
+        .vocab-pinyin { font-size: 13px; color: #2563eb; }
+        .vocab-gloss { font-size: 13px; font-weight: 600; color: #059669; }
+        .vocab-note { font-size: 13px; color: #475569; }
+
+        .quiz-opt {
+            display: block;
+            width: 100%;
+            min-height: 46px;
+            text-align: left;
+            padding: 11px 14px;
+            margin-top: 10px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: #f8fafc;
+            color: var(--text);
+            font-size: 14px;
+            line-height: 1.45;
+            cursor: pointer;
+            transition: background 0.15s ease, border-color 0.15s ease;
+        }
+        .quiz-opt:hover { background: #eff6ff; border-color: #93c5fd; }
+        .quiz-feedback {
+            margin-top: 12px;
+            padding: 12px 14px;
+            border-radius: 10px;
+            font-size: 14px;
+            line-height: 1.55;
+            display: none;
+        }
+
+        .empty-state {
+            background: var(--card);
+            border: 1px dashed #cbd5e1;
+            border-radius: var(--radius-lg);
+            padding: 36px 20px;
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* 平板 (>= 640px)：Drama Title 顶行全宽，下面一行三列并排；音频双列并排 */
+        @media (min-width: 640px) {
+            body { padding: 20px; }
+            .selector-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+            .audio-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        /* 桌面宽屏 (>= 960px)：Drama Title 顶行全宽 + 下方三列并排 + 双栏学习工作台 */
+        @media (min-width: 960px) {
+            body { padding: 24px 28px 40px; }
+            .selector-grid {
+                grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.25fr) minmax(0, 1fr);
+            }
+            .lesson-grid {
+                grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+                gap: 20px;
+            }
+            .lesson-col-left {
+                position: sticky;
+                top: 20px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .brand-bar { padding: 10px 12px; }
+            .lang-btn { padding: 5px 9px; font-size: 12px; }
+            .section { padding: 14px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="brand-bar">
+        <div>
+            <div class="brand-zh">看剧学中文</div>
+            <div id="brand-trans" class="brand-sub"></div>
+        </div>
+        <div class="lang-switch">
+            <button id="btn-zh" class="lang-btn" onclick="setLang('zh')">中文</button>
+            <button id="btn-en" class="lang-btn active" onclick="setLang('en')">English</button>
+            <button id="btn-sv" class="lang-btn" onclick="setLang('sv')">Svenska</button>
+        </div>
+    </div>
+
+    <div class="selector-card">
+        <div class="selector-top-bar">
+            <div id="filter-summary" class="filter-summary"></div>
+            <button id="btn-reset-filters" class="reset-btn" onclick="resetFilters()"></button>
+        </div>
+        <div class="selector-grid">
+            <div class="filter-field filter-field-drama">
+                <label for="drama-name-picker" class="field-label">
+                    <span id="lbl-drama-name"></span>
+                    <span id="cnt-drama" class="field-count"></span>
+                </label>
+                <select id="drama-name-picker" class="drama-select" onchange="onDramaChange(this.value)"></select>
+            </div>
+            <div class="filter-field">
+                <label for="level-picker" class="field-label">
+                    <span id="lbl-level"></span>
+                    <span id="cnt-level" class="field-count"></span>
+                </label>
+                <select id="level-picker" class="drama-select" onchange="onLevelChange(this.value)"></select>
+            </div>
+            <div class="filter-field">
+                <label for="topic-picker" class="field-label">
+                    <span id="lbl-topic"></span>
+                    <span id="cnt-topic" class="field-count"></span>
+                </label>
+                <select id="topic-picker" class="drama-select" onchange="onTopicChange(this.value)"></select>
+            </div>
+            <div class="filter-field">
+                <label for="ep-time-picker" class="field-label">
+                    <span id="lbl-ep-time"></span>
+                    <span id="cnt-clip" class="field-count"></span>
+                </label>
+                <select id="ep-time-picker" class="drama-select" onchange="onClipChange(this.value)"></select>
+            </div>
+        </div>
+        <div id="level-brief" class="level-note" style="display:none;"></div>
+    </div>
+
+    <div id="empty-state" class="empty-state" style="display:none;"></div>
+
+    <div id="lesson-content">
+        <div class="header-card">
+            <span id="badge" class="badge"></span>
+            <h1 id="title"></h1>
+            <div id="subtitle" class="header-sub"></div>
+            <div id="meta" class="meta"></div>
+        </div>
+
+        <div class="lesson-grid">
+            <div class="lesson-col lesson-col-left">
+                <div class="section">
+                    <div id="sec-video-title" class="section-title"></div>
+                    <div id="video-area"></div>
+                </div>
+
+                <div class="section">
+                    <div id="culture-title" class="section-title"></div>
+                    <div id="culture-body" class="culture-box"></div>
+                </div>
+
+                <div class="section">
+                    <div id="sec-vocab-title" class="section-title"></div>
+                    <div id="vocab-list"></div>
+                </div>
+            </div>
+
+            <div class="lesson-col lesson-col-right">
+                <div class="section">
+                    <div id="sec-context-title" class="section-title"></div>
+                    <p id="context-body" style="font-size:14px;"></p>
+                </div>
+
+                <div class="section">
+                    <div id="sec-audio-title" class="section-title"></div>
+                    <div class="audio-grid">
+                        <div class="audio-box">
+                            <span id="label-normal-audio" class="audio-label"></span>
+                            <audio id="player-normal" controls></audio>
+                        </div>
+                        <div class="audio-box">
+                            <span id="label-slow-audio" class="audio-label"></span>
+                            <audio id="player-slow" controls></audio>
+                        </div>
+                    </div>
+
+                    <div class="controls">
+                        <button id="btn-pinyin" class="toggle-btn active" onclick="toggleLayer('pinyin')"></button>
+                        <button id="btn-trans" class="toggle-btn active" onclick="toggleLayer('trans')"></button>
+                    </div>
+
+                    <div id="dialogue-list"></div>
+                </div>
+
+                <div class="section">
+                    <div id="sec-quiz-title" class="section-title"></div>
+                    <p id="quiz-question" style="font-size:15px; font-weight:600;"></p>
+                    <div id="quiz-options"></div>
+                    <div id="quiz-feedback" class="quiz-feedback"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const ALL_LESSONS = [{"id": "level1-t01-intro-1de2f6", "level": "level1", "hsk_level": "HSK 1", "topic_no": 1, "topic_slug": "intro", "topic_title": {"zh": "初次见面与自我介绍", "en": "First Meetings & Self-Introduction"}, "level_label": {"zh": "Level 1：追剧破冰与高频生存 (HSK 1)", "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)", "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"}, "drama": {"platform": "youtube", "title": {"en": "温情大院", "sv": "温情大院"}, "title_zh": "温情大院", "episode": 1, "timestamp": "33:57", "end_timestamp": "34:14", "youtube_video_id": "gGyWe1dY2bo", "youtube_start_sec": 2037, "youtube_end_sec": 2054, "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=2037s", "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20EP01", "source_video_title": "FULL🏠【温情大院】生逢其时 EP01 In my prime | 关晓彤×王子奇一墙隔两家🏠刘琳护姐妹太霸气！四个孩子齐上阵，大闹百货商店😂 | 爱奇艺华语剧场 #王子奇 #关晓彤"}, "badge": {"en": "HSK 1 · Topic #01 First Meetings & Self-Introduction", "sv": "HSK 1 · Ämne #01 First Meetings & Self-Introduction"}, "title": {"en": "#01 初次见面与自我介绍 · First Meetings & Self-Introduction (《温情大院》)", "sv": "#01 初次见面与自我介绍 · First Meetings & Self-Introduction (《温情大院》)"}, "subtitle": {"en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (33:57–34:14)", "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (33:57–34:14)"}, "duration": {"en": "17 sec clip", "sv": "17 sek klipp"}, "context": {"en": "[Step 1 · Video Hook] Watch 《温情大院》 EP01 (33:57–34:14) to see how native speakers handle “First Meetings & Self-Introduction”.", "sv": "[Steg 1 · Video Hook] Titta på 《温情大院》 avsnitt 01 (33:57–34:14) för att höra autentisk kinesiska kring “First Meetings & Self-Introduction”."}, "culture_tip": {"title": {"en": "🏮 C-Drama Culture Note · First Meetings & Self-Introduction", "sv": "🏮 Kulturanteckning · First Meetings & Self-Introduction"}, "body": {"en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (初次见面与自我介绍): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.", "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (初次见面与自我介绍): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."}}, "dialogue": [{"speaker": {"en": "Lead A (33:58)", "sv": "Lead A (33:58)"}, "gender": "female", "zh": "我看你脸色", "pinyin": "wǒ kàn nǐ liǎn sè", "en": "I can see it in your face.", "sv": "Jag kan se det i ditt ansikte.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2037.6, "end_sec": 2038.6}, {"speaker": {"en": "Lead B (33:58)", "sv": "Lead B (33:58)"}, "gender": "male", "zh": "怎么那么差啊", "pinyin": "zěn me nà me chà a", "en": "Why is it so bad?", "sv": "Varför är detta dåligt?", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2038.28, "end_sec": 2039.28}, {"speaker": {"en": "Lead A (34:00)", "sv": "Lead A (34:00)"}, "gender": "female", "zh": "是不是昨天没休息好", "pinyin": "shì bú shì zuó tiān méi xiū xī hǎo", "en": "Didn't you get enough rest yesterday?", "sv": "Vilade du inte tillräckligt igår?", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2039.8, "end_sec": 2041.0}, {"speaker": {"en": "Lead B (34:02)", "sv": "Lead B (34:02)"}, "gender": "male", "zh": "晚上我听你好像", "pinyin": "wǎn shàng wǒ tīng nǐ hǎo xiàng", "en": "At night, I heard you...", "sv": "På natten hörde jag dig...", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2042.44, "end_sec": 2043.6}, {"speaker": {"en": "Lead A (34:04)", "sv": "Lead A (34:04)"}, "gender": "female", "zh": "来来回回起床好几次", "pinyin": "lái lái huí huí qǐ chuáng hǎo jǐ cì", "en": "Getting up and going back to bed several times.", "sv": "Gå upp och gå tillbaka till sängs flera gånger.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2043.64, "end_sec": 2045.08}, {"speaker": {"en": "Lead B (34:06)", "sv": "Lead B (34:06)"}, "gender": "male", "zh": "我昨天晚上水喝多了", "pinyin": "wǒ zuó tiān wǎn shàng shuǐ hē duō le", "en": "I drank too much water last night.", "sv": "Jag drack för mycket vatten igår kväll.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2045.6, "end_sec": 2046.96}, {"speaker": {"en": "Lead A (34:07)", "sv": "Lead A (34:07)"}, "gender": "female", "zh": "上了几趟厕所不行啊", "pinyin": "shàng le jǐ tàng cè suǒ bù xíng a", "en": "It's not working after going to the toilet a few times.", "sv": "Den fungerar inte efter att ha gått på toaletten några gånger.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2047.24, "end_sec": 2048.64}, {"speaker": {"en": "Lead B (34:10)", "sv": "Lead B (34:10)"}, "gender": "male", "zh": "不像有些人嘴上说着", "pinyin": "bù xiàng yǒu xiē rén zuǐ shàng shuō zhe", "en": "Unlike what some people say", "sv": "Till skillnad från vad vissa säger", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2049.8, "end_sec": 2052.2}, {"speaker": {"en": "Lead A (34:12)", "sv": "Lead A (34:12)"}, "gender": "female", "zh": "操心这个 惦记那个", "pinyin": "cāo xīn zhè ge   diàn jì nà ge", "en": "Worrying about this, thinking about that.", "sv": "Oroar mig för det här, tänker på det där.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 2052.28, "end_sec": 2053.72}], "vocabulary": [{"word": "起床", "pos": "noun", "pinyin": "qǐ chuáng", "en": "Rise and shine", "sv": "Dags att vakna", "note": {"en": "Key expression in《温情大院》EP01: “来来回回起床好几次”", "sv": "Nyckeluttryck i《温情大院》avs.01: “来来回回起床好几次”"}}], "quiz": {"question": {"en": "In this《温情大院》scene (First Meetings & Self-Introduction), what does the key expression “起床” mean?", "sv": "Vad betyder nyckeluttrycket “起床” i den här scenen ur《温情大院》(First Meetings & Self-Introduction)?"}, "options": [{"en": "A. “起床” (qǐ chuáng) — Rise and shine", "sv": "A. “起床” (qǐ chuáng) — Dags att vakna"}, {"en": "B. “起床” (qǐ chuáng) — math exam paper", "sv": "B. “起床” (qǐ chuáng) — matematikprov"}, {"en": "C. “起床” (qǐ chuáng) — Jinling City", "sv": "C. “起床” (qǐ chuáng) — staden Jinling"}], "correct_index": 0, "explanation": {"en": "Correct! “起床” (qǐ chuáng) means “Rise and shine” in this context.", "sv": "Rätt! “起床” (qǐ chuáng) betyder “Dags att vakna” i det här sammanhanget."}, "retry_hint": {"en": "Check the Key Expressions card for “起床” and see how it fits the dialogue.", "sv": "Kolla kortet Viktiga uttryck för “起床” och hur det används i dialogen."}}, "_meta": {"source_file": "drama_lessons_src/_staging/level1/level1-t01-intro-1de2f6.json", "fetched_level": "level1", "pipeline": "video-first-5level-75topics"}, "lesson_loop": {"step1_video_hook": {"youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=2037s", "start_sec": 2037, "end_sec": 2054}, "step2_script_breakdown": {"line_count": 9, "key_vocab_count": 1}, "step3_culture_note": {"title": {"en": "🏮 C-Drama Culture Note · First Meetings & Self-Introduction", "sv": "🏮 Kulturanteckning · First Meetings & Self-Introduction"}, "body": {"en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (初次见面与自我介绍): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.", "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (初次见面与自我介绍): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."}}, "step4_shadowing_roleplay": {"en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.", "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."}, "step5_real_life_transfer": [{"scenario_en": "Real-life Situation 1 (First Meetings & Self-Introduction): You are chatting with a Chinese friend in a similar situation—adapt the key line from 33:57.", "scenario_sv": "Situation 1 (First Meetings & Self-Introduction): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 33:57.", "target_pattern": "起床", "sample_zh": "我看你脸色", "sample_pinyin": "wǒ kàn nǐ liǎn sè"}, {"scenario_en": "Real-life Situation 2 (First Meetings & Self-Introduction): Respond naturally using the follow-up expression from this scene.", "scenario_sv": "Situation 2 (First Meetings & Self-Introduction): Svara naturligt med uppföljningsuttrycket från den här scenen.", "target_pattern": "起床", "sample_zh": "操心这个 惦记那个", "sample_pinyin": "cāo xīn zhè ge   diàn jì nà ge"}]}, "_approval": {"status": "approved", "approved": true, "approved_at": "2026-12-13T19:10:32", "approved_by": "lesson_approve.py", "quality_ok": true, "gemini_enhanced": false}, "audio": {"normal": "audio/level1-t01-intro-1de2f6_normal.mp3", "slow": "audio/level1-t01-intro-1de2f6_slow.mp3"}}, {"id": "level2-t02-renting-roommates-c0a9cd", "level": "level2", "hsk_level": "HSK 2-3", "topic_no": 2, "topic_slug": "renting-roommates", "topic_title": {"zh": "租房、搬家与合租日常", "en": "Renting, Moving & Roommate Life"}, "level_label": {"zh": "Level 2：都市生活与情感初探 (HSK 2-3)", "en": "Level 2: Urban Life & Early Romance (HSK 2-3)", "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"}, "drama": {"platform": "youtube", "title": {"en": "最好的我们", "sv": "最好的我们"}, "title_zh": "最好的我们", "episode": 1, "timestamp": "183:05", "end_timestamp": "183:23", "youtube_video_id": "3Xg3Q3ACGis", "youtube_start_sec": 10985, "youtube_end_sec": 11003, "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=10985s", "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01", "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"}, "badge": {"en": "HSK 2-3 · Topic #02 Renting, Moving & Roommate Life", "sv": "HSK 2-3 · Ämne #02 Renting, Moving & Roommate Life"}, "title": {"en": "#02 租房、搬家与合租日常 · Renting, Moving & Roommate Life (《最好的我们》)", "sv": "#02 租房、搬家与合租日常 · Renting, Moving & Roommate Life (《最好的我们》)"}, "subtitle": {"en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (183:05–183:23)", "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (183:05–183:23)"}, "duration": {"en": "18 sec clip", "sv": "18 sek klipp"}, "context": {"en": "[Step 1 · Video Hook] Watch 《最好的我们》 EP01 (183:05–183:23) to see how native speakers handle “Renting, Moving & Roommate Life”.", "sv": "[Steg 1 · Video Hook] Titta på 《最好的我们》 avsnitt 01 (183:05–183:23) för att höra autentisk kinesiska kring “Renting, Moving & Roommate Life”."}, "culture_tip": {"title": {"en": "🏮 C-Drama Culture Note · Renting, Moving & Roommate Life", "sv": "🏮 Kulturanteckning · Renting, Moving & Roommate Life"}, "body": {"en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (租房、搬家与合租日常): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.", "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (租房、搬家与合租日常): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."}, "zh": "在中国，音乐是一个很自然的聊天话题。当你发现别人也喜欢自己喜欢的歌时，可以说:你也喜欢这首歌啊.", "en": "In China, music is a natural topic of conversation. When you discover that someone likes the same song as you, you can say: “You like this song too!”", "sv": "I Kina är musik ett naturligt samtalsämne. När du upptäcker att någon annan gillar samma låt som du, kan du säga: ”Du gillar också den här låten!”"}, "dialogue": [{"speaker": {"en": "Lead A (183:06)", "sv": "Lead A (183:06)"}, "gender": "female", "zh": "但是我还是喜欢《活着便精彩》", "pinyin": "dàn shì wǒ hái shì xǐ huān 《 huó zhe biàn jīng cǎi 》", "en": "But I still prefer \"Life Is Wonderful\".", "sv": "Men jag föredrar fortfarande \"Livet är underbart\".", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 10985.76, "end_sec": 10987.76}, {"speaker": {"en": "Lead B (183:11)", "sv": "Lead B (183:11)"}, "gender": "male", "zh": "你真的是第一个跟我喜欢同一首歌的人", "pinyin": "nǐ zhēn de shì dì yí gè gēn wǒ xǐ huān tóng yī shǒu gē de rén", "en": "You're really the first person who likes the same song as me.", "sv": "Du är faktiskt den första personen som gillar samma låt som jag.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 10991.35, "end_sec": 10993.8}, {"speaker": {"en": "Lead A (183:18)", "sv": "Lead A (183:18)"}, "gender": "female", "zh": "那你下回吹一个活着便精彩呗", "pinyin": "nà nǐ xià huí chuī yí gè huó zhe biàn jīng cǎi bei", "en": "Then next time, make up a story about someone who's still alive and kicking.", "sv": "Då får du nästa gång hitta på en historia om någon som fortfarande lever och mår bra.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 10997.55, "end_sec": 11000.12}, {"speaker": {"en": "Lead B (183:21)", "sv": "Lead B (183:21)"}, "gender": "male", "zh": "那个", "pinyin": "nà ge", "en": "That one", "sv": "Den där?", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 11001.43, "end_sec": 11002.8}], "vocabulary": [{"word": "歌", "pos": "noun", "pinyin": "gē", "en": "Song", "sv": "Låt", "note": {"en": "Key expression in《最好的我们》EP01: “你真的是第一个跟我喜欢同一首歌的人”", "sv": "Nyckeluttryck i《最好的我们》avs.01: “你真的是第一个跟我喜欢同一首歌的人”"}}, {"word": "精彩", "pos": "noun", "pinyin": "jīng cǎi", "en": "Wonderful", "sv": "underbar", "note": {"en": "Key expression in《最好的我们》EP01: “但是我还是喜欢《活着便精彩》”", "sv": "Nyckeluttryck i《最好的我们》avs.01: “但是我还是喜欢《活着便精彩》”"}}], "quiz": {"question": {"en": "In this《最好的我们》scene (Renting, Moving & Roommate Life), what does the key expression \"歌\" mean?", "sv": "Vad betyder nyckeluttrycket “首歌” i den här scenen ur《最好的我们》(Renting, Moving & Roommate Life)?"}, "options": [{"en": "A. “歌” (gē) — water too pure holds no fish (excessive strictness alienates people)", "sv": "A. “歌” (gē) — alltför stränga krav stöter bort folk"}, {"en": "B. “歌” (gē) — Song", "sv": "B. “歌” (gē) — Låt"}, {"en": "C. “歌” (gē) — long time no see", "sv": "C. “歌” (gē) — länge sedan sist"}], "correct_index": 1, "explanation": {"en": "Correct! “歌” (shǒu gē) means “Song” in this context.", "sv": "Rätt! “首歌” (shǒu gē) betyder “Låt” i det här sammanhanget."}, "retry_hint": {"en": "Check the Key Expressions card for “首歌” and see how it fits the dialogue.", "sv": "Kolla kortet Viktiga uttryck för “首歌” och hur det används i dialogen."}, "answer_index": 1}, "_meta": {"source_file": "drama_lessons_src/level2/level2-t02-renting-roommates-c0a9cd.json", "fetched_level": "level2", "pipeline": "video-first-5level-75topics"}, "lesson_loop": {"step1_video_hook": {"youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=10985s", "start_sec": 10985, "end_sec": 11003}, "step2_script_breakdown": {"line_count": 4, "key_vocab_count": 2}, "step3_culture_note": {"title": {"en": "🏮 C-Drama Culture Note · Renting, Moving & Roommate Life", "sv": "🏮 Kulturanteckning · Renting, Moving & Roommate Life"}, "body": {"en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (租房、搬家与合租日常): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.", "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (租房、搬家与合租日常): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."}}, "step4_shadowing_roleplay": {"en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.", "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."}, "step5_real_life_transfer": [{"scenario_en": "Real-life Situation 1 (Renting, Moving & Roommate Life): You are chatting with a Chinese friend in a similar situation—adapt the key line from 183:05.", "scenario_sv": "Situation 1 (Renting, Moving & Roommate Life): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 183:05.", "target_pattern": "首歌", "sample_zh": "但是我还是喜欢《活着便精彩》", "sample_pinyin": "dàn shì wǒ hái shì xǐ huān 《 huó zhe biàn jīng cǎi 》"}, {"scenario_en": "Real-life Situation 2 (Renting, Moving & Roommate Life): Respond naturally using the follow-up expression from this scene.", "scenario_sv": "Situation 2 (Renting, Moving & Roommate Life): Svara naturligt med uppföljningsuttrycket från den här scenen.", "target_pattern": "便精彩", "sample_zh": "那个", "sample_pinyin": "nà ge"}]}, "_approval": {"status": "approved", "approved": true, "approved_at": "2026-12-13T21:21:28", "approved_by": "lesson_reviewer.py", "quality_ok": true, "gemini_enhanced": false}, "audio": {"normal": "audio/level2-t02-renting-roommates-c0a9cd_normal.mp3", "slow": "audio/level2-t02-renting-roommates-c0a9cd_slow.mp3"}}, {"id": "level2-t03-hobbies-weekend-cc7bc4", "level": "level2", "hsk_level": "HSK 2-3", "topic_no": 3, "topic_slug": "hobbies-weekend", "topic_title": {"zh": "兴趣爱好与周末计划", "en": "Hobbies & Weekend Plans"}, "level_label": {"zh": "Level 2：都市生活与情感初探 (HSK 2-3)", "en": "Level 2: Urban Life & Early Romance (HSK 2-3)", "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"}, "drama": {"platform": "youtube", "title": {"en": "最好的我们", "sv": "最好的我们"}, "title_zh": "最好的我们", "episode": 1, "timestamp": "128:17", "end_timestamp": "128:33", "youtube_video_id": "3Xg3Q3ACGis", "youtube_start_sec": 7697, "youtube_end_sec": 7713, "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s", "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01", "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"}, "badge": {"en": "HSK 2-3 · Topic #03 Hobbies & Weekend Plans", "sv": "HSK 2-3 · Ämne #03 Hobbies & Weekend Plans"}, "title": {"en": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《最好的我们》)", "sv": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《最好的我们》)"}, "subtitle": {"en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (128:17–128:33)", "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (128:17–128:33)"}, "duration": {"en": "16 sec clip", "sv": "16 sek klipp"}, "context": {"en": "[Step 1 · Video Hook] Watch 《最好的我们》 EP01 (128:17–128:33) to see how native speakers handle “Hobbies & Weekend Plans”.", "sv": "[Steg 1 · Video Hook] Titta på 《最好的我们》 avsnitt 01 (128:17–128:33) för att höra autentisk kinesiska kring “Hobbies & Weekend Plans”."}, "culture_tip": {"title": {"en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans", "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"}, "body": {"en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.", "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."}}, "dialogue": [{"speaker": {"en": "Lead A (128:18)", "sv": "Lead A (128:18)"}, "gender": "female", "zh": "我说你要是对篮球这么上心", "pinyin": "wǒ shuō nǐ yào shì duì lán qiú zhè me shàng xīn", "en": "I said, if you care so much about basketball,", "sv": "Jag sa, om du bryr dig så mycket om basket,", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 7697.57, "end_sec": 7700.13}, {"speaker": {"en": "Lead B (128:20)", "sv": "Lead B (128:20)"}, "gender": "male", "zh": "你怎么不去考体校啊", "pinyin": "nǐ zěn me bù qù kǎo tǐ xiào a", "en": "Why don't you take the sports school entrance exam?", "sv": "Varför tar du inte inträdesprovet till idrottsskolan?", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 7700.13, "end_sec": 7701.4}, {"speaker": {"en": "Lead A (128:23)", "sv": "Lead A (128:23)"}, "gender": "female", "zh": "我们班周末也打篮球", "pinyin": "wǒ men bān zhōu mò yě dǎ lán qiú", "en": "Our class also plays basketball on weekends.", "sv": "Vår klass spelar också basket på helgerna.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 7703.4, "end_sec": 7705.13}, {"speaker": {"en": "Lead B (128:25)", "sv": "Lead B (128:25)"}, "gender": "male", "zh": "你们俩关系这么好", "pinyin": "nǐ men liǎ guān xì zhè me hǎo", "en": "You two have such a good relationship.", "sv": "Ni två har en så bra relation.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 7705.13, "end_sec": 7706.25}, {"speaker": {"en": "Lead A (128:26)", "sv": "Lead A (128:26)"}, "gender": "female", "zh": "人家上课怎么就没你这么些", "pinyin": "rén jiā shàng kè zěn me jiù méi nǐ zhè me xiē", "en": "Why don't other people have as many as you do in class?", "sv": "Varför har inte andra personer lika många som du har i klassen?", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 7706.25, "end_sec": 7707.76}, {"speaker": {"en": "Lead B (128:28)", "sv": "Lead B (128:28)"}, "gender": "male", "zh": "乱七八糟的小动作啊", "pinyin": "luàn qī bā zāo de xiǎo dòng zuò a", "en": "Silly little tricks.", "sv": "Dumma små knep.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 7707.76, "end_sec": 7709.13}, {"speaker": {"en": "Lead A (128:31)", "sv": "Lead A (128:31)"}, "gender": "female", "zh": "那是你没看见", "pinyin": "nà shì nǐ méi kàn jiàn", "en": "You didn't see that.", "sv": "Du såg inte det.", "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.", "start_sec": 7711.4, "end_sec": 7712.92}], "vocabulary": [{"word": "周末", "pos": "noun", "pinyin": "zhōu mò", "en": "weekend", "sv": "helg", "note": {"en": "Key expression in《最好的我们》EP01: “我们班周末也打篮球”", "sv": "Nyckeluttryck i《最好的我们》avs.01: “我们班周末也打篮球”"}}, {"word": "篮球", "pos": "noun", "pinyin": "lán qiú", "en": "Basket", "sv": "Varukorg", "note": {"en": "Key expression in《最好的我们》EP01: “我说你要是对篮球这么上心”", "sv": "Nyckeluttryck i《最好的我们》avs.01: “我说你要是对篮球这么上心”"}}, {"word": "考体校", "pos": "noun", "pinyin": "kǎo tǐ xiào", "en": "Take the sports school entrance exam", "sv": "Gör inträdesprovet till idrottsskolan", "note": {"en": "Key expression in《最好的我们》EP01: “你怎么不去考体校啊”", "sv": "Nyckeluttryck i《最好的我们》avs.01: “你怎么不去考体校啊”"}}], "quiz": {"question": {"en": "Dialogue Turn Check: When the character says “我说你要是对篮球这么上心”, how does the other person respond in the scene?", "sv": "Dialogkoll: När rollfiguren säger “我说你要是对篮球这么上心”, hur svarar motparten i scenen?"}, "options": [{"en": "A. “你怎么不去考体校啊”", "sv": "A. “你怎么不去考体校啊”"}, {"en": "B. “这件事情跟我没有任何关系。”", "sv": "B. “这件事情跟我没有任何关系。”"}, {"en": "C. “我现在很忙，改天再说吧。”", "sv": "C. “我现在很忙，改天再说吧。”"}], "correct_index": 0, "explanation": {"en": "Exactly! Right after “我说你要是对篮球这么上心”, the reply is “你怎么不去考体校啊”.", "sv": "Precis! Direkt efter “我说你要是对篮球这么上心” kommer svaret “你怎么不去考体校啊”."}, "retry_hint": {"en": "Listen closely to the turn right after “我说你要是对篮球这么上心” in the audio.", "sv": "Lyssna noga på repliken direkt efter “我说你要是对篮球这么上心” i ljudklippet."}}, "_meta": {"source_file": "drama_lessons_src/level2/level2-t03-hobbies-weekend-cc7bc4.json", "fetched_level": "level2", "pipeline": "video-first-5level-75topics"}, "lesson_loop": {"step1_video_hook": {"youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s", "start_sec": 7697, "end_sec": 7713}, "step2_script_breakdown": {"line_count": 7, "key_vocab_count": 3}, "step3_culture_note": {"title": {"en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans", "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"}, "body": {"en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.", "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."}}, "step4_shadowing_roleplay": {"en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.", "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."}, "step5_real_life_transfer": [{"scenario_en": "Real-life Situation 1 (Hobbies & Weekend Plans): You are chatting with a Chinese friend in a similar situation—adapt the key line from 128:17.", "scenario_sv": "Situation 1 (Hobbies & Weekend Plans): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 128:17.", "target_pattern": "周末", "sample_zh": "我说你要是对篮球这么上心", "sample_pinyin": "wǒ shuō nǐ yào shì duì lán qiú zhè me shàng xīn"}, {"scenario_en": "Real-life Situation 2 (Hobbies & Weekend Plans): Respond naturally using the follow-up expression from this scene.", "scenario_sv": "Situation 2 (Hobbies & Weekend Plans): Svara naturligt med uppföljningsuttrycket från den här scenen.", "target_pattern": "考体校", "sample_zh": "那是你没看见", "sample_pinyin": "nà shì nǐ méi kàn jiàn"}]}, "_approval": {"status": "approved", "approved": true, "approved_at": "2026-12-13T20:57:34", "approved_by": "lesson_modifier.py", "quality_ok": true, "gemini_enhanced": false}, "audio": {"normal": "audio/level2-t03-hobbies-weekend-cc7bc4_normal.mp3", "slow": "audio/level2-t03-hobbies-weekend-cc7bc4_slow.mp3"}}];
+    const AVAILABLE_LEVELS = ["level1", "level2", "level3", "level4", "level5"];
+    const TOPIC_CATALOG = {"level1": [{"no": 1, "slug": "intro", "zh": "初次见面与自我介绍", "en": "First Meetings & Self-Introduction"}, {"no": 2, "slug": "greetings", "zh": "打招呼与日常寒暄", "en": "Greetings & Daily Small Talk"}, {"no": 3, "slug": "thanks-sorry", "zh": "表达感谢与道歉", "en": "Saying Thanks & Apologizing"}, {"no": 4, "slug": "basic-emotions", "zh": "基础情绪表达", "en": "Expressing Basic Emotions"}, {"no": 5, "slug": "ordering-food", "zh": "点餐与吃货用语", "en": "Ordering Food & Foodie Phrases"}, {"no": 6, "slug": "milk-tea-coffee", "zh": "喝奶茶与咖啡文化", "en": "Milk Tea & Coffee Culture"}, {"no": 7, "slug": "yes-no", "zh": "确认与否定", "en": "Confirming & Denying"}, {"no": 8, "slug": "time-dating", "zh": "数字、时间与约会", "en": "Numbers, Time & Making Plans"}, {"no": 9, "slug": "titles-relations", "zh": "称呼与人物关系", "en": "Titles & Relationships"}, {"no": 10, "slug": "directions", "zh": "问路与出行", "en": "Asking Directions & Getting Around"}, {"no": 11, "slug": "shopping", "zh": "购物与讨价还价", "en": "Shopping & Bargaining"}, {"no": 12, "slug": "sick-care", "zh": "生病与关心他人", "en": "Being Sick & Caring for Others"}, {"no": 13, "slug": "phone-wechat", "zh": "打电话与发微信", "en": "Phone Calls & WeChat"}, {"no": 14, "slug": "compliments", "zh": "夸奖与赞美", "en": "Giving Compliments"}, {"no": 15, "slug": "goodbye-wishes", "zh": "告别与祝福", "en": "Goodbyes & Good Wishes"}], "level2": [{"no": 1, "slug": "weather-outfit", "zh": "讨论天气与季节穿搭", "en": "Weather & Seasonal Outfits"}, {"no": 2, "slug": "renting-roommates", "zh": "租房、搬家与合租日常", "en": "Renting, Moving & Roommate Life"}, {"no": 3, "slug": "hobbies-weekend", "zh": "兴趣爱好与周末计划", "en": "Hobbies & Weekend Plans"}, {"no": 4, "slug": "commute-traffic", "zh": "交通出行与堵车吐槽", "en": "Commuting & Traffic Complaints"}, {"no": 5, "slug": "hospital-symptoms", "zh": "去医院看病与描述症状", "en": "Hospital Visits & Symptoms"}, {"no": 6, "slug": "delivery-takeout", "zh": "网购、快递与外卖文化", "en": "Online Shopping, Express & Takeout"}, {"no": 7, "slug": "looks-makeup", "zh": "颜值评价与外貌描写", "en": "Appearance, Makeup & Fitness"}, {"no": 8, "slug": "secret-crush", "zh": "暗恋与心动瞬间", "en": "Secret Crushes & Heart-Fluttering Moments"}, {"no": 9, "slug": "confession-dating", "zh": "表白与确立关系", "en": "Confessing Feelings & Becoming Official"}, {"no": 10, "slug": "parties-drinking", "zh": "朋友聚会与喝酒文化", "en": "Parties & Drinking Culture"}, {"no": 11, "slug": "pets-daily", "zh": "宠物日常与萌宠互动", "en": "Pets & Cute Animal Interactions"}, {"no": 12, "slug": "travel-photos", "zh": "旅游打卡与拍照修图", "en": "Travel Check-ins & Photo Editing"}, {"no": 13, "slug": "asking-favors", "zh": "表达请求与寻求帮助", "en": "Making Requests & Asking for Help"}, {"no": 14, "slug": "comparing-choices", "zh": "比较与做选择", "en": "Comparing & Making Choices"}, {"no": 15, "slug": "childhood-memories", "zh": "回忆过去与童年趣事", "en": "Memories & Childhood Stories"}], "level3": [{"no": 1, "slug": "job-interview", "zh": "求职面试与自我推销", "en": "Job Interviews & Self-Pitching"}, {"no": 2, "slug": "overtime-office", "zh": "职场日常与加班文化", "en": "Office Routine & Overtime Culture"}, {"no": 3, "slug": "boss-reporting", "zh": "上下级沟通与汇报", "en": "Communicating with Bosses & Reporting"}, {"no": 4, "slug": "couple-arguments", "zh": "情侣吵架与冷战和好", "en": "Couple Arguments & Making Up"}, {"no": 5, "slug": "breakup-healing", "zh": "分手、失恋与自我治愈", "en": "Breakups, Heartbreak & Healing"}, {"no": 6, "slug": "family-generation", "zh": "婆媳关系与代际冲突", "en": "In-Laws & Generational Conflicts"}, {"no": 7, "slug": "besties-venting", "zh": "闺蜜/兄弟夜话与吐槽", "en": "Late-Night Venting with Besties"}, {"no": 8, "slug": "social-subtext", "zh": "社交潜台词与客套话", "en": "Social Subtext & Polite Excuses"}, {"no": 9, "slug": "clearing-misunderstandings", "zh": "误会澄清与当面对质", "en": "Clearing Misunderstandings & Confrontation"}, {"no": 10, "slug": "anger-disappointment", "zh": "表达愤怒、失望与绝望", "en": "Expressing Anger & Disappointment"}, {"no": 11, "slug": "comforting-support", "zh": "安慰他人与提供情绪价值", "en": "Comforting Others & Emotional Support"}, {"no": 12, "slug": "gossip-trending", "zh": "八卦吃瓜与网络热词", "en": "Gossip & Internet Buzzwords"}, {"no": 13, "slug": "habits-wellness", "zh": "习惯养成与生活方式", "en": "Habits, Wellness & Self-Discipline"}, {"no": 14, "slug": "money-spending", "zh": "金钱观与消费观念", "en": "Views on Money & Spending"}, {"no": 15, "slug": "future-planning", "zh": "制定计划与未来展望", "en": "Planning Ahead & Future Outlook"}], "level4": [{"no": 1, "slug": "costume-etiquette", "zh": "古装称谓与礼仪入门", "en": "Costume Drama Titles & Etiquette"}, {"no": 2, "slug": "jianghu-slang", "zh": "古装日常与江湖黑话", "en": "Ancient Daily Life & Jianghu Slang"}, {"no": 3, "slug": "proverbs-xiehouyu", "zh": "俗语与歇后语的妙用", "en": "Proverbs & Two-Part Allegorical Sayings"}, {"no": 4, "slug": "idioms-in-speech", "zh": "成语在口语中的自然表达", "en": "Using Four-Character Idioms Naturally"}, {"no": 5, "slug": "business-negotiation", "zh": "商业谈判与利益博弈", "en": "Business Negotiations & Leverage"}, {"no": 6, "slug": "mystery-deduction", "zh": "悬疑推理与案情分析", "en": "Mystery Deduction & Case Analysis"}, {"no": 7, "slug": "family-trauma", "zh": "原生家庭与心理创伤", "en": "Family of Origin & Emotional Healing"}, {"no": 8, "slug": "marriage-reality", "zh": "婚姻现实与家庭责任", "en": "Marriage Realities & Family Responsibility"}, {"no": 9, "slug": "gender-equality", "zh": "性别平等与女性独立", "en": "Gender Equality & Women's Independence"}, {"no": 10, "slug": "education-involution", "zh": "教育焦虑与内卷现象", "en": "Education Anxiety & Involution"}, {"no": 11, "slug": "cyberbullying-public-opinion", "zh": "网络暴力与舆论风波", "en": "Cyberbullying & Public Opinion Storms"}, {"no": 12, "slug": "crisis-pr", "zh": "危机公关与紧急救场", "en": "Crisis PR & Emergency Damage Control"}, {"no": 13, "slug": "betrayal-revenge", "zh": "背叛、信任与复仇心理", "en": "Betrayal, Trust & Revenge"}, {"no": 14, "slug": "cultural-differences", "zh": "文化差异与中西碰撞", "en": "Cultural Differences & East-West Nuances"}, {"no": 15, "slug": "life-choices", "zh": "人生选择与价值观碰撞", "en": "Life Choices & Clashing Values"}], "level5": [{"no": 1, "slug": "court-intrigue", "zh": "朝堂权谋与明争暗斗", "en": "Court Intrigue & Power Struggles"}, {"no": 2, "slug": "palace-subtext", "zh": "宫斗话术与绵里藏针", "en": "Palace Politics & Veiled Barbs"}, {"no": 3, "slug": "classical-particles", "zh": "文言高频虚词与句式", "en": "Classical Particles & Literary Syntax"}, {"no": 4, "slug": "poetry-allusions", "zh": "诗词歌赋在台词中的化用", "en": "Poetry & Literary Allusions in Dialogue"}, {"no": 5, "slug": "xianxia-taoism", "zh": "仙侠玄幻与道家哲学", "en": "Xianxia Fantasy & Taoist Philosophy"}, {"no": 6, "slug": "wuxia-chivalry", "zh": "武侠精神与侠义之道", "en": "Wuxia Spirit & Code of Chivalry"}, {"no": 7, "slug": "history-patriotism", "zh": "历史兴衰与家国情怀", "en": "Rise and Fall of Dynasties & Patriotism"}, {"no": 8, "slug": "sophistry-debate", "zh": "高阶辩论与逻辑诡辩", "en": "High-Stakes Debate & Rhetorical Strategy"}, {"no": 9, "slug": "officialdom-unspoken", "zh": "人情世故与官场潜规则", "en": "Unspoken Rules of Officialdom"}, {"no": 10, "slug": "life-death-fate", "zh": "生死观与宿命感探讨", "en": "Views on Life, Death & Destiny"}, {"no": 11, "slug": "tcm-wellness", "zh": "中医养生与传统智慧", "en": "Traditional Chinese Medicine & Wisdom"}, {"no": 12, "slug": "intangible-heritage", "zh": "非遗文化与传统艺术", "en": "Intangible Heritage & Traditional Arts"}, {"no": 13, "slug": "era-transitions", "zh": "年代变迁与时代洪流", "en": "Era Transitions & Tides of History"}, {"no": 14, "slug": "law-morality", "zh": "法律伦理与人性灰度", "en": "Law, Ethics & Moral Gray Zones"}, {"no": 15, "slug": "film-critique", "zh": "影视鉴赏与深度影评", "en": "Cinematography & Deep Drama Critique"}]};
+
+    // 四级筛选状态（"" 表示不限 / 全部）
+    let currentLang = "en";
+    let selectedLevel = "";
+    let selectedTopicKey = ""; // 格式: "level1:3"
+    let selectedDramaKey = "";
+    let currentLessonId = null;
+
+    let showPinyin = true;
+    let showTrans = true;
+    let lastQuizResult = null;
+    const _measureCanvas = document.createElement("canvas");
+
+    const LEVEL_META = {
+        level1: {
+            name: {
+                zh: "Level 1 · 追剧破冰与高频生存 (HSK 1)",
+                en: "Level 1 · Drama Icebreaker & Daily Survival (HSK 1)",
+                sv: "Nivå 1 · Kom igång & överlevnadsfraser (HSK 1)"
+            },
+            brief: {
+                zh: "甜宠/校园/生活高频短句、基础问候与情绪表达",
+                en: "Short daily lines, greetings & basic emotions from rom-coms/campus",
+                sv: "Korta vardagsrepliker, hälsningar & enkla känslor"
+            }
+        },
+        level2: {
+            name: {
+                zh: "Level 2 · 都市生活与情感初探 (HSK 2-3)",
+                en: "Level 2 · Urban Life & Early Romance (HSK 2-3)",
+                sv: "Nivå 2 · Stadsliv & romantik (HSK 2-3)"
+            },
+            brief: {
+                zh: "租房通勤、外卖聚会与暗恋心动等完整日常对话",
+                en: "Everyday scenes: renting, commuting, hangouts & early romance",
+                sv: "Vardagsliv: boende, pendling, vänner & begynnande romans"
+            }
+        },
+        level3: {
+            name: {
+                zh: "Level 3 · 职场交锋与深度社交 (HSK 4)",
+                en: "Level 3 · Workplace Battles & Deep Socializing (HSK 4)",
+                sv: "Nivå 3 · Arbetsliv & djupare relationer (HSK 4)"
+            },
+            brief: {
+                zh: "面试汇报、职场沟通、伴侣争执与社交潜台词",
+                en: "Interviews, office dynamics, relationship talks & social subtext",
+                sv: "Intervjuer, arbetsliv, relationer & undermeningar"
+            }
+        },
+        level4: {
+            name: {
+                zh: "Level 4 · 古装入门与社会议题 (HSK 5)",
+                en: "Level 4 · Costume Drama Basics & Social Issues (HSK 5)",
+                sv: "Nivå 4 · Historiska dramer & samhällsfrågor (HSK 5)"
+            },
+            brief: {
+                zh: "半文半白称谓礼仪、成语俗语与职场/家庭/社会议题",
+                en: "Semi-classical etiquette, idioms/proverbs & deeper social topics",
+                sv: "Halvklassiskt språkbruk, idiom/ordspråk & samhällsfrågor"
+            }
+        },
+        level5: {
+            name: {
+                zh: "Level 5 · 权谋博弈与东方美学 (HSK 6+)",
+                en: "Level 5 · Court Intrigue & Eastern Aesthetics (HSK 6+)",
+                sv: "Nivå 5 · Hovintriger & österländsk estetik (HSK 6+)"
+            },
+            brief: {
+                zh: "朝堂权谋、诗词典故、仙侠武侠与深度影评表达",
+                en: "Court intrigue, poetry allusions, wuxia/xianxia & nuanced rhetoric",
+                sv: "Hovintriger, litterära anspelningar, wuxia/xianxia & retorik"
+            }
+        }
+    };
+
+    const UI_TEXT = {
+        zh: {
+            pageTitle: "看剧学中文 · Drama Chinese",
+            brandTrans: "看剧学中文 · 真实语境沉浸式口语",
+            levelLabel: "2. 难度大类",
+            topicLabel: "3. 话题小类 (15类)",
+            dramaNameLabel: "1. 电视剧名称",
+            epTimeLabel: "4. 集数 / 时间戳",
+            allLevels: "全部难度大类",
+            allTopics: "全部话题小类",
+            allDramas: "全部电视剧",
+            resetFilters: "↺ 重置筛选",
+            summaryFmt: (matched, total) => `当前匹配 <strong>${matched}</strong> / ${total} 个视频片段`,
+            emptyState: "当前筛选组合下暂无可用片段，请尝试切换其他条件或点击「重置筛选」。",
+            episodePrefix: "第",
+            episodeSuffix: "集",
+            durationPrefix: "时长",
+            videoTitle: "🎬 影视切片导入",
+            videoEmpty: "该片段暂未配置可用视频地址。",
+            videoWatchDirect: "↗ 在原平台直接打开观看",
+            contextTitle: "📖 场景背景",
+            audioTitle: "🎧 影子跟读音频与台词精讲",
+            normalAudio: "原速角色跟读 (1.0x)",
+            slowAudio: "慢速拆解跟读 (0.8x)",
+            togglePinyin: "拼音",
+            toggleTrans: "译文",
+            vocabTitle: "🔑 核心表达与词汇",
+            quizTitle: "✍️ 随堂小测"
+        },
+        en: {
+            pageTitle: "看剧学中文 · Drama Chinese",
+            brandTrans: "Drama Chinese · Bite-Sized Real Mandarin",
+            levelLabel: "2. Difficulty Level",
+            topicLabel: "3. Sub-Topic (15)",
+            dramaNameLabel: "1. Drama Title",
+            epTimeLabel: "4. Episode / Time",
+            allLevels: "All Levels",
+            allTopics: "All Sub-Topics",
+            allDramas: "All Dramas",
+            resetFilters: "↺ Reset Filters",
+            summaryFmt: (matched, total) => `Showing <strong>${matched}</strong> of ${total} scene clips`,
+            emptyState: "No clips match the current filter combination. Try another option or click Reset Filters.",
+            episodePrefix: "Ep.",
+            episodeSuffix: "",
+            durationPrefix: "Time",
+            videoTitle: "🎬 Scene Clip",
+            videoEmpty: "No playable video source configured for this scene yet.",
+            videoWatchDirect: "↗ Open directly on source platform",
+            contextTitle: "📖 Scene Context",
+            audioTitle: "🎧 Dialogue Audio & Script",
+            normalAudio: "Natural Speed Roleplay (1.0x)",
+            slowAudio: "Slow Follow-Along (0.8x)",
+            togglePinyin: "Pinyin",
+            toggleTrans: "Translation",
+            vocabTitle: "🔑 Key Expressions",
+            quizTitle: "✍️ Quick Check"
+        },
+        sv: {
+            pageTitle: "看剧学中文 · Dramakinesiska",
+            brandTrans: "Dramakinesiska · Vardagskinesiska genom serier",
+            levelLabel: "2. Svårighetsgrad",
+            topicLabel: "3. Delämne (15)",
+            dramaNameLabel: "1. Serienamn",
+            epTimeLabel: "4. Avsnitt / Tidpunkt",
+            allLevels: "Alla nivåer",
+            allTopics: "Alla delämnen",
+            allDramas: "Alla serier",
+            resetFilters: "↺ Återställ filter",
+            summaryFmt: (matched, total) => `Visar <strong>${matched}</strong> av ${total} scenklipp`,
+            emptyState: "Inga klipp matchar nuvarande filterval. Prova ett annat val eller återställ filtren.",
+            episodePrefix: "Avs.",
+            episodeSuffix: "",
+            durationPrefix: "Tid",
+            videoTitle: "🎬 Scenklipp",
+            videoEmpty: "Ingen videokälla angiven för detta scenklipp ännu.",
+            videoWatchDirect: "↗ Öppna direkt på källplattformen",
+            contextTitle: "📖 Scenbakgrund",
+            audioTitle: "🎧 Dialogljud & Manus",
+            normalAudio: "Naturligt tempo (1.0x)",
+            slowAudio: "Långsamt följ-med-tempo (0.8x)",
+            togglePinyin: "Pinyin",
+            toggleTrans: "Översättning",
+            vocabTitle: "🔑 Viktiga uttryck",
+            quizTitle: "✍️ Snabbkoll"
+        }
+    };
+
+    function getLoc(obj, fallback = "") {
+        if (!obj) return fallback;
+        if (typeof obj === "string") return obj;
+        return obj[currentLang] || obj.en || obj.zh || obj.sv || fallback;
+    }
+
+    function getLevelShortLabel(lvl) {
+        const m = String(lvl || "").match(/^level(\d+)$/i);
+        return m ? `L${m[1]}` : lvl;
+    }
+
+    function getLevelName(lvl) {
+        if (LEVEL_META[lvl] && LEVEL_META[lvl].name[currentLang]) {
+            return LEVEL_META[lvl].name[currentLang];
+        }
+        const match = ALL_LESSONS.find(x => x.level === lvl);
+        if (match && match.level_label) {
+            return getLoc(match.level_label, lvl);
+        }
+        return lvl.charAt(0).toUpperCase() + lvl.slice(1);
+    }
+
+    function getLevelBrief(lvl) {
+        if (lvl && LEVEL_META[lvl] && LEVEL_META[lvl].brief[currentLang]) {
+            return LEVEL_META[lvl].brief[currentLang];
+        }
+        return "";
+    }
+
+    // 规范化课程所属小类键 ("level1:3") 及双语显示名
+    function getTopicKey(item) {
+        const lvl = item.level || "level1";
+        const no = Number(item.topic_no || 1);
+        return `${lvl}:${no}`;
+    }
+
+    function getTopicDisplayLabel(item, includeLevelPrefix = false) {
+        const lvl = item.level || "level1";
+        const no = Number(item.topic_no || 1);
+        const padNo = String(no).padStart(2, "0");
+
+        let zhName = (item.topic_title && item.topic_title.zh) || "";
+        let enName = (item.topic_title && item.topic_title.en) || "";
+
+        if ((!zhName || !enName) && TOPIC_CATALOG[lvl]) {
+            const catItem = TOPIC_CATALOG[lvl].find(t => Number(t.no) === no);
+            if (catItem) {
+                zhName = zhName || catItem.zh;
+                enName = enName || catItem.en;
+            }
+        }
+
+        let core = "";
+        if (currentLang === "zh") {
+            core = `#${padNo} ${zhName || enName || `话题 ${no}`}`;
+        } else {
+            core = `#${padNo} ${enName || zhName || `Topic ${no}`}`;
+            if (zhName && enName && zhName !== enName) {
+                core = `#${padNo} ${zhName} · ${enName}`;
+            }
+        }
+        return includeLevelPrefix ? `[${getLevelShortLabel(lvl)}] ${core}` : core;
+    }
+
+    // 规范化电视剧唯一键与纯剧名（不含 EP 和时间戳；泛化占位剧名按 video_id 独立区分避免撞车）
+    const GENERIC_DRAMA_SET = new Set(["华语精选剧集", "都市情感剧", "都市爱情剧", "都市爱情", "大陆电视剧", "国产剧", "未知剧集"]);
+
+    function getDramaKey(item) {
+        const d = item.drama || {};
+        const zh = String(d.title_zh || "").trim();
+        const vid = String(d.youtube_video_id || "").trim();
+        if (zh && !GENERIC_DRAMA_SET.has(zh)) return `zh:${zh}`;
+        const en = String((d.title && (d.title.en || d.title.sv)) || "").trim();
+        if (en && !GENERIC_DRAMA_SET.has(en) && en !== "Chinese Drama") return `en:${en.toLowerCase()}`;
+        if (vid) return `vid:${vid}`;
+        const src = String(d.source_video_title || "").trim();
+        if (src && !src.startsWith("YouTube Video")) return `src:${src}`;
+        return `id:${item.id}`;
+    }
+
+    function getDramaPureTitle(item) {
+        const d = item.drama || {};
+        const zhTitle = String(d.title_zh || "").trim();
+        const locTitle = String(getLoc(d.title, "") || "").trim();
+        const vid = String(d.youtube_video_id || "").trim();
+        const isGeneric = !zhTitle || GENERIC_DRAMA_SET.has(zhTitle);
+        const suffix = (isGeneric && vid) ? ` [${vid.slice(0, 6)}]` : "";
+
+        if (currentLang === "zh") {
+            return zhTitle ? `《${zhTitle}》${suffix}` : (locTitle || String(d.source_video_title || "未知剧集"));
+        }
+        if (zhTitle && locTitle && zhTitle !== locTitle) {
+            return `《${zhTitle}》 ${locTitle}${suffix}`;
+        }
+        return zhTitle ? `《${zhTitle}》${suffix}` : (locTitle || String(d.source_video_title || "Chinese Drama"));
+    }
+
+    // 第4个下拉框标签：EP + 时间戳（当未锁定单个剧集时附带剧名提示以便区分）
+    function formatEpTimeOption(item, includeDramaHint = false) {
+        const t = UI_TEXT[currentLang];
+        const d = item.drama || {};
+        const epNum = String(d.episode || 1).padStart(2, "0");
+        const ep = `${t.episodePrefix}${epNum}${t.episodeSuffix || ""}`;
+        const startTs = d.timestamp || "00:00";
+        const endTs = d.end_timestamp ? `–${d.end_timestamp}` : "";
+        const timeRange = `${startTs}${endTs}`;
+        if (includeDramaHint) {
+            return `${ep} · ${timeRange} · ${getDramaPureTitle(item)}`;
+        }
+        return `${ep} · ${timeRange}`;
+    }
+
+    function formatFullLessonMeta(item) {
+        const t = UI_TEXT[currentLang];
+        const d = item.drama || {};
+        const ep = `${t.episodePrefix}${d.episode || 1}${t.episodeSuffix || ""}`;
+        const ts = d.timestamp || "00:00";
+        const endTs = d.end_timestamp ? `–${d.end_timestamp}` : "";
+        return `${getDramaPureTitle(item)} · ${ep} · ${ts}${endTs} ｜ ${t.durationPrefix}: ${getLoc(item.duration)}`;
+    }
+
+    function truncateTextToSelectWidth(selectEl, fullText) {
+        const text = String(fullText || "");
+        if (!selectEl) return text;
+        const rectWidth = selectEl.clientWidth || selectEl.getBoundingClientRect().width || 0;
+        const maxPx = Math.max(80, rectWidth - 40);
+        const cs = window.getComputedStyle(selectEl);
+        const ctx = _measureCanvas.getContext("2d");
+        if (!ctx || maxPx <= 0) return text;
+
+        ctx.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+        if (ctx.measureText(text).width <= maxPx) {
+            return text;
+        }
+
+        const ellipsis = "...";
+        let lo = 0, hi = text.length;
+        while (lo < hi) {
+            const mid = Math.ceil((lo + hi) / 2);
+            const cand = text.slice(0, mid).trimEnd() + ellipsis;
+            if (ctx.measureText(cand).width <= maxPx) lo = mid;
+            else hi = mid - 1;
+        }
+        return (lo > 0 ? text.slice(0, lo).trimEnd() : "") + ellipsis;
+    }
+
+    function applyDropdownEllipsis() {
+        ["level-picker", "topic-picker", "drama-name-picker", "ep-time-picker"].forEach(id => {
+            const el = document.getElementById(id);
+            if (!el) return;
+            Array.from(el.options).forEach(opt => {
+                const raw = opt.dataset.fullText || opt.textContent;
+                opt.dataset.fullText = raw;
+                opt.title = raw;
+                opt.textContent = truncateTextToSelectWidth(el, raw);
+            });
+        });
+    }
+
+    // 核心联动过滤函数：根据指定维度掩码过滤有视频片段的数据
+    function queryLessons({ level = selectedLevel, topicKey = selectedTopicKey, dramaKey = selectedDramaKey } = {}) {
+        return ALL_LESSONS.filter(item => {
+            if (level && item.level !== level) return false;
+            if (topicKey && getTopicKey(item) !== topicKey) return false;
+            if (dramaKey && getDramaKey(item) !== dramaKey) return false;
+            return true;
+        });
+    }
+
+    function pauseAndClearAudio() {
+        ["player-normal", "player-slow"].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) {
+                if (!el.paused) el.pause();
+                el.removeAttribute("src");
+                el.load();
+            }
+        });
+    }
+
+    // 交互场景 A/B/C 双向自适应状态校正：
+    // 1. 选某电视剧 -> 大类下拉只显示该剧拥有的大类，无片段的大类自动隐藏；
+    // 2. 选某大类 -> 小类下拉只显示该大类下有视频的小类，电视剧只显示该大类下的剧；
+    // 3. 选某小类 -> 电视剧与 EP/时间自动收敛到该小类下的范围。
+    function reconcileFilters(changedField) {
+        if (changedField === "level") {
+            if (selectedTopicKey && selectedLevel && !selectedTopicKey.startsWith(`${selectedLevel}:`)) {
+                selectedTopicKey = "";
+            }
+            if (selectedDramaKey && queryLessons({ level: selectedLevel, topicKey: selectedTopicKey, dramaKey: selectedDramaKey }).length === 0) {
+                if (queryLessons({ level: selectedLevel, topicKey: "", dramaKey: selectedDramaKey }).length > 0) {
+                    selectedTopicKey = "";
+                } else {
+                    selectedDramaKey = "";
+                }
+            }
+        } else if (changedField === "topic") {
+            if (selectedTopicKey) {
+                const topicLvl = selectedTopicKey.split(":")[0];
+                if (selectedLevel && selectedLevel !== topicLvl) {
+                    selectedLevel = topicLvl;
+                }
+            }
+            if (selectedDramaKey && queryLessons({ level: selectedLevel, topicKey: selectedTopicKey, dramaKey: selectedDramaKey }).length === 0) {
+                selectedDramaKey = "";
+            }
+        } else if (changedField === "drama") {
+            if (selectedDramaKey) {
+                // 若当前选中的大类在该电视剧下不存在，自动清掉大类以展示该剧全部可用大类
+                if (selectedLevel && queryLessons({ level: selectedLevel, topicKey: "", dramaKey: selectedDramaKey }).length === 0) {
+                    selectedLevel = "";
+                    selectedTopicKey = "";
+                } else if (selectedTopicKey && queryLessons({ level: selectedLevel, topicKey: selectedTopicKey, dramaKey: selectedDramaKey }).length === 0) {
+                    selectedTopicKey = "";
+                }
+            }
+        }
+    }
+
+    function onLevelChange(val) {
+        pauseAndClearAudio();
+        selectedLevel = val;
+        reconcileFilters("level");
+        lastQuizResult = null;
+        renderAll();
+    }
+
+    function onTopicChange(val) {
+        pauseAndClearAudio();
+        selectedTopicKey = val;
+        reconcileFilters("topic");
+        lastQuizResult = null;
+        renderAll();
+    }
+
+    function onDramaChange(val) {
+        pauseAndClearAudio();
+        selectedDramaKey = val;
+        reconcileFilters("drama");
+        lastQuizResult = null;
+        renderAll();
+    }
+
+    function onClipChange(lid) {
+        pauseAndClearAudio();
+        currentLessonId = lid;
+        lastQuizResult = null;
+        renderAll();
+    }
+
+    function resetFilters() {
+        pauseAndClearAudio();
+        selectedLevel = "";
+        selectedTopicKey = "";
+        selectedDramaKey = "";
+        currentLessonId = ALL_LESSONS.length > 0 ? ALL_LESSONS[0].id : null;
+        lastQuizResult = null;
+        renderAll();
+    }
+
+    function renderSelectors() {
+        const t = UI_TEXT[currentLang];
+        document.getElementById("lbl-level").innerText = t.levelLabel;
+        document.getElementById("lbl-topic").innerText = t.topicLabel;
+        document.getElementById("lbl-drama-name").innerText = t.dramaNameLabel;
+        document.getElementById("lbl-ep-time").innerText = t.epTimeLabel;
+        document.getElementById("btn-reset-filters").innerText = t.resetFilters;
+
+        // 1. 计算可选【大类】：受当前已选电视剧（及小类）约束，仅显示有视频片段的大类，没有的自动隐藏
+        const lessonsForLevels = queryLessons({ level: "", topicKey: selectedTopicKey, dramaKey: selectedDramaKey });
+        const levelCounts = new Map();
+        lessonsForLevels.forEach(item => {
+            levelCounts.set(item.level, (levelCounts.get(item.level) || 0) + 1);
+        });
+        const visibleLevels = AVAILABLE_LEVELS.filter(lvl => levelCounts.has(lvl));
+        if (selectedLevel && !levelCounts.has(selectedLevel)) {
+            selectedLevel = "";
+        }
+
+        const levelPicker = document.getElementById("level-picker");
+        const levelOptions = [
+            `<option value="" data-full-text="${escapeHtml(`${t.allLevels} (${lessonsForLevels.length})`)}" ${selectedLevel === "" ? "selected" : ""}>${escapeHtml(`${t.allLevels} (${lessonsForLevels.length})`)}</option>`
+        ].concat(visibleLevels.map(lvl => {
+            const label = `${getLevelName(lvl)} (${levelCounts.get(lvl)})`;
+            return `<option value="${escapeHtml(lvl)}" data-full-text="${escapeHtml(label)}" ${lvl === selectedLevel ? "selected" : ""}>${escapeHtml(label)}</option>`;
+        }));
+        levelPicker.innerHTML = levelOptions.join("");
+        document.getElementById("cnt-level").innerText = `${visibleLevels.length}`;
+
+        // 2. 计算可选【15个小类】：受当前大类 + 电视剧约束，仅显示有视频的小类
+        const lessonsForTopics = queryLessons({ level: selectedLevel, topicKey: "", dramaKey: selectedDramaKey });
+        const topicMap = new Map();
+        lessonsForTopics.forEach(item => {
+            const k = getTopicKey(item);
+            if (!topicMap.has(k)) {
+                topicMap.set(k, {
+                    key: k,
+                    level: item.level,
+                    topicNo: Number(item.topic_no || 1),
+                    sample: item,
+                    count: 0
+                });
+            }
+            topicMap.get(k).count += 1;
+        });
+
+        const levelRank = { level1: 0, level2: 1, level3: 2, level4: 3, level5: 4 };
+        const visibleTopics = Array.from(topicMap.values()).sort((a, b) => {
+            const ra = levelRank[a.level] ?? 50;
+            const rb = levelRank[b.level] ?? 50;
+            if (ra !== rb) return ra - rb;
+            return a.topicNo - b.topicNo;
+        });
+        if (selectedTopicKey && !topicMap.has(selectedTopicKey)) {
+            selectedTopicKey = "";
+        }
+
+        const includeLvlPrefix = !selectedLevel;
+        const topicPicker = document.getElementById("topic-picker");
+        const topicOptions = [
+            `<option value="" data-full-text="${escapeHtml(`${t.allTopics} (${lessonsForTopics.length})`)}" ${selectedTopicKey === "" ? "selected" : ""}>${escapeHtml(`${t.allTopics} (${lessonsForTopics.length})`)}</option>`
+        ].concat(visibleTopics.map(tp => {
+            const label = `${getTopicDisplayLabel(tp.sample, includeLvlPrefix)} (${tp.count})`;
+            return `<option value="${escapeHtml(tp.key)}" data-full-text="${escapeHtml(label)}" ${tp.key === selectedTopicKey ? "selected" : ""}>${escapeHtml(label)}</option>`;
+        }));
+        topicPicker.innerHTML = topicOptions.join("");
+        document.getElementById("cnt-topic").innerText = `${visibleTopics.length}`;
+
+        // 3. 计算可选【电视剧名称】：受当前大类 + 小类约束，仅显示有匹配片段的电视剧
+        const lessonsForDramas = queryLessons({ level: selectedLevel, topicKey: selectedTopicKey, dramaKey: "" });
+        const dramaMap = new Map();
+        lessonsForDramas.forEach(item => {
+            const dk = getDramaKey(item);
+            if (!dramaMap.has(dk)) {
+                dramaMap.set(dk, {
+                    key: dk,
+                    title: getDramaPureTitle(item),
+                    count: 0
+                });
+            }
+            dramaMap.get(dk).count += 1;
+        });
+        const visibleDramas = Array.from(dramaMap.values()).sort((a, b) => a.title.localeCompare(b.title, "zh-Hans-CN"));
+        if (selectedDramaKey && !dramaMap.has(selectedDramaKey)) {
+            selectedDramaKey = "";
+        }
+
+        const dramaPicker = document.getElementById("drama-name-picker");
+        const dramaOptions = [
+            `<option value="" data-full-text="${escapeHtml(`${t.allDramas} (${visibleDramas.length})`)}" ${selectedDramaKey === "" ? "selected" : ""}>${escapeHtml(`${t.allDramas} (${visibleDramas.length})`)}</option>`
+        ].concat(visibleDramas.map(dr => {
+            const label = `${dr.title} (${dr.count})`;
+            return `<option value="${escapeHtml(dr.key)}" data-full-text="${escapeHtml(label)}" ${dr.key === selectedDramaKey ? "selected" : ""}>${escapeHtml(label)}</option>`;
+        }));
+        dramaPicker.innerHTML = dramaOptions.join("");
+        document.getElementById("cnt-drama").innerText = `${visibleDramas.length}`;
+
+        // 4. 计算最终匹配的【EP / 时间戳】列表
+        const matchedClips = queryLessons();
+        const epTimePicker = document.getElementById("ep-time-picker");
+        document.getElementById("cnt-clip").innerText = `${matchedClips.length}`;
+        document.getElementById("filter-summary").innerHTML = t.summaryFmt(matchedClips.length, ALL_LESSONS.length);
+
+        const briefEl = document.getElementById("level-brief");
+        const briefText = getLevelBrief(selectedLevel);
+        if (briefText) {
+            briefEl.style.display = "block";
+            briefEl.innerText = briefText;
+        } else {
+            briefEl.style.display = "none";
+        }
+
+        if (matchedClips.length === 0) {
+            currentLessonId = null;
+            epTimePicker.innerHTML = "";
+            epTimePicker.disabled = true;
+            requestAnimationFrame(applyDropdownEllipsis);
+            return null;
+        }
+
+        epTimePicker.disabled = false;
+        let activeLesson = matchedClips.find(x => x.id === currentLessonId) || matchedClips[0];
+        currentLessonId = activeLesson.id;
+
+        const includeDramaHint = !selectedDramaKey;
+        epTimePicker.innerHTML = matchedClips.map(item => {
+            const label = formatEpTimeOption(item, includeDramaHint);
+            return `<option value="${escapeHtml(item.id)}" data-full-text="${escapeHtml(label)}" ${item.id === currentLessonId ? "selected" : ""}>${escapeHtml(label)}</option>`;
+        }).join("");
+
+        requestAnimationFrame(applyDropdownEllipsis);
+        return activeLesson;
+    }
+
+    function renderVideo(lesson) {
+        const area = document.getElementById("video-area");
+        const d = (lesson && lesson.drama) || {};
+        const startSec = Number(d.youtube_start_sec || 0);
+        const bvid = String(d.bvid || "").trim();
+        const rawVid = String(d.youtube_video_id || "").trim();
+        const isBili = d.platform === "bilibili" || /^BV[0-9A-Za-z]{10}$/i.test(bvid) || /^BV[0-9A-Za-z]{10}$/i.test(rawVid);
+
+        if (isBili) {
+            const cleanBvid = bvid || rawVid;
+            const safeBvid = encodeURIComponent(cleanBvid);
+            const tParam = startSec > 0 ? `&t=${startSec}` : "";
+            const watchUrl = d.youtube_url || `https://www.bilibili.com/video/${safeBvid}${startSec > 0 ? `?t=${startSec}` : ""}`;
+            area.innerHTML = `
+                <div class="video-wrapper">
+                    <iframe
+                        src="https://player.bilibili.com/player.html?bvid=${safeBvid}&p=1&danmaku=0${tParam}"
+                        title="Bilibili scene player"
+                        scrolling="no"
+                        border="0"
+                        frameborder="no"
+                        framespacing="0"
+                        allowfullscreen="true">
+                    </iframe>
+                </div>
+                <a class="video-fallback-link" href="${escapeHtml(watchUrl)}" target="_blank" rel="noopener noreferrer">
+                    ${UI_TEXT[currentLang].videoWatchDirect} (Bilibili)
+                </a>
+            `;
+            return;
+        }
+
+        if (!rawVid) {
+            area.innerHTML = `<div class="video-placeholder">${UI_TEXT[currentLang].videoEmpty}</div>`;
+            return;
+        }
+        const safeVid = encodeURIComponent(rawVid);
+        const startParam = startSec > 0 ? `&start=${startSec}` : "";
+        const watchTimeParam = startSec > 0 ? `&t=${startSec}s` : "";
+        area.innerHTML = `
+            <div class="video-wrapper">
+                <iframe
+                    src="https://www.youtube.com/embed/${safeVid}?rel=0${startParam}"
+                    title="YouTube scene player"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <a class="video-fallback-link" href="https://www.youtube.com/watch?v=${safeVid}${watchTimeParam}" target="_blank" rel="noopener noreferrer">
+                ${UI_TEXT[currentLang].videoWatchDirect} (YouTube)
+            </a>
+        `;
+    }
+
+    function renderAll() {
+        const t = UI_TEXT[currentLang];
+        document.documentElement.lang = currentLang;
+        document.title = t.pageTitle;
+
+        document.getElementById("btn-zh").classList.toggle("active", currentLang === "zh");
+        document.getElementById("btn-en").classList.toggle("active", currentLang === "en");
+        document.getElementById("btn-sv").classList.toggle("active", currentLang === "sv");
+        document.getElementById("brand-trans").innerText = t.brandTrans;
+
+        const lesson = renderSelectors();
+        const contentEl = document.getElementById("lesson-content");
+        const emptyEl = document.getElementById("empty-state");
+
+        if (!lesson) {
+            pauseAndClearAudio();
+            contentEl.style.display = "none";
+            emptyEl.style.display = "block";
+            emptyEl.innerText = t.emptyState;
+            return;
+        }
+        emptyEl.style.display = "none";
+        contentEl.style.display = "";
+
+        document.getElementById("badge").innerText = getLoc(lesson.badge);
+        document.getElementById("title").innerText = getLoc(lesson.title);
+        document.getElementById("subtitle").innerText = getLoc(lesson.subtitle);
+        document.getElementById("meta").innerText = formatFullLessonMeta(lesson);
+
+        document.getElementById("sec-video-title").innerText = t.videoTitle;
+        renderVideo(lesson);
+
+        document.getElementById("sec-context-title").innerText = t.contextTitle;
+        document.getElementById("context-body").innerText = getLoc(lesson.context);
+
+        document.getElementById("sec-audio-title").innerText = t.audioTitle;
+        document.getElementById("label-normal-audio").innerText = t.normalAudio;
+        document.getElementById("label-slow-audio").innerText = t.slowAudio;
+
+        const pNorm = document.getElementById("player-normal");
+        const pSlow = document.getElementById("player-slow");
+        if (pNorm.getAttribute("src") !== lesson.audio.normal) {
+            pNorm.setAttribute("src", lesson.audio.normal);
+            pNorm.load();
+        }
+        if (pSlow.getAttribute("src") !== lesson.audio.slow) {
+            pSlow.setAttribute("src", lesson.audio.slow);
+            pSlow.load();
+        }
+
+        const btnPin = document.getElementById("btn-pinyin");
+        const btnTr = document.getElementById("btn-trans");
+        btnPin.innerText = t.togglePinyin;
+        btnTr.innerText = t.toggleTrans;
+        btnPin.classList.toggle("active", showPinyin);
+        btnTr.classList.toggle("active", showTrans);
+
+        const dlgContainer = document.getElementById("dialogue-list");
+        dlgContainer.innerHTML = lesson.dialogue.map(line => {
+            const roleClass = line.gender === "male" ? "speaker-male" : "speaker-female";
+            const pinClass = showPinyin ? "" : "hidden";
+            const trClass = showTrans ? "" : "hidden";
+            return `
+                <div class="dialogue-item ${roleClass}">
+                    <div class="speaker-tag">${escapeHtml(getLoc(line.speaker))}</div>
+                    <div class="pinyin-text ${pinClass}">${escapeHtml(line.pinyin || "")}</div>
+                    <div class="zh-text">${escapeHtml(line.zh)}</div>
+                    <div class="trans-text ${trClass}">${escapeHtml(getLoc(line))}</div>
+                </div>
+            `;
+        }).join("");
+
+        document.getElementById("culture-title").innerText = getLoc(lesson.culture_tip.title);
+        document.getElementById("culture-body").innerText = getLoc(lesson.culture_tip.body);
+
+        document.getElementById("sec-vocab-title").innerText = t.vocabTitle;
+        document.getElementById("vocab-list").innerHTML = lesson.vocabulary.map(v => `
+            <div class="vocab-card">
+                <div class="vocab-header">
+                    <span class="vocab-word">${escapeHtml(v.word)}</span>
+                    <span class="vocab-pinyin">${escapeHtml(v.pinyin)}</span>
+                    <span class="vocab-gloss">${escapeHtml(getLoc(v))}</span>
+                </div>
+                <div class="vocab-note">${escapeHtml(getLoc(v.note))}</div>
+            </div>
+        `).join("");
+
+        document.getElementById("sec-quiz-title").innerText = t.quizTitle;
+        document.getElementById("quiz-question").innerText = getLoc(lesson.quiz.question);
+        document.getElementById("quiz-options").innerHTML = lesson.quiz.options.map((opt, idx) => `
+            <button class="quiz-opt" onclick="checkAnswer(${idx})">${escapeHtml(getLoc(opt))}</button>
+        `).join("");
+
+        renderQuizFeedback(lesson);
+    }
+
+    function renderQuizFeedback(lesson) {
+        const fb = document.getElementById("quiz-feedback");
+        if (!lesson || !lastQuizResult) {
+            fb.style.display = "none";
+            return;
+        }
+        fb.style.display = "block";
+        if (lastQuizResult === "correct") {
+            fb.style.background = "#dcfce7";
+            fb.style.color = "#166534";
+            fb.innerText = "✅ " + getLoc(lesson.quiz.explanation);
+        } else {
+            fb.style.background = "#fee2e2";
+            fb.style.color = "#991b1b";
+            fb.innerText = "❌ " + getLoc(lesson.quiz.retry_hint);
+        }
+    }
+
+    function setLang(lang) {
+        currentLang = lang;
+        renderAll();
+    }
+
+    function toggleLayer(which) {
+        if (which === "pinyin") showPinyin = !showPinyin;
+        if (which === "trans") showTrans = !showTrans;
+        renderAll();
+    }
+
+    function checkAnswer(selected) {
+        const lesson = ALL_LESSONS.find(x => x.id === currentLessonId);
+        if (!lesson) return;
+        lastQuizResult = (selected === lesson.quiz.correct_index) ? "correct" : "wrong";
+        renderQuizFeedback(lesson);
+    }
+
+    function escapeHtml(str) {
+        return String(str)
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;");
+    }
+
+    window.addEventListener("resize", applyDropdownEllipsis);
+    renderAll();
+</script>
+</body>
+</html>
