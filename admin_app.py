@@ -541,13 +541,15 @@ elif page == "🎥 剧集索引与生成":
         s1, s2 = st.columns([2.5, 1])
         seed_q = s1.text_input("搜索关键词（留空使用大纲默认种子词）", placeholder="例如：现代都市爱情剧 第1集 FULL")
         add_cnt = s2.number_input("新增剧集数量", min_value=1, max_value=10, value=2)
+        added_count = 0
         if st.button("开始自动搜索并索引"):
             with st.spinner("正在检索 YouTube 官方频道剧集..."):
-                added = lg.search_and_index_dramas(
+                res = lg.search_and_index_dramas(
                     target_new_count=int(add_cnt),
                     custom_seed=seed_q.strip(),
                     interactive_pick=False,
                 )
+                added_count = len(res) if isinstance(res, (list, tuple, set, dict)) else int(res or 0)
             sync_paths_to_github([lg.CACHE_ROOT / "drama_index.json"], "batch index dramas")
             st.success(f"检索完成，本次新增索引 {added_count} 部剧集。")
 
