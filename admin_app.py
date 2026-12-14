@@ -198,23 +198,80 @@ def github_delete_file(repo_rel_path: str, commit_msg: str) -> tuple[bool, str]:
         return False, f"删除 GitHub 文件异常: {e}"
 
 
+def _normalize_repo_rel_path(p: Path) -> str:
+    """将本地 Path（绝对或相对）规范化为相对仓库根目录的 POSIX 路径。"""
+    s = p.as_posix().lstrip("./")
+    cwd_posix = Path.cwd().resolve().as_posix().rstrip("/")
+    p_posix = p.resolve().as_posix() if p.is_absolute() else (Path.cwd() / p).resolve().as_posix()
+    if p_posix.startswith(cwd_posix + "/"):
+        return p_posix[len(cwd_posix) + 1:]
+    return s
+
+
 def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
-    """批量同步存在的文件并清理已删除文件。"""
+    """批量同步存在的文件并清理已删除文件（未启用 GitHub 同步时给出明确提示）。"""
     if not github_sync_enabled():
-        return []
+        return ["⚠️ 未配置 GITHUB_TOKEN 或 GITHUB_REPO，仅写入当前容器临时目录，不会推送到 GitHub。"]
     logs: list[str] = []
     seen: set[str] = set()
-    for p in paths:
-        rel = p.as_posix()
-        if rel in seen:
+    for raw_p in paths:
+        p = Path(raw_p)
+        rel = _normalize_repo_rel_path(p)
+        if not rel or rel in seen:
             continue
         seen.add(rel)
-        if p.exists() and p.is_file():
-            ok, msg = github_upsert_file(rel, p, f"chore(admin): {action_label} - {rel}")
+        local_candidate = p if p.exists() else Path(rel)
+        if local_candidate.exists() and local_candidate.is_file():
+            ok, msg = github_upsert_file(rel, local_candidate, f"chore(admin): {action_label} - {rel}")
         else:
             ok, msg = github_delete_file(rel, f"chore(admin): delete {rel}")
         logs.append(("✅ " if ok else "⚠️ ") + msg)
     return logs
+
+
+def _resolve_index_file_path() -> Path:
+    """定位剧集索引文件路径；若 lesson_generator 未暴露具体文件名，则回退到 drama_cache/drama_index.json。"""
+    for attr_name in (
+        "DRAMA_INDEX_PATH",
+        "INDEX_PATH",
+        "DRAMA_INDEX_FILE",
+    ):
+        val = getattr(lg, attr_name, None)
+        if val:
+            return Path(val)
+    cache_root = Path(getattr(lg, "CACHE_ROOT", "drama_cache"))
+    return cache_root / "drama_index.json"
+
+
+def ensure_and_sync_index_cache(action_label: str = "sync drama index cache") -> list[str]:
+    """
+    确保索引缓存文件存在并同步到 GitHub：
+    - 优先同步真实存在的索引文件；
+    - 若目标索引文件尚未生成，则尝试用 lg.load_drama_index() 或默认结构新建后同步，避免静默漏传。
+    """
+    target_path = _resolve_index_file_path()
+    candidates: list[Path] = []
+    cache_root = Path(getattr(lg, "CACHE_ROOT", "drama_cache"))
+
+    if cache_root.exists() and cache_root.is_dir():
+        for jf in sorted(cache_root.glob("*.json")):
+            if jf.is_file():
+                candidates.append(jf)
+
+    if not target_path.exists():
+        try:
+            idx_data = lg.load_drama_index() if hasattr(lg, "load_drama_index") else {}
+        except Exception:
+            idx_data = {}
+        if not isinstance(idx_data, dict):
+            idx_data = {"dramas": idx_data if isinstance(idx_data, list) else []}
+        target_path.parent.mkdir(parents=True, exist_ok=True)
+        target_path.write_text(json.dumps(idx_data, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    if target_path not in candidates:
+        candidates.insert(0, target_path)
+
+    return sync_paths_to_github(candidates, action_label)
 
 
 def _compute_fetched_snapshot() -> dict[str, dict[str, str]]:
@@ -783,7 +840,7 @@ with st.sidebar:
         if pending_cnt > 0
         else "🔨 立即构建静态网页并推送 GitHub"
     )
-    if st.button(btn_label, type="primary" if pending_cnt > 0 else "secondary", use_container_width=True):
+    if st.button(btn_label, type="primary" if pending_cnt > 0 else "secondary", width="stretch"):
         with st.spinner("正在运行 build_page.py 并同步静态产物到 GitHub..."):
             build_logs = build_and_sync_site(f"sync {pending_cnt} changes to static site")
         st.session_state["last_build_logs"] = build_logs
@@ -804,7 +861,7 @@ with st.sidebar:
     st.write("Pypinyin 拼音:", "✅ 可用" if lg._pypinyin is not None else "⚠️ 未安装")
 
     if st.session_state.get("admin_authenticated"):
-        if st.button("退出登录", use_container_width=True):
+        if st.button("退出登录", width="stretch"):
             st.session_state["admin_authenticated"] = False
             st.rerun()
 
@@ -840,7 +897,7 @@ if page == "📋 课程审核与发布":
                 if valid_undo_paths:
                     if st.button(
                         f"↩️ 撤回发布（{len(valid_undo_paths)} 节）",
-                        use_container_width=True,
+                        width="stretch",
                         key="undo_recent_publish_btn",
                         help="将刚刚批准发布的课程立即撤回并放回待审暂存区 (drama_staging/)",
                     ):
@@ -866,7 +923,7 @@ if page == "📋 课程审核与发布":
                         st.rerun()
 
             with n_col3:
-                if st.button("关闭提示", use_container_width=True, key="dismiss_recent_notice_btn"):
+                if st.button("关闭提示", width="stretch", key="dismiss_recent_notice_btn"):
                     st.session_state["recent_publish_notice"] = None
                     st.rerun()
 
@@ -1060,7 +1117,7 @@ if page == "📋 课程审核与发布":
     with top_c1:
         if is_staging:
             with st.container(key="btn_green_approve"):
-                approve_clicked = st.button("🚀 批准发布此课", use_container_width=True, key=f"approve_one_{lesson_scope_key}")
+                approve_clicked = st.button("🚀 批准发布此课", width="stretch", key=f"approve_one_{lesson_scope_key}")
             if approve_clicked:
                 with st.spinner("正在批准发布并同步网页产物..."):
                     lvl_name = cur_path.parent.parent.name
@@ -1096,7 +1153,7 @@ if page == "📋 课程审核与发布":
                 }
                 st.rerun()
         else:
-            if st.button("↩️ 放回待审区", type="primary", use_container_width=True, key=f"unpublish_one_{lesson_scope_key}"):
+            if st.button("↩️ 放回待审区", type="primary", width="stretch", key=f"unpublish_one_{lesson_scope_key}"):
                 with st.spinner("正在将此课放回待审暂存区并同步..."):
                     lid_name = cur_path.parent.name
                     _, sync_targets = unpublish_lesson_files([cur_path])
@@ -1121,13 +1178,13 @@ if page == "📋 课程审核与发布":
     with top_c2:
         yt_url = drama_obj.get("youtube_url", "")
         if yt_url:
-            st.link_button("▶️ 打开 YouTube 原片片段", yt_url, use_container_width=True)
+            st.link_button("▶️ 打开 YouTube 原片片段", yt_url, width="stretch")
 
     with top_c3:
         if is_staging:
             if st.session_state.get(del_confirm_state_key) != cur_path.as_posix():
                 with st.container(key="btn_red_delete"):
-                    req_del_clicked = st.button("🗑️ 删除此课程", use_container_width=True, key=f"req_del_{lesson_scope_key}")
+                    req_del_clicked = st.button("🗑️ 删除此课程", width="stretch", key=f"req_del_{lesson_scope_key}")
                 if req_del_clicked:
                     st.session_state[del_confirm_state_key] = cur_path.as_posix()
                     st.rerun()
@@ -1141,7 +1198,7 @@ if page == "📋 课程审核与发布":
             dc1, dc2, _ = st.columns([1, 1, 2.5])
             with dc1:
                 with st.container(key="btn_red_confirm_delete"):
-                    confirm_del_clicked = st.button("✅ 确认永久删除", use_container_width=True, key=f"confirm_del_{lesson_scope_key}")
+                    confirm_del_clicked = st.button("✅ 确认永久删除", width="stretch", key=f"confirm_del_{lesson_scope_key}")
                 if confirm_del_clicked:
                     with st.spinner("正在删除课程并同步..."):
                         lvl_name = cur_path.parent.parent.name
@@ -1166,7 +1223,7 @@ if page == "📋 课程审核与发布":
                     }
                     st.rerun()
             with dc2:
-                if st.button("取消", use_container_width=True, key=f"cancel_del_{lesson_scope_key}"):
+                if st.button("取消", width="stretch", key=f"cancel_del_{lesson_scope_key}"):
                     st.session_state[del_confirm_state_key] = None
                     st.rerun()
 
@@ -1263,7 +1320,7 @@ if page == "📋 课程审核与发布":
     with ct_preview_col1:
         if st.button(
             "🔄 按当前所选大类/小类刷新文化贴士",
-            use_container_width=True,
+            width="stretch",
             key=f"refresh_ct_btn_{lesson_scope_key}",
             help="仅在点击时根据上方选择的 Level 与 Topic 重新生成文化贴士标题与正文（EN/SV），不会自动覆盖已有内容。",
         ):
@@ -1498,10 +1555,7 @@ elif page == "🎥 剧集索引与生成":
                 with st.spinner("正在抓取元数据与中文字幕并分析可建话题..."):
                     rec = lg.index_single_drama_by_url(url_input.strip(), drama_zh_hint=zh_hint_input.strip())
                 if rec:
-                    logs = sync_paths_to_github(
-                        [lg.CACHE_ROOT / "drama_index.json"],
-                        f"index drama {rec.get('video_id')}",
-                    )
+                    logs = ensure_and_sync_index_cache(f"index drama {rec.get('video_id')}")
                     st.success(f"成功索引《{rec.get('drama_zh')}》EP{rec.get('episode', 1)}（共 {len(rec.get('zh_segments') or [])} 条字幕）")
                     for lg_line in logs:
                         st.caption(lg_line)
@@ -1513,17 +1567,87 @@ elif page == "🎥 剧集索引与生成":
         s1, s2 = st.columns([2.5, 1])
         seed_q = s1.text_input("搜索关键词（留空使用大纲默认种子词）", placeholder="例如：现代都市爱情剧 第1集 FULL")
         add_cnt = s2.number_input("新增剧集数量", min_value=1, max_value=10, value=2)
-        added_count = 0
         if st.button("开始自动搜索并索引"):
-            with st.spinner("正在检索 YouTube 官方频道剧集..."):
+            # 记录检索前的索引库快照，以便精确对比本次新加入了哪些剧集（兼容不同返回类型）
+            before_store = lg.load_drama_index()
+            before_items = before_store.get("dramas") if isinstance(before_store, dict) and isinstance(before_store.get("dramas"), dict) else (before_store if isinstance(before_store, dict) else {})
+            before_keys = set(before_items.keys())
+
+            with st.spinner("正在检索 YouTube 官方频道剧集并抓取字幕..."):
                 res = lg.search_and_index_dramas(
                     target_new_count=int(add_cnt),
                     custom_seed=seed_q.strip(),
                     interactive_pick=False,
                 )
-                added_count = len(res) if isinstance(res, (list, tuple, set, dict)) else int(res or 0)
-            sync_paths_to_github([lg.CACHE_ROOT / "drama_index.json"], "batch index dramas")
-            st.success(f"检索完成，本次新增索引 {added_count} 部剧集。")
+
+            after_store = lg.load_drama_index()
+            after_items = after_store.get("dramas") if isinstance(after_store, dict) and isinstance(after_store.get("dramas"), dict) else (after_store if isinstance(after_store, dict) else {})
+
+            newly_added_records: list[dict[str, Any]] = []
+            # 1. 优先通过前后 drama_index.json 快照差集获取完整记录
+            for k, v in after_items.items():
+                if k not in before_keys and isinstance(v, dict):
+                    rec_copy = dict(v)
+                    rec_copy.setdefault("video_id", k)
+                    newly_added_records.append(rec_copy)
+
+            # 2. 若返回对象本身包含新增字典列表而快照键未变化，则补充解析返回值
+            if not newly_added_records and isinstance(res, (list, tuple)):
+                for item in res:
+                    if isinstance(item, dict):
+                        newly_added_records.append(item)
+                    elif isinstance(item, str) and item in after_items and isinstance(after_items[item], dict):
+                        rec_copy = dict(after_items[item])
+                        rec_copy.setdefault("video_id", item)
+                        newly_added_records.append(rec_copy)
+            elif not newly_added_records and isinstance(res, dict):
+                for k, v in res.items():
+                    if isinstance(v, dict):
+                        rec_copy = dict(v)
+                        rec_copy.setdefault("video_id", k)
+                        newly_added_records.append(rec_copy)
+
+            added_count = len(newly_added_records) if newly_added_records else (
+                len(res) if isinstance(res, (list, tuple, set, dict)) else int(res or 0)
+            )
+            logs = ensure_and_sync_index_cache("batch index dramas")
+
+            if newly_added_records:
+                st.success(f"检索完成，本次新增索引 **{len(newly_added_records)}** 部剧集，明细如下：")
+                detail_rows = []
+                for idx_r, rec in enumerate(newly_added_records, start=1):
+                    vid = str(rec.get("video_id") or rec.get("id") or "")
+                    d_zh = str(rec.get("drama_zh") or rec.get("title_zh") or "未知剧名")
+                    ep_num = int(rec.get("episode") or 1)
+                    raw_title = str(rec.get("youtube_title") or rec.get("title") or "")
+                    channel_name = str(rec.get("channel") or rec.get("uploader") or "")
+                    seg_cnt = len(rec.get("zh_segments") or [])
+                    yt_link = str(rec.get("youtube_url") or (f"https://www.youtube.com/watch?v={vid}" if vid else ""))
+                    detail_rows.append({
+                        "序号": idx_r,
+                        "剧名": f"《{d_zh}》",
+                        "集数": f"EP{ep_num:02d}",
+                        "Video ID": vid,
+                        "中文字幕条数": seg_cnt,
+                        "频道": channel_name or "-",
+                        "YouTube 原标题": raw_title or "-",
+                        "链接": yt_link,
+                    })
+                st.dataframe(
+                    detail_rows,
+                    width="stretch",
+                    hide_index=True,
+                    column_config={
+                        "链接": st.column_config.LinkColumn("YouTube 链接", display_text="打开原片"),
+                    },
+                )
+            elif added_count > 0:
+                st.success(f"检索完成，本次新增索引 **{added_count}** 部剧集（请切换至右侧「从已索引剧集生成微课草稿」查看最新剧集）。")
+            else:
+                st.warning("检索完成，未发现符合条件且带有可用中文字幕的新剧集（可能均已存在或被过滤）。")
+
+            for lg_line in logs:
+                st.caption(lg_line)
 
     with tab_gen:
         store = lg.load_drama_index()
@@ -1647,7 +1771,8 @@ elif page == "📚 词库与缓存状态":
         lg.CUSTOM_NOUNS_PATH,
         lg.AUTO_TRANSLATED_CACHE_PATH,
         lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
-        lg.CACHE_ROOT / "drama_index.json",
+        _resolve_index_file_path(),
+        lg.CACHE_ROOT / "drama_catalog_index.json",
         SITE_SYNC_STATE_PATH,
     ]
     rows = []
