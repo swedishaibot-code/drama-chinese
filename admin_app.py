@@ -3,10 +3,10 @@
 Streamlit 后台管理系统入口 (`admin_app.py`)
 ===========================================
 集成：
-1. 密钥与 GitHub 持久化同步（每次保存/审核/删除/发布自动提交变更回 GitHub 仓库，防止 Streamlit Cloud 重启丢失数据）
+1. 密钥与 GitHub 持久化同步（每次保存/审核/删除/发布/迁移大类小类自动提交变更回 GitHub 仓库，防止 Streamlit Cloud 重启丢失数据）
 2. 自动构建静态站点（批准发布或手动点击「构建并发布静态页面」时，自动调用 `build_page.py` 生成静态网页产物并推送到 GitHub，供 Cloudflare Pages 自动部署）
 3. 剧集索引与课程生成（调用 `lesson_generator` 搜索/添加 YouTube 剧集并按级别/话题切片生成草稿）
-4. 课程审核、精细编辑、删除与发布（调用 `lesson_reviewer` 审核 `drama_staging/` 并批准发布至 `drama_fetched/`）
+4. 课程审核、精细编辑（含修改所属大类 Level 与小类 Topic 并自动迁移目录）、删除与发布（调用 `lesson_reviewer`）
 5. 词库与缓存检查（查看 `drama_cache/` 状态与在线词条管理）
 """
 
@@ -15,6 +15,8 @@ from __future__ import annotations
 import base64
 import json
 import os
+import re
+import shutil
 import subprocess
 import sys
 import urllib.error
@@ -240,7 +242,180 @@ def build_and_sync_site(action_label: str = "build static site") -> list[str]:
 
 
 # ==============================================================================
-# 2. 后台密码鉴权（可选，在 Streamlit Secrets 设置 ADMIN_PASSWORD 即自动启用）
+# 2. 大类 (Level) 与小类 (Topic) 目录迁移及 Manifest 刷新辅助函数
+# ==============================================================================
+def _resolve_target_lesson_id(
+    target_root: Path,
+    new_level: str,
+    new_topic_no: int,
+    old_level: str,
+    old_lesson_id: str,
+    old_topic_no: int,
+) -> str:
+    """
+    计算变更大类/小类后的目标 Lesson ID：
+    - 若目标大类和小类未变，保留原 Lesson ID；
+    - 若目标大类或小类已改变，优先使用 `{new_level}-t{new_topic_no:02d}`；
+    - 若该基础 ID 在暂存区或正式库已存在（例如同话题已有 01、02 课），自动顺延 `-02`、`-03`...
+    """
+    if new_level == old_level and int(new_topic_no) == int(old_topic_no):
+        return old_lesson_id
+
+    base_id = f"{new_level}-t{int(new_topic_no):02d}"
+    existing_ids: set[str] = set()
+    for root_dir in (lr.STAGING_ROOT, lr.OUT_ROOT):
+        lvl_dir = root_dir / new_level
+        if lvl_dir.exists() and lvl_dir.is_dir():
+            for d in lvl_dir.iterdir():
+                if d.is_dir():
+                    existing_ids.add(d.name)
+    for src_dir in (lr.SRC_ROOT / "_staging" / new_level, lr.SRC_ROOT / new_level):
+        if src_dir.exists() and src_dir.is_dir():
+            for f in src_dir.glob("*.json"):
+                existing_ids.add(f.stem)
+
+    if base_id not in existing_ids:
+        return base_id
+
+    suffix_num = 2
+    while True:
+        cand = f"{base_id}-{suffix_num:02d}"
+        if cand not in existing_ids:
+            return cand
+        suffix_num += 1
+
+
+def _rebuild_manifests_safely() -> None:
+    """调用 lesson_reviewer 刷新 staging 和 fetched 的 manifest.json（兼容不同版本函数名）。"""
+    for fn_name in ("rebuild_all_manifests", "refresh_manifests", "rebuild_manifests", "sync_manifests"):
+        fn = getattr(lr, fn_name, None)
+        if callable(fn):
+            try:
+                fn()
+                return
+            except Exception:
+                pass
+
+    # 回退手动重建 manifest.json
+    for root_dir, manifest_path in (
+        (lr.STAGING_ROOT, lr.STAGING_MANIFEST_PATH),
+        (lr.OUT_ROOT, lr.OUT_ROOT / "manifest.json"),
+    ):
+        if not root_dir.exists():
+            continue
+        lessons_meta: list[dict[str, Any]] = []
+        for lf in sorted(root_dir.glob("*/*/lesson.json")):
+            try:
+                ld = json.loads(lf.read_text(encoding="utf-8"))
+                lessons_meta.append({
+                    "id": ld.get("id", lf.parent.name),
+                    "level": ld.get("level", lf.parent.parent.name),
+                    "topic_no": ld.get("topic_no", 0),
+                    "topic_title": ld.get("topic_title", {}),
+                    "drama": ld.get("drama", {}),
+                    "path": lf.relative_to(root_dir).as_posix(),
+                })
+            except Exception:
+                continue
+        manifest_obj = {"count": len(lessons_meta), "lessons": lessons_meta}
+        manifest_path.parent.mkdir(parents=True, exist_ok=True)
+        manifest_path.write_text(json.dumps(manifest_obj, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def save_or_migrate_lesson(
+    cur_path: Path,
+    lesson_data: dict[str, Any],
+    is_staging: bool,
+    new_level: str,
+    new_topic_meta: dict[str, Any],
+) -> tuple[Path, str, list[Path]]:
+    """
+    保存课程修改；如果大类 (level) 或小类 (topic_no) 发生变化，则自动迁移目录与源文件并清理旧路径。
+    返回: (新 lesson.json 路径, 新 lesson_id, 需要同步到 GitHub 的所有变更路径列表)
+    """
+    target_root = lr.STAGING_ROOT if is_staging else lr.OUT_ROOT
+    old_level = cur_path.parent.parent.name
+    old_lid = cur_path.parent.name
+    old_topic_no = int(lesson_data.get("topic_no") or 0)
+    if old_topic_no <= 0:
+        m = re.search(r"-t(\d+)", old_lid)
+        if m:
+            old_topic_no = int(m.group(1))
+
+    new_topic_no = int(new_topic_meta.get("no") or 1)
+    new_lid = _resolve_target_lesson_id(
+        target_root=target_root,
+        new_level=new_level,
+        new_topic_no=new_topic_no,
+        old_level=old_level,
+        old_lesson_id=old_lid,
+        old_topic_no=old_topic_no,
+    )
+
+    # 更新课程 JSON 中的大类与小类元数据
+    lesson_data["id"] = new_lid
+    lesson_data["level"] = new_level
+    lesson_data["topic_no"] = new_topic_no
+    topic_zh = lr.to_simplified_chinese(str(new_topic_meta.get("title_zh") or "").strip())
+    topic_en = str(new_topic_meta.get("title_en") or "").strip()
+    topic_sv = str(new_topic_meta.get("title_sv") or topic_en).strip()
+    lesson_data["topic_title"] = {
+        "zh": topic_zh,
+        "pinyin": lr.compute_pinyin(topic_zh) if topic_zh else "",
+        "en": topic_en,
+        "sv": topic_sv,
+    }
+
+    new_path = target_root / new_level / new_lid / "lesson.json"
+    sync_targets: list[Path] = [
+        lr.STAGING_MANIFEST_PATH,
+        lr.OUT_ROOT / "manifest.json",
+    ]
+
+    if new_path.resolve() == cur_path.resolve():
+        # 未跨目录迁移，直接走标准保存逻辑
+        lr.save_lesson_and_sync(cur_path, lesson_data)
+        sync_targets.extend([
+            cur_path,
+            lr.SRC_ROOT / "_staging" / old_level / f"{old_lid}.json",
+            lr.SRC_ROOT / old_level / f"{old_lid}.json",
+        ])
+        return cur_path, new_lid, sync_targets
+
+    # 发生大类/小类目录迁移：
+    # 1. 创建新目录并复制除 lesson.json 外的附属资源（如本地音频片段等）
+    new_path.parent.mkdir(parents=True, exist_ok=True)
+    if cur_path.parent.exists():
+        for extra_item in cur_path.parent.iterdir():
+            if extra_item.name != "lesson.json" and extra_item.is_file():
+                shutil.copy2(extra_item, new_path.parent / extra_item.name)
+
+    # 2. 删除旧目录与旧源文件
+    old_src_staging = lr.SRC_ROOT / "_staging" / old_level / f"{old_lid}.json"
+    old_src_fetched = lr.SRC_ROOT / old_level / f"{old_lid}.json"
+    if cur_path.parent.exists():
+        shutil.rmtree(cur_path.parent, ignore_errors=True)
+    for old_src in (old_src_staging, old_src_fetched):
+        if old_src.exists():
+            old_src.unlink()
+
+    # 3. 写入新路径并同步对应的 _src 副本与 manifest
+    lr.save_lesson_and_sync(new_path, lesson_data)
+    _rebuild_manifests_safely()
+
+    sync_targets.extend([
+        cur_path,
+        new_path,
+        old_src_staging,
+        old_src_fetched,
+        lr.SRC_ROOT / "_staging" / new_level / f"{new_lid}.json",
+        lr.SRC_ROOT / new_level / f"{new_lid}.json",
+    ])
+    return new_path, new_lid, sync_targets
+
+
+# ==============================================================================
+# 3. 后台密码鉴权（可选，在 Streamlit Secrets 设置 ADMIN_PASSWORD 即自动启用）
 # ==============================================================================
 def check_admin_auth() -> bool:
     admin_pwd = os.environ.get("ADMIN_PASSWORD", "").strip()
@@ -270,7 +445,7 @@ lg._sync_lexicons_into_runtime(ensure_files=True)
 
 
 # ==============================================================================
-# 3. 侧边栏导航与环境状态面板
+# 4. 侧边栏导航与环境状态面板
 # ==============================================================================
 with st.sidebar:
     st.header("🎬 C-Drama 后台管理")
@@ -287,9 +462,9 @@ with st.sidebar:
     st.divider()
     st.subheader("🌐 静态站点构建与发布")
     auto_build_on_publish = st.checkbox(
-        "批准/删除已发布课程后自动构建 index.html 并同步 GitHub",
+        "批准/删除/修改已发布课程后自动构建 index.html 并同步 GitHub",
         value=True,
-        help="开启后，每次批准发布课程或从正式库删除课程时，会自动运行 build_page.py 并把网页产物推至 GitHub 触发 Cloudflare Pages 更新。",
+        help="开启后，每次批准发布、修改或删除正式库课程时，会自动运行 build_page.py 并把网页产物推至 GitHub 触发 Cloudflare Pages 更新。",
     )
     if st.button("🔨 立即构建静态网页并推送 GitHub", use_container_width=True):
         with st.spinner("正在运行 build_page.py 并同步静态产物到 GitHub..."):
@@ -490,6 +665,95 @@ if page == "📋 课程审核与发布":
                 st.session_state["last_build_logs"] = logs
                 st.rerun()
 
+    # ==========================================================================
+    # 0️⃣ 所属大类 (Level) 与小类话题 (Topic) 选择（放在 form 外以便切换大类时动态联动小类列表）
+    # ==========================================================================
+    st.subheader("0️⃣ 所属大类（Level）与小类话题（Topic）")
+    catalog = lg.CURRICULUM_CATALOG or {}
+    all_level_keys = list(catalog.keys())
+    cur_level = str(lesson_data.get("level") or cur_path.parent.parent.name)
+    if cur_level not in all_level_keys and cur_level:
+        all_level_keys.append(cur_level)
+
+    def _format_level_label(lvl_key: str) -> str:
+        meta = catalog.get(lvl_key) or {}
+        l_zh = meta.get("title_zh") or meta.get("name_zh") or ""
+        l_en = meta.get("title_en") or meta.get("name_en") or ""
+        desc = " / ".join([x for x in (l_zh, l_en) if x])
+        return f"{lvl_key}（{desc}）" if desc else lvl_key
+
+    cat_c1, cat_c2 = st.columns([1.2, 2.2])
+    with cat_c1:
+        selected_new_level = st.selectbox(
+            "所属大类 (Level)",
+            options=all_level_keys,
+            index=all_level_keys.index(cur_level) if cur_level in all_level_keys else 0,
+            format_func=_format_level_label,
+            key=f"edit_level_{cur_path.as_posix()}",
+        )
+
+    topics_for_selected_lvl = list((catalog.get(selected_new_level) or {}).get("topics") or [])
+    cur_topic_no = int(lesson_data.get("topic_no") or 0)
+    if cur_topic_no <= 0:
+        m_t = re.search(r"-t(\d+)", cur_path.parent.name)
+        if m_t:
+            cur_topic_no = int(m_t.group(1))
+
+    # 若当前课程的小类编号不在大纲列表中，兜底加入选项
+    known_topic_nos = {int(t.get("no") or 0) for t in topics_for_selected_lvl}
+    if cur_topic_no > 0 and cur_topic_no not in known_topic_nos:
+        cur_tt = lesson_data.get("topic_title") or {}
+        topics_for_selected_lvl.insert(0, {
+            "no": cur_topic_no,
+            "title_zh": cur_tt.get("zh") or f"话题 {cur_topic_no}",
+            "title_en": cur_tt.get("en") or f"Topic {cur_topic_no}",
+            "title_sv": cur_tt.get("sv") or "",
+        })
+
+    default_topic_idx = 0
+    for idx_t, t_item in enumerate(topics_for_selected_lvl):
+        if int(t_item.get("no") or 0) == cur_topic_no:
+            default_topic_idx = idx_t
+            break
+
+    with cat_c2:
+        if topics_for_selected_lvl:
+            selected_topic_idx = st.selectbox(
+                "所属小类话题 (Topic)",
+                options=range(len(topics_for_selected_lvl)),
+                index=default_topic_idx,
+                format_func=lambda i: (
+                    f"#{int(topics_for_selected_lvl[i].get('no') or 0):02d} "
+                    f"{topics_for_selected_lvl[i].get('title_zh', '')} "
+                    f"({topics_for_selected_lvl[i].get('title_en', '')})"
+                ),
+                key=f"edit_topic_{cur_path.as_posix()}_{selected_new_level}",
+            )
+            chosen_topic_meta = dict(topics_for_selected_lvl[selected_topic_idx])
+        else:
+            st.warning(f"大类 `{selected_new_level}` 暂无预定义小类话题，将保留当前话题信息。")
+            cur_tt = lesson_data.get("topic_title") or {}
+            chosen_topic_meta = {
+                "no": max(1, cur_topic_no),
+                "title_zh": cur_tt.get("zh") or "",
+                "title_en": cur_tt.get("en") or "",
+                "title_sv": cur_tt.get("sv") or "",
+            }
+
+    if selected_new_level != cur_level or int(chosen_topic_meta.get("no") or 0) != cur_topic_no:
+        preview_new_id = _resolve_target_lesson_id(
+            target_root=target_root,
+            new_level=selected_new_level,
+            new_topic_no=int(chosen_topic_meta.get("no") or 1),
+            old_level=cur_level,
+            old_lesson_id=cur_path.parent.name,
+            old_topic_no=cur_topic_no,
+        )
+        st.info(
+            f"📌 保存后将自动迁移目录：`{target_root}/{cur_level}/{cur_path.parent.name}/` "
+            f"➡️ `{target_root}/{selected_new_level}/{preview_new_id}/`（并自动同步清理 GitHub 旧路径）。"
+        )
+
     # 编辑表单
     with st.form("edit_lesson_form"):
         st.subheader("1️⃣ 剧集元数据与场景信息")
@@ -615,56 +879,56 @@ if page == "📋 课程审核与发布":
 
         submitted = st.form_submit_button("💾 保存修改（并同步至 GitHub）", type="primary")
         if submitted:
-            drama_obj["title_zh"] = lr.to_simplified_chinese(new_drama_zh.strip())
-            drama_obj.setdefault("title", {})["en"] = new_drama_en.strip()
-            drama_obj["title"]["sv"] = new_drama_en.strip()
-            drama_obj["episode"] = int(new_episode)
-            drama_obj["timestamp"] = new_ts.strip()
-            ctx_obj["en"] = new_ctx_en.strip()
-            ctx_obj["sv"] = new_ctx_sv.strip()
-            lesson_data["dialogue"] = edited_dialogue
+            with st.spinner("正在保存课程变更并同步到 GitHub..."):
+                drama_obj["title_zh"] = lr.to_simplified_chinese(new_drama_zh.strip())
+                drama_obj.setdefault("title", {})["en"] = new_drama_en.strip()
+                drama_obj["title"]["sv"] = new_drama_en.strip()
+                drama_obj["episode"] = int(new_episode)
+                drama_obj["timestamp"] = new_ts.strip()
+                ctx_obj["en"] = new_ctx_en.strip()
+                ctx_obj["sv"] = new_ctx_sv.strip()
+                lesson_data["dialogue"] = edited_dialogue
 
-            if add_w.strip():
-                aw_clean = lr.to_simplified_chinese(add_w.strip())
-                edited_vocab.append({
-                    "word": aw_clean,
-                    "pos": add_pos.strip() or "expression",
-                    "pinyin": lr.compute_pinyin(aw_clean),
-                    "en": add_en.strip(),
-                    "sv": add_sv.strip() or add_en.strip(),
-                    "note": {"en": "", "sv": ""},
-                })
-            lesson_data["vocabulary"] = edited_vocab
+                if add_w.strip():
+                    aw_clean = lr.to_simplified_chinese(add_w.strip())
+                    edited_vocab.append({
+                        "word": aw_clean,
+                        "pos": add_pos.strip() or "expression",
+                        "pinyin": lr.compute_pinyin(aw_clean),
+                        "en": add_en.strip(),
+                        "sv": add_sv.strip() or add_en.strip(),
+                        "note": {"en": "", "sv": ""},
+                    })
+                lesson_data["vocabulary"] = edited_vocab
 
-            ct_title["en"] = new_ct_title_en.strip()
-            ct_title["sv"] = new_ct_title_sv.strip()
-            ct_body["en"] = new_ct_en.strip()
-            ct_body["sv"] = new_ct_sv.strip()
+                ct_title["en"] = new_ct_title_en.strip()
+                ct_title["sv"] = new_ct_title_sv.strip()
+                ct_body["en"] = new_ct_en.strip()
+                ct_body["sv"] = new_ct_sv.strip()
 
-            quiz_obj.setdefault("question", {})["en"] = q_en.strip()
-            quiz_obj["question"]["sv"] = q_sv.strip()
-            quiz_obj["options"] = edited_options
-            quiz_obj["correct_index"] = int(new_correct_index)
+                quiz_obj.setdefault("question", {})["en"] = q_en.strip()
+                quiz_obj["question"]["sv"] = q_sv.strip()
+                quiz_obj["options"] = edited_options
+                quiz_obj["correct_index"] = int(new_correct_index)
 
-            lr.save_lesson_and_sync(cur_path, lesson_data)
-            lvl_name = cur_path.parent.parent.name
-            lid_name = cur_path.parent.name
-            logs = sync_paths_to_github(
-                [
-                    cur_path,
-                    lr.STAGING_MANIFEST_PATH,
-                    lr.OUT_ROOT / "manifest.json",
-                    lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                    lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                ],
-                f"update {lid_name}",
-            )
-            if auto_build_on_publish and not is_staging:
-                logs.extend(build_and_sync_site(f"rebuild site after editing {lid_name}"))
+                migrated_path, final_lid, sync_targets = save_or_migrate_lesson(
+                    cur_path=cur_path,
+                    lesson_data=lesson_data,
+                    is_staging=is_staging,
+                    new_level=selected_new_level,
+                    new_topic_meta=chosen_topic_meta,
+                )
+
+                logs = sync_paths_to_github(sync_targets, f"update {final_lid}")
+                if auto_build_on_publish and not is_staging:
+                    logs.extend(build_and_sync_site(f"rebuild site after editing {final_lid}"))
+
             st.session_state["last_build_logs"] = logs
-            st.success("保存成功！")
+            st.success(f"保存成功！（当前课程 ID：`{final_lid}`）")
             for lg_line in logs:
                 st.caption(lg_line)
+            if migrated_path.resolve() != cur_path.resolve():
+                st.rerun()
 
 
 # ==============================================================================
