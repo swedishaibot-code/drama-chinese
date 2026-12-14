@@ -16,8 +16,8 @@
   "drama": {
     "platform": "youtube",
     "title": {
-      "en": "最好的我们",
-      "sv": "最好的我们"
+      "en": "WIth you",
+      "sv": "WIth you"
     },
     "title_zh": "最好的我们",
     "episode": 1,
@@ -70,10 +70,10 @@
         "sv": "Lead A (183:06)"
       },
       "gender": "female",
-      "zh": "但是我还是喜欢《活着便精彩》",
-      "pinyin": "dàn shì wǒ hái shì xǐ huān 《 huó zhe biàn jīng cǎi 》",
-      "en": "But I still prefer \"Life Is Wonderful\".",
-      "sv": "Men jag föredrar fortfarande \"Livet är underbart\".",
+      "zh": "你是警察",
+      "pinyin": "nǐ shì jǐng chá",
+      "en": "You are police officer",
+      "sv": "Du är polis",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 10985.76,
       "end_sec": 10987.76
@@ -84,10 +84,10 @@
         "sv": "Lead B (183:11)"
       },
       "gender": "male",
-      "zh": "你真的是第一个跟我喜欢同一首歌的人",
-      "pinyin": "nǐ zhēn de shì dì yí gè gēn wǒ xǐ huān tóng yī shǒu gē de rén",
-      "en": "You're really the first person who likes the same song as me.",
-      "sv": "Du är faktiskt den första personen som gillar samma låt som jag.",
+      "zh": "你怎么能动手打人呢",
+      "pinyin": "nǐ zěn me néng dòng shǒu dǎ rén ne",
+      "en": "How could you hit someone?",
+      "sv": "Hur kunde du slå någon?",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 10991.35,
       "end_sec": 10993.8
@@ -98,10 +98,10 @@
         "sv": "Lead A (183:18)"
       },
       "gender": "female",
-      "zh": "那你下回吹一个活着便精彩呗",
-      "pinyin": "nà nǐ xià huí chuī yí gè huó zhe biàn jīng cǎi bei",
-      "en": "Then next time, make up a story about someone who's still alive and kicking.",
-      "sv": "Då får du nästa gång hitta på en historia om någon som fortfarande lever och mår bra.",
+      "zh": "我爸忌日当天",
+      "pinyin": "wǒ bà jì rì dàng tiān",
+      "en": "On the day of my father’s death anniversary",
+      "sv": "På årsdagen av min fars död",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 10997.55,
       "end_sec": 11000.12
@@ -112,10 +112,10 @@
         "sv": "Lead B (183:21)"
       },
       "gender": "male",
-      "zh": "那个",
-      "pinyin": "nà ge",
-      "en": "That one",
-      "sv": "Den där?",
+      "zh": "那小子往我爸壁葬格上泼脏水",
+      "pinyin": "nà xiǎo zi wǎng wǒ bà bì zàng gé shàng pō zàng shuǐ",
+      "en": "That kid splashed filth all over my father’s niche in the columbarium wall.",
+      "sv": "Den där ungen stänkte ner min fars nisch i kolumbariemuren med smuts.",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 11001.43,
       "end_sec": 11002.8
@@ -123,22 +123,22 @@
   ],
   "vocabulary": [
     {
-      "word": "歌",
+      "word": "动手",
       "pos": "noun",
-      "pinyin": "gē",
-      "en": "Song",
-      "sv": "Låt",
+      "pinyin": "dòng shǒu",
+      "en": "Hit someone",
+      "sv": "Slå någon",
       "note": {
         "en": "Key expression in《最好的我们》EP01: “你真的是第一个跟我喜欢同一首歌的人”",
         "sv": "Nyckeluttryck i《最好的我们》avs.01: “你真的是第一个跟我喜欢同一首歌的人”"
       }
     },
     {
-      "word": "精彩",
+      "word": "忌日",
       "pos": "noun",
-      "pinyin": "jīng cǎi",
-      "en": "Wonderful",
-      "sv": "underbar",
+      "pinyin": "jì rì",
+      "en": "death anniversary",
+      "sv": "Årsdag av dödsfall",
       "note": {
         "en": "Key expression in《最好的我们》EP01: “但是我还是喜欢《活着便精彩》”",
         "sv": "Nyckeluttryck i《最好的我们》avs.01: “但是我还是喜欢《活着便精彩》”"
