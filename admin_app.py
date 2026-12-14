@@ -546,14 +546,72 @@ if page == "📋 课程审核与发布":
 
         st.subheader("4️⃣ 文化贴士与测验题")
         ct_obj = lesson_data.setdefault("culture_tip", {"title": {"en": "", "sv": ""}, "body": {"en": "", "sv": ""}})
+        ct_title = ct_obj.setdefault("title", {"en": "", "sv": ""})
         ct_body = ct_obj.setdefault("body", {"en": "", "sv": ""})
+
+        ctt1, ctt2 = st.columns(2)
+        new_ct_title_en = ctt1.text_input("文化贴士标题 (EN)", value=str(ct_title.get("en") or ""))
+        new_ct_title_sv = ctt2.text_input("文化贴士标题 (SV)", value=str(ct_title.get("sv") or ""))
+
         ct1, ct2 = st.columns(2)
-        new_ct_en = ct1.text_area("文化贴士 (EN)", value=str(ct_body.get("en") or ""), height=80)
-        new_ct_sv = ct2.text_area("文化贴士 (SV)", value=str(ct_body.get("sv") or ""), height=80)
+        new_ct_en = ct1.text_area("文化贴士正文 (EN)", value=str(ct_body.get("en") or ""), height=80)
+        new_ct_sv = ct2.text_area("文化贴士正文 (SV)", value=str(ct_body.get("sv") or ""), height=80)
 
         quiz_obj = lesson_data.setdefault("quiz", {"question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
         q_en = st.text_input("测验题干 (EN)", value=str((quiz_obj.get("question") or {}).get("en") or ""))
         q_sv = st.text_input("测验题干 (SV)", value=str((quiz_obj.get("question") or {}).get("sv") or ""))
+
+        raw_options = list(quiz_obj.get("options") or [])
+        num_opts = st.number_input(
+            "测验选项数量",
+            min_value=2,
+            max_value=6,
+            value=max(2, min(6, len(raw_options) if raw_options else 4)),
+            step=1,
+        )
+
+        edited_options: list[dict[str, Any]] = []
+        opt_choice_labels: list[str] = []
+        for o_idx in range(int(num_opts)):
+            existing_opt = raw_options[o_idx] if o_idx < len(raw_options) and isinstance(raw_options[o_idx], dict) else {}
+            opt_zh_init = str(existing_opt.get("zh") or "")
+            opt_en_init = str(existing_opt.get("en") or "")
+            opt_sv_init = str(existing_opt.get("sv") or "")
+            opt_exp_en_init = str((existing_opt.get("explain") or {}).get("en") if isinstance(existing_opt.get("explain"), dict) else (existing_opt.get("explain_en") or ""))
+            opt_exp_sv_init = str((existing_opt.get("explain") or {}).get("sv") if isinstance(existing_opt.get("explain"), dict) else (existing_opt.get("explain_sv") or ""))
+
+            st.markdown(f"**选项 {chr(65 + o_idx)}（第 {o_idx + 1} 项）**")
+            oc1, oc2, oc3 = st.columns([1.2, 1.5, 1.5])
+            o_zh = oc1.text_input(f"选项 {chr(65 + o_idx)} 中文", value=opt_zh_init, key=f"quiz_opt_zh_{o_idx}")
+            o_en = oc2.text_input(f"选项 {chr(65 + o_idx)} 英文", value=opt_en_init, key=f"quiz_opt_en_{o_idx}")
+            o_sv = oc3.text_input(f"选项 {chr(65 + o_idx)} 瑞文", value=opt_sv_init, key=f"quiz_opt_sv_{o_idx}")
+
+            oe1, oe2 = st.columns(2)
+            o_exp_en = oe1.text_input(f"选项 {chr(65 + o_idx)} 解析 (EN)", value=opt_exp_en_init, key=f"quiz_exp_en_{o_idx}")
+            o_exp_sv = oe2.text_input(f"选项 {chr(65 + o_idx)} 解析 (SV)", value=opt_exp_sv_init, key=f"quiz_exp_sv_{o_idx}")
+
+            o_zh_clean = lr.to_simplified_chinese(o_zh.strip())
+            opt_payload = dict(existing_opt)
+            opt_payload["zh"] = o_zh_clean
+            opt_payload["pinyin"] = lr.compute_pinyin(o_zh_clean) if o_zh_clean else ""
+            opt_payload["en"] = o_en.strip()
+            opt_payload["sv"] = o_sv.strip()
+            opt_payload["explain"] = {"en": o_exp_en.strip(), "sv": o_exp_sv.strip()}
+            edited_options.append(opt_payload)
+
+            preview_txt = o_zh_clean or o_en.strip() or o_sv.strip() or "(空选项)"
+            opt_choice_labels.append(f"选项 {chr(65 + o_idx)}：{preview_txt}")
+
+        cur_correct = int(quiz_obj.get("correct_index") or 0)
+        if cur_correct < 0 or cur_correct >= len(opt_choice_labels):
+            cur_correct = 0
+
+        selected_correct_label = st.selectbox(
+            "✅ 正确答案",
+            options=opt_choice_labels,
+            index=cur_correct,
+        )
+        new_correct_index = opt_choice_labels.index(selected_correct_label)
 
         submitted = st.form_submit_button("💾 保存修改（并同步至 GitHub）", type="primary")
         if submitted:
@@ -578,10 +636,15 @@ if page == "📋 课程审核与发布":
                 })
             lesson_data["vocabulary"] = edited_vocab
 
+            ct_title["en"] = new_ct_title_en.strip()
+            ct_title["sv"] = new_ct_title_sv.strip()
             ct_body["en"] = new_ct_en.strip()
             ct_body["sv"] = new_ct_sv.strip()
+
             quiz_obj.setdefault("question", {})["en"] = q_en.strip()
             quiz_obj["question"]["sv"] = q_sv.strip()
+            quiz_obj["options"] = edited_options
+            quiz_obj["correct_index"] = int(new_correct_index)
 
             lr.save_lesson_and_sync(cur_path, lesson_data)
             lvl_name = cur_path.parent.parent.name
