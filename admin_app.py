@@ -321,6 +321,55 @@ def _rebuild_manifests_safely() -> None:
         manifest_path.parent.mkdir(parents=True, exist_ok=True)
         manifest_path.write_text(json.dumps(manifest_obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
+def unpublish_lesson_files(fetched_paths: list[Path]) -> tuple[int, list[Path]]:
+    """
+    将已发布正式库 (drama_fetched/) 中的课程撤回放回待审暂存区 (drama_staging/)：
+    - 移动课程目录（包含 lesson.json 及附属资源）至 drama_staging/<level>/<lesson_id>/
+    - 同步将 _src/<level>/<lesson_id>.json 移回 _src/_staging/<level>/<lesson_id>.json
+    - 刷新 manifest.json 并返回 (成功撤回数量, 需同步到 GitHub 的变更路径列表)
+    """
+    moved_count = 0
+    sync_targets: list[Path] = [
+        lr.STAGING_MANIFEST_PATH,
+        lr.OUT_ROOT / "manifest.json",
+    ]
+    for f_path in fetched_paths:
+        if not f_path.exists() or not f_path.is_file():
+            continue
+        lvl_name = f_path.parent.parent.name
+        lid_name = f_path.parent.name
+        staging_lesson_path = lr.STAGING_ROOT / lvl_name / lid_name / "lesson.json"
+        staging_lesson_path.parent.mkdir(parents=True, exist_ok=True)
+
+        # 复制除 lesson.json 外的附属资源并移动 lesson.json
+        for item in f_path.parent.iterdir():
+            if item.is_file():
+                shutil.copy2(item, staging_lesson_path.parent / item.name)
+        shutil.rmtree(f_path.parent, ignore_errors=True)
+
+        src_fetched = lr.SRC_ROOT / lvl_name / f"{lid_name}.json"
+        src_staging = lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json"
+        if src_fetched.exists() and src_fetched.is_file():
+            src_staging.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src_fetched, src_staging)
+            src_fetched.unlink()
+        elif staging_lesson_path.exists():
+            src_staging.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(staging_lesson_path, src_staging)
+
+        sync_targets.extend([
+            f_path,
+            staging_lesson_path,
+            src_fetched,
+            src_staging,
+        ])
+        moved_count += 1
+
+    if moved_count > 0:
+        _rebuild_manifests_safely()
+    return moved_count, sync_targets
+
+
 
 def save_or_migrate_lesson(
     cur_path: Path,
@@ -528,7 +577,8 @@ if page == "📋 课程审核与发布":
         st.stop()
 
     # 批量操作区
-    with st.expander("⚡ 批量批准 / 批量删除", expanded=False):
+    batch_title = "⚡ 批量批准 / 批量删除" if is_staging else "⚡ 批量撤回至待审暂存区"
+    with st.expander(batch_title, expanded=False):
         options_map: dict[str, Path] = {}
         for f in files:
             try:
@@ -540,12 +590,16 @@ if page == "📋 课程审核与发布":
                 label = str(f)
             options_map[label] = f
 
-        picked_labels = st.multiselect("选择要批量操作的课程", list(options_map.keys()))
+        picked_labels = st.multiselect(
+            "选择要批量操作的课程",
+            list(options_map.keys()),
+            key=f"batch_picked_{'staging' if is_staging else 'fetched'}",
+        )
         picked_paths = [options_map[lbl] for lbl in picked_labels]
 
-        b_col1, b_col2 = st.columns(2)
-        with b_col1:
-            if is_staging:
+        if is_staging:
+            b_col1, b_col2 = st.columns(2)
+            with b_col1:
                 if st.button("✅ 批量批准并发布到 drama_fetched/", type="primary", disabled=not picked_paths):
                     with st.spinner("正在批准课程并同步到 GitHub..."):
                         cnt = lr.approve_lesson_files(picked_paths, auto_yes=True)
@@ -568,28 +622,45 @@ if page == "📋 课程审核与发布":
                     st.session_state["last_build_logs"] = logs
                     st.success(f"已批准并发布 {cnt} 节课程！")
                     st.rerun()
-            else:
-                st.caption("已发布课程无需重复批准。")
 
-        with b_col2:
-            confirm_batch_del = st.checkbox("确认永久删除所选课程", key="confirm_batch_del")
-            if st.button("🗑️ 批量永久删除", disabled=(not picked_paths or not confirm_batch_del)):
-                with st.spinner("正在删除课程并同步到 GitHub..."):
-                    sync_targets = [lr.STAGING_MANIFEST_PATH, lr.OUT_ROOT / "manifest.json"]
-                    for p in picked_paths:
-                        lvl_name = p.parent.parent.name
-                        lid_name = p.parent.name
-                        sync_targets.extend([
-                            p,
-                            lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                            lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                        ])
-                    del_cnt = lr.delete_lesson_files(picked_paths, auto_yes=True)
-                    logs = sync_paths_to_github(sync_targets, f"delete {del_cnt} lessons")
-                    if auto_build_on_publish and (not is_staging) and del_cnt > 0:
-                        logs.extend(build_and_sync_site(f"rebuild site after deleting {del_cnt} published lessons"))
+            with b_col2:
+                # 若未选中任何课程，自动重置二次确认状态，避免残留在勾选态
+                if not picked_paths and st.session_state.get("confirm_batch_del"):
+                    st.session_state["confirm_batch_del"] = False
+                confirm_batch_del = st.checkbox(
+                    "确认永久删除所选课程",
+                    key="confirm_batch_del",
+                    disabled=not picked_paths,
+                )
+                if st.button("🗑️ 批量永久删除", disabled=(not picked_paths or not confirm_batch_del)):
+                    with st.spinner("正在删除课程并同步到 GitHub..."):
+                        sync_targets = [lr.STAGING_MANIFEST_PATH, lr.OUT_ROOT / "manifest.json"]
+                        for p in picked_paths:
+                            lvl_name = p.parent.parent.name
+                            lid_name = p.parent.name
+                            sync_targets.extend([
+                                p,
+                                lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                                lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                            ])
+                        del_cnt = lr.delete_lesson_files(picked_paths, auto_yes=True)
+                        logs = sync_paths_to_github(sync_targets, f"delete {del_cnt} lessons")
+                    # 删除完成后主动清空二次确认勾选框与已选列表，防止误删下一批
+                    st.session_state["confirm_batch_del"] = False
+                    st.session_state["batch_picked_staging"] = []
+                    st.session_state["last_build_logs"] = logs
+                    st.warning(f"已删除 {del_cnt} 节课程。")
+                    st.rerun()
+        else:
+            if st.button("↩️ 批量放回待审暂存区 (drama_staging/)", type="primary", disabled=not picked_paths):
+                with st.spinner("正在将所选课程放回待审暂存区并同步到 GitHub..."):
+                    moved_cnt, sync_targets = unpublish_lesson_files(picked_paths)
+                    logs = sync_paths_to_github(sync_targets, f"unpublish {moved_cnt} lessons to staging")
+                    if auto_build_on_publish and moved_cnt > 0:
+                        logs.extend(build_and_sync_site(f"rebuild site after unpublishing {moved_cnt} lessons"))
+                st.session_state["batch_picked_fetched"] = []
                 st.session_state["last_build_logs"] = logs
-                st.warning(f"已删除 {del_cnt} 节课程。")
+                st.success(f"已将 {moved_cnt} 节课程放回待审暂存区 `drama_staging/`！")
                 st.rerun()
 
     st.divider()
@@ -615,30 +686,48 @@ if page == "📋 课程审核与发布":
     drama_obj = lesson_data.setdefault("drama", {})
     lesson_scope_key = f"{cur_path.as_posix()}::{lesson_data.get('id', sel_idx)}"
 
-    # 顶部快捷操作栏
-    top_c1, top_c2, top_c3 = st.columns([1.2, 1.2, 2])
+    # 顶部快捷操作栏（待审区支持批准与二次确认删除；已发布正式库仅支持放回待审区，不显示删除按钮）
+    del_confirm_state_key = "pending_delete_lesson_path"
+    if st.session_state.get(del_confirm_state_key) and st.session_state.get(del_confirm_state_key) != cur_path.as_posix():
+        # 切换到其他课程时自动关闭之前未确认的删除框
+        st.session_state[del_confirm_state_key] = None
+
+    top_c1, top_c2, top_c3 = st.columns([1.3, 1.3, 1.8])
     with top_c1:
-        if is_staging and st.button("🚀 批准发布此课", type="primary", use_container_width=True):
-            with st.spinner("正在批准发布并同步网页产物..."):
-                lr.approve_lesson_files([cur_path], auto_yes=True)
-                lvl_name = cur_path.parent.parent.name
-                lid_name = cur_path.parent.name
-                logs = sync_paths_to_github(
-                    [
-                        cur_path,
-                        lr.STAGING_MANIFEST_PATH,
-                        lr.OUT_ROOT / "manifest.json",
-                        lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
-                        lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                        lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                    ],
-                    f"approve {lid_name}",
-                )
-                if auto_build_on_publish:
-                    logs.extend(build_and_sync_site(f"build site after approving {lid_name}"))
-            st.session_state["last_build_logs"] = logs
-            st.success("已批准发布！")
-            st.rerun()
+        if is_staging:
+            if st.button("🚀 批准发布此课", type="primary", use_container_width=True, key=f"approve_one_{lesson_scope_key}"):
+                with st.spinner("正在批准发布并同步网页产物..."):
+                    lr.approve_lesson_files([cur_path], auto_yes=True)
+                    lvl_name = cur_path.parent.parent.name
+                    lid_name = cur_path.parent.name
+                    logs = sync_paths_to_github(
+                        [
+                            cur_path,
+                            lr.STAGING_MANIFEST_PATH,
+                            lr.OUT_ROOT / "manifest.json",
+                            lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
+                            lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                            lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                        ],
+                        f"approve {lid_name}",
+                    )
+                    if auto_build_on_publish:
+                        logs.extend(build_and_sync_site(f"build site after approving {lid_name}"))
+                st.session_state[del_confirm_state_key] = None
+                st.session_state["last_build_logs"] = logs
+                st.success("已批准发布！")
+                st.rerun()
+        else:
+            if st.button("↩️ 放回待审区", type="primary", use_container_width=True, key=f"unpublish_one_{lesson_scope_key}"):
+                with st.spinner("正在将此课放回待审暂存区并同步..."):
+                    lid_name = cur_path.parent.name
+                    _, sync_targets = unpublish_lesson_files([cur_path])
+                    logs = sync_paths_to_github(sync_targets, f"unpublish {lid_name} to staging")
+                    if auto_build_on_publish:
+                        logs.extend(build_and_sync_site(f"rebuild site after unpublishing {lid_name}"))
+                st.session_state["last_build_logs"] = logs
+                st.success("已放回待审暂存区 `drama_staging/`！")
+                st.rerun()
 
     with top_c2:
         yt_url = drama_obj.get("youtube_url", "")
@@ -646,25 +735,41 @@ if page == "📋 课程审核与发布":
             st.link_button("▶️ 打开 YouTube 原片片段", yt_url, use_container_width=True)
 
     with top_c3:
-        with st.popover("🗑️ 删除此课程"):
-            st.warning(f"确定从 `{cur_path.parent}/` 永久删除此课程？")
-            if st.button("确认删除", type="primary", key=f"del_one_{lesson_data.get('id')}"):
-                with st.spinner("正在删除课程并同步..."):
-                    lvl_name = cur_path.parent.parent.name
-                    lid_name = cur_path.parent.name
-                    sync_targets = [
-                        cur_path,
-                        lr.STAGING_MANIFEST_PATH,
-                        lr.OUT_ROOT / "manifest.json",
-                        lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                        lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                    ]
-                    lr.delete_lesson_files([cur_path], auto_yes=True)
-                    logs = sync_paths_to_github(sync_targets, f"delete {lid_name}")
-                    if auto_build_on_publish and not is_staging:
-                        logs.extend(build_and_sync_site(f"rebuild site after deleting {lid_name}"))
-                st.session_state["last_build_logs"] = logs
-                st.rerun()
+        if is_staging:
+            if st.session_state.get(del_confirm_state_key) != cur_path.as_posix():
+                if st.button("🗑️ 删除此课程", use_container_width=True, key=f"req_del_{lesson_scope_key}"):
+                    st.session_state[del_confirm_state_key] = cur_path.as_posix()
+                    st.rerun()
+            else:
+                st.caption("请确认删除操作（确认后自动关闭）：")
+
+    # 二次确认删除框：仅在待审区点击「删除此课程」后展开，确认删除或取消后立即消失，避免误删下一课
+    if is_staging and st.session_state.get(del_confirm_state_key) == cur_path.as_posix():
+        with st.container(border=True):
+            st.warning(f"⚠️ 确定要从待审区 `{cur_path.parent}/` 永久删除课程 **{lesson_data.get('id')}** 吗？此操作不可撤销。")
+            dc1, dc2, _ = st.columns([1, 1, 2.5])
+            with dc1:
+                if st.button("✅ 确认永久删除", type="primary", use_container_width=True, key=f"confirm_del_{lesson_scope_key}"):
+                    with st.spinner("正在删除课程并同步..."):
+                        lvl_name = cur_path.parent.parent.name
+                        lid_name = cur_path.parent.name
+                        sync_targets = [
+                            cur_path,
+                            lr.STAGING_MANIFEST_PATH,
+                            lr.OUT_ROOT / "manifest.json",
+                            lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                            lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                        ]
+                        lr.delete_lesson_files([cur_path], auto_yes=True)
+                        logs = sync_paths_to_github(sync_targets, f"delete {lid_name}")
+                    # 立即清空二次确认状态，使确认框在 rerun 后完全消失，防止误删下一节课
+                    st.session_state[del_confirm_state_key] = None
+                    st.session_state["last_build_logs"] = logs
+                    st.rerun()
+            with dc2:
+                if st.button("取消", use_container_width=True, key=f"cancel_del_{lesson_scope_key}"):
+                    st.session_state[del_confirm_state_key] = None
+                    st.rerun()
 
     # ==========================================================================
     # 0️⃣ 所属大类 (Level) 与小类话题 (Topic) 选择（放在 form 外以便切换大类时动态联动小类列表）
