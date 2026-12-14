@@ -2303,5 +2303,35 @@
     "en": "Elementary School",
     "sv": "Grundskola",
     "pos": "noun"
+  },
+  "初儿": {
+    "en": "Chu'er",
+    "sv": "Chu'er",
+    "pos": "noun"
+  },
+  "世惟": {
+    "en": "Shi Wei",
+    "sv": "Shi Wei",
+    "pos": "noun"
+  },
+  "堪设": {
+    "en": "Site Planning",
+    "sv": "Planering och utformning",
+    "pos": "noun"
+  },
+  "安神汤": {
+    "en": "Calm-the-Mind Decoction",
+    "sv": "Anshentang",
+    "pos": "noun"
+  },
+  "道世惟": {
+    "en": "Dao Shi Wei",
+    "sv": "Daoshi Wei",
+    "pos": "noun"
+  },
+  "初儿大": {
+    "en": "Chu'er is older",
+    "sv": "Chu'er Da",
+    "pos": "noun"
   }
 }
