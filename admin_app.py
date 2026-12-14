@@ -1513,17 +1513,87 @@ elif page == "🎥 剧集索引与生成":
         s1, s2 = st.columns([2.5, 1])
         seed_q = s1.text_input("搜索关键词（留空使用大纲默认种子词）", placeholder="例如：现代都市爱情剧 第1集 FULL")
         add_cnt = s2.number_input("新增剧集数量", min_value=1, max_value=10, value=2)
-        added_count = 0
         if st.button("开始自动搜索并索引"):
-            with st.spinner("正在检索 YouTube 官方频道剧集..."):
+            # 记录检索前的索引库快照，以便精确对比本次新加入了哪些剧集（兼容不同返回类型）
+            before_store = lg.load_drama_index()
+            before_items = before_store.get("dramas") if isinstance(before_store, dict) and isinstance(before_store.get("dramas"), dict) else (before_store if isinstance(before_store, dict) else {})
+            before_keys = set(before_items.keys())
+
+            with st.spinner("正在检索 YouTube 官方频道剧集并抓取字幕..."):
                 res = lg.search_and_index_dramas(
                     target_new_count=int(add_cnt),
                     custom_seed=seed_q.strip(),
                     interactive_pick=False,
                 )
-                added_count = len(res) if isinstance(res, (list, tuple, set, dict)) else int(res or 0)
-            sync_paths_to_github([lg.CACHE_ROOT / "drama_index.json"], "batch index dramas")
-            st.success(f"检索完成，本次新增索引 {added_count} 部剧集。")
+
+            after_store = lg.load_drama_index()
+            after_items = after_store.get("dramas") if isinstance(after_store, dict) and isinstance(after_store.get("dramas"), dict) else (after_store if isinstance(after_store, dict) else {})
+
+            newly_added_records: list[dict[str, Any]] = []
+            # 1. 优先通过前后 drama_index.json 快照差集获取完整记录
+            for k, v in after_items.items():
+                if k not in before_keys and isinstance(v, dict):
+                    rec_copy = dict(v)
+                    rec_copy.setdefault("video_id", k)
+                    newly_added_records.append(rec_copy)
+
+            # 2. 若返回对象本身包含新增字典列表而快照键未变化，则补充解析返回值
+            if not newly_added_records and isinstance(res, (list, tuple)):
+                for item in res:
+                    if isinstance(item, dict):
+                        newly_added_records.append(item)
+                    elif isinstance(item, str) and item in after_items and isinstance(after_items[item], dict):
+                        rec_copy = dict(after_items[item])
+                        rec_copy.setdefault("video_id", item)
+                        newly_added_records.append(rec_copy)
+            elif not newly_added_records and isinstance(res, dict):
+                for k, v in res.items():
+                    if isinstance(v, dict):
+                        rec_copy = dict(v)
+                        rec_copy.setdefault("video_id", k)
+                        newly_added_records.append(rec_copy)
+
+            added_count = len(newly_added_records) if newly_added_records else (
+                len(res) if isinstance(res, (list, tuple, set, dict)) else int(res or 0)
+            )
+            logs = sync_paths_to_github([lg.CACHE_ROOT / "drama_index.json"], "batch index dramas")
+
+            if newly_added_records:
+                st.success(f"检索完成，本次新增索引 **{len(newly_added_records)}** 部剧集，明细如下：")
+                detail_rows = []
+                for idx_r, rec in enumerate(newly_added_records, start=1):
+                    vid = str(rec.get("video_id") or rec.get("id") or "")
+                    d_zh = str(rec.get("drama_zh") or rec.get("title_zh") or "未知剧名")
+                    ep_num = int(rec.get("episode") or 1)
+                    raw_title = str(rec.get("youtube_title") or rec.get("title") or "")
+                    channel_name = str(rec.get("channel") or rec.get("uploader") or "")
+                    seg_cnt = len(rec.get("zh_segments") or [])
+                    yt_link = str(rec.get("youtube_url") or (f"https://www.youtube.com/watch?v={vid}" if vid else ""))
+                    detail_rows.append({
+                        "序号": idx_r,
+                        "剧名": f"《{d_zh}》",
+                        "集数": f"EP{ep_num:02d}",
+                        "Video ID": vid,
+                        "中文字幕条数": seg_cnt,
+                        "频道": channel_name or "-",
+                        "YouTube 原标题": raw_title or "-",
+                        "链接": yt_link,
+                    })
+                st.dataframe(
+                    detail_rows,
+                    use_container_width=True,
+                    hide_index=True,
+                    column_config={
+                        "链接": st.column_config.LinkColumn("YouTube 链接", display_text="打开原片"),
+                    },
+                )
+            elif added_count > 0:
+                st.success(f"检索完成，本次新增索引 **{added_count}** 部剧集（请切换至右侧「从已索引剧集生成微课草稿」查看最新剧集）。")
+            else:
+                st.warning("检索完成，未发现符合条件且带有可用中文字幕的新剧集（可能均已存在或被过滤）。")
+
+            for lg_line in logs:
+                st.caption(lg_line)
 
     with tab_gen:
         store = lg.load_drama_index()
