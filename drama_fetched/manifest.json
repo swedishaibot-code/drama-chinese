@@ -23,23 +23,6 @@
       "youtube_video_id": "3Xg3Q3ACGis",
       "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s",
       "output_path": "drama_fetched/level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
-    },
-    {
-      "id": "level2-t02-renting-roommates-c0a9cd",
-      "level": "level2",
-      "hsk_level": "HSK 2-3",
-      "topic_no": 2,
-      "topic_zh": "租房、搬家与合租日常",
-      "topic_en": "Renting, Moving & Roommate Life",
-      "drama_zh": "最好的我们",
-      "drama_en": "WIth you",
-      "episode": 1,
-      "timestamp": "183:05",
-      "end_timestamp": "183:23",
-      "platform": "youtube",
-      "youtube_video_id": "3Xg3Q3ACGis",
-      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=10985s",
-      "output_path": "drama_fetched/level2/level2-t02-renting-roommates-c0a9cd/lesson.json"
     }
   ]
 }
