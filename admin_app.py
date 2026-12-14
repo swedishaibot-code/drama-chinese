@@ -1454,14 +1454,23 @@ elif page == "🎥 剧集索引与生成":
                     lg.AUTO_TRANSLATED_CACHE_PATH,
                     lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
                 ]
-                for item in created:
-                    lvl_c = item.get("level", lvl_choice)
-                    lid_c = item.get("id", "")
-                    if lid_c:
-                        sync_targets.extend([
-                            lr.STAGING_ROOT / lvl_c / lid_c / "lesson.json",
-                            lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json",
-                        ])
+                for item in (created or []):
+                    if isinstance(item, dict):
+                        lvl_c = str(item.get("level") or lvl_choice)
+                        lid_c = str(item.get("id") or "")
+                        if lid_c:
+                            sync_targets.extend([
+                                lr.STAGING_ROOT / lvl_c / lid_c / "lesson.json",
+                                lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json",
+                            ])
+                    elif isinstance(item, (Path, str)):
+                        p_obj = Path(item)
+                        if p_obj.exists():
+                            sync_targets.append(p_obj)
+                            if p_obj.name == "lesson.json" and len(p_obj.parts) >= 3:
+                                lvl_c = p_obj.parent.parent.name
+                                lid_c = p_obj.parent.name
+                                sync_targets.append(lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json")
                 logs = sync_paths_to_github(sync_targets, f"generate {len(created)} staged lessons")
                 st.success(f"已生成 {len(created)} 节课程草稿并写入 `drama_staging/`！")
                 for lg_line in logs:
@@ -1483,14 +1492,23 @@ elif page == "🎥 剧集索引与生成":
                     lg.AUTO_TRANSLATED_CACHE_PATH,
                     lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
                 ]
-                for item in created:
-                    lvl_c = item.get("level", "")
-                    lid_c = item.get("id", "")
-                    if lvl_c and lid_c:
-                        sync_targets.extend([
-                            lr.STAGING_ROOT / lvl_c / lid_c / "lesson.json",
-                            lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json",
-                        ])
+                for item in (created or []):
+                    if isinstance(item, dict):
+                        lvl_c = str(item.get("level") or "")
+                        lid_c = str(item.get("id") or "")
+                        if lvl_c and lid_c:
+                            sync_targets.extend([
+                                lr.STAGING_ROOT / lvl_c / lid_c / "lesson.json",
+                                lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json",
+                            ])
+                    elif isinstance(item, (Path, str)):
+                        p_obj = Path(item)
+                        if p_obj.exists():
+                            sync_targets.append(p_obj)
+                            if p_obj.name == "lesson.json" and len(p_obj.parts) >= 3:
+                                lvl_c = p_obj.parent.parent.name
+                                lid_c = p_obj.parent.name
+                                sync_targets.append(lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json")
                 logs = sync_paths_to_github(sync_targets, f"complete remaining {len(created)} lessons")
                 st.success(f"批量补全完成，共生成 {len(created)} 节草稿！")
                 for lg_line in logs:
