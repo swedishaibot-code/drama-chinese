@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797286248.7522295,
-  "total_staged": 38,
+  "updated_at": 1797287174.7133954,
+  "total_staged": 39,
   "levels": [
     "level1",
     "level2",
@@ -32,6 +32,29 @@
       ],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level1/level1-t01-intro-1957b1/lesson.json"
+    },
+    {
+      "id": "level1-t01-intro-1ceaf6",
+      "level": "level1",
+      "hsk_level": "HSK 1",
+      "topic_no": 1,
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "64:42",
+      "end_timestamp": "65:00",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3882s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": false,
+      "quality_reasons": [
+        "疑似截断/错切词条: 同学"
+      ],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-1ceaf6/lesson.json"
     },
     {
       "id": "level1-t01-intro-7a69db",
