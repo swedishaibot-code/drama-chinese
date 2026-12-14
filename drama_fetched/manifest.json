@@ -23,6 +23,23 @@
       "youtube_video_id": "B00HPwjo6oA",
       "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=597s",
       "output_path": "drama_fetched/level1/level1-t01-intro-642011/lesson.json"
+    },
+    {
+      "id": "level1-t01-intro-800fdb",
+      "level": "level1",
+      "hsk_level": "HSK 1",
+      "topic_no": 1,
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "最好的我们",
+      "drama_en": "With You",
+      "episode": 1,
+      "timestamp": "25:44",
+      "end_timestamp": "26:03",
+      "platform": "youtube",
+      "youtube_video_id": "2jHKkUmhaRo",
+      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1544s",
+      "output_path": "drama_fetched/level1/level1-t01-intro-800fdb/lesson.json"
     }
   ]
 }
