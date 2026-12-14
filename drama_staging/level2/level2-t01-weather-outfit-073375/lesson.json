@@ -16,8 +16,8 @@
   "drama": {
     "platform": "youtube",
     "title": {
-      "en": "最好的我们",
-      "sv": "最好的我们"
+      "en": "With You",
+      "sv": "With You"
     },
     "title_zh": "最好的我们",
     "episode": 1,
@@ -67,10 +67,10 @@
         "sv": "Lead A (123:50)"
       },
       "gender": "female",
-      "zh": "但我很喜欢这样热闹的城市氛围",
-      "pinyin": "dàn wǒ hěn xǐ huān zhè yàng rè nào de chéng shì fēn wéi",
-      "en": "But I really like the lively atmosphere of this city.",
-      "sv": "Men jag gillar verkligen den livliga atmosfären i den här staden.",
+      "zh": "你是警察",
+      "pinyin": "nǐ shì jǐng chá",
+      "en": "You are police officer",
+      "sv": "Du är polis",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 7430.37,
       "end_sec": 7434.22
@@ -81,10 +81,10 @@
         "sv": "Lead B (123:56)"
       },
       "gender": "male",
-      "zh": "而且",
-      "pinyin": "ér qiě",
-      "en": "Moreover,",
-      "sv": "Vidare",
+      "zh": "你怎么能动手打人呢",
+      "pinyin": "nǐ zěn me néng dòng shǒu dǎ rén ne",
+      "en": "How could you hit someone?",
+      "sv": "Hur kunde du slå någon?",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 7435.72,
       "end_sec": 7436.72
@@ -95,10 +95,10 @@
         "sv": "Lead A (123:57)"
       },
       "gender": "female",
-      "zh": "在交流中我发现了很多有意思的事情",
-      "pinyin": "zài jiāo liú zhōng wǒ fā xiàn le hěn duō yǒu yì si de shì qíng",
-      "en": "I discovered a lot of interesting things during our conversation.",
-      "sv": "Jag upptäckte många intressanta saker under vårt samtal.",
+      "zh": "我爸忌日当天",
+      "pinyin": "wǒ bà jì rì dàng tiān",
+      "en": "On the day of my father’s death anniversary",
+      "sv": "På årsdagen av min fars död",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 7436.72,
       "end_sec": 7441.08
@@ -109,10 +109,10 @@
         "sv": "Lead B (124:02)"
       },
       "gender": "male",
-      "zh": "这次的交流一定会成为我珍贵的回忆",
-      "pinyin": "zhè cì de jiāo liú yí dìng huì chéng wéi wǒ zhēn guì de huí yì",
-      "en": "This exchange will definitely become a cherished memory for me.",
-      "sv": "Det här utbytet kommer definitivt att bli ett kärt minne för mig.",
+      "zh": "那小子往我爸壁葬格上泼脏水",
+      "pinyin": "nà xiǎo zi wǎng wǒ bà bì zàng gé shàng pō zàng shuǐ",
+      "en": "That kid splashed filth all over my father’s niche in the columbarium wall.",
+      "sv": "Den där ungen stänkte ner min fars nisch i kolumbariemuren med smuts.",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 7442.4,
       "end_sec": 7447.13
@@ -120,36 +120,47 @@
   ],
   "vocabulary": [
     {
-      "word": "城市氛围",
-      "pos": "expression",
-      "pinyin": "chéng shì fēn wéi",
-      "en": "Urban ambience",
-      "sv": "Urban atmosfär",
+      "word": "动手",
+      "pos": "noun",
+      "pinyin": "dòng shǒu",
+      "en": "Hit someone",
+      "sv": "Slå någon",
       "note": {
         "en": "Key expression in《最好的我们》EP01: “但我很喜欢这样热闹的城市氛围”",
         "sv": "Nyckeluttryck i《最好的我们》avs.01: “但我很喜欢这样热闹的城市氛围”"
       }
     },
     {
-      "word": "热闹",
+      "word": "忌日",
       "pos": "noun",
-      "pinyin": "rè nào",
-      "en": "bustling with noise and excitement",
-      "sv": "fullt av liv och rörelse",
+      "pinyin": "jì rì",
+      "en": "death anniversary",
+      "sv": "Årsdag av dödsfall",
       "note": {
         "en": "Key expression in《最好的我们》EP01: “但我很喜欢这样热闹的城市氛围”",
         "sv": "Nyckeluttryck i《最好的我们》avs.01: “但我很喜欢这样热闹的城市氛围”"
       }
     },
     {
-      "word": "交流",
+      "word": "警察",
       "pos": "noun",
-      "pinyin": "jiāo liú",
-      "en": "Exchange",
-      "sv": "Byt ut",
+      "pinyin": "jǐng chá",
+      "en": "Police officer",
+      "sv": "polis",
       "note": {
         "en": "Key expression in《最好的我们》EP01: “在交流中我发现了很多有意思的事情”",
         "sv": "Nyckeluttryck i《最好的我们》avs.01: “在交流中我发现了很多有意思的事情”"
+      }
+    },
+    {
+      "word": "泼脏水",
+      "pos": "figurative expression",
+      "pinyin": "pō zàng shuǐ",
+      "en": "Throwing dirty water",
+      "sv": "Att kasta smutsigt vatten",
+      "note": {
+        "en": "",
+        "sv": ""
       }
     }
   ],
