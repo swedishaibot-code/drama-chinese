@@ -23,6 +23,12 @@
     "pinyin": "",
     "category": "古装文化"
   },
+  "于礼貌": {
+    "en": "Yu Limiao",
+    "sv": "Yu Limiao",
+    "pinyin": "yú lǐ mào",
+    "category": "drama:四十而已"
+  },
   "人情世故": {
     "en": "social etiquette and worldly wisdom",
     "sv": "socialt samspel och livserfarenhet",
@@ -143,6 +149,12 @@
     "pinyin": "",
     "category": "古装军事"
   },
+  "冲著": {
+    "en": "Just for the sake of",
+    "sv": "med sikte på",
+    "pinyin": "chōng zhù",
+    "category": "drama:四十而已"
+  },
   "冷宫": {
     "en": "cold palace",
     "sv": "det kalla palatset",
@@ -245,6 +257,12 @@
     "pinyin": "",
     "category": "现代职场"
   },
+  "同学": {
+    "en": "classmate",
+    "sv": "klasskamrat",
+    "pinyin": "tóng xué",
+    "category": "drama:四十而已"
+  },
   "品牌": {
     "en": "brand",
     "sv": "varumärke",
@@ -310,6 +328,12 @@
     "sv": "fängelsehåla",
     "pinyin": "",
     "category": "古装探案"
+  },
+  "大陆": {
+    "en": "Mainland",
+    "sv": "fastlandet",
+    "pinyin": "dà lù",
+    "category": "drama:四十而已"
   },
   "天命": {
     "en": "destiny / Mandate of Heaven",
@@ -1108,6 +1132,12 @@
     "sv": "nära väninna",
     "pinyin": "",
     "category": "现代社交"
+  },
+  "陆天琪": {
+    "en": "Lu Tianqi",
+    "sv": "Lu Tianqi",
+    "pinyin": "lù tiān qí",
+    "category": "drama:四十而已"
   },
   "青铜器": {
     "en": "bronze vessel",
