@@ -1,0 +1,204 @@
+{
+  "id": "level1-t10-directions-f5bf6f",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 10,
+  "topic_slug": "directions",
+  "topic_title": {
+    "zh": "问路与出行",
+    "en": "Asking Directions & Getting Around"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "29:53",
+    "end_timestamp": "30:10",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 1793,
+    "youtube_end_sec": 1810,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1793s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #10 Asking Directions & Getting Around",
+    "sv": "HSK 1 · Ämne #10 Asking Directions & Getting Around"
+  },
+  "title": {
+    "en": "#10 问路与出行 · Asking Directions & Getting Around (《兰香如故》)",
+    "sv": "#10 问路与出行 · Asking Directions & Getting Around (《兰香如故》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (29:53–30:10)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (29:53–30:10)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《兰香如故》 EP01 (29:53–30:10) to see how native speakers handle “Asking Directions & Getting Around”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《兰香如故》 avsnitt 01 (29:53–30:10) för att höra autentisk kinesiska kring “Asking Directions & Getting Around”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Asking Directions & Getting Around",
+      "sv": "🏮 Kulturanteckning · Asking Directions & Getting Around"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (问路与出行): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (问路与出行): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (29:54)",
+        "sv": "Lead A (29:54)"
+      },
+      "gender": "female",
+      "zh": "你的魂魄",
+      "pinyin": "nǐ de hún pò",
+      "en": "[Asking Directions & Getting Around] Authentic line at 29:54",
+      "sv": "[Asking Directions & Getting Around] Autentisk replik vid 29:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1793.8,
+      "end_sec": 1795.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (29:56)",
+        "sv": "Lead B (29:56)"
+      },
+      "gender": "male",
+      "zh": "就一直跟着母亲",
+      "pinyin": "jiù yì zhí gēn zhe mǔ qīn",
+      "en": "[Asking Directions & Getting Around] Authentic line at 29:56",
+      "sv": "[Asking Directions & Getting Around] Autentisk replik vid 29:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1796.36,
+      "end_sec": 1798.04
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:01)",
+        "sv": "Lead A (30:01)"
+      },
+      "gender": "female",
+      "zh": "我们母女生生世世",
+      "pinyin": "wǒ men mǔ nǚ shēng shēng shì shì",
+      "en": "[Asking Directions & Getting Around] Authentic line at 30:01",
+      "sv": "[Asking Directions & Getting Around] Autentisk replik vid 30:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1801.36,
+      "end_sec": 1805.12
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:08)",
+        "sv": "Lead B (30:08)"
+      },
+      "gender": "male",
+      "zh": "都不会走散",
+      "pinyin": "dōu bú huì zǒu sàn",
+      "en": "[Asking Directions & Getting Around] Authentic line at 30:08",
+      "sv": "[Asking Directions & Getting Around] Autentisk replik vid 30:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1808.16,
+      "end_sec": 1809.64
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "母亲",
+      "pos": "noun",
+      "pinyin": "mǔ qīn",
+      "en": "Key noun (Asking Directions & Getting Around)",
+      "sv": "Nyckelord (Asking Directions & Getting Around)",
+      "note": {
+        "en": "Context line at 29:56: “就一直跟着母亲”",
+        "sv": "Sammanhang vid 29:56: “就一直跟着母亲”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1793s",
+      "start_sec": 1793,
+      "end_sec": 1810
+    },
+    "step2_script_breakdown": {
+      "line_count": 4,
+      "key_vocab_count": 1
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Asking Directions & Getting Around",
+        "sv": "🏮 Kulturanteckning · Asking Directions & Getting Around"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (问路与出行): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (问路与出行): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Asking Directions & Getting Around): You are chatting with a Chinese friend in a similar situation—adapt the key line from 29:53.",
+        "scenario_sv": "Situation 1 (Asking Directions & Getting Around): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 29:53.",
+        "target_pattern": "母亲",
+        "sample_zh": "你的魂魄",
+        "sample_pinyin": "nǐ de hún pò"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Asking Directions & Getting Around): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Asking Directions & Getting Around): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "母亲",
+        "sample_zh": "都不会走散",
+        "sample_pinyin": "dōu bú huì zǒu sàn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Asking Directions & Getting Around): Which line from《兰香如故》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Asking Directions & Getting Around): Vilken replik ur《兰香如故》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “我们母女生生世世”",
+        "sv": "A. “我们母女生生世世”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “我们母女生生世世” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我们母女生生世世” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

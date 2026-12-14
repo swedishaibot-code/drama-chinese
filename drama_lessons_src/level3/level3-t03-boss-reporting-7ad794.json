@@ -1,0 +1,240 @@
+{
+  "id": "level3-t03-boss-reporting-7ad794",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 3,
+  "topic_slug": "boss-reporting",
+  "topic_title": {
+    "zh": "上下级沟通与汇报",
+    "en": "Communicating with Bosses & Reporting"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "00:39",
+    "end_timestamp": "00:55",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 39,
+    "youtube_end_sec": 55,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=39s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #03 Communicating with Bosses & Reporting",
+    "sv": "HSK 4 · Ämne #03 Communicating with Bosses & Reporting"
+  },
+  "title": {
+    "en": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《丨全能夫人甜又野》)",
+    "sv": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (00:39–00:55)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (00:39–00:55)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (00:39–00:55) to see how native speakers handle “Communicating with Bosses & Reporting”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (00:39–00:55) för att höra autentisk kinesiska kring “Communicating with Bosses & Reporting”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+      "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (00:40)",
+        "sv": "Lead A (00:40)"
+      },
+      "gender": "female",
+      "zh": "画的多好玩啊哈哈哈",
+      "pinyin": "huà de duō hǎo wán a hā hā hā",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 00:40",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 00:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 39.53,
+      "end_sec": 42.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (00:43)",
+        "sv": "Lead B (00:43)"
+      },
+      "gender": "male",
+      "zh": "蠢死了",
+      "pinyin": "chǔn sǐ le",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 00:43",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 00:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 43.17,
+      "end_sec": 44.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (00:45)",
+        "sv": "Lead A (00:45)"
+      },
+      "gender": "female",
+      "zh": "活该只有给我替嫁的命",
+      "pinyin": "huó gāi zhǐ yǒu gěi wǒ tì jià de mìng",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 00:45",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 00:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 44.77,
+      "end_sec": 46.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (00:50)",
+        "sv": "Lead B (00:50)"
+      },
+      "gender": "male",
+      "zh": "替嫁",
+      "pinyin": "tì jià",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 00:50",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 00:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 49.67,
+      "end_sec": 50.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (00:51)",
+        "sv": "Lead A (00:51)"
+      },
+      "gender": "female",
+      "zh": "你明天替你姐姐嫁给盛家大少爷",
+      "pinyin": "nǐ míng tiān tì nǐ jiě jiě jià gěi shèng jiā dà shào yé",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 00:51",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 00:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 51.03,
+      "end_sec": 54.77
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "少爷",
+      "pos": "noun",
+      "pinyin": "shào yé",
+      "en": "young master",
+      "sv": "ung herre",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你明天替你姐姐嫁给盛家大少爷”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你明天替你姐姐嫁给盛家大少爷”"
+      }
+    },
+    {
+      "word": "蠢死",
+      "pos": "expression",
+      "pinyin": "chǔn sǐ",
+      "en": "Expression (蠢死)",
+      "sv": "Uttryck (蠢死)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “蠢死了”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “蠢死了”"
+      }
+    },
+    {
+      "word": "替嫁",
+      "pos": "expression",
+      "pinyin": "tì jià",
+      "en": "Expression (替嫁)",
+      "sv": "Uttryck (替嫁)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “活该只有给我替嫁的命”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “活该只有给我替嫁的命”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=39s",
+      "start_sec": 39,
+      "end_sec": 55
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+        "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Communicating with Bosses & Reporting): You are chatting with a Chinese friend in a similar situation—adapt the key line from 00:39.",
+        "scenario_sv": "Situation 1 (Communicating with Bosses & Reporting): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 00:39.",
+        "target_pattern": "少爷",
+        "sample_zh": "画的多好玩啊哈哈哈",
+        "sample_pinyin": "huà de duō hǎo wán a hā hā hā"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Communicating with Bosses & Reporting): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Communicating with Bosses & Reporting): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "替嫁",
+        "sample_zh": "你明天替你姐姐嫁给盛家大少爷",
+        "sample_pinyin": "nǐ míng tiān tì nǐ jiě jiě jià gěi shèng jiā dà shào yé"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “画的多好玩啊哈哈哈”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “画的多好玩啊哈哈哈”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “蠢死了”",
+        "sv": "C. “蠢死了”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “画的多好玩啊哈哈哈”, the reply is “蠢死了”.",
+      "sv": "Precis! Direkt efter “画的多好玩啊哈哈哈” kommer svaret “蠢死了”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “画的多好玩啊哈哈哈” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “画的多好玩啊哈哈哈” i ljudklippet."
+    }
+  }
+}

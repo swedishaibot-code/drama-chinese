@@ -1,0 +1,282 @@
+{
+  "id": "level2-t07-looks-makeup-83d55f",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 7,
+  "topic_slug": "looks-makeup",
+  "topic_title": {
+    "zh": "颜值评价与外貌描写",
+    "en": "Appearance, Makeup & Fitness"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "01:26",
+    "end_timestamp": "01:43",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 86,
+    "youtube_end_sec": 103,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=86s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #07 Appearance, Makeup & Fitness",
+    "sv": "HSK 2-3 · Ämne #07 Appearance, Makeup & Fitness"
+  },
+  "title": {
+    "en": "#07 颜值评价与外貌描写 · Appearance, Makeup & Fitness (《雪中春信》)",
+    "sv": "#07 颜值评价与外貌描写 · Appearance, Makeup & Fitness (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (01:26–01:43)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (01:26–01:43)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (01:26–01:43) to see how native speakers handle “Appearance, Makeup & Fitness”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (01:26–01:43) för att höra autentisk kinesiska kring “Appearance, Makeup & Fitness”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Appearance, Makeup & Fitness",
+      "sv": "🏮 Kulturanteckning · Appearance, Makeup & Fitness"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (颜值评价与外貌描写): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (颜值评价与外貌描写): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (01:27)",
+        "sv": "Lead A (01:27)"
+      },
+      "gender": "female",
+      "zh": "他是干什么的",
+      "pinyin": "tā shì gàn shén me de",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:27",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 86.87,
+      "end_sec": 87.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (01:28)",
+        "sv": "Lead B (01:28)"
+      },
+      "gender": "male",
+      "zh": "这是我请来的化妆师",
+      "pinyin": "zhè shì wǒ qǐng lái de huà zhuāng shī",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:28",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:28",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 88.1,
+      "end_sec": 90.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (01:30)",
+        "sv": "Lead A (01:30)"
+      },
+      "gender": "female",
+      "zh": "您昨晚开会开到1点",
+      "pinyin": "nín zuó wǎn kāi huì kāi dào 1 diǎn",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:30",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 90.37,
+      "end_sec": 91.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (01:32)",
+        "sv": "Lead B (01:32)"
+      },
+      "gender": "male",
+      "zh": "您又比较重视今天的演讲",
+      "pinyin": "nín yòu bǐ jiào zhòng shì jīn tiān de yǎn jiǎng",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:32",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 91.87,
+      "end_sec": 93.53
+    },
+    {
+      "speaker": {
+        "en": "Lead A (01:34)",
+        "sv": "Lead A (01:34)"
+      },
+      "gender": "female",
+      "zh": "我想总得有个好形象吧",
+      "pinyin": "wǒ xiǎng zǒng děi yǒu gè hǎo xíng xiàng ba",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:34",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 93.53,
+      "end_sec": 95.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (01:36)",
+        "sv": "Lead B (01:36)"
+      },
+      "gender": "male",
+      "zh": "我是来演讲的",
+      "pinyin": "wǒ shì lái yǎn jiǎng de",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:36",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 96.1,
+      "end_sec": 97.5
+    },
+    {
+      "speaker": {
+        "en": "Lead A (01:39)",
+        "sv": "Lead A (01:39)"
+      },
+      "gender": "female",
+      "zh": "不是来唱戏的",
+      "pinyin": "bú shì lái chàng xì de",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:39",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 99.37,
+      "end_sec": 100.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (01:42)",
+        "sv": "Lead B (01:42)"
+      },
+      "gender": "male",
+      "zh": "把他请走",
+      "pinyin": "bǎ tā qǐng zǒu",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 01:42",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 01:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 101.87,
+      "end_sec": 102.9
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "比较重视",
+      "pos": "expression",
+      "pinyin": "bǐ jiào zhòng shì",
+      "en": "take quite seriously",
+      "sv": "lägger stor vikt vid",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “您又比较重视今天的演讲”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “您又比较重视今天的演讲”"
+      }
+    },
+    {
+      "word": "形象",
+      "pos": "noun",
+      "pinyin": "xíng xiàng",
+      "en": "image",
+      "sv": "framtoning",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我想总得有个好形象吧”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我想总得有个好形象吧”"
+      }
+    },
+    {
+      "word": "化妆师",
+      "pos": "noun",
+      "pinyin": "huà zhuāng shī",
+      "en": "makeup artist",
+      "sv": "makeupartist",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “这是我请来的化妆师”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “这是我请来的化妆师”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=86s",
+      "start_sec": 86,
+      "end_sec": 103
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Appearance, Makeup & Fitness",
+        "sv": "🏮 Kulturanteckning · Appearance, Makeup & Fitness"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (颜值评价与外貌描写): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (颜值评价与外貌描写): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Appearance, Makeup & Fitness): You are chatting with a Chinese friend in a similar situation—adapt the key line from 01:26.",
+        "scenario_sv": "Situation 1 (Appearance, Makeup & Fitness): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 01:26.",
+        "target_pattern": "比较重视",
+        "sample_zh": "他是干什么的",
+        "sample_pinyin": "tā shì gàn shén me de"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Appearance, Makeup & Fitness): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Appearance, Makeup & Fitness): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "化妆师",
+        "sample_zh": "把他请走",
+        "sample_pinyin": "bǎ tā qǐng zǒu"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Appearance, Makeup & Fitness): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Appearance, Makeup & Fitness): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “我想总得有个好形象吧”",
+        "sv": "A. “我想总得有个好形象吧”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “我想总得有个好形象吧” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我想总得有个好形象吧” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

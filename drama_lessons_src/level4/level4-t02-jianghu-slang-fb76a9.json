@@ -1,0 +1,257 @@
+{
+  "id": "level4-t02-jianghu-slang-fb76a9",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 2,
+  "topic_slug": "jianghu-slang",
+  "topic_title": {
+    "zh": "古装日常与江湖黑话",
+    "en": "Ancient Daily Life & Jianghu Slang"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "06:39",
+    "end_timestamp": "06:56",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 399,
+    "youtube_end_sec": 416,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=399s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #02 Ancient Daily Life & Jianghu Slang",
+    "sv": "HSK 5 · Ämne #02 Ancient Daily Life & Jianghu Slang"
+  },
+  "title": {
+    "en": "#02 古装日常与江湖黑话 · Ancient Daily Life & Jianghu Slang (《兰香如故》)",
+    "sv": "#02 古装日常与江湖黑话 · Ancient Daily Life & Jianghu Slang (《兰香如故》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (06:39–06:56)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (06:39–06:56)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《兰香如故》 EP01 (06:39–06:56) to see how native speakers handle “Ancient Daily Life & Jianghu Slang”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《兰香如故》 avsnitt 01 (06:39–06:56) för att höra autentisk kinesiska kring “Ancient Daily Life & Jianghu Slang”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Ancient Daily Life & Jianghu Slang",
+      "sv": "🏮 Kulturanteckning · Ancient Daily Life & Jianghu Slang"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装日常与江湖黑话): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装日常与江湖黑话): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (06:39)",
+        "sv": "Lead A (06:39)"
+      },
+      "gender": "female",
+      "zh": "主家怕过了病气",
+      "pinyin": "zhǔ jiā pà guò le bìng qì",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 06:39",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 06:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 399.44,
+      "end_sec": 401.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (06:41)",
+        "sv": "Lead B (06:41)"
+      },
+      "gender": "male",
+      "zh": "便将他们移了出来",
+      "pinyin": "biàn jiāng tā men yí le chū lái",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 06:41",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 06:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 401.2,
+      "end_sec": 402.6
+    },
+    {
+      "speaker": {
+        "en": "Lead A (06:45)",
+        "sv": "Lead A (06:45)"
+      },
+      "gender": "female",
+      "zh": "可眼下这孩子的病",
+      "pinyin": "kě yǎn xià zhè hái zi de bìng",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 06:45",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 06:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 405.36,
+      "end_sec": 407.72
+    },
+    {
+      "speaker": {
+        "en": "Lead B (06:48)",
+        "sv": "Lead B (06:48)"
+      },
+      "gender": "male",
+      "zh": "愈发严重了",
+      "pinyin": "yù fā yán zhòng le",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 06:48",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 06:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 407.8,
+      "end_sec": 409.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (06:50)",
+        "sv": "Lead A (06:50)"
+      },
+      "gender": "female",
+      "zh": "可怜的孩子",
+      "pinyin": "kě lián de hái zi",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 06:50",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 06:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 409.72,
+      "end_sec": 410.92
+    },
+    {
+      "speaker": {
+        "en": "Lead B (06:53)",
+        "sv": "Lead B (06:53)"
+      },
+      "gender": "male",
+      "zh": "给他们十两银子",
+      "pinyin": "gěi tā men shí liǎng yín zi",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 06:53",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 06:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 412.72,
+      "end_sec": 414.08
+    },
+    {
+      "speaker": {
+        "en": "Lead A (06:55)",
+        "sv": "Lead A (06:55)"
+      },
+      "gender": "female",
+      "zh": "是",
+      "pinyin": "shì",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 06:55",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 06:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 414.76,
+      "end_sec": 415.76
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "银子",
+      "pos": "noun",
+      "pinyin": "yín zi",
+      "en": "silver taels / money (historical)",
+      "sv": "silver / pengar",
+      "note": {
+        "en": "Noun in《兰香如故》EP01: “给他们十两银子”",
+        "sv": "Substantiv i《兰香如故》avs.01: “给他们十两银子”"
+      }
+    },
+    {
+      "word": "孩子",
+      "pos": "noun",
+      "pinyin": "hái zi",
+      "en": "Key noun (Ancient Daily Life & Jianghu Slang)",
+      "sv": "Nyckelord (Ancient Daily Life & Jianghu Slang)",
+      "note": {
+        "en": "Context line at 06:45: “可眼下这孩子的病”",
+        "sv": "Sammanhang vid 06:45: “可眼下这孩子的病”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=399s",
+      "start_sec": 399,
+      "end_sec": 416
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Ancient Daily Life & Jianghu Slang",
+        "sv": "🏮 Kulturanteckning · Ancient Daily Life & Jianghu Slang"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装日常与江湖黑话): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装日常与江湖黑话): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Ancient Daily Life & Jianghu Slang): You are chatting with a Chinese friend in a similar situation—adapt the key line from 06:39.",
+        "scenario_sv": "Situation 1 (Ancient Daily Life & Jianghu Slang): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 06:39.",
+        "target_pattern": "银子",
+        "sample_zh": "主家怕过了病气",
+        "sample_pinyin": "zhǔ jiā pà guò le bìng qì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Ancient Daily Life & Jianghu Slang): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Ancient Daily Life & Jianghu Slang): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "孩子",
+        "sample_zh": "是",
+        "sample_pinyin": "shì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “主家怕过了病气”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “主家怕过了病气”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “便将他们移了出来”",
+        "sv": "B. “便将他们移了出来”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “主家怕过了病气”, the reply is “便将他们移了出来”.",
+      "sv": "Precis! Direkt efter “主家怕过了病气” kommer svaret “便将他们移了出来”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “主家怕过了病气” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “主家怕过了病气” i ljudklippet."
+    }
+  }
+}

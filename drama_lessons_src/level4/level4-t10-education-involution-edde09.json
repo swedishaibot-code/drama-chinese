@@ -1,0 +1,254 @@
+{
+  "id": "level4-t10-education-involution-edde09",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 10,
+  "topic_slug": "education-involution",
+  "topic_title": {
+    "zh": "教育焦虑与内卷现象",
+    "en": "Education Anxiety & Involution"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "48:59",
+    "end_timestamp": "49:14",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 2939,
+    "youtube_end_sec": 2954,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2939s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #10 Education Anxiety & Involution",
+    "sv": "HSK 5 · Ämne #10 Education Anxiety & Involution"
+  },
+  "title": {
+    "en": "#10 教育焦虑与内卷现象 · Education Anxiety & Involution (《雪中春信》)",
+    "sv": "#10 教育焦虑与内卷现象 · Education Anxiety & Involution (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (48:59–49:14)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (48:59–49:14)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (48:59–49:14) to see how native speakers handle “Education Anxiety & Involution”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (48:59–49:14) för att höra autentisk kinesiska kring “Education Anxiety & Involution”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Education Anxiety & Involution",
+      "sv": "🏮 Kulturanteckning · Education Anxiety & Involution"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (教育焦虑与内卷现象): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (教育焦虑与内卷现象): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (48:59)",
+        "sv": "Lead A (48:59)"
+      },
+      "gender": "female",
+      "zh": "你在我眼里就是一团空气",
+      "pinyin": "nǐ zài wǒ yǎn lǐ jiù shì yī tuán kōng qì",
+      "en": "[Education Anxiety & Involution] Authentic line at 48:59",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 48:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2939.27,
+      "end_sec": 2940.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (49:01)",
+        "sv": "Lead B (49:01)"
+      },
+      "gender": "male",
+      "zh": "一团散发着香水脂粉味的臭空气",
+      "pinyin": "yī tuán sàn fà zhe xiāng shuǐ zhī fěn wèi de chòu kōng qì",
+      "en": "[Education Anxiety & Involution] Authentic line at 49:01",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 49:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2940.9,
+      "end_sec": 2943.53
+    },
+    {
+      "speaker": {
+        "en": "Lead A (49:04)",
+        "sv": "Lead A (49:04)"
+      },
+      "gender": "female",
+      "zh": "你是个理性的人",
+      "pinyin": "nǐ shì gè lǐ xìng de rén",
+      "en": "[Education Anxiety & Involution] Authentic line at 49:04",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 49:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2944.5,
+      "end_sec": 2946.17
+    },
+    {
+      "speaker": {
+        "en": "Lead B (49:06)",
+        "sv": "Lead B (49:06)"
+      },
+      "gender": "male",
+      "zh": "应该不会拒绝这个最好的选择",
+      "pinyin": "yīng gāi bú huì jù jué zhè ge zuì hǎo de xuǎn zé",
+      "en": "[Education Anxiety & Involution] Authentic line at 49:06",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 49:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2946.5,
+      "end_sec": 2948.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (49:11)",
+        "sv": "Lead A (49:11)"
+      },
+      "gender": "female",
+      "zh": "收起你的这个笑容",
+      "pinyin": "shōu qǐ nǐ de zhè ge xiào róng",
+      "en": "[Education Anxiety & Involution] Authentic line at 49:11",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 49:11",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2951.33,
+      "end_sec": 2952.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (49:13)",
+        "sv": "Lead B (49:13)"
+      },
+      "gender": "male",
+      "zh": "本小姐不会再吃这一套",
+      "pinyin": "běn xiǎo jiě bú huì zài chī zhè yī tào",
+      "en": "[Education Anxiety & Involution] Authentic line at 49:13",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 49:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2952.9,
+      "end_sec": 2954.47
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "理性",
+      "pos": "noun",
+      "pinyin": "lǐ xìng",
+      "en": "rationality",
+      "sv": "förnuft",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你是个理性的人”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你是个理性的人”"
+      }
+    },
+    {
+      "word": "选择",
+      "pos": "noun",
+      "pinyin": "xuǎn zé",
+      "en": "choice",
+      "sv": "val",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “应该不会拒绝这个最好的选择”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “应该不会拒绝这个最好的选择”"
+      }
+    },
+    {
+      "word": "收起",
+      "pos": "expression",
+      "pinyin": "shōu qǐ",
+      "en": "wipe off",
+      "sv": "torka bort",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “收起你的这个笑容”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “收起你的这个笑容”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2939s",
+      "start_sec": 2939,
+      "end_sec": 2954
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Education Anxiety & Involution",
+        "sv": "🏮 Kulturanteckning · Education Anxiety & Involution"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (教育焦虑与内卷现象): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (教育焦虑与内卷现象): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Education Anxiety & Involution): You are chatting with a Chinese friend in a similar situation—adapt the key line from 48:59.",
+        "scenario_sv": "Situation 1 (Education Anxiety & Involution): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 48:59.",
+        "target_pattern": "理性",
+        "sample_zh": "你在我眼里就是一团空气",
+        "sample_pinyin": "nǐ zài wǒ yǎn lǐ jiù shì yī tuán kōng qì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Education Anxiety & Involution): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Education Anxiety & Involution): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "收起",
+        "sample_zh": "本小姐不会再吃这一套",
+        "sample_pinyin": "běn xiǎo jiě bú huì zài chī zhè yī tào"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “你在我眼里就是一团空气”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “你在我眼里就是一团空气”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “一团散发着香水脂粉味的臭空气”",
+        "sv": "C. “一团散发着香水脂粉味的臭空气”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “你在我眼里就是一团空气”, the reply is “一团散发着香水脂粉味的臭空气”.",
+      "sv": "Precis! Direkt efter “你在我眼里就是一团空气” kommer svaret “一团散发着香水脂粉味的臭空气”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “你在我眼里就是一团空气” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “你在我眼里就是一团空气” i ljudklippet."
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "id": "level4-t06-mystery-deduction-25e000",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 6,
+  "topic_slug": "mystery-deduction",
+  "topic_title": {
+    "zh": "悬疑推理与案情分析",
+    "en": "Mystery Deduction & Case Analysis"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "126:13",
+    "end_timestamp": "126:30",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 7573,
+    "youtube_end_sec": 7590,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=7573s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #06 Mystery Deduction & Case Analysis",
+    "sv": "HSK 5 · Ämne #06 Mystery Deduction & Case Analysis"
+  },
+  "title": {
+    "en": "#06 悬疑推理与案情分析 · Mystery Deduction & Case Analysis (《丨全能夫人甜又野》)",
+    "sv": "#06 悬疑推理与案情分析 · Mystery Deduction & Case Analysis (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (126:13–126:30)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (126:13–126:30)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (126:13–126:30) to see how native speakers handle “Mystery Deduction & Case Analysis”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (126:13–126:30) för att höra autentisk kinesiska kring “Mystery Deduction & Case Analysis”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Mystery Deduction & Case Analysis",
+      "sv": "🏮 Kulturanteckning · Mystery Deduction & Case Analysis"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (悬疑推理与案情分析): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (悬疑推理与案情分析): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (126:14)",
+        "sv": "Lead A (126:14)"
+      },
+      "gender": "female",
+      "zh": "他们俩大致的事情",
+      "pinyin": "tā men liǎ dà zhì de shì qíng",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:14",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7573.93,
+      "end_sec": 7575.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (126:16)",
+        "sv": "Lead B (126:16)"
+      },
+      "gender": "male",
+      "zh": "这种做饭这种小事",
+      "pinyin": "zhè zhǒng zuò fàn zhè zhǒng xiǎo shì",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:16",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7575.57,
+      "end_sec": 7577.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (126:17)",
+        "sv": "Lead A (126:17)"
+      },
+      "gender": "female",
+      "zh": "简怡心从来没跟我说过",
+      "pinyin": "jiǎn yí xīn cóng lái méi gēn wǒ shuō guò",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:17",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:17",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7577.2,
+      "end_sec": 7578.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (126:19)",
+        "sv": "Lead B (126:19)"
+      },
+      "gender": "male",
+      "zh": "我上哪知道去",
+      "pinyin": "wǒ shàng nǎ zhī dào qù",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:19",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7578.8,
+      "end_sec": 7580.03
+    },
+    {
+      "speaker": {
+        "en": "Lead A (126:20)",
+        "sv": "Lead A (126:20)"
+      },
+      "gender": "female",
+      "zh": "那我现在应该怎么办",
+      "pinyin": "nà wǒ xiàn zài yīng gāi zěn me bàn",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:20",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7580.17,
+      "end_sec": 7581.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (126:22)",
+        "sv": "Lead B (126:22)"
+      },
+      "gender": "male",
+      "zh": "你先不要自乱阵脚",
+      "pinyin": "nǐ xiān bú yào zì luàn zhèn jiǎo",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:22",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7582.23,
+      "end_sec": 7583.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (126:24)",
+        "sv": "Lead A (126:24)"
+      },
+      "gender": "female",
+      "zh": "趁他没有发现真相之前",
+      "pinyin": "chèn tā méi yǒu fā xiàn zhēn xiàng zhī qián",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:24",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7584.4,
+      "end_sec": 7586.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (126:26)",
+        "sv": "Lead B (126:26)"
+      },
+      "gender": "male",
+      "zh": "你想办法",
+      "pinyin": "nǐ xiǎng bàn fǎ",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:26",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7586.27,
+      "end_sec": 7587.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (126:27)",
+        "sv": "Lead A (126:27)"
+      },
+      "gender": "female",
+      "zh": "跟他生米煮成熟饭",
+      "pinyin": "gēn tā shēng mǐ zhǔ chéng shú fàn",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:27",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7586.97,
+      "end_sec": 7588.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (126:29)",
+        "sv": "Lead B (126:29)"
+      },
+      "gender": "male",
+      "zh": "盛家家风严格",
+      "pinyin": "shèng jiā jiā fēng yán gé",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 126:29",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 126:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7588.73,
+      "end_sec": 7590.23
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "严格",
+      "pos": "noun",
+      "pinyin": "yán gé",
+      "en": "strict",
+      "sv": "sträng",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “盛家家风严格”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “盛家家风严格”"
+      }
+    },
+    {
+      "word": "发现",
+      "pos": "expression",
+      "pinyin": "fā xiàn",
+      "en": "Expression (发现)",
+      "sv": "Uttryck (发现)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “趁他没有发现真相之前”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “趁他没有发现真相之前”"
+      }
+    },
+    {
+      "word": "简怡心",
+      "pos": "expression",
+      "pinyin": "jiǎn yí xīn",
+      "en": "Expression (简怡心)",
+      "sv": "Uttryck (简怡心)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “简怡心从来没跟我说过”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “简怡心从来没跟我说过”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=7573s",
+      "start_sec": 7573,
+      "end_sec": 7590
+    },
+    "step2_script_breakdown": {
+      "line_count": 10,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Mystery Deduction & Case Analysis",
+        "sv": "🏮 Kulturanteckning · Mystery Deduction & Case Analysis"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (悬疑推理与案情分析): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (悬疑推理与案情分析): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Mystery Deduction & Case Analysis): You are chatting with a Chinese friend in a similar situation—adapt the key line from 126:13.",
+        "scenario_sv": "Situation 1 (Mystery Deduction & Case Analysis): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 126:13.",
+        "target_pattern": "严格",
+        "sample_zh": "他们俩大致的事情",
+        "sample_pinyin": "tā men liǎ dà zhì de shì qíng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Mystery Deduction & Case Analysis): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Mystery Deduction & Case Analysis): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "简怡心",
+        "sample_zh": "盛家家风严格",
+        "sample_pinyin": "shèng jiā jiā fēng yán gé"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Mystery Deduction & Case Analysis): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Mystery Deduction & Case Analysis): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “你先不要自乱阵脚”",
+        "sv": "A. “你先不要自乱阵脚”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “你先不要自乱阵脚” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你先不要自乱阵脚” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "id": "level3-t02-overtime-office-d3b002",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 2,
+  "topic_slug": "overtime-office",
+  "topic_title": {
+    "zh": "职场日常与加班文化",
+    "en": "Office Routine & Overtime Culture"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "146:53",
+    "end_timestamp": "147:10",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 8813,
+    "youtube_end_sec": 8830,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8813s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #02 Office Routine & Overtime Culture",
+    "sv": "HSK 4 · Ämne #02 Office Routine & Overtime Culture"
+  },
+  "title": {
+    "en": "#02 职场日常与加班文化 · Office Routine & Overtime Culture (《丨全能夫人甜又野》)",
+    "sv": "#02 职场日常与加班文化 · Office Routine & Overtime Culture (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (146:53–147:10)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (146:53–147:10)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (146:53–147:10) to see how native speakers handle “Office Routine & Overtime Culture”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (146:53–147:10) för att höra autentisk kinesiska kring “Office Routine & Overtime Culture”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Office Routine & Overtime Culture",
+      "sv": "🏮 Kulturanteckning · Office Routine & Overtime Culture"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (职场日常与加班文化): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (职场日常与加班文化): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (146:54)",
+        "sv": "Lead A (146:54)"
+      },
+      "gender": "female",
+      "zh": "我是不会允许",
+      "pinyin": "wǒ shì bú huì yǔn xǔ",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 146:54",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 146:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8813.93,
+      "end_sec": 8814.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (146:55)",
+        "sv": "Lead B (146:55)"
+      },
+      "gender": "male",
+      "zh": "有这些闲杂人等",
+      "pinyin": "yǒu zhè xiē xián zá rén děng",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 146:55",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 146:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8814.93,
+      "end_sec": 8816.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (146:57)",
+        "sv": "Lead A (146:57)"
+      },
+      "gender": "female",
+      "zh": "在这里混水摸鱼的",
+      "pinyin": "zài zhè lǐ hùn shuǐ mō yú de",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 146:57",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 146:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8816.6,
+      "end_sec": 8818.03
+    },
+    {
+      "speaker": {
+        "en": "Lead B (147:01)",
+        "sv": "Lead B (147:01)"
+      },
+      "gender": "male",
+      "zh": "影子",
+      "pinyin": "yǐng zi",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 147:01",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 147:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8821.17,
+      "end_sec": 8826.43
+    },
+    {
+      "speaker": {
+        "en": "Lead A (147:07)",
+        "sv": "Lead A (147:07)"
+      },
+      "gender": "female",
+      "zh": "你竟然拿的是影子邀请函",
+      "pinyin": "nǐ jìng rán ná de shì yǐng zi yāo qǐng hán",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 147:07",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 147:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8827.03,
+      "end_sec": 8828.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (147:09)",
+        "sv": "Lead B (147:09)"
+      },
+      "gender": "male",
+      "zh": "这",
+      "pinyin": "zhè",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 147:09",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 147:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8828.93,
+      "end_sec": 8829.93
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "允许",
+      "pos": "expression",
+      "pinyin": "yǔn xǔ",
+      "en": "Expression (允许)",
+      "sv": "Uttryck (允许)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我是不会允许”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我是不会允许”"
+      }
+    },
+    {
+      "word": "闲杂",
+      "pos": "expression",
+      "pinyin": "xián zá",
+      "en": "Expression (闲杂)",
+      "sv": "Uttryck (闲杂)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “有这些闲杂人等”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “有这些闲杂人等”"
+      }
+    },
+    {
+      "word": "混水",
+      "pos": "expression",
+      "pinyin": "hùn shuǐ",
+      "en": "Expression (混水)",
+      "sv": "Uttryck (混水)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “在这里混水摸鱼的”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “在这里混水摸鱼的”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8813s",
+      "start_sec": 8813,
+      "end_sec": 8830
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Office Routine & Overtime Culture",
+        "sv": "🏮 Kulturanteckning · Office Routine & Overtime Culture"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (职场日常与加班文化): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (职场日常与加班文化): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Office Routine & Overtime Culture): You are chatting with a Chinese friend in a similar situation—adapt the key line from 146:53.",
+        "scenario_sv": "Situation 1 (Office Routine & Overtime Culture): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 146:53.",
+        "target_pattern": "允许",
+        "sample_zh": "我是不会允许",
+        "sample_pinyin": "wǒ shì bú huì yǔn xǔ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Office Routine & Overtime Culture): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Office Routine & Overtime Culture): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "混水",
+        "sample_zh": "这",
+        "sample_pinyin": "zhè"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Office Routine & Overtime Culture): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Office Routine & Overtime Culture): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “影子”",
+        "sv": "C. “影子”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “影子” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “影子” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

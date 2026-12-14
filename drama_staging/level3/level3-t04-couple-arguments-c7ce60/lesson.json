@@ -1,0 +1,280 @@
+{
+  "id": "level3-t04-couple-arguments-c7ce60",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 4,
+  "topic_slug": "couple-arguments",
+  "topic_title": {
+    "zh": "情侣吵架与冷战和好",
+    "en": "Couple Arguments & Making Up"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "晴天遇暴雨",
+      "sv": "晴天遇暴雨"
+    },
+    "title_zh": "晴天遇暴雨",
+    "episode": 1,
+    "timestamp": "21:21",
+    "end_timestamp": "21:37",
+    "youtube_video_id": "o1hBPlxyCtE",
+    "youtube_start_sec": 1281,
+    "youtube_end_sec": 1297,
+    "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1281s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
+    "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #04 Couple Arguments & Making Up",
+    "sv": "HSK 4 · Ämne #04 Couple Arguments & Making Up"
+  },
+  "title": {
+    "en": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《晴天遇暴雨》)",
+    "sv": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《晴天遇暴雨》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (21:21–21:37)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (21:21–21:37)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《晴天遇暴雨》 EP01 (21:21–21:37) to see how native speakers handle “Couple Arguments & Making Up”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《晴天遇暴雨》 avsnitt 01 (21:21–21:37) för att höra autentisk kinesiska kring “Couple Arguments & Making Up”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+      "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (21:21)",
+        "sv": "Lead A (21:21)"
+      },
+      "gender": "female",
+      "zh": "其实啊我們这上歲数人啊",
+      "pinyin": "",
+      "en": "Actually, those of us who are older...",
+      "sv": "Faktum är att de av oss som är äldre …",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1281.33,
+      "end_sec": 1284.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:25)",
+        "sv": "Lead B (21:25)"
+      },
+      "gender": "male",
+      "zh": "有妞妞这样懂事的孩子在身邊",
+      "pinyin": "",
+      "en": "Having a sensible child like Niuniu around.",
+      "sv": "Att ha ett förnuftigt barn som Niuniu i närheten.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1284.93,
+      "end_sec": 1287.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (21:27)",
+        "sv": "Lead A (21:27)"
+      },
+      "gender": "female",
+      "zh": "乱哄乱哄",
+      "pinyin": "",
+      "en": "Chaos and commotion",
+      "sv": "Kaos och uppståndelse",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1287.0,
+      "end_sec": 1288.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:28)",
+        "sv": "Lead B (21:28)"
+      },
+      "gender": "male",
+      "zh": "其实挺好的",
+      "pinyin": "",
+      "en": "Actually, it's pretty good.",
+      "sv": "Faktiskt är det ganska bra.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1287.9,
+      "end_sec": 1289.23
+    },
+    {
+      "speaker": {
+        "en": "Lead A (21:30)",
+        "sv": "Lead A (21:30)"
+      },
+      "gender": "female",
+      "zh": "要是以后你蘭姨接慣了的话",
+      "pinyin": "",
+      "en": "If Auntie Lan gets used to it in the future,",
+      "sv": "Om tant Lan vänjer sig vid det i framtiden,",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1290.3,
+      "end_sec": 1294.83
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:35)",
+        "sv": "Lead B (21:35)"
+      },
+      "gender": "male",
+      "zh": "没準",
+      "pinyin": "",
+      "en": "Uncertain",
+      "sv": "Osäker",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1294.83,
+      "end_sec": 1297.07
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "蘭姨接慣",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Aunt Lan is used to it.",
+      "sv": "Faster Lan är van vid det.",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “要是以后你蘭姨接慣了的话”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “要是以后你蘭姨接慣了的话”"
+      }
+    },
+    {
+      "word": "歲数",
+      "pos": "noun",
+      "pinyin": "",
+      "en": "Age",
+      "sv": "Ålder",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “其实啊我們这上歲数人啊”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “其实啊我們这上歲数人啊”"
+      }
+    },
+    {
+      "word": "孩子",
+      "pos": "noun",
+      "pinyin": "",
+      "en": "Child*",
+      "sv": "Barn",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “有妞妞这样懂事的孩子在身邊”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “有妞妞这样懂事的孩子在身邊”"
+      }
+    },
+    {
+      "word": "身邊",
+      "pos": "noun",
+      "pinyin": "",
+      "en": "Nearby",
+      "sv": "I närheten",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “有妞妞这样懂事的孩子在身邊”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “有妞妞这样懂事的孩子在身邊”"
+      }
+    }
+  ],
+  "quiz": {
+    "question": {
+      "en": "Cloze Fill-in (Couple Arguments & Making Up): Choose the missing key expression to complete this line from《晴天遇暴雨》: “要是以后你____了的话”",
+      "sv": "Lucktext (Couple Arguments & Making Up): Välj rätt nyckeluttryck som saknas i repliken ur《晴天遇暴雨》: “要是以后你____了的话”"
+    },
+    "options": [
+      {
+        "en": "A. “假面骑士” ()",
+        "sv": "A. “假面骑士” ()"
+      },
+      {
+        "en": "B. “聊天记录” ()",
+        "sv": "B. “聊天记录” ()"
+      },
+      {
+        "en": "C. “蘭姨接慣” ()",
+        "sv": "C. “蘭姨接慣” ()"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Spot on! The complete line is “要是以后你蘭姨接慣了的话” — “蘭姨接慣” () fits the exact tone and meaning here.",
+      "sv": "Mitt i prick! Hela repliken är “要是以后你蘭姨接慣了的话” — “蘭姨接慣” () ger rätt ton och betydelse."
+    },
+    "retry_hint": {
+      "en": "Check the dialogue script and Key Expressions to see which word completes “要是以后你____了的话”.",
+      "sv": "Kolla dialogmanuset och Viktiga uttryck för att se vilket ord som passar i “要是以后你____了的话”."
+    }
+  },
+  "_meta": {
+    "source_file": "drama_lessons_src/_staging/level3/level3-t04-couple-arguments-c7ce60.json",
+    "fetched_level": "level3",
+    "pipeline": "video-first-5level-75topics"
+  },
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1281s",
+      "start_sec": 1281,
+      "end_sec": 1297
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 4
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+        "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Couple Arguments & Making Up): You are chatting with a Chinese friend in a similar situation—adapt the key line from 21:21.",
+        "scenario_sv": "Situation 1 (Couple Arguments & Making Up): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 21:21.",
+        "target_pattern": "蘭姨接慣",
+        "sample_zh": "其实啊我們这上歲数人啊",
+        "sample_pinyin": ""
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Couple Arguments & Making Up): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Couple Arguments & Making Up): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "身邊",
+        "sample_zh": "没準",
+        "sample_pinyin": ""
+      }
+    ]
+  },
+  "_approval": {
+    "status": "pending_confirmation",
+    "approved": false,
+    "approved_at": null,
+    "generated_by": "lesson_generator.py",
+    "generated_at": 1797194973.449276,
+    "quality_ok": true,
+    "quality_reasons": [],
+    "gemini_enhanced": false
+  }
+}

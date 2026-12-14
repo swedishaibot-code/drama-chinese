@@ -1,0 +1,218 @@
+{
+  "id": "level3-t08-social-subtext-303322",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 8,
+  "topic_slug": "social-subtext",
+  "topic_title": {
+    "zh": "社交潜台词与客套话",
+    "en": "Social Subtext & Polite Excuses"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "12:54",
+    "end_timestamp": "13:10",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 774,
+    "youtube_end_sec": 790,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=774s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #08 Social Subtext & Polite Excuses",
+    "sv": "HSK 4 · Ämne #08 Social Subtext & Polite Excuses"
+  },
+  "title": {
+    "en": "#08 社交潜台词与客套话 · Social Subtext & Polite Excuses (《雪中春信》)",
+    "sv": "#08 社交潜台词与客套话 · Social Subtext & Polite Excuses (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (12:54–13:10)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (12:54–13:10)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (12:54–13:10) to see how native speakers handle “Social Subtext & Polite Excuses”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (12:54–13:10) för att höra autentisk kinesiska kring “Social Subtext & Polite Excuses”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Social Subtext & Polite Excuses",
+      "sv": "🏮 Kulturanteckning · Social Subtext & Polite Excuses"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (社交潜台词与客套话): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (社交潜台词与客套话): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (12:55)",
+        "sv": "Lead A (12:55)"
+      },
+      "gender": "female",
+      "zh": "但是我觉得如果自己最喜欢",
+      "pinyin": "dàn shì wǒ jué de rú guǒ zì jǐ zuì xǐ huān",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 12:55",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 12:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 774.67,
+      "end_sec": 778.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (12:58)",
+        "sv": "Lead B (12:58)"
+      },
+      "gender": "male",
+      "zh": "做的事情看不到任何希望",
+      "pinyin": "zuò de shì qíng kàn bú dào rèn hé xī wàng",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 12:58",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 12:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 778.2,
+      "end_sec": 780.87
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:01)",
+        "sv": "Lead A (13:01)"
+      },
+      "gender": "female",
+      "zh": "你还会再选择接着做下去吗",
+      "pinyin": "nǐ hái huì zài xuǎn zé jiē zhe zuò xià qù ma",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 13:01",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 13:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 781.27,
+      "end_sec": 783.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:05)",
+        "sv": "Lead B (13:05)"
+      },
+      "gender": "male",
+      "zh": "好的请坐",
+      "pinyin": "hǎo de qǐng zuò",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 13:05",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 13:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 785.47,
+      "end_sec": 786.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:09)",
+        "sv": "Lead A (13:09)"
+      },
+      "gender": "female",
+      "zh": "怎么说呢",
+      "pinyin": "zěn me shuō ne",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 13:09",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 13:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 789.33,
+      "end_sec": 790.5
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "选择接",
+      "pos": "expression",
+      "pinyin": "xuǎn zé jiē",
+      "en": "choose to continue",
+      "sv": "välja att fortsätta",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你还会再选择接着做下去吗”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你还会再选择接着做下去吗”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=774s",
+      "start_sec": 774,
+      "end_sec": 790
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 1
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Social Subtext & Polite Excuses",
+        "sv": "🏮 Kulturanteckning · Social Subtext & Polite Excuses"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (社交潜台词与客套话): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (社交潜台词与客套话): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Social Subtext & Polite Excuses): You are chatting with a Chinese friend in a similar situation—adapt the key line from 12:54.",
+        "scenario_sv": "Situation 1 (Social Subtext & Polite Excuses): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 12:54.",
+        "target_pattern": "选择接",
+        "sample_zh": "但是我觉得如果自己最喜欢",
+        "sample_pinyin": "dàn shì wǒ jué de rú guǒ zì jǐ zuì xǐ huān"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Social Subtext & Polite Excuses): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Social Subtext & Polite Excuses): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "选择接",
+        "sample_zh": "怎么说呢",
+        "sample_pinyin": "zěn me shuō ne"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Social Subtext & Polite Excuses): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Social Subtext & Polite Excuses): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “你还会再选择接着做下去吗”",
+        "sv": "C. “你还会再选择接着做下去吗”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “你还会再选择接着做下去吗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你还会再选择接着做下去吗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

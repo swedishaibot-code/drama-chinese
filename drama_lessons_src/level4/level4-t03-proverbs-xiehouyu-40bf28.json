@@ -1,0 +1,254 @@
+{
+  "id": "level4-t03-proverbs-xiehouyu-40bf28",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 3,
+  "topic_slug": "proverbs-xiehouyu",
+  "topic_title": {
+    "zh": "俗语与歇后语的妙用",
+    "en": "Proverbs & Two-Part Allegorical Sayings"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "08:21",
+    "end_timestamp": "08:36",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 501,
+    "youtube_end_sec": 516,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=501s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #03 Proverbs & Two-Part Allegorical Sayings",
+    "sv": "HSK 5 · Ämne #03 Proverbs & Two-Part Allegorical Sayings"
+  },
+  "title": {
+    "en": "#03 俗语与歇后语的妙用 · Proverbs & Two-Part Allegorical Sayings (《雪中春信》)",
+    "sv": "#03 俗语与歇后语的妙用 · Proverbs & Two-Part Allegorical Sayings (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (08:21–08:36)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (08:21–08:36)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (08:21–08:36) to see how native speakers handle “Proverbs & Two-Part Allegorical Sayings”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (08:21–08:36) för att höra autentisk kinesiska kring “Proverbs & Two-Part Allegorical Sayings”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Proverbs & Two-Part Allegorical Sayings",
+      "sv": "🏮 Kulturanteckning · Proverbs & Two-Part Allegorical Sayings"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (俗语与歇后语的妙用): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (俗语与歇后语的妙用): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (08:21)",
+        "sv": "Lead A (08:21)"
+      },
+      "gender": "female",
+      "zh": "学校也已有15年的时光",
+      "pinyin": "xué xiào yě yǐ yǒu 15 nián de shí guāng",
+      "en": "[Proverbs & Two-Part Allegorical Sayings] Authentic line at 08:21",
+      "sv": "[Proverbs & Two-Part Allegorical Sayings] Autentisk replik vid 08:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 501.17,
+      "end_sec": 503.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:24)",
+        "sv": "Lead B (08:24)"
+      },
+      "gender": "male",
+      "zh": "15年后当我再度回到这个学校",
+      "pinyin": "15 nián hòu dāng wǒ zài dù huí dào zhè ge xué xiào",
+      "en": "[Proverbs & Two-Part Allegorical Sayings] Authentic line at 08:24",
+      "sv": "[Proverbs & Two-Part Allegorical Sayings] Autentisk replik vid 08:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 503.53,
+      "end_sec": 506.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (08:26)",
+        "sv": "Lead A (08:26)"
+      },
+      "gender": "female",
+      "zh": "让我记起了曾经的一幕幕的往事",
+      "pinyin": "ràng wǒ jì qǐ le céng jīng de yí mù mù de wǎng shì",
+      "en": "[Proverbs & Two-Part Allegorical Sayings] Authentic line at 08:26",
+      "sv": "[Proverbs & Two-Part Allegorical Sayings] Autentisk replik vid 08:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 506.3,
+      "end_sec": 508.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:29)",
+        "sv": "Lead B (08:29)"
+      },
+      "gender": "male",
+      "zh": "我非常荣幸的可以担当母校",
+      "pinyin": "wǒ fēi cháng róng xìng de kě yǐ dān dāng mǔ xiào",
+      "en": "[Proverbs & Two-Part Allegorical Sayings] Authentic line at 08:29",
+      "sv": "[Proverbs & Two-Part Allegorical Sayings] Autentisk replik vid 08:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 509.37,
+      "end_sec": 511.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (08:31)",
+        "sv": "Lead A (08:31)"
+      },
+      "gender": "female",
+      "zh": "50周年华诞校庆的主持人",
+      "pinyin": "50 zhōu nián huá dàn xiào qìng de zhǔ chí rén",
+      "en": "[Proverbs & Two-Part Allegorical Sayings] Authentic line at 08:31",
+      "sv": "[Proverbs & Two-Part Allegorical Sayings] Autentisk replik vid 08:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 511.47,
+      "end_sec": 514.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:34)",
+        "sv": "Lead B (08:34)"
+      },
+      "gender": "male",
+      "zh": "为庆祝母校建校50周年",
+      "pinyin": "wèi qìng zhù mǔ xiào jiàn xiào 50 zhōu nián",
+      "en": "[Proverbs & Two-Part Allegorical Sayings] Authentic line at 08:34",
+      "sv": "[Proverbs & Two-Part Allegorical Sayings] Autentisk replik vid 08:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 514.07,
+      "end_sec": 516.3
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "担当母校",
+      "pos": "expression",
+      "pinyin": "dān dāng mǔ xiào",
+      "en": "serve one's alma mater",
+      "sv": "representera sin alma mater",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我非常荣幸的可以担当母校”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我非常荣幸的可以担当母校”"
+      }
+    },
+    {
+      "word": "学校",
+      "pos": "noun",
+      "pinyin": "xué xiào",
+      "en": "school",
+      "sv": "skola",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “学校也已有15年的时光”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “学校也已有15年的时光”"
+      }
+    },
+    {
+      "word": "时光",
+      "pos": "noun",
+      "pinyin": "shí guāng",
+      "en": "time",
+      "sv": "tid",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “学校也已有15年的时光”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “学校也已有15年的时光”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=501s",
+      "start_sec": 501,
+      "end_sec": 516
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Proverbs & Two-Part Allegorical Sayings",
+        "sv": "🏮 Kulturanteckning · Proverbs & Two-Part Allegorical Sayings"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (俗语与歇后语的妙用): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (俗语与歇后语的妙用): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Proverbs & Two-Part Allegorical Sayings): You are chatting with a Chinese friend in a similar situation—adapt the key line from 08:21.",
+        "scenario_sv": "Situation 1 (Proverbs & Two-Part Allegorical Sayings): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 08:21.",
+        "target_pattern": "担当母校",
+        "sample_zh": "学校也已有15年的时光",
+        "sample_pinyin": "xué xiào yě yǐ yǒu 15 nián de shí guāng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Proverbs & Two-Part Allegorical Sayings): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Proverbs & Two-Part Allegorical Sayings): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "时光",
+        "sample_zh": "为庆祝母校建校50周年",
+        "sample_pinyin": "wèi qìng zhù mǔ xiào jiàn xiào 50 zhōu nián"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Proverbs & Two-Part Allegorical Sayings): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Proverbs & Two-Part Allegorical Sayings): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “我非常荣幸的可以担当母校”",
+        "sv": "B. “我非常荣幸的可以担当母校”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “我非常荣幸的可以担当母校” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我非常荣幸的可以担当母校” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

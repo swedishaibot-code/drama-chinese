@@ -1,0 +1,310 @@
+{
+  "id": "level2-t13-asking-favors-8233b1",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 13,
+  "topic_slug": "asking-favors",
+  "topic_title": {
+    "zh": "表达请求与寻求帮助",
+    "en": "Making Requests & Asking for Help"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "99:34",
+    "end_timestamp": "99:51",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 5974,
+    "youtube_end_sec": 5991,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=5974s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #13 Making Requests & Asking for Help",
+    "sv": "HSK 2-3 · Ämne #13 Making Requests & Asking for Help"
+  },
+  "title": {
+    "en": "#13 表达请求与寻求帮助 · Making Requests & Asking for Help (《丨全能夫人甜又野》)",
+    "sv": "#13 表达请求与寻求帮助 · Making Requests & Asking for Help (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (99:34–99:51)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (99:34–99:51)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (99:34–99:51) to see how native speakers handle “Making Requests & Asking for Help”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (99:34–99:51) för att höra autentisk kinesiska kring “Making Requests & Asking for Help”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Making Requests & Asking for Help",
+      "sv": "🏮 Kulturanteckning · Making Requests & Asking for Help"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表达请求与寻求帮助): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表达请求与寻求帮助): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (99:35)",
+        "sv": "Lead A (99:35)"
+      },
+      "gender": "female",
+      "zh": "绝对不可能出错的",
+      "pinyin": "jué duì bù kě néng chū cuò de",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:35",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5974.87,
+      "end_sec": 5976.13
+    },
+    {
+      "speaker": {
+        "en": "Lead B (99:37)",
+        "sv": "Lead B (99:37)"
+      },
+      "gender": "male",
+      "zh": "可是",
+      "pinyin": "kě shì",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:37",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:37",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5976.87,
+      "end_sec": 5977.87
+    },
+    {
+      "speaker": {
+        "en": "Lead A (99:38)",
+        "sv": "Lead A (99:38)"
+      },
+      "gender": "female",
+      "zh": "可是我之前",
+      "pinyin": "kě shì wǒ zhī qián",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:38",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5977.9,
+      "end_sec": 5978.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (99:38)",
+        "sv": "Lead B (99:38)"
+      },
+      "gender": "male",
+      "zh": "一直都是a型血的呀",
+      "pinyin": "yì zhí dōu shì a xíng xuè de ya",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:38",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5978.43,
+      "end_sec": 5980.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (99:40)",
+        "sv": "Lead A (99:40)"
+      },
+      "gender": "female",
+      "zh": "您要是不放心的话",
+      "pinyin": "nín yào shì bù fàng xīn de huà",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:40",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5980.33,
+      "end_sec": 5981.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (99:42)",
+        "sv": "Lead B (99:42)"
+      },
+      "gender": "male",
+      "zh": "可以再帮您验一次血型",
+      "pinyin": "kě yǐ zài bāng nín yàn yī cì xuè xíng",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:42",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5981.53,
+      "end_sec": 5982.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (99:46)",
+        "sv": "Lead A (99:46)"
+      },
+      "gender": "female",
+      "zh": "那麻烦你",
+      "pinyin": "nà má fán nǐ",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:46",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5985.7,
+      "end_sec": 5986.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (99:47)",
+        "sv": "Lead B (99:47)"
+      },
+      "gender": "male",
+      "zh": "你再帮我安排一次抽血",
+      "pinyin": "nǐ zài bāng wǒ ān pái yī cì chōu xuè",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:47",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5986.57,
+      "end_sec": 5988.07
+    },
+    {
+      "speaker": {
+        "en": "Lead A (99:48)",
+        "sv": "Lead A (99:48)"
+      },
+      "gender": "female",
+      "zh": "我想再验一次",
+      "pinyin": "wǒ xiǎng zài yàn yī cì",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:48",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5988.1,
+      "end_sec": 5989.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (99:50)",
+        "sv": "Lead B (99:50)"
+      },
+      "gender": "male",
+      "zh": "好",
+      "pinyin": "hǎo",
+      "en": "[Making Requests & Asking for Help] Authentic line at 99:50",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 99:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5990.07,
+      "end_sec": 5991.07
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "麻烦",
+      "pos": "noun",
+      "pinyin": "má fán",
+      "en": "mess",
+      "sv": "trubbel",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “那麻烦你”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “那麻烦你”"
+      }
+    },
+    {
+      "word": "型血",
+      "pos": "expression",
+      "pinyin": "xíng xuè",
+      "en": "Expression (型血)",
+      "sv": "Uttryck (型血)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “一直都是a型血的呀”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “一直都是a型血的呀”"
+      }
+    },
+    {
+      "word": "您验",
+      "pos": "expression",
+      "pinyin": "nín yàn",
+      "en": "Expression (您验)",
+      "sv": "Uttryck (您验)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “可以再帮您验一次血型”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “可以再帮您验一次血型”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=5974s",
+      "start_sec": 5974,
+      "end_sec": 5991
+    },
+    "step2_script_breakdown": {
+      "line_count": 10,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Making Requests & Asking for Help",
+        "sv": "🏮 Kulturanteckning · Making Requests & Asking for Help"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表达请求与寻求帮助): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表达请求与寻求帮助): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Making Requests & Asking for Help): You are chatting with a Chinese friend in a similar situation—adapt the key line from 99:34.",
+        "scenario_sv": "Situation 1 (Making Requests & Asking for Help): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 99:34.",
+        "target_pattern": "麻烦",
+        "sample_zh": "绝对不可能出错的",
+        "sample_pinyin": "jué duì bù kě néng chū cuò de"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Making Requests & Asking for Help): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Making Requests & Asking for Help): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "您验",
+        "sample_zh": "好",
+        "sample_pinyin": "hǎo"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “绝对不可能出错的”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “绝对不可能出错的”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “可是”",
+        "sv": "C. “可是”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “绝对不可能出错的”, the reply is “可是”.",
+      "sv": "Precis! Direkt efter “绝对不可能出错的” kommer svaret “可是”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “绝对不可能出错的” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “绝对不可能出错的” i ljudklippet."
+    }
+  }
+}

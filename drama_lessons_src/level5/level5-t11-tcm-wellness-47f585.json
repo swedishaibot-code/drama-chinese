@@ -1,0 +1,268 @@
+{
+  "id": "level5-t11-tcm-wellness-47f585",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 11,
+  "topic_slug": "tcm-wellness",
+  "topic_title": {
+    "zh": "中医养生与传统智慧",
+    "en": "Traditional Chinese Medicine & Wisdom"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "54:40",
+    "end_timestamp": "54:57",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 3280,
+    "youtube_end_sec": 3297,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3280s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #11 Traditional Chinese Medicine & Wisdom",
+    "sv": "HSK 6+ · Ämne #11 Traditional Chinese Medicine & Wisdom"
+  },
+  "title": {
+    "en": "#11 中医养生与传统智慧 · Traditional Chinese Medicine & Wisdom (《丨全能夫人甜又野》)",
+    "sv": "#11 中医养生与传统智慧 · Traditional Chinese Medicine & Wisdom (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (54:40–54:57)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (54:40–54:57)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (54:40–54:57) to see how native speakers handle “Traditional Chinese Medicine & Wisdom”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (54:40–54:57) för att höra autentisk kinesiska kring “Traditional Chinese Medicine & Wisdom”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Traditional Chinese Medicine & Wisdom",
+      "sv": "🏮 Kulturanteckning · Traditional Chinese Medicine & Wisdom"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (中医养生与传统智慧): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (中医养生与传统智慧): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (54:41)",
+        "sv": "Lead A (54:41)"
+      },
+      "gender": "female",
+      "zh": "我看你弟脸都气绿了",
+      "pinyin": "wǒ kàn nǐ dì liǎn dōu qì lǜ le",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 54:41",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 54:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3280.93,
+      "end_sec": 3283.27
+    },
+    {
+      "speaker": {
+        "en": "Lead B (54:44)",
+        "sv": "Lead B (54:44)"
+      },
+      "gender": "male",
+      "zh": "所以我就跟你说吧",
+      "pinyin": "suǒ yǐ wǒ jiù gēn nǐ shuō ba",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 54:44",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 54:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3284.13,
+      "end_sec": 3285.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (54:46)",
+        "sv": "Lead A (54:46)"
+      },
+      "gender": "female",
+      "zh": "傻子也有傻子的好处",
+      "pinyin": "shǎ zi yě yǒu shǎ zi de hǎo chù",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 54:46",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 54:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3285.53,
+      "end_sec": 3287.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (54:49)",
+        "sv": "Lead B (54:49)"
+      },
+      "gender": "male",
+      "zh": "盛誉凯不是省油的灯",
+      "pinyin": "shèng yù kǎi bú shì shěng yóu de dēng",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 54:49",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 54:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3288.53,
+      "end_sec": 3290.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (54:50)",
+        "sv": "Lead A (54:50)"
+      },
+      "gender": "female",
+      "zh": "你少招惹他",
+      "pinyin": "nǐ shǎo zhāo rě tā",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 54:50",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 54:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3290.5,
+      "end_sec": 3291.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (54:53)",
+        "sv": "Lead B (54:53)"
+      },
+      "gender": "male",
+      "zh": "他那么阴阳怪气你",
+      "pinyin": "tā nà me yīn yáng guài qì nǐ",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 54:53",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 54:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3293.07,
+      "end_sec": 3295.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (54:55)",
+        "sv": "Lead A (54:55)"
+      },
+      "gender": "female",
+      "zh": "我是为了帮你",
+      "pinyin": "wǒ shì wèi le bāng nǐ",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 54:55",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 54:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3295.13,
+      "end_sec": 3296.8
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "阴阳怪气",
+      "pos": "expression",
+      "pinyin": "yīn yáng guài qì",
+      "en": "passive-aggressive",
+      "sv": "passivt aggressiv",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “他那么阴阳怪气你”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “他那么阴阳怪气你”"
+      }
+    },
+    {
+      "word": "弟脸",
+      "pos": "expression",
+      "pinyin": "dì liǎn",
+      "en": "Expression (弟脸)",
+      "sv": "Uttryck (弟脸)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我看你弟脸都气绿了”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我看你弟脸都气绿了”"
+      }
+    },
+    {
+      "word": "气绿",
+      "pos": "expression",
+      "pinyin": "qì lǜ",
+      "en": "Expression (气绿)",
+      "sv": "Uttryck (气绿)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我看你弟脸都气绿了”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我看你弟脸都气绿了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3280s",
+      "start_sec": 3280,
+      "end_sec": 3297
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Traditional Chinese Medicine & Wisdom",
+        "sv": "🏮 Kulturanteckning · Traditional Chinese Medicine & Wisdom"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (中医养生与传统智慧): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (中医养生与传统智慧): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Traditional Chinese Medicine & Wisdom): You are chatting with a Chinese friend in a similar situation—adapt the key line from 54:40.",
+        "scenario_sv": "Situation 1 (Traditional Chinese Medicine & Wisdom): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 54:40.",
+        "target_pattern": "阴阳怪气",
+        "sample_zh": "我看你弟脸都气绿了",
+        "sample_pinyin": "wǒ kàn nǐ dì liǎn dōu qì lǜ le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Traditional Chinese Medicine & Wisdom): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Traditional Chinese Medicine & Wisdom): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "气绿",
+        "sample_zh": "我是为了帮你",
+        "sample_pinyin": "wǒ shì wèi le bāng nǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Traditional Chinese Medicine & Wisdom): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Traditional Chinese Medicine & Wisdom): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “盛誉凯不是省油的灯”",
+        "sv": "B. “盛誉凯不是省油的灯”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “盛誉凯不是省油的灯” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “盛誉凯不是省油的灯” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

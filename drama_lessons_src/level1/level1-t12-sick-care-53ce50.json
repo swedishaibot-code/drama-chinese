@@ -1,0 +1,232 @@
+{
+  "id": "level1-t12-sick-care-53ce50",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 12,
+  "topic_slug": "sick-care",
+  "topic_title": {
+    "zh": "生病与关心他人",
+    "en": "Being Sick & Caring for Others"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "35:20",
+    "end_timestamp": "35:36",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 2120,
+    "youtube_end_sec": 2136,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2120s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #12 Being Sick & Caring for Others",
+    "sv": "HSK 1 · Ämne #12 Being Sick & Caring for Others"
+  },
+  "title": {
+    "en": "#12 生病与关心他人 · Being Sick & Caring for Others (《兰香如故》)",
+    "sv": "#12 生病与关心他人 · Being Sick & Caring for Others (《兰香如故》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (35:20–35:36)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (35:20–35:36)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《兰香如故》 EP01 (35:20–35:36) to see how native speakers handle “Being Sick & Caring for Others”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《兰香如故》 avsnitt 01 (35:20–35:36) för att höra autentisk kinesiska kring “Being Sick & Caring for Others”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Being Sick & Caring for Others",
+      "sv": "🏮 Kulturanteckning · Being Sick & Caring for Others"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (生病与关心他人): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (生病与关心他人): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (35:21)",
+        "sv": "Lead A (35:21)"
+      },
+      "gender": "female",
+      "zh": "你让我死 你让我死 你放",
+      "pinyin": "nǐ ràng wǒ sǐ   nǐ ràng wǒ sǐ   nǐ fàng",
+      "en": "[Being Sick & Caring for Others] Authentic line at 35:21",
+      "sv": "[Being Sick & Caring for Others] Autentisk replik vid 35:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2120.52,
+      "end_sec": 2122.84
+    },
+    {
+      "speaker": {
+        "en": "Lead B (35:25)",
+        "sv": "Lead B (35:25)"
+      },
+      "gender": "male",
+      "zh": "老许 来",
+      "pinyin": "lǎo xǔ   lái",
+      "en": "[Being Sick & Caring for Others] Authentic line at 35:25",
+      "sv": "[Being Sick & Caring for Others] Autentisk replik vid 35:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2125.08,
+      "end_sec": 2126.44
+    },
+    {
+      "speaker": {
+        "en": "Lead A (35:27)",
+        "sv": "Lead A (35:27)"
+      },
+      "gender": "female",
+      "zh": "这是怎么了",
+      "pinyin": "zhè shì zěn me le",
+      "en": "[Being Sick & Caring for Others] Authentic line at 35:27",
+      "sv": "[Being Sick & Caring for Others] Autentisk replik vid 35:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2126.96,
+      "end_sec": 2128.16
+    },
+    {
+      "speaker": {
+        "en": "Lead B (35:29)",
+        "sv": "Lead B (35:29)"
+      },
+      "gender": "male",
+      "zh": "我要去找我母亲 放开我",
+      "pinyin": "wǒ yào qù zhǎo wǒ mǔ qīn   fàng kāi wǒ",
+      "en": "[Being Sick & Caring for Others] Authentic line at 35:29",
+      "sv": "[Being Sick & Caring for Others] Autentisk replik vid 35:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2129.32,
+      "end_sec": 2131.72
+    },
+    {
+      "speaker": {
+        "en": "Lead A (35:32)",
+        "sv": "Lead A (35:32)"
+      },
+      "gender": "female",
+      "zh": "让船上人听见了",
+      "pinyin": "ràng chuán shàng rén tīng jiàn le",
+      "en": "[Being Sick & Caring for Others] Authentic line at 35:32",
+      "sv": "[Being Sick & Caring for Others] Autentisk replik vid 35:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2131.92,
+      "end_sec": 2133.32
+    },
+    {
+      "speaker": {
+        "en": "Lead B (35:33)",
+        "sv": "Lead B (35:33)"
+      },
+      "gender": "male",
+      "zh": "松手 我们都得死",
+      "pinyin": "sōng shǒu   wǒ men dōu dé sǐ",
+      "en": "[Being Sick & Caring for Others] Authentic line at 35:33",
+      "sv": "[Being Sick & Caring for Others] Autentisk replik vid 35:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2133.36,
+      "end_sec": 2135.52
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "母亲",
+      "pos": "noun",
+      "pinyin": "mǔ qīn",
+      "en": "Key noun (Being Sick & Caring for Others)",
+      "sv": "Nyckelord (Being Sick & Caring for Others)",
+      "note": {
+        "en": "Context line at 35:29: “我要去找我母亲 放开我”",
+        "sv": "Sammanhang vid 35:29: “我要去找我母亲 放开我”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2120s",
+      "start_sec": 2120,
+      "end_sec": 2136
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 1
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Being Sick & Caring for Others",
+        "sv": "🏮 Kulturanteckning · Being Sick & Caring for Others"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (生病与关心他人): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (生病与关心他人): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Being Sick & Caring for Others): You are chatting with a Chinese friend in a similar situation—adapt the key line from 35:20.",
+        "scenario_sv": "Situation 1 (Being Sick & Caring for Others): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 35:20.",
+        "target_pattern": "母亲",
+        "sample_zh": "你让我死 你让我死 你放",
+        "sample_pinyin": "nǐ ràng wǒ sǐ   nǐ ràng wǒ sǐ   nǐ fàng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Being Sick & Caring for Others): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Being Sick & Caring for Others): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "母亲",
+        "sample_zh": "松手 我们都得死",
+        "sample_pinyin": "sōng shǒu   wǒ men dōu dé sǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Being Sick & Caring for Others): Which line from《兰香如故》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Being Sick & Caring for Others): Vilken replik ur《兰香如故》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “我要去找我母亲 放开我”",
+        "sv": "B. “我要去找我母亲 放开我”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “我要去找我母亲 放开我” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我要去找我母亲 放开我” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

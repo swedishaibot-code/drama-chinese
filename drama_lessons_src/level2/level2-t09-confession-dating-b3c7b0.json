@@ -1,0 +1,268 @@
+{
+  "id": "level2-t09-confession-dating-b3c7b0",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 9,
+  "topic_slug": "confession-dating",
+  "topic_title": {
+    "zh": "表白与确立关系",
+    "en": "Confessing Feelings & Becoming Official"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "34:41",
+    "end_timestamp": "34:58",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 2081,
+    "youtube_end_sec": 2098,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2081s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #09 Confessing Feelings & Becoming Official",
+    "sv": "HSK 2-3 · Ämne #09 Confessing Feelings & Becoming Official"
+  },
+  "title": {
+    "en": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《蓝色风车》)",
+    "sv": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (34:41–34:58)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (34:41–34:58)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (34:41–34:58) to see how native speakers handle “Confessing Feelings & Becoming Official”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (34:41–34:58) för att höra autentisk kinesiska kring “Confessing Feelings & Becoming Official”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+      "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (34:42)",
+        "sv": "Lead A (34:42)"
+      },
+      "gender": "female",
+      "zh": "你是应该去",
+      "pinyin": "nǐ shì yīng gāi qù",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 34:42",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 34:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2081.87,
+      "end_sec": 2082.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (34:43)",
+        "sv": "Lead B (34:43)"
+      },
+      "gender": "male",
+      "zh": "你那技术真是应该好好练练",
+      "pinyin": "nǐ nà jì shù zhēn shì yīng gāi hǎo hǎo liàn liàn",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 34:43",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 34:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2082.77,
+      "end_sec": 2084.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (34:44)",
+        "sv": "Lead A (34:44)"
+      },
+      "gender": "female",
+      "zh": "你好意思说我吗",
+      "pinyin": "nǐ hǎo yì si shuō wǒ ma",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 34:44",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 34:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2084.47,
+      "end_sec": 2085.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (34:47)",
+        "sv": "Lead B (34:47)"
+      },
+      "gender": "male",
+      "zh": "太菜从来没见过你这么菜",
+      "pinyin": "tài cài cóng lái méi jiàn guò nǐ zhè me cài",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 34:47",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 34:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2086.57,
+      "end_sec": 2089.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (34:52)",
+        "sv": "Lead A (34:52)"
+      },
+      "gender": "female",
+      "zh": "你俩陪我去趟书店",
+      "pinyin": "nǐ liǎ péi wǒ qù tàng shū diàn",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 34:52",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 34:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2092.5,
+      "end_sec": 2094.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (34:54)",
+        "sv": "Lead B (34:54)"
+      },
+      "gender": "male",
+      "zh": "去书店干嘛呀",
+      "pinyin": "qù shū diàn gàn má ya",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 34:54",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 34:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2094.27,
+      "end_sec": 2095.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (34:56)",
+        "sv": "Lead A (34:56)"
+      },
+      "gender": "female",
+      "zh": "少废话跟我去就知道了",
+      "pinyin": "shǎo fèi huà gēn wǒ qù jiù zhī dào le",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 34:56",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 34:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2095.67,
+      "end_sec": 2098.2
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "技术",
+      "pos": "expression",
+      "pinyin": "jì shù",
+      "en": "Expression (技术)",
+      "sv": "Uttryck (技术)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “你那技术真是应该好好练练”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “你那技术真是应该好好练练”"
+      }
+    },
+    {
+      "word": "书店",
+      "pos": "expression",
+      "pinyin": "shū diàn",
+      "en": "Expression (书店)",
+      "sv": "Uttryck (书店)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “你俩陪我去趟书店”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “你俩陪我去趟书店”"
+      }
+    },
+    {
+      "word": "少废话",
+      "pos": "expression",
+      "pinyin": "shǎo fèi huà",
+      "en": "Expression (少废话)",
+      "sv": "Uttryck (少废话)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “少废话跟我去就知道了”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “少废话跟我去就知道了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2081s",
+      "start_sec": 2081,
+      "end_sec": 2098
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+        "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Confessing Feelings & Becoming Official): You are chatting with a Chinese friend in a similar situation—adapt the key line from 34:41.",
+        "scenario_sv": "Situation 1 (Confessing Feelings & Becoming Official): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 34:41.",
+        "target_pattern": "技术",
+        "sample_zh": "你是应该去",
+        "sample_pinyin": "nǐ shì yīng gāi qù"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Confessing Feelings & Becoming Official): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Confessing Feelings & Becoming Official): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "少废话",
+        "sample_zh": "少废话跟我去就知道了",
+        "sample_pinyin": "shǎo fèi huà gēn wǒ qù jiù zhī dào le"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Confessing Feelings & Becoming Official): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Confessing Feelings & Becoming Official): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “太菜从来没见过你这么菜”",
+        "sv": "A. “太菜从来没见过你这么菜”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “太菜从来没见过你这么菜” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “太菜从来没见过你这么菜” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

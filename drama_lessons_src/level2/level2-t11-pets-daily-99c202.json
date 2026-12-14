@@ -1,0 +1,248 @@
+{
+  "id": "level2-t11-pets-daily-99c202",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 11,
+  "topic_slug": "pets-daily",
+  "topic_title": {
+    "zh": "宠物日常与萌宠互动",
+    "en": "Pets & Cute Animal Interactions"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "盛夏予你",
+      "sv": "盛夏予你"
+    },
+    "title_zh": "盛夏予你",
+    "episode": 1,
+    "timestamp": "77:20",
+    "end_timestamp": "77:38",
+    "youtube_video_id": "uUTyf_95alk",
+    "youtube_start_sec": 4640,
+    "youtube_end_sec": 4658,
+    "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=4640s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
+    "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #11 Pets & Cute Animal Interactions",
+    "sv": "HSK 2-3 · Ämne #11 Pets & Cute Animal Interactions"
+  },
+  "title": {
+    "en": "#11 宠物日常与萌宠互动 · Pets & Cute Animal Interactions (《盛夏予你》)",
+    "sv": "#11 宠物日常与萌宠互动 · Pets & Cute Animal Interactions (《盛夏予你》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (77:20–77:38)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (77:20–77:38)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《盛夏予你》 EP01 (77:20–77:38) to see how native speakers handle “Pets & Cute Animal Interactions”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《盛夏予你》 avsnitt 01 (77:20–77:38) för att höra autentisk kinesiska kring “Pets & Cute Animal Interactions”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Pets & Cute Animal Interactions",
+      "sv": "🏮 Kulturanteckning · Pets & Cute Animal Interactions"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3), pay attention to tone particles (啊/吧/呢/嘛) and social hierarchy cues—they carry the speaker's real attitude beyond literal words.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3), lägg märke till tonpartiklar (啊/吧/呢/嘛) och sociala nyanser som visar talarens verkliga attityd."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (77:20)",
+        "sv": "Lead A (77:20)"
+      },
+      "gender": "female",
+      "zh": "听说人家去国外又长了两公分",
+      "pinyin": "tīng shuō rén jiā qù guó wài yòu zhǎng le liǎng gōng fēn",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:20",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4640.08,
+      "end_sec": 4643.04
+    },
+    {
+      "speaker": {
+        "en": "Lead B (77:23)",
+        "sv": "Lead B (77:23)"
+      },
+      "gender": "male",
+      "zh": "哟哟哟",
+      "pinyin": "yō yō yō",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:23",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4643.4,
+      "end_sec": 4644.72
+    },
+    {
+      "speaker": {
+        "en": "Lead A (77:25)",
+        "sv": "Lead A (77:25)"
+      },
+      "gender": "female",
+      "zh": "那他岂不得猫着腰上车了吗",
+      "pinyin": "nà tā qǐ bù dé māo zhe yāo shàng chē le ma",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:25",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4645.28,
+      "end_sec": 4648.48
+    },
+    {
+      "speaker": {
+        "en": "Lead B (77:29)",
+        "sv": "Lead B (77:29)"
+      },
+      "gender": "male",
+      "zh": "哎不过",
+      "pinyin": "āi bù guò",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:29",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4649.4,
+      "end_sec": 4650.4
+    },
+    {
+      "speaker": {
+        "en": "Lead A (77:31)",
+        "sv": "Lead A (77:31)"
+      },
+      "gender": "female",
+      "zh": "某人看起来好像不太开心啊",
+      "pinyin": "mǒu rén kàn qǐ lái hǎo xiàng bù tài kāi xīn a",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:31",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4650.84,
+      "end_sec": 4652.24
+    },
+    {
+      "speaker": {
+        "en": "Lead B (77:32)",
+        "sv": "Lead B (77:32)"
+      },
+      "gender": "male",
+      "zh": "不知道为什么",
+      "pinyin": "bù zhī dào wèi shén me",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:32",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4652.36,
+      "end_sec": 4653.36
+    },
+    {
+      "speaker": {
+        "en": "Lead A (77:34)",
+        "sv": "Lead A (77:34)"
+      },
+      "gender": "female",
+      "zh": "你不说话没人把你当哑巴",
+      "pinyin": "nǐ bù shuō huà méi rén bǎ nǐ dāng yǎ ba",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:34",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4654.4,
+      "end_sec": 4655.96
+    },
+    {
+      "speaker": {
+        "en": "Lead B (77:37)",
+        "sv": "Lead B (77:37)"
+      },
+      "gender": "male",
+      "zh": "你们记得吗",
+      "pinyin": "nǐ men jì de ma",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 77:37",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 77:37",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4656.84,
+      "end_sec": 4657.84
+    }
+  ],
+  "vocabulary": [],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=4640s",
+      "start_sec": 4640,
+      "end_sec": 4658
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 0
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Pets & Cute Animal Interactions",
+        "sv": "🏮 Kulturanteckning · Pets & Cute Animal Interactions"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3), pay attention to tone particles (啊/吧/呢/嘛) and social hierarchy cues—they carry the speaker's real attitude beyond literal words.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3), lägg märke till tonpartiklar (啊/吧/呢/嘛) och sociala nyanser som visar talarens verkliga attityd."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Pets & Cute Animal Interactions): You are chatting with a Chinese friend in a similar situation—adapt the key line from 77:20.",
+        "scenario_sv": "Situation 1 (Pets & Cute Animal Interactions): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 77:20.",
+        "target_pattern": "听说人家去国外又长了两公分",
+        "sample_zh": "听说人家去国外又长了两公分",
+        "sample_pinyin": "tīng shuō rén jiā qù guó wài yòu zhǎng le liǎng gōng fēn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Pets & Cute Animal Interactions): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Pets & Cute Animal Interactions): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "你们记得吗",
+        "sample_zh": "你们记得吗",
+        "sample_pinyin": "nǐ men jì de ma"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Pets & Cute Animal Interactions): Which line from《盛夏予你》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Pets & Cute Animal Interactions): Vilken replik ur《盛夏予你》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “某人看起来好像不太开心啊”",
+        "sv": "C. “某人看起来好像不太开心啊”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “某人看起来好像不太开心啊” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “某人看起来好像不太开心啊” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

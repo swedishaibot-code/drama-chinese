@@ -1,0 +1,268 @@
+{
+  "id": "level3-t03-boss-reporting-001c1f",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 3,
+  "topic_slug": "boss-reporting",
+  "topic_title": {
+    "zh": "上下级沟通与汇报",
+    "en": "Communicating with Bosses & Reporting"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "晴天遇暴雨",
+      "sv": "晴天遇暴雨"
+    },
+    "title_zh": "晴天遇暴雨",
+    "episode": 1,
+    "timestamp": "74:34",
+    "end_timestamp": "74:55",
+    "youtube_video_id": "o1hBPlxyCtE",
+    "youtube_start_sec": 4474,
+    "youtube_end_sec": 4495,
+    "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=4474s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
+    "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #03 Communicating with Bosses & Reporting",
+    "sv": "HSK 4 · Ämne #03 Communicating with Bosses & Reporting"
+  },
+  "title": {
+    "en": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《晴天遇暴雨》)",
+    "sv": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《晴天遇暴雨》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (74:34–74:55)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (74:34–74:55)"
+  },
+  "duration": {
+    "en": "21 sec clip",
+    "sv": "21 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《晴天遇暴雨》 EP01 (74:34–74:55) to see how native speakers handle “Communicating with Bosses & Reporting”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《晴天遇暴雨》 avsnitt 01 (74:34–74:55) för att höra autentisk kinesiska kring “Communicating with Bosses & Reporting”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+      "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (74:35)",
+        "sv": "Lead A (74:35)"
+      },
+      "gender": "female",
+      "zh": "比賽第二二位选手準备好了吗",
+      "pinyin": "",
+      "en": "[Needs translation · Communicating with Bosses & Reporting] (74:35)",
+      "sv": "[Behöver översättning · Communicating with Bosses & Reporting] (74:35)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4474.53,
+      "end_sec": 4478.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (74:39)",
+        "sv": "Lead B (74:39)"
+      },
+      "gender": "male",
+      "zh": "各位观众我們準备好了吗ready go",
+      "pinyin": "",
+      "en": "[Needs translation · Communicating with Bosses & Reporting] (74:39)",
+      "sv": "[Behöver översättning · Communicating with Bosses & Reporting] (74:39)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4479.13,
+      "end_sec": 4485.5
+    },
+    {
+      "speaker": {
+        "en": "Lead A (74:48)",
+        "sv": "Lead A (74:48)"
+      },
+      "gender": "female",
+      "zh": "嗨你怎么还不走啊",
+      "pinyin": "",
+      "en": "[Draft gloss] how",
+      "sv": "[Utkast] hur",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4488.33,
+      "end_sec": 4489.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (74:50)",
+        "sv": "Lead B (74:50)"
+      },
+      "gender": "male",
+      "zh": "你覺得有没有必要找輛拖車以防万一",
+      "pinyin": "",
+      "en": "[Draft gloss] don't have · to think",
+      "sv": "[Utkast] har inte · att tycka",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4489.8,
+      "end_sec": 4492.23
+    },
+    {
+      "speaker": {
+        "en": "Lead A (74:53)",
+        "sv": "Lead A (74:53)"
+      },
+      "gender": "female",
+      "zh": "快点快点快走啊",
+      "pinyin": "",
+      "en": "[Needs translation · Communicating with Bosses & Reporting] (74:53)",
+      "sv": "[Behöver översättning · Communicating with Bosses & Reporting] (74:53)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4492.87,
+      "end_sec": 4495.0
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "覺得",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "to think / to feel",
+      "sv": "att tycka / att anse",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “你覺得有没有必要找輛拖車以防万一”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “你覺得有没有必要找輛拖車以防万一”"
+      }
+    },
+    {
+      "word": "选手準备",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (选手準备)",
+      "sv": "Uttryck (选手準备)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “比賽第二二位选手準备好了吗”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “比賽第二二位选手準备好了吗”"
+      }
+    },
+    {
+      "word": "观众",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (观众)",
+      "sv": "Uttryck (观众)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “各位观众我們準备好了吗ready go”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “各位观众我們準备好了吗ready go”"
+      }
+    },
+    {
+      "word": "們準备",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (們準备)",
+      "sv": "Uttryck (們準备)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “各位观众我們準备好了吗ready go”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “各位观众我們準备好了吗ready go”"
+      }
+    }
+  ],
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Communicating with Bosses & Reporting): Which line from《晴天遇暴雨》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Communicating with Bosses & Reporting): Vilken replik ur《晴天遇暴雨》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “工作當中”",
+        "sv": "A. “工作當中”"
+      },
+      {
+        "en": "B. “你就好好替我接替我的公司吧”",
+        "sv": "B. “你就好好替我接替我的公司吧”"
+      },
+      {
+        "en": "C. “嗨你怎么还不走啊”",
+        "sv": "C. “嗨你怎么还不走啊”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “嗨你怎么还不走啊” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “嗨你怎么还不走啊” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  },
+  "_meta": {
+    "source_file": "drama_lessons_src/_staging/level3/level3-t03-boss-reporting-001c1f.json",
+    "fetched_level": "level3",
+    "pipeline": "video-first-5level-75topics"
+  },
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=4474s",
+      "start_sec": 4474,
+      "end_sec": 4495
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 4
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+        "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Communicating with Bosses & Reporting): You are chatting with a Chinese friend in a similar situation—adapt the key line from 74:34.",
+        "scenario_sv": "Situation 1 (Communicating with Bosses & Reporting): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 74:34.",
+        "target_pattern": "覺得",
+        "sample_zh": "比賽第二二位选手準备好了吗",
+        "sample_pinyin": ""
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Communicating with Bosses & Reporting): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Communicating with Bosses & Reporting): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "們準备",
+        "sample_zh": "快点快点快走啊",
+        "sample_pinyin": ""
+      }
+    ]
+  },
+  "_approval": {
+    "status": "pending_confirmation",
+    "approved": false,
+    "approved_at": null,
+    "generated_by": "lesson_generator.py",
+    "generated_at": 1797194545.7391539,
+    "quality_ok": false,
+    "quality_reasons": [
+      "有 5/5 句台词本地翻译未命中（待精译）"
+    ],
+    "gemini_enhanced": false
+  }
+}

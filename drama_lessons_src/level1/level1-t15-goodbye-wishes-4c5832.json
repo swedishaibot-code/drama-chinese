@@ -1,0 +1,282 @@
+{
+  "id": "level1-t15-goodbye-wishes-4c5832",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 15,
+  "topic_slug": "goodbye-wishes",
+  "topic_title": {
+    "zh": "告别与祝福",
+    "en": "Goodbyes & Good Wishes"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "39:37",
+    "end_timestamp": "39:54",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 2377,
+    "youtube_end_sec": 2394,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2377s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #15 Goodbyes & Good Wishes",
+    "sv": "HSK 1 · Ämne #15 Goodbyes & Good Wishes"
+  },
+  "title": {
+    "en": "#15 告别与祝福 · Goodbyes & Good Wishes (《雪中春信》)",
+    "sv": "#15 告别与祝福 · Goodbyes & Good Wishes (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (39:37–39:54)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (39:37–39:54)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (39:37–39:54) to see how native speakers handle “Goodbyes & Good Wishes”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (39:37–39:54) för att höra autentisk kinesiska kring “Goodbyes & Good Wishes”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Goodbyes & Good Wishes",
+      "sv": "🏮 Kulturanteckning · Goodbyes & Good Wishes"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (告别与祝福): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (告别与祝福): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (39:38)",
+        "sv": "Lead A (39:38)"
+      },
+      "gender": "female",
+      "zh": "要不要我跟高老师提个建议",
+      "pinyin": "yào bù yào wǒ gēn gāo lǎo shī tí gè jiàn yì",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:38",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2377.97,
+      "end_sec": 2379.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (39:40)",
+        "sv": "Lead B (39:40)"
+      },
+      "gender": "male",
+      "zh": "给你也组个互助小组啊",
+      "pinyin": "gěi nǐ yě zǔ gè hù zhù xiǎo zǔ a",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:40",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2379.9,
+      "end_sec": 2381.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (39:42)",
+        "sv": "Lead A (39:42)"
+      },
+      "gender": "female",
+      "zh": "别",
+      "pinyin": "bié",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:42",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2382.2,
+      "end_sec": 2383.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (39:44)",
+        "sv": "Lead B (39:44)"
+      },
+      "gender": "male",
+      "zh": "你们两个的事",
+      "pinyin": "nǐ men liǎng gè de shì",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:44",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2384.0,
+      "end_sec": 2385.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (39:45)",
+        "sv": "Lead A (39:45)"
+      },
+      "gender": "female",
+      "zh": "别把我扯进来是不是",
+      "pinyin": "bié bǎ wǒ chě jìn lái shì bú shì",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:45",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2385.37,
+      "end_sec": 2386.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (39:47)",
+        "sv": "Lead B (39:47)"
+      },
+      "gender": "male",
+      "zh": "裴同学你好好抄",
+      "pinyin": "péi tóng xué nǐ hǎo hǎo chāo",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:47",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2387.2,
+      "end_sec": 2388.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (39:49)",
+        "sv": "Lead A (39:49)"
+      },
+      "gender": "female",
+      "zh": "抄完了来操场找我们拜拜",
+      "pinyin": "chāo wán le lái cāo chǎng zhǎo wǒ men bài bài",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:49",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2388.97,
+      "end_sec": 2391.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (39:53)",
+        "sv": "Lead B (39:53)"
+      },
+      "gender": "male",
+      "zh": "讲义气",
+      "pinyin": "jiǎng yì qì",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 39:53",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 39:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2393.13,
+      "end_sec": 2394.13
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "义气",
+      "pos": "noun",
+      "pinyin": "yì qì",
+      "en": "personal loyalty / brotherhood",
+      "sv": "lojalitet",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “讲义气”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “讲义气”"
+      }
+    },
+    {
+      "word": "高老师提",
+      "pos": "expression",
+      "pinyin": "gāo lǎo shī tí",
+      "en": "mention to Teacher Gao",
+      "sv": "ta upp med lärare Gao",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “要不要我跟高老师提个建议”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “要不要我跟高老师提个建议”"
+      }
+    },
+    {
+      "word": "互助小组",
+      "pos": "noun",
+      "pinyin": "hù zhù xiǎo zǔ",
+      "en": "peer study group",
+      "sv": "studiegrupp",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “给你也组个互助小组啊”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “给你也组个互助小组啊”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2377s",
+      "start_sec": 2377,
+      "end_sec": 2394
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Goodbyes & Good Wishes",
+        "sv": "🏮 Kulturanteckning · Goodbyes & Good Wishes"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (告别与祝福): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (告别与祝福): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Goodbyes & Good Wishes): You are chatting with a Chinese friend in a similar situation—adapt the key line from 39:37.",
+        "scenario_sv": "Situation 1 (Goodbyes & Good Wishes): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 39:37.",
+        "target_pattern": "义气",
+        "sample_zh": "要不要我跟高老师提个建议",
+        "sample_pinyin": "yào bù yào wǒ gēn gāo lǎo shī tí gè jiàn yì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Goodbyes & Good Wishes): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Goodbyes & Good Wishes): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "互助小组",
+        "sample_zh": "讲义气",
+        "sample_pinyin": "jiǎng yì qì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "In this《雪中春信》scene (Goodbyes & Good Wishes), what does the key expression “义气” mean?",
+      "sv": "Vad betyder nyckeluttrycket “义气” i den här scenen ur《雪中春信》(Goodbyes & Good Wishes)?"
+    },
+    "options": [
+      {
+        "en": "A. “义气” (yì qì) — take one's leave / farewell",
+        "sv": "A. “义气” (yì qì) — ta farväl"
+      },
+      {
+        "en": "B. “义气” (yì qì) — personal loyalty / brotherhood",
+        "sv": "B. “义气” (yì qì) — lojalitet"
+      },
+      {
+        "en": "C. “义气” (yì qì) — retreat in order to advance",
+        "sv": "C. “义气” (yì qì) — backa för att vinna mark"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Correct! “义气” (yì qì) means “personal loyalty / brotherhood” in this context.",
+      "sv": "Rätt! “义气” (yì qì) betyder “lojalitet” i det här sammanhanget."
+    },
+    "retry_hint": {
+      "en": "Check the Key Expressions card for “义气” and see how it fits the dialogue.",
+      "sv": "Kolla kortet Viktiga uttryck för “义气” och hur det används i dialogen."
+    }
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "id": "level3-t02-overtime-office-f57c83",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 2,
+  "topic_slug": "overtime-office",
+  "topic_title": {
+    "zh": "职场日常与加班文化",
+    "en": "Office Routine & Overtime Culture"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "晴天遇暴雨",
+      "sv": "晴天遇暴雨"
+    },
+    "title_zh": "晴天遇暴雨",
+    "episode": 1,
+    "timestamp": "08:19",
+    "end_timestamp": "08:37",
+    "youtube_video_id": "o1hBPlxyCtE",
+    "youtube_start_sec": 499,
+    "youtube_end_sec": 517,
+    "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=499s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
+    "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #02 Office Routine & Overtime Culture",
+    "sv": "HSK 4 · Ämne #02 Office Routine & Overtime Culture"
+  },
+  "title": {
+    "en": "#02 职场日常与加班文化 · Office Routine & Overtime Culture (《晴天遇暴雨》)",
+    "sv": "#02 职场日常与加班文化 · Office Routine & Overtime Culture (《晴天遇暴雨》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (08:19–08:37)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (08:19–08:37)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《晴天遇暴雨》 EP01 (08:19–08:37) to see how native speakers handle “Office Routine & Overtime Culture”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《晴天遇暴雨》 avsnitt 01 (08:19–08:37) för att höra autentisk kinesiska kring “Office Routine & Overtime Culture”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Office Routine & Overtime Culture",
+      "sv": "🏮 Kulturanteckning · Office Routine & Overtime Culture"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (职场日常与加班文化): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (职场日常与加班文化): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (08:19)",
+        "sv": "Lead A (08:19)"
+      },
+      "gender": "female",
+      "zh": "我能不知道你对刑警队的特殊感情吗",
+      "pinyin": "",
+      "en": "[Draft gloss] know",
+      "sv": "[Utkast] vet",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 499.33,
+      "end_sec": 502.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:25)",
+        "sv": "Lead B (08:25)"
+      },
+      "gender": "male",
+      "zh": "但是同志我我告訴你",
+      "pinyin": "",
+      "en": "[Draft gloss] but",
+      "sv": "[Utkast] men",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 504.8,
+      "end_sec": 507.53
+    },
+    {
+      "speaker": {
+        "en": "Lead A (08:28)",
+        "sv": "Lead A (08:28)"
+      },
+      "gender": "female",
+      "zh": "工作當中",
+      "pinyin": "",
+      "en": "[Needs translation · Office Routine & Overtime Culture] (08:28)",
+      "sv": "[Behöver översättning · Office Routine & Overtime Culture] (08:28)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 507.9,
+      "end_sec": 509.27
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:29)",
+        "sv": "Lead B (08:29)"
+      },
+      "gender": "male",
+      "zh": "不能摻杂我們任何的个人色彩",
+      "pinyin": "",
+      "en": "[Needs translation · Office Routine & Overtime Culture] (08:29)",
+      "sv": "[Behöver översättning · Office Routine & Overtime Culture] (08:29)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 509.33,
+      "end_sec": 512.23
+    },
+    {
+      "speaker": {
+        "en": "Lead A (08:33)",
+        "sv": "Lead A (08:33)"
+      },
+      "gender": "female",
+      "zh": "那么组织上既然決定把你调到这里",
+      "pinyin": "",
+      "en": "[Needs translation · Office Routine & Overtime Culture] (08:33)",
+      "sv": "[Behöver översättning · Office Routine & Overtime Culture] (08:33)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 512.93,
+      "end_sec": 517.33
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "特殊感情",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (特殊感情)",
+      "sv": "Uttryck (特殊感情)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “我能不知道你对刑警队的特殊感情吗”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “我能不知道你对刑警队的特殊感情吗”"
+      }
+    },
+    {
+      "word": "告訴",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (告訴)",
+      "sv": "Uttryck (告訴)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “但是同志我我告訴你”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “但是同志我我告訴你”"
+      }
+    },
+    {
+      "word": "摻杂",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (摻杂)",
+      "sv": "Uttryck (摻杂)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “不能摻杂我們任何的个人色彩”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “不能摻杂我們任何的个人色彩”"
+      }
+    },
+    {
+      "word": "色彩",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (色彩)",
+      "sv": "Uttryck (色彩)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “不能摻杂我們任何的个人色彩”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “不能摻杂我們任何的个人色彩”"
+      }
+    },
+    {
+      "word": "组织",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (组织)",
+      "sv": "Uttryck (组织)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “那么组织上既然決定把你调到这里”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “那么组织上既然決定把你调到这里”"
+      }
+    },
+    {
+      "word": "決定",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (決定)",
+      "sv": "Uttryck (決定)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “那么组织上既然決定把你调到这里”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “那么组织上既然決定把你调到这里”"
+      }
+    },
+    {
+      "word": "刑警队",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (刑警队)",
+      "sv": "Uttryck (刑警队)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “我能不知道你对刑警队的特殊感情吗”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “我能不知道你对刑警队的特殊感情吗”"
+      }
+    },
+    {
+      "word": "工作當",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (工作當)",
+      "sv": "Uttryck (工作當)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “工作當中”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “工作當中”"
+      }
+    }
+  ],
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “我能不知道你对刑警队的特殊感情吗”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “我能不知道你对刑警队的特殊感情吗”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “給你一个星期趕緊去”",
+        "sv": "A. “給你一个星期趕緊去”"
+      },
+      {
+        "en": "B. “比賽第二二位选手準备好了吗”",
+        "sv": "B. “比賽第二二位选手準备好了吗”"
+      },
+      {
+        "en": "C. “但是同志我我告訴你”",
+        "sv": "C. “但是同志我我告訴你”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “我能不知道你对刑警队的特殊感情吗”, the reply is “但是同志我我告訴你”.",
+      "sv": "Precis! Direkt efter “我能不知道你对刑警队的特殊感情吗” kommer svaret “但是同志我我告訴你”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “我能不知道你对刑警队的特殊感情吗” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “我能不知道你对刑警队的特殊感情吗” i ljudklippet."
+    }
+  },
+  "_meta": {
+    "source_file": "drama_lessons_src/_staging/level3/level3-t02-overtime-office-f57c83.json",
+    "fetched_level": "level3",
+    "pipeline": "video-first-5level-75topics"
+  },
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=499s",
+      "start_sec": 499,
+      "end_sec": 517
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 8
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Office Routine & Overtime Culture",
+        "sv": "🏮 Kulturanteckning · Office Routine & Overtime Culture"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (职场日常与加班文化): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (职场日常与加班文化): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Office Routine & Overtime Culture): You are chatting with a Chinese friend in a similar situation—adapt the key line from 08:19.",
+        "scenario_sv": "Situation 1 (Office Routine & Overtime Culture): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 08:19.",
+        "target_pattern": "特殊感情",
+        "sample_zh": "我能不知道你对刑警队的特殊感情吗",
+        "sample_pinyin": ""
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Office Routine & Overtime Culture): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Office Routine & Overtime Culture): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "工作當",
+        "sample_zh": "那么组织上既然決定把你调到这里",
+        "sample_pinyin": ""
+      }
+    ]
+  },
+  "_approval": {
+    "status": "pending_confirmation",
+    "approved": false,
+    "approved_at": null,
+    "generated_by": "lesson_generator.py",
+    "generated_at": 1797194545.7351658,
+    "quality_ok": false,
+    "quality_reasons": [
+      "有 5/5 句台词本地翻译未命中（待精译）"
+    ],
+    "gemini_enhanced": false
+  }
+}

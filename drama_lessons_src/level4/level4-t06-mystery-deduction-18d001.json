@@ -1,0 +1,268 @@
+{
+  "id": "level4-t06-mystery-deduction-18d001",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 6,
+  "topic_slug": "mystery-deduction",
+  "topic_title": {
+    "zh": "悬疑推理与案情分析",
+    "en": "Mystery Deduction & Case Analysis"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "08:42",
+    "end_timestamp": "09:00",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 522,
+    "youtube_end_sec": 540,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=522s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #06 Mystery Deduction & Case Analysis",
+    "sv": "HSK 5 · Ämne #06 Mystery Deduction & Case Analysis"
+  },
+  "title": {
+    "en": "#06 悬疑推理与案情分析 · Mystery Deduction & Case Analysis (《River of No Return》)",
+    "sv": "#06 悬疑推理与案情分析 · Mystery Deduction & Case Analysis (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (08:42–09:00)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (08:42–09:00)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (08:42–09:00) to see how native speakers handle “Mystery Deduction & Case Analysis”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (08:42–09:00) för att höra autentisk kinesiska kring “Mystery Deduction & Case Analysis”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Mystery Deduction & Case Analysis",
+      "sv": "🏮 Kulturanteckning · Mystery Deduction & Case Analysis"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (悬疑推理与案情分析): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (悬疑推理与案情分析): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (08:43)",
+        "sv": "Lead A (08:43)"
+      },
+      "gender": "female",
+      "zh": "你這個行程",
+      "pinyin": "nǐ zhè gè xíng chéng",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 08:43",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 08:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 522.98,
+      "end_sec": 524.04
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:45)",
+        "sv": "Lead B (08:45)"
+      },
+      "gender": "male",
+      "zh": "是一點餘裕沒有啊",
+      "pinyin": "shì yī diǎn yú yù méi yǒu a",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 08:45",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 08:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 525.08,
+      "end_sec": 526.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (08:47)",
+        "sv": "Lead A (08:47)"
+      },
+      "gender": "female",
+      "zh": "萬一中途有什麼耽擱或差池",
+      "pinyin": "wàn yī zhōng tú yǒu shén me dān gē huò chā chí",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 08:47",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 08:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 527.06,
+      "end_sec": 529.12
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:49)",
+        "sv": "Lead B (08:49)"
+      },
+      "gender": "male",
+      "zh": "我們會錯過最後期限的",
+      "pinyin": "wǒ men huì cuò guò zuì hòu qī xiàn de",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 08:49",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 08:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 529.28,
+      "end_sec": 531.04
+    },
+    {
+      "speaker": {
+        "en": "Lead A (08:51)",
+        "sv": "Lead A (08:51)"
+      },
+      "gender": "female",
+      "zh": "去臨清就不會耽擱了嗎",
+      "pinyin": "qù lín qīng jiù bù huì dān gē le ma",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 08:51",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 08:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 531.42,
+      "end_sec": 533.28
+    },
+    {
+      "speaker": {
+        "en": "Lead B (08:57)",
+        "sv": "Lead B (08:57)"
+      },
+      "gender": "male",
+      "zh": "於謙",
+      "pinyin": "yú qiān",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 08:57",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 08:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 536.76,
+      "end_sec": 537.76
+    },
+    {
+      "speaker": {
+        "en": "Lead A (08:58)",
+        "sv": "Lead A (08:58)"
+      },
+      "gender": "female",
+      "zh": "你我現在分開",
+      "pinyin": "nǐ wǒ xiàn zài fēn kāi",
+      "en": "[Mystery Deduction & Case Analysis] Authentic line at 08:58",
+      "sv": "[Mystery Deduction & Case Analysis] Autentisk replik vid 08:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 538.46,
+      "end_sec": 539.56
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "這個行程",
+      "pos": "noun",
+      "pinyin": "zhè gè xíng chéng",
+      "en": "this itinerary",
+      "sv": "denna resplan",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “你這個行程”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “你這個行程”"
+      }
+    },
+    {
+      "word": "點餘裕沒",
+      "pos": "expression",
+      "pinyin": "diǎn yú yù méi",
+      "en": "no leeway at all",
+      "sv": "inget spelrum alls",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “是一點餘裕沒有啊”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “是一點餘裕沒有啊”"
+      }
+    },
+    {
+      "word": "什麼耽擱",
+      "pos": "noun",
+      "pinyin": "shén me dān gē",
+      "en": "any delay",
+      "sv": "någon försening",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “萬一中途有什麼耽擱或差池”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “萬一中途有什麼耽擱或差池”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=522s",
+      "start_sec": 522,
+      "end_sec": 540
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Mystery Deduction & Case Analysis",
+        "sv": "🏮 Kulturanteckning · Mystery Deduction & Case Analysis"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (悬疑推理与案情分析): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (悬疑推理与案情分析): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Mystery Deduction & Case Analysis): You are chatting with a Chinese friend in a similar situation—adapt the key line from 08:42.",
+        "scenario_sv": "Situation 1 (Mystery Deduction & Case Analysis): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 08:42.",
+        "target_pattern": "這個行程",
+        "sample_zh": "你這個行程",
+        "sample_pinyin": "nǐ zhè gè xíng chéng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Mystery Deduction & Case Analysis): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Mystery Deduction & Case Analysis): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "什麼耽擱",
+        "sample_zh": "你我現在分開",
+        "sample_pinyin": "nǐ wǒ xiàn zài fēn kāi"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Mystery Deduction & Case Analysis): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Mystery Deduction & Case Analysis): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “我們會錯過最後期限的”",
+        "sv": "B. “我們會錯過最後期限的”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “我們會錯過最後期限的” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我們會錯過最後期限的” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

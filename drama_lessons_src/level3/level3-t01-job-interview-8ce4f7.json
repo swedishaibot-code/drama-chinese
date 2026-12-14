@@ -1,0 +1,296 @@
+{
+  "id": "level3-t01-job-interview-8ce4f7",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 1,
+  "topic_slug": "job-interview",
+  "topic_title": {
+    "zh": "求职面试与自我推销",
+    "en": "Job Interviews & Self-Pitching"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "11:35",
+    "end_timestamp": "11:53",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 695,
+    "youtube_end_sec": 713,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=695s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #01 Job Interviews & Self-Pitching",
+    "sv": "HSK 4 · Ämne #01 Job Interviews & Self-Pitching"
+  },
+  "title": {
+    "en": "#01 求职面试与自我推销 · Job Interviews & Self-Pitching (《丨全能夫人甜又野》)",
+    "sv": "#01 求职面试与自我推销 · Job Interviews & Self-Pitching (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (11:35–11:53)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (11:35–11:53)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (11:35–11:53) to see how native speakers handle “Job Interviews & Self-Pitching”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (11:35–11:53) för att höra autentisk kinesiska kring “Job Interviews & Self-Pitching”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Job Interviews & Self-Pitching",
+      "sv": "🏮 Kulturanteckning · Job Interviews & Self-Pitching"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (求职面试与自我推销): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (求职面试与自我推销): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (11:36)",
+        "sv": "Lead A (11:36)"
+      },
+      "gender": "female",
+      "zh": "等你帮我彻底的把他赶出去",
+      "pinyin": "děng nǐ bāng wǒ chè dǐ de bǎ tā gǎn chū qù",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:36",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 695.73,
+      "end_sec": 697.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (11:38)",
+        "sv": "Lead B (11:38)"
+      },
+      "gender": "male",
+      "zh": "我就风风光光的把你娶回家",
+      "pinyin": "wǒ jiù fēng fēng guāng guāng de bǎ nǐ qǔ huí jiā",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:38",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 698.1,
+      "end_sec": 700.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (11:41)",
+        "sv": "Lead A (11:41)"
+      },
+      "gender": "female",
+      "zh": "那我该怎么帮你",
+      "pinyin": "nà wǒ gāi zěn me bāng nǐ",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:41",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 700.8,
+      "end_sec": 702.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (11:42)",
+        "sv": "Lead B (11:42)"
+      },
+      "gender": "male",
+      "zh": "我爷爷那个老东西",
+      "pinyin": "wǒ yé yé nà ge lǎo dōng xī",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:42",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 702.4,
+      "end_sec": 703.9
+    },
+    {
+      "speaker": {
+        "en": "Lead A (11:44)",
+        "sv": "Lead A (11:44)"
+      },
+      "gender": "female",
+      "zh": "他精的很",
+      "pinyin": "tā jīng de hěn",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:44",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 703.9,
+      "end_sec": 704.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (11:45)",
+        "sv": "Lead B (11:45)"
+      },
+      "gender": "male",
+      "zh": "他虽然让我接管公司",
+      "pinyin": "tā suī rán ràng wǒ jiē guǎn gōng sī",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:45",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 705.47,
+      "end_sec": 707.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (11:47)",
+        "sv": "Lead A (11:47)"
+      },
+      "gender": "female",
+      "zh": "但是他没有把股份给我",
+      "pinyin": "dàn shì tā méi yǒu bǎ gǔ fèn gěi wǒ",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:47",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 707.37,
+      "end_sec": 709.03
+    },
+    {
+      "speaker": {
+        "en": "Lead B (11:50)",
+        "sv": "Lead B (11:50)"
+      },
+      "gender": "male",
+      "zh": "对了",
+      "pinyin": "duì le",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:50",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 709.5,
+      "end_sec": 710.5
+    },
+    {
+      "speaker": {
+        "en": "Lead A (11:51)",
+        "sv": "Lead A (11:51)"
+      },
+      "gender": "female",
+      "zh": "他不是给你那个傻妹妹10%的股份",
+      "pinyin": "tā bú shì gěi nǐ nà ge shǎ mèi mèi 10% de gǔ fèn",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 11:51",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 11:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 710.67,
+      "end_sec": 712.97
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "公司",
+      "pos": "noun",
+      "pinyin": "gōng sī",
+      "en": "company / office",
+      "sv": "företag / kontor",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “他虽然让我接管公司”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “他虽然让我接管公司”"
+      }
+    },
+    {
+      "word": "风风光光",
+      "pos": "expression",
+      "pinyin": "fēng fēng guāng guāng",
+      "en": "Expression (风风光光)",
+      "sv": "Uttryck (风风光光)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我就风风光光的把你娶回家”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我就风风光光的把你娶回家”"
+      }
+    },
+    {
+      "word": "股份",
+      "pos": "expression",
+      "pinyin": "gǔ fèn",
+      "en": "Expression (股份)",
+      "sv": "Uttryck (股份)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “但是他没有把股份给我”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “但是他没有把股份给我”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=695s",
+      "start_sec": 695,
+      "end_sec": 713
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Job Interviews & Self-Pitching",
+        "sv": "🏮 Kulturanteckning · Job Interviews & Self-Pitching"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (求职面试与自我推销): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (求职面试与自我推销): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Job Interviews & Self-Pitching): You are chatting with a Chinese friend in a similar situation—adapt the key line from 11:35.",
+        "scenario_sv": "Situation 1 (Job Interviews & Self-Pitching): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 11:35.",
+        "target_pattern": "公司",
+        "sample_zh": "等你帮我彻底的把他赶出去",
+        "sample_pinyin": "děng nǐ bāng wǒ chè dǐ de bǎ tā gǎn chū qù"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Job Interviews & Self-Pitching): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Job Interviews & Self-Pitching): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "股份",
+        "sample_zh": "他不是给你那个傻妹妹10%的股份",
+        "sample_pinyin": "tā bú shì gěi nǐ nà ge shǎ mèi mèi 10% de gǔ fèn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Job Interviews & Self-Pitching): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Job Interviews & Self-Pitching): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “他精的很”",
+        "sv": "B. “他精的很”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “他精的很” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “他精的很” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

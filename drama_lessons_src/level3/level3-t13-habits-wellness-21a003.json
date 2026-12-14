@@ -1,0 +1,240 @@
+{
+  "id": "level3-t13-habits-wellness-21a003",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 13,
+  "topic_slug": "habits-wellness",
+  "topic_title": {
+    "zh": "习惯养成与生活方式",
+    "en": "Habits, Wellness & Self-Discipline"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "66:48",
+    "end_timestamp": "67:05",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 4008,
+    "youtube_end_sec": 4025,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4008s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #13 Habits, Wellness & Self-Discipline",
+    "sv": "HSK 4 · Ämne #13 Habits, Wellness & Self-Discipline"
+  },
+  "title": {
+    "en": "#13 习惯养成与生活方式 · Habits, Wellness & Self-Discipline (《雪中春信》)",
+    "sv": "#13 习惯养成与生活方式 · Habits, Wellness & Self-Discipline (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (66:48–67:05)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (66:48–67:05)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (66:48–67:05) to see how native speakers handle “Habits, Wellness & Self-Discipline”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (66:48–67:05) för att höra autentisk kinesiska kring “Habits, Wellness & Self-Discipline”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Habits, Wellness & Self-Discipline",
+      "sv": "🏮 Kulturanteckning · Habits, Wellness & Self-Discipline"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (习惯养成与生活方式): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (习惯养成与生活方式): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (66:49)",
+        "sv": "Lead A (66:49)"
+      },
+      "gender": "female",
+      "zh": "因为我的冲动和不讲理",
+      "pinyin": "yīn wèi wǒ de chōng dòng hé bù jiǎng lǐ",
+      "en": "[Habits, Wellness & Self-Discipline] Authentic line at 66:49",
+      "sv": "[Habits, Wellness & Self-Discipline] Autentisk replik vid 66:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4008.57,
+      "end_sec": 4010.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:52)",
+        "sv": "Lead B (66:52)"
+      },
+      "gender": "male",
+      "zh": "阻挡了他为学校争取荣誉的脚步",
+      "pinyin": "zǔ dǎng le tā wèi xué xiào zhēng qǔ róng yù de jiǎo bù",
+      "en": "[Habits, Wellness & Self-Discipline] Authentic line at 66:52",
+      "sv": "[Habits, Wellness & Self-Discipline] Autentisk replik vid 66:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4011.9,
+      "end_sec": 4014.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (66:55)",
+        "sv": "Lead A (66:55)"
+      },
+      "gender": "female",
+      "zh": "我不应该以打扫卫生",
+      "pinyin": "wǒ bù yīng gāi yǐ dǎ sǎo wèi shēng",
+      "en": "[Habits, Wellness & Self-Discipline] Authentic line at 66:55",
+      "sv": "[Habits, Wellness & Self-Discipline] Autentisk replik vid 66:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4015.27,
+      "end_sec": 4017.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:58)",
+        "sv": "Lead B (66:58)"
+      },
+      "gender": "male",
+      "zh": "为理由中断他的比赛",
+      "pinyin": "wèi lǐ yóu zhōng duàn tā de bǐ sài",
+      "en": "[Habits, Wellness & Self-Discipline] Authentic line at 66:58",
+      "sv": "[Habits, Wellness & Self-Discipline] Autentisk replik vid 66:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4017.73,
+      "end_sec": 4020.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (67:03)",
+        "sv": "Lead A (67:03)"
+      },
+      "gender": "female",
+      "zh": "更不应该以这段时间",
+      "pinyin": "gèng bù yīng gāi yǐ zhè duàn shí jiān",
+      "en": "[Habits, Wellness & Self-Discipline] Authentic line at 67:03",
+      "sv": "[Habits, Wellness & Self-Discipline] Autentisk replik vid 67:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4022.9,
+      "end_sec": 4025.13
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "冲动",
+      "pos": "noun",
+      "pinyin": "chōng dòng",
+      "en": "impulsiveness",
+      "sv": "impulsivitet",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “因为我的冲动和不讲理”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “因为我的冲动和不讲理”"
+      }
+    },
+    {
+      "word": "阻挡",
+      "pos": "expression",
+      "pinyin": "zǔ dǎng",
+      "en": "block",
+      "sv": "hindra",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “阻挡了他为学校争取荣誉的脚步”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “阻挡了他为学校争取荣誉的脚步”"
+      }
+    },
+    {
+      "word": "卫生",
+      "pos": "noun",
+      "pinyin": "wèi shēng",
+      "en": "sanitation",
+      "sv": "renlighet",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我不应该以打扫卫生”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我不应该以打扫卫生”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4008s",
+      "start_sec": 4008,
+      "end_sec": 4025
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Habits, Wellness & Self-Discipline",
+        "sv": "🏮 Kulturanteckning · Habits, Wellness & Self-Discipline"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (习惯养成与生活方式): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (习惯养成与生活方式): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Habits, Wellness & Self-Discipline): You are chatting with a Chinese friend in a similar situation—adapt the key line from 66:48.",
+        "scenario_sv": "Situation 1 (Habits, Wellness & Self-Discipline): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 66:48.",
+        "target_pattern": "冲动",
+        "sample_zh": "因为我的冲动和不讲理",
+        "sample_pinyin": "yīn wèi wǒ de chōng dòng hé bù jiǎng lǐ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Habits, Wellness & Self-Discipline): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Habits, Wellness & Self-Discipline): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "卫生",
+        "sample_zh": "更不应该以这段时间",
+        "sample_pinyin": "gèng bù yīng gāi yǐ zhè duàn shí jiān"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “因为我的冲动和不讲理”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “因为我的冲动和不讲理”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “阻挡了他为学校争取荣誉的脚步”",
+        "sv": "C. “阻挡了他为学校争取荣誉的脚步”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “因为我的冲动和不讲理”, the reply is “阻挡了他为学校争取荣誉的脚步”.",
+      "sv": "Precis! Direkt efter “因为我的冲动和不讲理” kommer svaret “阻挡了他为学校争取荣誉的脚步”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “因为我的冲动和不讲理” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “因为我的冲动和不讲理” i ljudklippet."
+    }
+  }
+}

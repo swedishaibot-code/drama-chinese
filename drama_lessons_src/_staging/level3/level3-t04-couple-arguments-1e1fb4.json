@@ -1,0 +1,240 @@
+{
+  "id": "level3-t04-couple-arguments-1e1fb4",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 4,
+  "topic_slug": "couple-arguments",
+  "topic_title": {
+    "zh": "情侣吵架与冷战和好",
+    "en": "Couple Arguments & Making Up"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "晴天遇暴雨",
+      "sv": "晴天遇暴雨"
+    },
+    "title_zh": "晴天遇暴雨",
+    "episode": 1,
+    "timestamp": "26:46",
+    "end_timestamp": "27:04",
+    "youtube_video_id": "o1hBPlxyCtE",
+    "youtube_start_sec": 1606,
+    "youtube_end_sec": 1624,
+    "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1606s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
+    "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #04 Couple Arguments & Making Up",
+    "sv": "HSK 4 · Ämne #04 Couple Arguments & Making Up"
+  },
+  "title": {
+    "en": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《晴天遇暴雨》)",
+    "sv": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《晴天遇暴雨》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (26:46–27:04)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (26:46–27:04)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《晴天遇暴雨》 EP01 (26:46–27:04) to see how native speakers handle “Couple Arguments & Making Up”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《晴天遇暴雨》 avsnitt 01 (26:46–27:04) för att höra autentisk kinesiska kring “Couple Arguments & Making Up”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+      "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (26:46)",
+        "sv": "Lead A (26:46)"
+      },
+      "gender": "female",
+      "zh": "我相信冥冥中若彤在守护着我和妞妞",
+      "pinyin": "wǒ xiāng xìn míng míng zhōng ruò tóng zài shǒu hù zhe wǒ hé niū niū",
+      "en": "I believe that Ruotong is watching over me and Niuniu from above.",
+      "sv": "Jag tror att Ruotong vakar över mig och Niuniu från ovan.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1606.33,
+      "end_sec": 1609.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (26:51)",
+        "sv": "Lead B (26:51)"
+      },
+      "gender": "male",
+      "zh": "她并没有离开我们的生活",
+      "pinyin": "tā bìng méi yǒu lí kāi wǒ men de shēng huó",
+      "en": "She hasn't left our lives.",
+      "sv": "Hon har inte lämnat våra liv.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1610.73,
+      "end_sec": 1612.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (26:53)",
+        "sv": "Lead A (26:53)"
+      },
+      "gender": "female",
+      "zh": "就像以前一样",
+      "pinyin": "jiù xiàng yǐ qián yī yàng",
+      "en": "Just like before.",
+      "sv": "Precis som tidigare alltså.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1613.27,
+      "end_sec": 1614.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (26:55)",
+        "sv": "Lead B (26:55)"
+      },
+      "gender": "male",
+      "zh": "我还是习惯什么事都和她唠叨",
+      "pinyin": "wǒ hái shì xí guàn shén me shì dōu hé tā láo dāo",
+      "en": "I'm still used to nagging her about everything.",
+      "sv": "Jag är fortfarande van vid att tjata på henne om allt.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1615.07,
+      "end_sec": 1617.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:00)",
+        "sv": "Lead A (27:00)"
+      },
+      "gender": "female",
+      "zh": "你有什么要跟妈妈",
+      "pinyin": "nǐ yǒu shén me yào gēn mā mā",
+      "en": "Is there anything you want to say to Mum?",
+      "sv": "Finns det något du vill säga till mamma?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1620.47,
+      "end_sec": 1623.73
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "生活",
+      "pos": "noun",
+      "pinyin": "shēng huó",
+      "en": "life",
+      "sv": "livet",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “她并没有离开我们的生活”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “她并没有离开我们的生活”"
+      }
+    },
+    {
+      "word": "习惯",
+      "pos": "noun",
+      "pinyin": "xí guàn",
+      "en": "habits",
+      "sv": "vanor&#x0D;",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “我还是习惯什么事都和她唠叨”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “我还是习惯什么事都和她唠叨”"
+      }
+    },
+    {
+      "word": "唠叨",
+      "pos": "noun",
+      "pinyin": "láo dāo",
+      "en": "Nagging",
+      "sv": "Tjatig",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “我还是习惯什么事都和她唠叨”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “我还是习惯什么事都和她唠叨”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1606s",
+      "start_sec": 1606,
+      "end_sec": 1624
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+        "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Couple Arguments & Making Up): You are chatting with a Chinese friend in a similar situation—adapt the key line from 26:46.",
+        "scenario_sv": "Situation 1 (Couple Arguments & Making Up): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 26:46.",
+        "target_pattern": "生活",
+        "sample_zh": "我相信冥冥中若彤在守护着我和妞妞",
+        "sample_pinyin": "wǒ xiāng xìn míng míng zhōng ruò tóng zài shǒu hù zhe wǒ hé niū niū"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Couple Arguments & Making Up): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Couple Arguments & Making Up): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "唠叨",
+        "sample_zh": "你有什么要跟妈妈",
+        "sample_pinyin": "nǐ yǒu shén me yào gēn mā mā"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "In this《晴天遇暴雨》scene (Couple Arguments & Making Up), what does the key expression “生活” mean?",
+      "sv": "Vad betyder nyckeluttrycket “生活” i den här scenen ur《晴天遇暴雨》(Couple Arguments & Making Up)?"
+    },
+    "options": [
+      {
+        "en": "A. “生活” (shēng huó) — the state / altars of soil and grain",
+        "sv": "A. “生活” (shēng huó) — riket / staten"
+      },
+      {
+        "en": "B. “生活” (shēng huó) — Drama term (芝麻街)",
+        "sv": "B. “生活” (shēng huó) — Dramaterm (芝麻街)"
+      },
+      {
+        "en": "C. “生活” (shēng huó) — life",
+        "sv": "C. “生活” (shēng huó) — livet"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Correct! “生活” (shēng huó) means “life” in this context.",
+      "sv": "Rätt! “生活” (shēng huó) betyder “livet” i det här sammanhanget."
+    },
+    "retry_hint": {
+      "en": "Check the Key Expressions card for “生活” and see how it fits the dialogue.",
+      "sv": "Kolla kortet Viktiga uttryck för “生活” och hur det används i dialogen."
+    }
+  }
+}

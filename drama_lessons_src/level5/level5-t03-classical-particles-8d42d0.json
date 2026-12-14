@@ -1,0 +1,268 @@
+{
+  "id": "level5-t03-classical-particles-8d42d0",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 3,
+  "topic_slug": "classical-particles",
+  "topic_title": {
+    "zh": "文言高频虚词与句式",
+    "en": "Classical Particles & Literary Syntax"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "45:29",
+    "end_timestamp": "45:45",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 2729,
+    "youtube_end_sec": 2745,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2729s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #03 Classical Particles & Literary Syntax",
+    "sv": "HSK 6+ · Ämne #03 Classical Particles & Literary Syntax"
+  },
+  "title": {
+    "en": "#03 文言高频虚词与句式 · Classical Particles & Literary Syntax (《雪中春信》)",
+    "sv": "#03 文言高频虚词与句式 · Classical Particles & Literary Syntax (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (45:29–45:45)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (45:29–45:45)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (45:29–45:45) to see how native speakers handle “Classical Particles & Literary Syntax”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (45:29–45:45) för att höra autentisk kinesiska kring “Classical Particles & Literary Syntax”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Classical Particles & Literary Syntax",
+      "sv": "🏮 Kulturanteckning · Classical Particles & Literary Syntax"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (文言高频虚词与句式): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (文言高频虚词与句式): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (45:29)",
+        "sv": "Lead A (45:29)"
+      },
+      "gender": "female",
+      "zh": "我最好的朋友都来找我求情了",
+      "pinyin": "wǒ zuì hǎo de péng yǒu dōu lái zhǎo wǒ qiú qíng le",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 45:29",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 45:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2729.13,
+      "end_sec": 2731.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (45:32)",
+        "sv": "Lead B (45:32)"
+      },
+      "gender": "male",
+      "zh": "那我就网开一面",
+      "pinyin": "nà wǒ jiù wǎng kāi yí miàn",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 45:32",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 45:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2732.07,
+      "end_sec": 2734.07
+    },
+    {
+      "speaker": {
+        "en": "Lead A (45:35)",
+        "sv": "Lead A (45:35)"
+      },
+      "gender": "female",
+      "zh": "让他以后踢完球把作业拿回家去做",
+      "pinyin": "ràng tā yǐ hòu tī wán qiú bǎ zuò yè ná huí jiā qù zuò",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 45:35",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 45:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2734.57,
+      "end_sec": 2737.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (45:38)",
+        "sv": "Lead B (45:38)"
+      },
+      "gender": "male",
+      "zh": "你看行吗",
+      "pinyin": "nǐ kàn xíng ma",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 45:38",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 45:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2737.77,
+      "end_sec": 2738.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (45:39)",
+        "sv": "Lead A (45:39)"
+      },
+      "gender": "female",
+      "zh": "真的吗太好了",
+      "pinyin": "zhēn de ma tài hǎo le",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 45:39",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 45:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2739.17,
+      "end_sec": 2741.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (45:42)",
+        "sv": "Lead B (45:42)"
+      },
+      "gender": "male",
+      "zh": "你不知道",
+      "pinyin": "nǐ bù zhī dào",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 45:42",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 45:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2741.87,
+      "end_sec": 2743.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (45:43)",
+        "sv": "Lead A (45:43)"
+      },
+      "gender": "female",
+      "zh": "我每次看你们两个人吵架",
+      "pinyin": "wǒ měi cì kàn nǐ men liǎng gè rén chǎo jià",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 45:43",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 45:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2743.27,
+      "end_sec": 2744.97
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "朋友",
+      "pos": "noun",
+      "pinyin": "péng yǒu",
+      "en": "friend",
+      "sv": "vän",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我最好的朋友都来找我求情了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我最好的朋友都来找我求情了”"
+      }
+    },
+    {
+      "word": "作业",
+      "pos": "noun",
+      "pinyin": "zuò yè",
+      "en": "homework",
+      "sv": "läxa",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “让他以后踢完球把作业拿回家去做”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “让他以后踢完球把作业拿回家去做”"
+      }
+    },
+    {
+      "word": "求情",
+      "pos": "expression",
+      "pinyin": "qiú qíng",
+      "en": "Expression (求情)",
+      "sv": "Uttryck (求情)",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我最好的朋友都来找我求情了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我最好的朋友都来找我求情了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2729s",
+      "start_sec": 2729,
+      "end_sec": 2745
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Classical Particles & Literary Syntax",
+        "sv": "🏮 Kulturanteckning · Classical Particles & Literary Syntax"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (文言高频虚词与句式): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (文言高频虚词与句式): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Classical Particles & Literary Syntax): You are chatting with a Chinese friend in a similar situation—adapt the key line from 45:29.",
+        "scenario_sv": "Situation 1 (Classical Particles & Literary Syntax): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 45:29.",
+        "target_pattern": "朋友",
+        "sample_zh": "我最好的朋友都来找我求情了",
+        "sample_pinyin": "wǒ zuì hǎo de péng yǒu dōu lái zhǎo wǒ qiú qíng le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Classical Particles & Literary Syntax): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Classical Particles & Literary Syntax): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "求情",
+        "sample_zh": "我每次看你们两个人吵架",
+        "sample_pinyin": "wǒ měi cì kàn nǐ men liǎng gè rén chǎo jià"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Classical Particles & Literary Syntax): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Classical Particles & Literary Syntax): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “你看行吗”",
+        "sv": "C. “你看行吗”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “你看行吗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你看行吗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

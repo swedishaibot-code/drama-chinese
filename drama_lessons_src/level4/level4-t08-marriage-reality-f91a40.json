@@ -1,0 +1,268 @@
+{
+  "id": "level4-t08-marriage-reality-f91a40",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 8,
+  "topic_slug": "marriage-reality",
+  "topic_title": {
+    "zh": "婚姻现实与家庭责任",
+    "en": "Marriage Realities & Family Responsibility"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "57:28",
+    "end_timestamp": "57:45",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3448,
+    "youtube_end_sec": 3465,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3448s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #08 Marriage Realities & Family Responsibility",
+    "sv": "HSK 5 · Ämne #08 Marriage Realities & Family Responsibility"
+  },
+  "title": {
+    "en": "#08 婚姻现实与家庭责任 · Marriage Realities & Family Responsibility (《雪中春信》)",
+    "sv": "#08 婚姻现实与家庭责任 · Marriage Realities & Family Responsibility (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (57:28–57:45)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (57:28–57:45)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (57:28–57:45) to see how native speakers handle “Marriage Realities & Family Responsibility”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (57:28–57:45) för att höra autentisk kinesiska kring “Marriage Realities & Family Responsibility”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Marriage Realities & Family Responsibility",
+      "sv": "🏮 Kulturanteckning · Marriage Realities & Family Responsibility"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (婚姻现实与家庭责任): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (婚姻现实与家庭责任): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (57:29)",
+        "sv": "Lead A (57:29)"
+      },
+      "gender": "female",
+      "zh": "我看着他就腿软",
+      "pinyin": "wǒ kàn zhe tā jiù tuǐ ruǎn",
+      "en": "[Marriage Realities & Family Responsibility] Authentic line at 57:29",
+      "sv": "[Marriage Realities & Family Responsibility] Autentisk replik vid 57:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3448.73,
+      "end_sec": 3450.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:31)",
+        "sv": "Lead B (57:31)"
+      },
+      "gender": "male",
+      "zh": "怎么",
+      "pinyin": "zěn me",
+      "en": "[Marriage Realities & Family Responsibility] Authentic line at 57:31",
+      "sv": "[Marriage Realities & Family Responsibility] Autentisk replik vid 57:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3450.97,
+      "end_sec": 3451.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:32)",
+        "sv": "Lead A (57:32)"
+      },
+      "gender": "female",
+      "zh": "欺负女生的时候理直气壮",
+      "pinyin": "qī fù nǚ shēng de shí hòu lǐ zhí qì zhuàng",
+      "en": "[Marriage Realities & Family Responsibility] Authentic line at 57:32",
+      "sv": "[Marriage Realities & Family Responsibility] Autentisk replik vid 57:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3452.27,
+      "end_sec": 3454.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:34)",
+        "sv": "Lead B (57:34)"
+      },
+      "gender": "male",
+      "zh": "找你们评理就你推我我推你",
+      "pinyin": "zhǎo nǐ men píng lǐ jiù nǐ tuī wǒ wǒ tuī nǐ",
+      "en": "[Marriage Realities & Family Responsibility] Authentic line at 57:34",
+      "sv": "[Marriage Realities & Family Responsibility] Autentisk replik vid 57:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3454.37,
+      "end_sec": 3456.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:36)",
+        "sv": "Lead A (57:36)"
+      },
+      "gender": "female",
+      "zh": "成缩头乌龟了",
+      "pinyin": "chéng suō tóu wū guī le",
+      "en": "[Marriage Realities & Family Responsibility] Authentic line at 57:36",
+      "sv": "[Marriage Realities & Family Responsibility] Autentisk replik vid 57:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3456.27,
+      "end_sec": 3457.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:41)",
+        "sv": "Lead B (57:41)"
+      },
+      "gender": "male",
+      "zh": "裴尚轩你别以为制造舆论",
+      "pinyin": "péi shàng xuān nǐ bié yǐ wéi zhì zào yú lùn",
+      "en": "[Marriage Realities & Family Responsibility] Authentic line at 57:41",
+      "sv": "[Marriage Realities & Family Responsibility] Autentisk replik vid 57:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3461.13,
+      "end_sec": 3463.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:43)",
+        "sv": "Lead A (57:43)"
+      },
+      "gender": "female",
+      "zh": "压力就可以逃避责任",
+      "pinyin": "yā lì jiù kě yǐ táo bì zé rèn",
+      "en": "[Marriage Realities & Family Responsibility] Authentic line at 57:43",
+      "sv": "[Marriage Realities & Family Responsibility] Autentisk replik vid 57:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3463.37,
+      "end_sec": 3464.77
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "压力",
+      "pos": "noun",
+      "pinyin": "yā lì",
+      "en": "pressure / stress",
+      "sv": "press / stress",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “压力就可以逃避责任”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “压力就可以逃避责任”"
+      }
+    },
+    {
+      "word": "责任",
+      "pos": "noun",
+      "pinyin": "zé rèn",
+      "en": "responsibility",
+      "sv": "ansvar",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “压力就可以逃避责任”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “压力就可以逃避责任”"
+      }
+    },
+    {
+      "word": "欺负女生",
+      "pos": "expression",
+      "pinyin": "qī fù nǚ shēng",
+      "en": "bullying girls",
+      "sv": "att ge sig på tjejer",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “欺负女生的时候理直气壮”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “欺负女生的时候理直气壮”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3448s",
+      "start_sec": 3448,
+      "end_sec": 3465
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Marriage Realities & Family Responsibility",
+        "sv": "🏮 Kulturanteckning · Marriage Realities & Family Responsibility"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (婚姻现实与家庭责任): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (婚姻现实与家庭责任): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Marriage Realities & Family Responsibility): You are chatting with a Chinese friend in a similar situation—adapt the key line from 57:28.",
+        "scenario_sv": "Situation 1 (Marriage Realities & Family Responsibility): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 57:28.",
+        "target_pattern": "压力",
+        "sample_zh": "我看着他就腿软",
+        "sample_pinyin": "wǒ kàn zhe tā jiù tuǐ ruǎn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Marriage Realities & Family Responsibility): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Marriage Realities & Family Responsibility): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "欺负女生",
+        "sample_zh": "压力就可以逃避责任",
+        "sample_pinyin": "yā lì jiù kě yǐ táo bì zé rèn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “我看着他就腿软”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “我看着他就腿软”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “怎么”",
+        "sv": "C. “怎么”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “我看着他就腿软”, the reply is “怎么”.",
+      "sv": "Precis! Direkt efter “我看着他就腿软” kommer svaret “怎么”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “我看着他就腿软” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “我看着他就腿软” i ljudklippet."
+    }
+  }
+}

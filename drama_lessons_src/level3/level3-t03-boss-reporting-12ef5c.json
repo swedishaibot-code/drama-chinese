@@ -1,0 +1,268 @@
+{
+  "id": "level3-t03-boss-reporting-12ef5c",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 3,
+  "topic_slug": "boss-reporting",
+  "topic_title": {
+    "zh": "上下级沟通与汇报",
+    "en": "Communicating with Bosses & Reporting"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "20:40",
+    "end_timestamp": "20:56",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1240,
+    "youtube_end_sec": 1256,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1240s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #03 Communicating with Bosses & Reporting",
+    "sv": "HSK 4 · Ämne #03 Communicating with Bosses & Reporting"
+  },
+  "title": {
+    "en": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《River of No Return》)",
+    "sv": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (20:40–20:56)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (20:40–20:56)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (20:40–20:56) to see how native speakers handle “Communicating with Bosses & Reporting”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (20:40–20:56) för att höra autentisk kinesiska kring “Communicating with Bosses & Reporting”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+      "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (20:40)",
+        "sv": "Lead A (20:40)"
+      },
+      "gender": "female",
+      "zh": "還記得",
+      "pinyin": "hái jì dé",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 20:40",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 20:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1240.38,
+      "end_sec": 1241.38
+    },
+    {
+      "speaker": {
+        "en": "Lead B (20:42)",
+        "sv": "Lead B (20:42)"
+      },
+      "gender": "male",
+      "zh": "我有跟你提過手上這個疤嗎",
+      "pinyin": "wǒ yǒu gēn nǐ tí guò shǒu shàng zhè gè bā ma",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 20:42",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 20:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1241.56,
+      "end_sec": 1243.48
+    },
+    {
+      "speaker": {
+        "en": "Lead A (20:46)",
+        "sv": "Lead A (20:46)"
+      },
+      "gender": "female",
+      "zh": "記得",
+      "pinyin": "jì dé",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 20:46",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 20:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1245.52,
+      "end_sec": 1246.52
+    },
+    {
+      "speaker": {
+        "en": "Lead B (20:48)",
+        "sv": "Lead B (20:48)"
+      },
+      "gender": "male",
+      "zh": "你當初跟我說這道疤",
+      "pinyin": "nǐ dāng chū gēn wǒ shuō zhè dào bā",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 20:48",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 20:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1248.0,
+      "end_sec": 1249.76
+    },
+    {
+      "speaker": {
+        "en": "Lead A (20:50)",
+        "sv": "Lead A (20:50)"
+      },
+      "gender": "female",
+      "zh": "是你在富樂院的時候",
+      "pinyin": "shì nǐ zài fù lè yuàn de shí hòu",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 20:50",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 20:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1250.04,
+      "end_sec": 1251.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (20:52)",
+        "sv": "Lead B (20:52)"
+      },
+      "gender": "male",
+      "zh": "這道疤跟你右腿的疤",
+      "pinyin": "zhè dào bā gēn nǐ yòu tuǐ de bā",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 20:52",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 20:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1251.54,
+      "end_sec": 1253.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (20:54)",
+        "sv": "Lead A (20:54)"
+      },
+      "gender": "female",
+      "zh": "是當年一起傷的",
+      "pinyin": "shì dāng nián yì qǐ shāng de",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 20:54",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 20:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1254.12,
+      "end_sec": 1255.56
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "記得",
+      "pos": "noun",
+      "pinyin": "jì dé",
+      "en": "remember",
+      "sv": "minnas",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “記得”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “記得”"
+      }
+    },
+    {
+      "word": "當初",
+      "pos": "noun",
+      "pinyin": "dāng chū",
+      "en": "back then",
+      "sv": "på den tiden",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “你當初跟我說這道疤”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “你當初跟我說這道疤”"
+      }
+    },
+    {
+      "word": "時候",
+      "pos": "noun",
+      "pinyin": "shí hòu",
+      "en": "time",
+      "sv": "tid",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “是你在富樂院的時候”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “是你在富樂院的時候”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1240s",
+      "start_sec": 1240,
+      "end_sec": 1256
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+        "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Communicating with Bosses & Reporting): You are chatting with a Chinese friend in a similar situation—adapt the key line from 20:40.",
+        "scenario_sv": "Situation 1 (Communicating with Bosses & Reporting): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 20:40.",
+        "target_pattern": "記得",
+        "sample_zh": "還記得",
+        "sample_pinyin": "hái jì dé"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Communicating with Bosses & Reporting): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Communicating with Bosses & Reporting): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "時候",
+        "sample_zh": "是當年一起傷的",
+        "sample_pinyin": "shì dāng nián yì qǐ shāng de"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “還記得”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “還記得”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “我有跟你提過手上這個疤嗎”",
+        "sv": "B. “我有跟你提過手上這個疤嗎”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “還記得”, the reply is “我有跟你提過手上這個疤嗎”.",
+      "sv": "Precis! Direkt efter “還記得” kommer svaret “我有跟你提過手上這個疤嗎”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “還記得” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “還記得” i ljudklippet."
+    }
+  }
+}

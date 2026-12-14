@@ -1,0 +1,240 @@
+{
+  "id": "level4-t07-family-trauma-b9b10f",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 7,
+  "topic_slug": "family-trauma",
+  "topic_title": {
+    "zh": "原生家庭与心理创伤",
+    "en": "Family of Origin & Emotional Healing"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "16:24",
+    "end_timestamp": "16:40",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 984,
+    "youtube_end_sec": 1000,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=984s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #07 Family of Origin & Emotional Healing",
+    "sv": "HSK 5 · Ämne #07 Family of Origin & Emotional Healing"
+  },
+  "title": {
+    "en": "#07 原生家庭与心理创伤 · Family of Origin & Emotional Healing (《丨全能夫人甜又野》)",
+    "sv": "#07 原生家庭与心理创伤 · Family of Origin & Emotional Healing (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (16:24–16:40)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (16:24–16:40)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (16:24–16:40) to see how native speakers handle “Family of Origin & Emotional Healing”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (16:24–16:40) för att höra autentisk kinesiska kring “Family of Origin & Emotional Healing”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Family of Origin & Emotional Healing",
+      "sv": "🏮 Kulturanteckning · Family of Origin & Emotional Healing"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (原生家庭与心理创伤): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (原生家庭与心理创伤): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (16:25)",
+        "sv": "Lead A (16:25)"
+      },
+      "gender": "female",
+      "zh": "去衣柜里把我衣服拿过来",
+      "pinyin": "qù yī guì lǐ bǎ wǒ yī fú ná guò lái",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 16:25",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 16:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 984.6,
+      "end_sec": 986.1
+    },
+    {
+      "speaker": {
+        "en": "Lead B (16:27)",
+        "sv": "Lead B (16:27)"
+      },
+      "gender": "male",
+      "zh": "哈哈好啊",
+      "pinyin": "hā hā hǎo a",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 16:27",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 16:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 986.6,
+      "end_sec": 989.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (16:29)",
+        "sv": "Lead A (16:29)"
+      },
+      "gender": "female",
+      "zh": "我最喜欢给洋娃娃换衣服了",
+      "pinyin": "wǒ zuì xǐ huān gěi yáng wá wá huàn yī fú le",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 16:29",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 16:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 989.43,
+      "end_sec": 992.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (16:36)",
+        "sv": "Lead B (16:36)"
+      },
+      "gender": "male",
+      "zh": "要我给你穿衣服是吧",
+      "pinyin": "yào wǒ gěi nǐ chuān yī fú shì ba",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 16:36",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 16:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 996.5,
+      "end_sec": 998.4
+    },
+    {
+      "speaker": {
+        "en": "Lead A (16:39)",
+        "sv": "Lead A (16:39)"
+      },
+      "gender": "female",
+      "zh": "正好可以试探你",
+      "pinyin": "zhèng hǎo kě yǐ shì tàn nǐ",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 16:39",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 16:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 998.87,
+      "end_sec": 1000.1
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "衣柜",
+      "pos": "expression",
+      "pinyin": "yī guì",
+      "en": "Expression (衣柜)",
+      "sv": "Uttryck (衣柜)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “去衣柜里把我衣服拿过来”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “去衣柜里把我衣服拿过来”"
+      }
+    },
+    {
+      "word": "衣服",
+      "pos": "expression",
+      "pinyin": "yī fú",
+      "en": "Expression (衣服)",
+      "sv": "Uttryck (衣服)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “去衣柜里把我衣服拿过来”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “去衣柜里把我衣服拿过来”"
+      }
+    },
+    {
+      "word": "试探",
+      "pos": "expression",
+      "pinyin": "shì tàn",
+      "en": "Expression (试探)",
+      "sv": "Uttryck (试探)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “正好可以试探你”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “正好可以试探你”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=984s",
+      "start_sec": 984,
+      "end_sec": 1000
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Family of Origin & Emotional Healing",
+        "sv": "🏮 Kulturanteckning · Family of Origin & Emotional Healing"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (原生家庭与心理创伤): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (原生家庭与心理创伤): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Family of Origin & Emotional Healing): You are chatting with a Chinese friend in a similar situation—adapt the key line from 16:24.",
+        "scenario_sv": "Situation 1 (Family of Origin & Emotional Healing): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 16:24.",
+        "target_pattern": "衣柜",
+        "sample_zh": "去衣柜里把我衣服拿过来",
+        "sample_pinyin": "qù yī guì lǐ bǎ wǒ yī fú ná guò lái"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Family of Origin & Emotional Healing): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Family of Origin & Emotional Healing): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "试探",
+        "sample_zh": "正好可以试探你",
+        "sample_pinyin": "zhèng hǎo kě yǐ shì tàn nǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Family of Origin & Emotional Healing): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Family of Origin & Emotional Healing): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “我最喜欢给洋娃娃换衣服了”",
+        "sv": "C. “我最喜欢给洋娃娃换衣服了”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “我最喜欢给洋娃娃换衣服了” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我最喜欢给洋娃娃换衣服了” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

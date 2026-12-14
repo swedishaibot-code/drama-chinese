@@ -1,0 +1,324 @@
+{
+  "id": "level4-t14-cultural-differences-dcf35d",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 14,
+  "topic_slug": "cultural-differences",
+  "topic_title": {
+    "zh": "文化差异与中西碰撞",
+    "en": "Cultural Differences & East-West Nuances"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "76:39",
+    "end_timestamp": "76:55",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 4599,
+    "youtube_end_sec": 4615,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4599s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #14 Cultural Differences & East-West Nuances",
+    "sv": "HSK 5 · Ämne #14 Cultural Differences & East-West Nuances"
+  },
+  "title": {
+    "en": "#14 文化差异与中西碰撞 · Cultural Differences & East-West Nuances (《雪中春信》)",
+    "sv": "#14 文化差异与中西碰撞 · Cultural Differences & East-West Nuances (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (76:39–76:55)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (76:39–76:55)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (76:39–76:55) to see how native speakers handle “Cultural Differences & East-West Nuances”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (76:39–76:55) för att höra autentisk kinesiska kring “Cultural Differences & East-West Nuances”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Cultural Differences & East-West Nuances",
+      "sv": "🏮 Kulturanteckning · Cultural Differences & East-West Nuances"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (文化差异与中西碰撞): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (文化差异与中西碰撞): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (76:40)",
+        "sv": "Lead A (76:40)"
+      },
+      "gender": "female",
+      "zh": "放那么狠的话",
+      "pinyin": "fàng nà me hěn de huà",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:40",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4599.93,
+      "end_sec": 4600.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:41)",
+        "sv": "Lead B (76:41)"
+      },
+      "gender": "male",
+      "zh": "我要是交不上作业",
+      "pinyin": "wǒ yào shì jiāo bù shàng zuò yè",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:41",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4600.97,
+      "end_sec": 4602.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:42)",
+        "sv": "Lead A (76:42)"
+      },
+      "gender": "female",
+      "zh": "我都要被禁赛了",
+      "pinyin": "wǒ dōu yào bèi jìn sài le",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:42",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4602.17,
+      "end_sec": 4603.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:44)",
+        "sv": "Lead B (76:44)"
+      },
+      "gender": "male",
+      "zh": "裴尚轩这是我家",
+      "pinyin": "péi shàng xuān zhè shì wǒ jiā",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:44",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4603.87,
+      "end_sec": 4605.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:45)",
+        "sv": "Lead A (76:45)"
+      },
+      "gender": "female",
+      "zh": "我还没跟你熟到可以",
+      "pinyin": "wǒ hái méi gēn nǐ shú dào kě yǐ",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:45",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4605.3,
+      "end_sec": 4606.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:46)",
+        "sv": "Lead B (76:46)"
+      },
+      "gender": "male",
+      "zh": "互相串门的地步吧",
+      "pinyin": "hù xiāng chuàn mén de dì bù ba",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:46",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4606.4,
+      "end_sec": 4607.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:49)",
+        "sv": "Lead A (76:49)"
+      },
+      "gender": "female",
+      "zh": "哪那么多规矩啊",
+      "pinyin": "nǎ nà me duō guī jǔ a",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:49",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4608.7,
+      "end_sec": 4609.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:50)",
+        "sv": "Lead B (76:50)"
+      },
+      "gender": "male",
+      "zh": "那孙瑜家我都是想去就去的",
+      "pinyin": "nà sūn yú jiā wǒ dōu shì xiǎng qù jiù qù de",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:50",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4609.97,
+      "end_sec": 4612.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:52)",
+        "sv": "Lead A (76:52)"
+      },
+      "gender": "female",
+      "zh": "随到随吃",
+      "pinyin": "suí dào suí chī",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:52",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4612.2,
+      "end_sec": 4613.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:53)",
+        "sv": "Lead B (76:53)"
+      },
+      "gender": "male",
+      "zh": "你知道吗",
+      "pinyin": "nǐ zhī dào ma",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:53",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4612.97,
+      "end_sec": 4613.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:54)",
+        "sv": "Lead A (76:54)"
+      },
+      "gender": "female",
+      "zh": "你要是愿意的话",
+      "pinyin": "nǐ yào shì yuàn yì de huà",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 76:54",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 76:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4614.13,
+      "end_sec": 4615.13
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "作业",
+      "pos": "noun",
+      "pinyin": "zuò yè",
+      "en": "homework",
+      "sv": "läxa",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我要是交不上作业”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我要是交不上作业”"
+      }
+    },
+    {
+      "word": "孙瑜",
+      "pos": "noun",
+      "pinyin": "sūn yú",
+      "en": "Sun Yu",
+      "sv": "Sun Yu",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “那孙瑜家我都是想去就去的”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “那孙瑜家我都是想去就去的”"
+      }
+    },
+    {
+      "word": "禁赛",
+      "pos": "noun",
+      "pinyin": "jìn sài",
+      "en": "suspended from competing",
+      "sv": "avstängd från tävling",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我都要被禁赛了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我都要被禁赛了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4599s",
+      "start_sec": 4599,
+      "end_sec": 4615
+    },
+    "step2_script_breakdown": {
+      "line_count": 11,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Cultural Differences & East-West Nuances",
+        "sv": "🏮 Kulturanteckning · Cultural Differences & East-West Nuances"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (文化差异与中西碰撞): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (文化差异与中西碰撞): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Cultural Differences & East-West Nuances): You are chatting with a Chinese friend in a similar situation—adapt the key line from 76:39.",
+        "scenario_sv": "Situation 1 (Cultural Differences & East-West Nuances): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 76:39.",
+        "target_pattern": "作业",
+        "sample_zh": "放那么狠的话",
+        "sample_pinyin": "fàng nà me hěn de huà"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Cultural Differences & East-West Nuances): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Cultural Differences & East-West Nuances): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "禁赛",
+        "sample_zh": "你要是愿意的话",
+        "sample_pinyin": "nǐ yào shì yuàn yì de huà"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Cultural Differences & East-West Nuances): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Cultural Differences & East-West Nuances): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “互相串门的地步吧”",
+        "sv": "C. “互相串门的地步吧”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “互相串门的地步吧” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “互相串门的地步吧” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

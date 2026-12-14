@@ -1,0 +1,282 @@
+{
+  "id": "level2-t11-pets-daily-f51cba",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 11,
+  "topic_slug": "pets-daily",
+  "topic_title": {
+    "zh": "宠物日常与萌宠互动",
+    "en": "Pets & Cute Animal Interactions"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "75:59",
+    "end_timestamp": "76:16",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 4559,
+    "youtube_end_sec": 4576,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4559s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #11 Pets & Cute Animal Interactions",
+    "sv": "HSK 2-3 · Ämne #11 Pets & Cute Animal Interactions"
+  },
+  "title": {
+    "en": "#11 宠物日常与萌宠互动 · Pets & Cute Animal Interactions (《雪中春信》)",
+    "sv": "#11 宠物日常与萌宠互动 · Pets & Cute Animal Interactions (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (75:59–76:16)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (75:59–76:16)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (75:59–76:16) to see how native speakers handle “Pets & Cute Animal Interactions”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (75:59–76:16) för att höra autentisk kinesiska kring “Pets & Cute Animal Interactions”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Pets & Cute Animal Interactions",
+      "sv": "🏮 Kulturanteckning · Pets & Cute Animal Interactions"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (宠物日常与萌宠互动): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (宠物日常与萌宠互动): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (76:00)",
+        "sv": "Lead A (76:00)"
+      },
+      "gender": "female",
+      "zh": "但谁知道大老高搞突然袭击",
+      "pinyin": "dàn shuí zhī dào dà lǎo gāo gǎo tū rán xí jī",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:00",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4559.67,
+      "end_sec": 4561.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:02)",
+        "sv": "Lead B (76:02)"
+      },
+      "gender": "male",
+      "zh": "明天一下子交那么多数学卷子",
+      "pinyin": "míng tiān yī xià zi jiāo nà me duō shù xué juǎn zi",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:02",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4561.73,
+      "end_sec": 4563.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:04)",
+        "sv": "Lead A (76:04)"
+      },
+      "gender": "female",
+      "zh": "那你也不能见死不救啊",
+      "pinyin": "nà nǐ yě bù néng jiàn sǐ bù jiù a",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:04",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4564.2,
+      "end_sec": 4566.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:08)",
+        "sv": "Lead B (76:08)"
+      },
+      "gender": "male",
+      "zh": "我弄得全校鸡鸣狗跳的",
+      "pinyin": "wǒ nòng dé quán xiào jī míng gǒu tiào de",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:08",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4567.67,
+      "end_sec": 4569.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:09)",
+        "sv": "Lead A (76:09)"
+      },
+      "gender": "female",
+      "zh": "还不是因为你",
+      "pinyin": "hái bú shì yīn wèi nǐ",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:09",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4569.33,
+      "end_sec": 4570.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:11)",
+        "sv": "Lead B (76:11)"
+      },
+      "gender": "male",
+      "zh": "再说了大老高让你写卷子",
+      "pinyin": "zài shuō le dà lǎo gāo ràng nǐ xiě juǎn zi",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:11",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:11",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4571.13,
+      "end_sec": 4572.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (76:13)",
+        "sv": "Lead A (76:13)"
+      },
+      "gender": "female",
+      "zh": "关我什么事啊",
+      "pinyin": "guān wǒ shén me shì a",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:13",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4572.7,
+      "end_sec": 4573.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (76:15)",
+        "sv": "Lead B (76:15)"
+      },
+      "gender": "male",
+      "zh": "我不管",
+      "pinyin": "wǒ bù guǎn",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 76:15",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 76:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4575.4,
+      "end_sec": 4576.4
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "校鸡鸣狗",
+      "pos": "idiom",
+      "pinyin": "xiào jī míng gǒu",
+      "en": "schoolwide chaos",
+      "sv": "kaos på hela skolan",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我弄得全校鸡鸣狗跳的”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我弄得全校鸡鸣狗跳的”"
+      }
+    },
+    {
+      "word": "袭击",
+      "pos": "noun",
+      "pinyin": "xí jī",
+      "en": "surprise attack",
+      "sv": "överraskningsattack",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “但谁知道大老高搞突然袭击”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “但谁知道大老高搞突然袭击”"
+      }
+    },
+    {
+      "word": "子交",
+      "pos": "expression",
+      "pinyin": "zi jiāo",
+      "en": "turn in all at once",
+      "sv": "lämna in på en gång",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “明天一下子交那么多数学卷子”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “明天一下子交那么多数学卷子”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4559s",
+      "start_sec": 4559,
+      "end_sec": 4576
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Pets & Cute Animal Interactions",
+        "sv": "🏮 Kulturanteckning · Pets & Cute Animal Interactions"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (宠物日常与萌宠互动): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (宠物日常与萌宠互动): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Pets & Cute Animal Interactions): You are chatting with a Chinese friend in a similar situation—adapt the key line from 75:59.",
+        "scenario_sv": "Situation 1 (Pets & Cute Animal Interactions): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 75:59.",
+        "target_pattern": "校鸡鸣狗",
+        "sample_zh": "但谁知道大老高搞突然袭击",
+        "sample_pinyin": "dàn shuí zhī dào dà lǎo gāo gǎo tū rán xí jī"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Pets & Cute Animal Interactions): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Pets & Cute Animal Interactions): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "子交",
+        "sample_zh": "我不管",
+        "sample_pinyin": "wǒ bù guǎn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “但谁知道大老高搞突然袭击”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “但谁知道大老高搞突然袭击”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “明天一下子交那么多数学卷子”",
+        "sv": "A. “明天一下子交那么多数学卷子”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “我现在很忙，改天再说吧。”",
+        "sv": "C. “我现在很忙，改天再说吧。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “但谁知道大老高搞突然袭击”, the reply is “明天一下子交那么多数学卷子”.",
+      "sv": "Precis! Direkt efter “但谁知道大老高搞突然袭击” kommer svaret “明天一下子交那么多数学卷子”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “但谁知道大老高搞突然袭击” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “但谁知道大老高搞突然袭击” i ljudklippet."
+    }
+  }
+}

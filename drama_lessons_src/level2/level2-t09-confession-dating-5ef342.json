@@ -1,0 +1,296 @@
+{
+  "id": "level2-t09-confession-dating-5ef342",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 9,
+  "topic_slug": "confession-dating",
+  "topic_title": {
+    "zh": "表白与确立关系",
+    "en": "Confessing Feelings & Becoming Official"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "61:10",
+    "end_timestamp": "61:27",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3670,
+    "youtube_end_sec": 3687,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3670s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #09 Confessing Feelings & Becoming Official",
+    "sv": "HSK 2-3 · Ämne #09 Confessing Feelings & Becoming Official"
+  },
+  "title": {
+    "en": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《雪中春信》)",
+    "sv": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (61:10–61:27)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (61:10–61:27)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (61:10–61:27) to see how native speakers handle “Confessing Feelings & Becoming Official”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (61:10–61:27) för att höra autentisk kinesiska kring “Confessing Feelings & Becoming Official”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+      "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (61:11)",
+        "sv": "Lead A (61:11)"
+      },
+      "gender": "female",
+      "zh": "交往上的问题想问你",
+      "pinyin": "jiāo wǎng shàng de wèn tí xiǎng wèn nǐ",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:11",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:11",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3670.87,
+      "end_sec": 3672.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (61:12)",
+        "sv": "Lead B (61:12)"
+      },
+      "gender": "male",
+      "zh": "说说",
+      "pinyin": "shuō shuō",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:12",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3672.47,
+      "end_sec": 3673.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (61:14)",
+        "sv": "Lead A (61:14)"
+      },
+      "gender": "female",
+      "zh": "一面呢是我最好的朋友",
+      "pinyin": "yí miàn ne shì wǒ zuì hǎo de péng yǒu",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:14",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3673.73,
+      "end_sec": 3675.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (61:16)",
+        "sv": "Lead B (61:16)"
+      },
+      "gender": "male",
+      "zh": "一面呢又是我最讨厌的人",
+      "pinyin": "yí miàn ne yòu shì wǒ zuì tǎo yàn de rén",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:16",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3675.67,
+      "end_sec": 3677.73
+    },
+    {
+      "speaker": {
+        "en": "Lead A (61:18)",
+        "sv": "Lead A (61:18)"
+      },
+      "gender": "female",
+      "zh": "我要是想跟我最好的朋友在一起呢",
+      "pinyin": "wǒ yào shì xiǎng gēn wǒ zuì hǎo de péng yǒu zài yì qǐ ne",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:18",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3677.77,
+      "end_sec": 3679.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (61:20)",
+        "sv": "Lead B (61:20)"
+      },
+      "gender": "male",
+      "zh": "我就要跟最讨厌的人屈服",
+      "pinyin": "wǒ jiù yào gēn zuì tǎo yàn de rén qū fú",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:20",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3679.93,
+      "end_sec": 3681.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (61:22)",
+        "sv": "Lead A (61:22)"
+      },
+      "gender": "female",
+      "zh": "可我要不向最讨厌的人屈服呢",
+      "pinyin": "kě wǒ yào bù xiàng zuì tǎo yàn de rén qū fú ne",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:22",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3681.87,
+      "end_sec": 3683.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (61:24)",
+        "sv": "Lead B (61:24)"
+      },
+      "gender": "male",
+      "zh": "我最好的朋友就会左右为难",
+      "pinyin": "wǒ zuì hǎo de péng yǒu jiù huì zuǒ yòu wéi nán",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:24",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3683.77,
+      "end_sec": 3685.57
+    },
+    {
+      "speaker": {
+        "en": "Lead A (61:26)",
+        "sv": "Lead A (61:26)"
+      },
+      "gender": "female",
+      "zh": "你说我怎么办啊舅舅",
+      "pinyin": "nǐ shuō wǒ zěn me bàn a jiù jiù",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 61:26",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 61:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3685.67,
+      "end_sec": 3686.97
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "朋友",
+      "pos": "noun",
+      "pinyin": "péng yǒu",
+      "en": "friend",
+      "sv": "vän",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “一面呢是我最好的朋友”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “一面呢是我最好的朋友”"
+      }
+    },
+    {
+      "word": "屈服",
+      "pos": "expression",
+      "pinyin": "qū fú",
+      "en": "give in",
+      "sv": "ge efter",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我就要跟最讨厌的人屈服”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我就要跟最讨厌的人屈服”"
+      }
+    },
+    {
+      "word": "一面",
+      "pos": "noun",
+      "pinyin": "yí miàn",
+      "en": "a brief meeting / one glance",
+      "sv": "ett kort möte / en snabb träff",
+      "note": {
+        "en": "Used in《雪中春信》EP01: “一面呢是我最好的朋友”",
+        "sv": "Används i《雪中春信》avs.01: “一面呢是我最好的朋友”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3670s",
+      "start_sec": 3670,
+      "end_sec": 3687
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+        "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Confessing Feelings & Becoming Official): You are chatting with a Chinese friend in a similar situation—adapt the key line from 61:10.",
+        "scenario_sv": "Situation 1 (Confessing Feelings & Becoming Official): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 61:10.",
+        "target_pattern": "朋友",
+        "sample_zh": "交往上的问题想问你",
+        "sample_pinyin": "jiāo wǎng shàng de wèn tí xiǎng wèn nǐ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Confessing Feelings & Becoming Official): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Confessing Feelings & Becoming Official): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "一面",
+        "sample_zh": "你说我怎么办啊舅舅",
+        "sample_pinyin": "nǐ shuō wǒ zěn me bàn a jiù jiù"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Confessing Feelings & Becoming Official): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Confessing Feelings & Becoming Official): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “我要是想跟我最好的朋友在一起呢”",
+        "sv": "B. “我要是想跟我最好的朋友在一起呢”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “我要是想跟我最好的朋友在一起呢” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我要是想跟我最好的朋友在一起呢” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

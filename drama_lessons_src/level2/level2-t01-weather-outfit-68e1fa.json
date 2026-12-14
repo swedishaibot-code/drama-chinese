@@ -1,0 +1,192 @@
+{
+  "id": "level2-t01-weather-outfit-68e1fa",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 1,
+  "topic_slug": "weather-outfit",
+  "topic_title": {
+    "zh": "讨论天气与季节穿搭",
+    "en": "Weather & Seasonal Outfits"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "19:01",
+    "end_timestamp": "19:18",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 1141,
+    "youtube_end_sec": 1158,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1141s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #01 Weather & Seasonal Outfits",
+    "sv": "HSK 2-3 · Ämne #01 Weather & Seasonal Outfits"
+  },
+  "title": {
+    "en": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《兰香如故》)",
+    "sv": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《兰香如故》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (19:01–19:18)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (19:01–19:18)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《兰香如故》 EP01 (19:01–19:18) to see how native speakers handle “Weather & Seasonal Outfits”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《兰香如故》 avsnitt 01 (19:01–19:18) för att höra autentisk kinesiska kring “Weather & Seasonal Outfits”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+      "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (19:01)",
+        "sv": "Lead A (19:01)"
+      },
+      "gender": "female",
+      "zh": "谋国不忠",
+      "pinyin": "móu guó bù zhōng",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 19:01",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 19:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1141.2,
+      "end_sec": 1143.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (19:04)",
+        "sv": "Lead B (19:04)"
+      },
+      "gender": "male",
+      "zh": "着沈家满门男子皆斩",
+      "pinyin": "zhe shěn jiā mǎn mén nán zi jiē zhǎn",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 19:04",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 19:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1143.8,
+      "end_sec": 1148.16
+    },
+    {
+      "speaker": {
+        "en": "Lead A (19:09)",
+        "sv": "Lead A (19:09)"
+      },
+      "gender": "female",
+      "zh": "女眷没入教坊司为奴",
+      "pinyin": "nǚ juàn mò rù jiào fāng sī wèi nú",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 19:09",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 19:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1148.8,
+      "end_sec": 1153.24
+    },
+    {
+      "speaker": {
+        "en": "Lead B (19:15)",
+        "sv": "Lead B (19:15)"
+      },
+      "gender": "male",
+      "zh": "抄没财产入官",
+      "pinyin": "chāo mò cái chǎn rù guān",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 19:15",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 19:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1154.6,
+      "end_sec": 1158.32
+    }
+  ],
+  "vocabulary": [],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1141s",
+      "start_sec": 1141,
+      "end_sec": 1158
+    },
+    "step2_script_breakdown": {
+      "line_count": 4,
+      "key_vocab_count": 0
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+        "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Weather & Seasonal Outfits): You are chatting with a Chinese friend in a similar situation—adapt the key line from 19:01.",
+        "scenario_sv": "Situation 1 (Weather & Seasonal Outfits): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 19:01.",
+        "target_pattern": "谋国不忠",
+        "sample_zh": "谋国不忠",
+        "sample_pinyin": "móu guó bù zhōng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Weather & Seasonal Outfits): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Weather & Seasonal Outfits): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "抄没财产入官",
+        "sample_zh": "抄没财产入官",
+        "sample_pinyin": "chāo mò cái chǎn rù guān"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Weather & Seasonal Outfits): Which line from《兰香如故》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Weather & Seasonal Outfits): Vilken replik ur《兰香如故》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “女眷没入教坊司为奴”",
+        "sv": "A. “女眷没入教坊司为奴”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “女眷没入教坊司为奴” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “女眷没入教坊司为奴” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

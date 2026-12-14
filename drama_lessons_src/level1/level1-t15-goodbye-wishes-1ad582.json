@@ -1,0 +1,254 @@
+{
+  "id": "level1-t15-goodbye-wishes-1ad582",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 15,
+  "topic_slug": "goodbye-wishes",
+  "topic_title": {
+    "zh": "告别与祝福",
+    "en": "Goodbyes & Good Wishes"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "27:49",
+    "end_timestamp": "28:05",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1669,
+    "youtube_end_sec": 1685,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1669s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #15 Goodbyes & Good Wishes",
+    "sv": "HSK 1 · Ämne #15 Goodbyes & Good Wishes"
+  },
+  "title": {
+    "en": "#15 告别与祝福 · Goodbyes & Good Wishes (《River of No Return》)",
+    "sv": "#15 告别与祝福 · Goodbyes & Good Wishes (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (27:49–28:05)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (27:49–28:05)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (27:49–28:05) to see how native speakers handle “Goodbyes & Good Wishes”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (27:49–28:05) för att höra autentisk kinesiska kring “Goodbyes & Good Wishes”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Goodbyes & Good Wishes",
+      "sv": "🏮 Kulturanteckning · Goodbyes & Good Wishes"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (告别与祝福): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (告别与祝福): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (27:49)",
+        "sv": "Lead A (27:49)"
+      },
+      "gender": "female",
+      "zh": "我們過的",
+      "pinyin": "wǒ men guò de",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 27:49",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 27:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1669.4,
+      "end_sec": 1670.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:50)",
+        "sv": "Lead B (27:50)"
+      },
+      "gender": "male",
+      "zh": "還是睜眼砍柴",
+      "pinyin": "hái shì zhēng yǎn kǎn chái",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 27:50",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 27:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1670.48,
+      "end_sec": 1672.12
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:52)",
+        "sv": "Lead A (27:52)"
+      },
+      "gender": "female",
+      "zh": "閉眼睡覺的日子",
+      "pinyin": "bì yǎn shuì jué de rì zi",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 27:52",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 27:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1672.28,
+      "end_sec": 1673.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:55)",
+        "sv": "Lead B (27:55)"
+      },
+      "gender": "male",
+      "zh": "如若真有人把這苦日子給勻開了",
+      "pinyin": "rú ruò zhēn yǒu rén bǎ zhè kǔ rì zi gěi yún kāi le",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 27:55",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 27:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1674.64,
+      "end_sec": 1677.56
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:58)",
+        "sv": "Lead A (27:58)"
+      },
+      "gender": "female",
+      "zh": "讓百姓都過舒坦的日子",
+      "pinyin": "ràng bǎi xìng dōu guò shū tǎn de rì zi",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 27:58",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 27:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1677.76,
+      "end_sec": 1680.84
+    },
+    {
+      "speaker": {
+        "en": "Lead B (28:01)",
+        "sv": "Lead B (28:01)"
+      },
+      "gender": "male",
+      "zh": "你說誰又會想鬧事呢",
+      "pinyin": "nǐ shuō shuí yòu huì xiǎng nào shì ne",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 28:01",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 28:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1681.16,
+      "end_sec": 1684.6
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "日子",
+      "pos": "noun",
+      "pinyin": "rì zi",
+      "en": "day",
+      "sv": "dag",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “閉眼睡覺的日子”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “閉眼睡覺的日子”"
+      }
+    },
+    {
+      "word": "們過",
+      "pos": "expression",
+      "pinyin": "men guò",
+      "en": "we live",
+      "sv": "vi lever",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “我們過的”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “我們過的”"
+      }
+    },
+    {
+      "word": "睜眼",
+      "pos": "expression",
+      "pinyin": "zhēng yǎn",
+      "en": "open one's eyes",
+      "sv": "öppna ögonen",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “還是睜眼砍柴”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “還是睜眼砍柴”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1669s",
+      "start_sec": 1669,
+      "end_sec": 1685
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Goodbyes & Good Wishes",
+        "sv": "🏮 Kulturanteckning · Goodbyes & Good Wishes"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (告别与祝福): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (告别与祝福): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Goodbyes & Good Wishes): You are chatting with a Chinese friend in a similar situation—adapt the key line from 27:49.",
+        "scenario_sv": "Situation 1 (Goodbyes & Good Wishes): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 27:49.",
+        "target_pattern": "日子",
+        "sample_zh": "我們過的",
+        "sample_pinyin": "wǒ men guò de"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Goodbyes & Good Wishes): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Goodbyes & Good Wishes): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "睜眼",
+        "sample_zh": "你說誰又會想鬧事呢",
+        "sample_pinyin": "nǐ shuō shuí yòu huì xiǎng nào shì ne"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Goodbyes & Good Wishes): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Goodbyes & Good Wishes): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “如若真有人把這苦日子給勻開了”",
+        "sv": "B. “如若真有人把這苦日子給勻開了”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “如若真有人把這苦日子給勻開了” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “如若真有人把這苦日子給勻開了” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

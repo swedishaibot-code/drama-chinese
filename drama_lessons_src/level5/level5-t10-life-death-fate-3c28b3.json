@@ -1,0 +1,240 @@
+{
+  "id": "level5-t10-life-death-fate-3c28b3",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 10,
+  "topic_slug": "life-death-fate",
+  "topic_title": {
+    "zh": "生死观与宿命感探讨",
+    "en": "Views on Life, Death & Destiny"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "26:45",
+    "end_timestamp": "27:01",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1605,
+    "youtube_end_sec": 1621,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1605s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #10 Views on Life, Death & Destiny",
+    "sv": "HSK 6+ · Ämne #10 Views on Life, Death & Destiny"
+  },
+  "title": {
+    "en": "#10 生死观与宿命感探讨 · Views on Life, Death & Destiny (《River of No Return》)",
+    "sv": "#10 生死观与宿命感探讨 · Views on Life, Death & Destiny (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (26:45–27:01)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (26:45–27:01)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (26:45–27:01) to see how native speakers handle “Views on Life, Death & Destiny”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (26:45–27:01) för att höra autentisk kinesiska kring “Views on Life, Death & Destiny”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Views on Life, Death & Destiny",
+      "sv": "🏮 Kulturanteckning · Views on Life, Death & Destiny"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (生死观与宿命感探讨): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (生死观与宿命感探讨): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (26:46)",
+        "sv": "Lead A (26:46)"
+      },
+      "gender": "female",
+      "zh": "你也信鐵公嗎",
+      "pinyin": "nǐ yě xìn tiě gōng ma",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 26:46",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 26:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1605.8,
+      "end_sec": 1606.84
+    },
+    {
+      "speaker": {
+        "en": "Lead B (26:50)",
+        "sv": "Lead B (26:50)"
+      },
+      "gender": "male",
+      "zh": "信與不信都是個念想罷了",
+      "pinyin": "xìn yǔ bù xìn dōu shì gè niàn xiǎng bà le",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 26:50",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 26:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1609.6,
+      "end_sec": 1612.44
+    },
+    {
+      "speaker": {
+        "en": "Lead A (26:53)",
+        "sv": "Lead A (26:53)"
+      },
+      "gender": "female",
+      "zh": "鐵公在最難的時候就想著老百姓",
+      "pinyin": "tiě gōng zài zuì nán de shí hòu jiù xiǎng zhù lǎo bǎi xìng",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 26:53",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 26:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1613.2,
+      "end_sec": 1615.88
+    },
+    {
+      "speaker": {
+        "en": "Lead B (26:56)",
+        "sv": "Lead B (26:56)"
+      },
+      "gender": "male",
+      "zh": "為老百姓而死",
+      "pinyin": "wèi lǎo bǎi xìng ér sǐ",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 26:56",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 26:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1616.16,
+      "end_sec": 1617.68
+    },
+    {
+      "speaker": {
+        "en": "Lead A (26:59)",
+        "sv": "Lead A (26:59)"
+      },
+      "gender": "female",
+      "zh": "我們呢也做不了什麼",
+      "pinyin": "wǒ men ne yě zuò bù liǎo shén me",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 26:59",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 26:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1618.6,
+      "end_sec": 1620.92
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "什麼",
+      "pos": "noun",
+      "pinyin": "shén me",
+      "en": "what",
+      "sv": "vad",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “我們呢也做不了什麼”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “我們呢也做不了什麼”"
+      }
+    },
+    {
+      "word": "信鐵公嗎",
+      "pos": "expression",
+      "pinyin": "xìn tiě gōng ma",
+      "en": "believe in Lord Tie?",
+      "sv": "tror på herr Tie?",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “你也信鐵公嗎”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “你也信鐵公嗎”"
+      }
+    },
+    {
+      "word": "著老百姓",
+      "pos": "expression",
+      "pinyin": "zhù lǎo bǎi xìng",
+      "en": "about the common people",
+      "sv": "om vanligt folk",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “鐵公在最難的時候就想著老百姓”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “鐵公在最難的時候就想著老百姓”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1605s",
+      "start_sec": 1605,
+      "end_sec": 1621
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Views on Life, Death & Destiny",
+        "sv": "🏮 Kulturanteckning · Views on Life, Death & Destiny"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (生死观与宿命感探讨): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (生死观与宿命感探讨): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Views on Life, Death & Destiny): You are chatting with a Chinese friend in a similar situation—adapt the key line from 26:45.",
+        "scenario_sv": "Situation 1 (Views on Life, Death & Destiny): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 26:45.",
+        "target_pattern": "什麼",
+        "sample_zh": "你也信鐵公嗎",
+        "sample_pinyin": "nǐ yě xìn tiě gōng ma"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Views on Life, Death & Destiny): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Views on Life, Death & Destiny): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "著老百姓",
+        "sample_zh": "我們呢也做不了什麼",
+        "sample_pinyin": "wǒ men ne yě zuò bù liǎo shén me"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “你也信鐵公嗎”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “你也信鐵公嗎”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “信與不信都是個念想罷了”",
+        "sv": "A. “信與不信都是個念想罷了”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “我现在很忙，改天再说吧。”",
+        "sv": "C. “我现在很忙，改天再说吧。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “你也信鐵公嗎”, the reply is “信與不信都是個念想罷了”.",
+      "sv": "Precis! Direkt efter “你也信鐵公嗎” kommer svaret “信與不信都是個念想罷了”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “你也信鐵公嗎” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “你也信鐵公嗎” i ljudklippet."
+    }
+  }
+}

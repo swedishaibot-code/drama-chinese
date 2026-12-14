@@ -1,0 +1,229 @@
+{
+  "id": "level2-t14-comparing-choices-47a4b1",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 14,
+  "topic_slug": "comparing-choices",
+  "topic_title": {
+    "zh": "比较与做选择",
+    "en": "Comparing & Making Choices"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "26:57",
+    "end_timestamp": "27:13",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 1617,
+    "youtube_end_sec": 1633,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1617s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #14 Comparing & Making Choices",
+    "sv": "HSK 2-3 · Ämne #14 Comparing & Making Choices"
+  },
+  "title": {
+    "en": "Deep Apologies: Between This Life and the Next",
+    "sv": "Djup ånger: Mellan detta liv och nästa"
+  },
+  "subtitle": {
+    "en": "Contrasting lifetimes to express overwhelming gratitude and guilt",
+    "sv": "Att kontrastera livstider för att uttrycka överväldigande skuld och tacksamhet"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "Holding back profound sorrow, the speaker pays solemn respects to departed loved ones, acknowledging a heavy family debt that cannot be undone.",
+    "sv": "Med djup återhållen sorg tar talaren ett sista högtidligt farväl av sina anhöriga och erkänner en tung familjeskuld som inte går att gottgöra."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "The Karmic Weight of '今生' vs '来世'",
+      "sv": "Den karmiska tyngden i '今生' kontra '来世'"
+    },
+    "body": {
+      "en": "In Chinese narrative culture, contrasting '今生' (this lifetime) with '来世' (the next life) is the ultimate way to express unpayable gratitude or irredeemable guilt. Saying '来世再偿还' (I will repay you in the next life) acknowledges that no apology in the present world is sufficient, invoking karmic reincarnation (轮回) to promise eternal loyalty or amends.",
+      "sv": "I kinesisk berättartradition är kontrasten mellan '今生' (detta liv) och '来世' (nästa liv) det ultimata sättet att uttrycka oåterkallelig skuld eller gränslös tacksamhet. Att säga '来世再偿还' (jag ska återgälda det i nästa liv) visar att ingen ursäkt i denna värld räcker till, och åkallar tron på reinkarnation (轮回) för att lova evig försoning."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Shen Yue",
+        "sv": "Shen Yue"
+      },
+      "gender": "male",
+      "zh": "母亲",
+      "pinyin": "mǔ qīn",
+      "en": "Mother...",
+      "sv": "Mor...",
+      "acting_cue": "choked with grief, voice barely above a whisper",
+      "start_sec": 1617.04,
+      "end_sec": 1618.04
+    },
+    {
+      "speaker": {
+        "en": "Shen Yue",
+        "sv": "Shen Yue"
+      },
+      "gender": "male",
+      "zh": "让我送你们最后一程",
+      "pinyin": "ràng wǒ sòng nǐ men zuì hòu yī chéng",
+      "en": "Let me see you off on your final journey.",
+      "sv": "Låt mig följa er den allra sista biten.",
+      "acting_cue": "bowing solemnly with deep reverence",
+      "start_sec": 1619.68,
+      "end_sec": 1622.36
+    },
+    {
+      "speaker": {
+        "en": "Shen Yue",
+        "sv": "Shen Yue"
+      },
+      "gender": "male",
+      "zh": "今生是我们沈家对不起你们",
+      "pinyin": "jīn shēng shì wǒ men shěn jiā duì bù qǐ nǐ men",
+      "en": "In this lifetime, our Shen family has deeply wronged you.",
+      "sv": "I det här livet har vår familj Shen verkligen svikit er.",
+      "acting_cue": "heavy with remorse and solemn responsibility",
+      "start_sec": 1623.08,
+      "end_sec": 1627.24
+    },
+    {
+      "speaker": {
+        "en": "Shen Yue",
+        "sv": "Shen Yue"
+      },
+      "gender": "male",
+      "zh": "来世",
+      "pinyin": "lái shì",
+      "en": "In the next life...",
+      "sv": "I nästa liv...",
+      "acting_cue": "pausing with steady, resolute conviction",
+      "start_sec": 1628.32,
+      "end_sec": 1629.4
+    },
+    {
+      "speaker": {
+        "en": "Shen Yue",
+        "sv": "Shen Yue"
+      },
+      "gender": "male",
+      "zh": "再偿还",
+      "pinyin": "zài cháng huán",
+      "en": "...we will make it up to you.",
+      "sv": "...ska vi betala tillbaka vår skuld.",
+      "acting_cue": "kneeling down with absolute solemnity",
+      "start_sec": 1631.12,
+      "end_sec": 1632.6
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "母亲",
+      "pos": "noun",
+      "pinyin": "mǔ qīn",
+      "en": "mother",
+      "sv": "mor, mamma",
+      "note": {
+        "en": "Formal nominal address for 'mother', carrying far greater gravity and formal respect than colloquial '妈妈' (māma).",
+        "sv": "Formellt substantiv för 'mor', med betydligt mer vördnad och allvar än det vardagliga '妈妈' (māma)."
+      }
+    },
+    {
+      "word": "今生",
+      "pos": "noun",
+      "pinyin": "jīn shēng",
+      "en": "this life; this lifetime",
+      "sv": "detta liv; den nuvarande livstiden",
+      "note": {
+        "en": "Temporal noun referring to one's present existence in mortal life; often paired antithetically with '来世' in dramatic speeches.",
+        "sv": "Tidsrelaterat substantiv som syftar på det nuvarande livet på jorden; paras ofta dramatiskt ihop med '来世'."
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1617s",
+      "start_sec": 1617,
+      "end_sec": 1633
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "The Karmic Weight of '今生' vs '来世'",
+        "sv": "Den karmiska tyngden i '今生' kontra '来世'"
+      },
+      "body": {
+        "en": "In Chinese narrative culture, contrasting '今生' (this lifetime) with '来世' (the next life) is the ultimate way to express unpayable gratitude or irredeemable guilt. Saying '来世再偿还' (I will repay you in the next life) acknowledges that no apology in the present world is sufficient, invoking karmic reincarnation (轮回) to promise eternal loyalty or amends.",
+        "sv": "I kinesisk berättartradition är kontrasten mellan '今生' (detta liv) och '来世' (nästa liv) det ultimata sättet att uttrycka oåterkallelig skuld eller gränslös tacksamhet. Att säga '来世再偿还' (jag ska återgälda det i nästa liv) visar att ingen ursäkt i denna värld räcker till, och åkallar tron på reinkarnation (轮回) för att lova evig försoning."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Apologizing deeply to a close friend when you must decline a vital plan, promising to treat them next time without fail.",
+        "scenario_sv": "Ber djupt om ursäkt till en nära vän när du måste ställa in en viktig träff och lovar dyrt och heligt att bjuda nästa gång.",
+        "target_pattern": "这次是我对不起你，下次...",
+        "sample_zh": "这次是我对不起你，下次我一定补上！",
+        "sample_pinyin": "Zhè cì shì wǒ duìbuqǐ nǐ, xià cì wǒ yīdìng bǔ shàng!"
+      },
+      {
+        "scenario_en": "Expressing deep gratitude to a colleague who worked overtime to cover for you, acknowledging you owe them a huge favor.",
+        "scenario_sv": "Uttrycker djup tacksamhet till en kollega som jobbade över för att hjälpa dig och erkänner att du står i stor tacksamhetsskuld.",
+        "target_pattern": "我欠你一个人情，以后...",
+        "sample_zh": "今天太感谢你了，我欠你一个人情，以后有事随时找我。",
+        "sample_pinyin": "Jīntiān tài gǎnxiè nǐ le, wǒ qiàn nǐ yī gè rénqíng, yǐhòu yǒushì suíshí zhǎo wǒ."
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Why does the speaker contrast '今生' (this life) with '来世' (the next life) in this context?",
+      "sv": "Varför kontrasterar talaren '今生' (detta liv) med '来世' (nästa liv) i detta sammanhang?"
+    },
+    "options": [
+      {
+        "en": "He is attempting to dodge immediate punishment by postponing his apology.",
+        "sv": "Han försöker undkomma omedelbart straff genom att skjuta upp sin ursäkt."
+      },
+      {
+        "en": "He is conveying that the family's guilt is too massive to be remedied in a single lifetime.",
+        "sv": "Han visar att familjens skuld är alltför överväldigande för att någonsin kunna gottgöras under en enda livstid."
+      },
+      {
+        "en": "He is asking the listeners to choose between financial compensation now or in the future.",
+        "sv": "Han ber lyssnarna välja mellan ekonomisk ersättning nu eller i framtiden."
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "In Chinese culture, pairing '今生对不起' with '来世再偿还' is a dramatic idiom of utmost remorse, acknowledging that the debt of harm or sorrow is so profound that even this entire lifetime is not enough to make amends.",
+      "sv": "I kinesisk tradition är kombinationen av '今生对不起' och '来世再偿还' ett starkt känslouttryck som markerar att skulden är så enorm att inte ens en hel livstid räcker till för att ställa allt till rätta."
+    },
+    "retry_hint": {
+      "en": "Consider how traditional beliefs in reincarnation amplify emotional weight when someone cannot fix a tragedy in their current lifetime.",
+      "sv": "Tänk på hur tron på reinkarnation förstärker allvaret när någon inser att en tragedi är omöjlig att gottgöra under detta jordeliv."
+    }
+  }
+}

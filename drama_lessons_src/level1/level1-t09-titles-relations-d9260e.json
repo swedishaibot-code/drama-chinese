@@ -1,0 +1,240 @@
+{
+  "id": "level1-t09-titles-relations-d9260e",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 9,
+  "topic_slug": "titles-relations",
+  "topic_title": {
+    "zh": "称呼与人物关系",
+    "en": "Titles & Relationships"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "36:50",
+    "end_timestamp": "37:06",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 2210,
+    "youtube_end_sec": 2226,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2210s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #09 Titles & Relationships",
+    "sv": "HSK 1 · Ämne #09 Titles & Relationships"
+  },
+  "title": {
+    "en": "#09 称呼与人物关系 · Titles & Relationships (《雪中春信》)",
+    "sv": "#09 称呼与人物关系 · Titles & Relationships (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (36:50–37:06)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (36:50–37:06)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (36:50–37:06) to see how native speakers handle “Titles & Relationships”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (36:50–37:06) för att höra autentisk kinesiska kring “Titles & Relationships”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Titles & Relationships",
+      "sv": "🏮 Kulturanteckning · Titles & Relationships"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (称呼与人物关系): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (称呼与人物关系): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (36:51)",
+        "sv": "Lead A (36:51)"
+      },
+      "gender": "female",
+      "zh": "到办公室来见我",
+      "pinyin": "dào bàn gōng shì lái jiàn wǒ",
+      "en": "[Titles & Relationships] Authentic line at 36:51",
+      "sv": "[Titles & Relationships] Autentisk replik vid 36:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2210.57,
+      "end_sec": 2211.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (36:56)",
+        "sv": "Lead B (36:56)"
+      },
+      "gender": "male",
+      "zh": "老师再见",
+      "pinyin": "lǎo shī zài jiàn",
+      "en": "[Titles & Relationships] Authentic line at 36:56",
+      "sv": "[Titles & Relationships] Autentisk replik vid 36:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2215.77,
+      "end_sec": 2216.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (37:00)",
+        "sv": "Lead A (37:00)"
+      },
+      "gender": "female",
+      "zh": "师太我警告你啊",
+      "pinyin": "shī tài wǒ jǐng gào nǐ a",
+      "en": "[Titles & Relationships] Authentic line at 37:00",
+      "sv": "[Titles & Relationships] Autentisk replik vid 37:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2220.47,
+      "end_sec": 2221.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (37:03)",
+        "sv": "Lead B (37:03)"
+      },
+      "gender": "male",
+      "zh": "我可有秘密武器",
+      "pinyin": "wǒ kě yǒu mì mì wǔ qì",
+      "en": "[Titles & Relationships] Authentic line at 37:03",
+      "sv": "[Titles & Relationships] Autentisk replik vid 37:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2222.97,
+      "end_sec": 2224.1
+    },
+    {
+      "speaker": {
+        "en": "Lead A (37:04)",
+        "sv": "Lead A (37:04)"
+      },
+      "gender": "female",
+      "zh": "你别拿着鸡毛当令箭",
+      "pinyin": "nǐ bié ná zhe jī máo dāng lìng jiàn",
+      "en": "[Titles & Relationships] Authentic line at 37:04",
+      "sv": "[Titles & Relationships] Autentisk replik vid 37:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2224.1,
+      "end_sec": 2225.57
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "办公室",
+      "pos": "noun",
+      "pinyin": "bàn gōng shì",
+      "en": "office",
+      "sv": "kontor",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “到办公室来见我”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “到办公室来见我”"
+      }
+    },
+    {
+      "word": "老师",
+      "pos": "noun",
+      "pinyin": "lǎo shī",
+      "en": "High-freq noun (老师)",
+      "sv": "Högfrekvent substantiv (老师)",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “老师再见”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “老师再见”"
+      }
+    },
+    {
+      "word": "秘密武器",
+      "pos": "noun",
+      "pinyin": "mì mì wǔ qì",
+      "en": "secret weapon",
+      "sv": "hemligt vapen",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我可有秘密武器”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我可有秘密武器”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2210s",
+      "start_sec": 2210,
+      "end_sec": 2226
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Titles & Relationships",
+        "sv": "🏮 Kulturanteckning · Titles & Relationships"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (称呼与人物关系): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (称呼与人物关系): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Titles & Relationships): You are chatting with a Chinese friend in a similar situation—adapt the key line from 36:50.",
+        "scenario_sv": "Situation 1 (Titles & Relationships): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 36:50.",
+        "target_pattern": "办公室",
+        "sample_zh": "到办公室来见我",
+        "sample_pinyin": "dào bàn gōng shì lái jiàn wǒ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Titles & Relationships): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Titles & Relationships): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "秘密武器",
+        "sample_zh": "你别拿着鸡毛当令箭",
+        "sample_pinyin": "nǐ bié ná zhe jī máo dāng lìng jiàn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Titles & Relationships): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Titles & Relationships): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “师太我警告你啊”",
+        "sv": "B. “师太我警告你啊”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “师太我警告你啊” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “师太我警告你啊” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

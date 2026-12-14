@@ -1,0 +1,1148 @@
+{
+  "世子": {
+    "en": "heir apparent to a princedom",
+    "sv": "tronföljare / arvsprins",
+    "pinyin": "",
+    "category": "古装宗族"
+  },
+  "丹炉": {
+    "en": "alchemy furnace",
+    "sv": "alkemiugn",
+    "pinyin": "",
+    "category": "仙侠修真"
+  },
+  "习惯": {
+    "en": "habits",
+    "sv": "vanor&#x0D;",
+    "pinyin": "xí guàn",
+    "category": "drama:晴天遇暴雨"
+  },
+  "书院": {
+    "en": "academy / classical school",
+    "sv": "akademi / skola",
+    "pinyin": "",
+    "category": "古装文化"
+  },
+  "人情世故": {
+    "en": "social etiquette and worldly wisdom",
+    "sv": "socialt samspel och livserfarenhet",
+    "pinyin": "",
+    "category": "现代处世"
+  },
+  "仙丹": {
+    "en": "elixir of immortality",
+    "sv": "odödlighetselixir",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "代沟": {
+    "en": "generation gap",
+    "sv": "generationsklyfta",
+    "pinyin": "",
+    "category": "现代家庭"
+  },
+  "优惠券": {
+    "en": "coupon / voucher",
+    "sv": "kupong / rabattkod",
+    "pinyin": "",
+    "category": "现代消费"
+  },
+  "会议室": {
+    "en": "meeting room",
+    "sv": "mötesrum",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "体检": {
+    "en": "health checkup",
+    "sv": "hälsokontroll",
+    "pinyin": "",
+    "category": "现代健康"
+  },
+  "体面": {
+    "en": "dignity / decency",
+    "sv": "värdighet / anständighet",
+    "pinyin": "",
+    "category": "现代处世"
+  },
+  "侠义": {
+    "en": "chivalry / sense of justice",
+    "sv": "ridderlighet / rättvisa",
+    "pinyin": "",
+    "category": "武侠精神"
+  },
+  "侠客": {
+    "en": "chivalrous knight-errant",
+    "sv": "ridderlig vandringsman",
+    "pinyin": "",
+    "category": "古装江湖"
+  },
+  "俸禄": {
+    "en": "official salary / stipend",
+    "sv": "ämbetslön",
+    "pinyin": "",
+    "category": "古装官场"
+  },
+  "健身房": {
+    "en": "gym / fitness center",
+    "sv": "gym",
+    "pinyin": "",
+    "category": "现代健康"
+  },
+  "元神": {
+    "en": "primordial spirit / soul",
+    "sv": "ursprungsande / själ",
+    "pinyin": "",
+    "category": "仙侠修真"
+  },
+  "兄弟": {
+    "en": "brother / close male friend",
+    "sv": "bror / nära vän",
+    "pinyin": "",
+    "category": "现代社交"
+  },
+  "充电宝": {
+    "en": "power bank",
+    "sv": "powerbank",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "公司": {
+    "en": "company / office",
+    "sv": "företag / kontor",
+    "pinyin": "",
+    "category": "drama:晴天遇暴雨"
+  },
+  "兵符": {
+    "en": "military tally",
+    "sv": "militärt sigill / fälttecken",
+    "pinyin": "",
+    "category": "古装军事"
+  },
+  "典故": {
+    "en": "literary allusion / classical reference",
+    "sv": "litterär anspelning",
+    "pinyin": "",
+    "category": "文言文化"
+  },
+  "内力": {
+    "en": "internal energy / martial power",
+    "sv": "inre energi",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "军饷": {
+    "en": "military pay / provisions",
+    "sv": "militär sold och proviant",
+    "pinyin": "",
+    "category": "古装军事"
+  },
+  "冷宫": {
+    "en": "cold palace",
+    "sv": "det kalla palatset",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "冷战": {
+    "en": "silent treatment / cold war",
+    "sv": "tystnad / kallt krig",
+    "pinyin": "",
+    "category": "现代情感"
+  },
+  "凤冠": {
+    "en": "phoenix coronet",
+    "sv": "fenixkrona",
+    "pinyin": "",
+    "category": "古装服饰"
+  },
+  "凤印": {
+    "en": "empress's seal",
+    "sv": "kejsarinnans sigill",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "分寸": {
+    "en": "sense of propriety / discretion",
+    "sv": "omdöme / fingertoppskänsla",
+    "pinyin": "",
+    "category": "现代处世"
+  },
+  "刚正不阿": {
+    "en": "upright and incorruptible",
+    "sv": "rättrådig och omutlig",
+    "pinyin": "",
+    "category": "文言成语"
+  },
+  "刺客": {
+    "en": "assassin",
+    "sv": "lönnmördare",
+    "pinyin": "",
+    "category": "古装权谋"
+  },
+  "前尘": {
+    "en": "past events / former life",
+    "sv": "det förflutna / tidigare liv",
+    "pinyin": "",
+    "category": "文言意象"
+  },
+  "剑谱": {
+    "en": "sword manual",
+    "sv": "svärdsmanual",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "加班": {
+    "en": "overtime work",
+    "sv": "övertid",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "勇气": {
+    "en": "courage",
+    "sv": "mod",
+    "pinyin": "",
+    "category": "现代成长"
+  },
+  "卷宗": {
+    "en": "case file / dossier",
+    "sv": "ärendeakt / dokumentation",
+    "pinyin": "",
+    "category": "古装探案"
+  },
+  "原生家庭": {
+    "en": "family of origin",
+    "sv": "ursprungsfamilj",
+    "pinyin": "",
+    "category": "现代家庭"
+  },
+  "发簪": {
+    "en": "hairpin",
+    "sv": "hårnål",
+    "pinyin": "",
+    "category": "古装器物"
+  },
+  "口碑": {
+    "en": "reputation / word of mouth",
+    "sv": "rykte / mun-till-mun",
+    "pinyin": "",
+    "category": "现代商业"
+  },
+  "合卺酒": {
+    "en": "nuptial wine cup",
+    "sv": "bröllopsvin",
+    "pinyin": "",
+    "category": "古装婚嫁"
+  },
+  "合同": {
+    "en": "contract",
+    "sv": "kontrakt",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "品牌": {
+    "en": "brand",
+    "sv": "varumärke",
+    "pinyin": "",
+    "category": "现代商业"
+  },
+  "唠叨": {
+    "en": "Nagging",
+    "sv": "Tjatig",
+    "pinyin": "láo dāo",
+    "category": "drama:晴天遇暴雨"
+  },
+  "回忆": {
+    "en": "memory / recollection",
+    "sv": "minne",
+    "pinyin": "",
+    "category": "现代情感"
+  },
+  "因果": {
+    "en": "karma / cause and effect",
+    "sv": "karma / orsak och verkan",
+    "pinyin": "",
+    "category": "文言哲学"
+  },
+  "圣旨": {
+    "en": "imperial edict",
+    "sv": "kejsarpåbud",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "地铁站": {
+    "en": "subway station",
+    "sv": "tunnelbanestation",
+    "pinyin": "",
+    "category": "现代通勤"
+  },
+  "城楼": {
+    "en": "gate tower of a city wall",
+    "sv": "stadsmurstornet",
+    "pinyin": "",
+    "category": "古装建筑"
+  },
+  "墨宝": {
+    "en": "calligraphy or painting by a master",
+    "sv": "mästerlig kalligrafi",
+    "pinyin": "",
+    "category": "文言文化"
+  },
+  "处方": {
+    "en": "medical prescription",
+    "sv": "recept",
+    "pinyin": "",
+    "category": "现代健康"
+  },
+  "外卖员": {
+    "en": "delivery rider / courier",
+    "sv": "budförare",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "大牢": {
+    "en": "imperial prison / dungeon",
+    "sv": "fängelsehåla",
+    "pinyin": "",
+    "category": "古装探案"
+  },
+  "天命": {
+    "en": "destiny / Mandate of Heaven",
+    "sv": "öde / himlens mandat",
+    "pinyin": "",
+    "category": "文言哲学"
+  },
+  "太医": {
+    "en": "imperial physician",
+    "sv": "hovläkare",
+    "pinyin": "",
+    "category": "古装医术"
+  },
+  "太监": {
+    "en": "eunuch",
+    "sv": "eunuck",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "奏折": {
+    "en": "memorial to the throne",
+    "sv": "inlagor till tronen",
+    "pinyin": "",
+    "category": "古装官场"
+  },
+  "女孩": {
+    "en": "Girl",
+    "sv": "Flicka",
+    "pinyin": "nǚ hái",
+    "category": "drama:晴天遇暴雨"
+  },
+  "婚礼": {
+    "en": "wedding ceremony",
+    "sv": "bröllop",
+    "pinyin": "",
+    "category": "现代婚恋"
+  },
+  "嫁妆": {
+    "en": "dowry",
+    "sv": "hemgift",
+    "pinyin": "",
+    "category": "古装婚嫁"
+  },
+  "嫡女": {
+    "en": "legitimate daughter of primary wife",
+    "sv": "huvudhustruns dotter",
+    "pinyin": "",
+    "category": "古装宗族"
+  },
+  "存款": {
+    "en": "savings / bank deposit",
+    "sv": "sparande / insättning",
+    "pinyin": "",
+    "category": "现代理财"
+  },
+  "孩子": {
+    "en": "Child*",
+    "sv": "Barn",
+    "pinyin": "",
+    "category": "drama:晴天遇暴雨"
+  },
+  "安全感": {
+    "en": "sense of security",
+    "sv": "trygghetskänsla",
+    "pinyin": "",
+    "category": "现代情感"
+  },
+  "宗门": {
+    "en": "sect / martial or cultivation clan",
+    "sv": "klan / skola",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "官银": {
+    "en": "official silver ingot",
+    "sv": "statligt silver",
+    "pinyin": "",
+    "category": "古装官场"
+  },
+  "客栈": {
+    "en": "inn / tavern",
+    "sv": "värdshus",
+    "pinyin": "",
+    "category": "古装出行"
+  },
+  "室友": {
+    "en": "roommate / flatmate",
+    "sv": "rumskamrat",
+    "pinyin": "",
+    "category": "现代居住"
+  },
+  "宿命": {
+    "en": "predestined fate",
+    "sv": "förutbestämt öde",
+    "pinyin": "",
+    "category": "文言哲学"
+  },
+  "宿敌": {
+    "en": "arch-enemy / sworn rival",
+    "sv": "ärkefiende",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "密函": {
+    "en": "secret letter",
+    "sv": "hemligt brev",
+    "pinyin": "",
+    "category": "古装权谋"
+  },
+  "密室": {
+    "en": "secret chamber",
+    "sv": "hemligt rum",
+    "pinyin": "",
+    "category": "古装悬疑"
+  },
+  "密码": {
+    "en": "password / code",
+    "sv": "lösenord / kod",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "尘缘": {
+    "en": "worldly ties / mortal attachment",
+    "sv": "världsliga band",
+    "pinyin": "",
+    "category": "文言意象"
+  },
+  "山河": {
+    "en": "mountains and rivers / land",
+    "sv": "berg och floder / rike",
+    "pinyin": "",
+    "category": "文言意象"
+  },
+  "工位": {
+    "en": "workstation / desk",
+    "sv": "arbetsplats",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "师兄": {
+    "en": "senior male fellow disciple",
+    "sv": "äldre manlig kurskamrat",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "师姐": {
+    "en": "senior female fellow disciple",
+    "sv": "äldre kvinnlig kurskamrat",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "师父": {
+    "en": "master / mentor",
+    "sv": "mästare / läromästare",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "帝王": {
+    "en": "emperor / monarch",
+    "sv": "kejsare / monark",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "底线": {
+    "en": "bottom line / non-negotiable limit",
+    "sv": "smärtgräns",
+    "pinyin": "",
+    "category": "现代处世"
+  },
+  "府邸": {
+    "en": "residence / mansion",
+    "sv": "herrgård / residens",
+    "pinyin": "",
+    "category": "古装建筑"
+  },
+  "庶女": {
+    "en": "daughter of concubine",
+    "sv": "bihustruns dotter",
+    "pinyin": "",
+    "category": "古装宗族"
+  },
+  "建明": {
+    "en": "Jianming",
+    "sv": "Jianming",
+    "pinyin": "jiàn míng",
+    "category": "drama:晴天遇暴雨"
+  },
+  "彩礼": {
+    "en": "bride price / betrothal gift",
+    "sv": "brudpris / gåva",
+    "pinyin": "",
+    "category": "现代婚恋"
+  },
+  "徒弟": {
+    "en": "disciple / apprentice",
+    "sv": "lärling",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "御书房": {
+    "en": "imperial study",
+    "sv": "kejsarens studerkammare",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "志士": {
+    "en": "person of high ideals / patriot",
+    "sv": "idealist / patriot",
+    "pinyin": "",
+    "category": "文言人物"
+  },
+  "快递柜": {
+    "en": "parcel locker",
+    "sv": "paketbox",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "性价比": {
+    "en": "cost-performance ratio / value for money",
+    "sv": "prisvärde",
+    "pinyin": "",
+    "category": "现代消费"
+  },
+  "恩怨": {
+    "en": "grudges and debts / love and hate",
+    "sv": "gammalt agg och skulder",
+    "pinyin": "",
+    "category": "武侠江湖"
+  },
+  "悬案": {
+    "en": "unsolved case / mystery",
+    "sv": "olöst fall",
+    "pinyin": "",
+    "category": "古装悬疑"
+  },
+  "戏台": {
+    "en": "opera stage",
+    "sv": "teaterscen",
+    "pinyin": "",
+    "category": "古装文化"
+  },
+  "房租": {
+    "en": "rent",
+    "sv": "hyra",
+    "pinyin": "",
+    "category": "现代居住"
+  },
+  "房贷": {
+    "en": "mortgage loan",
+    "sv": "bolån",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "执念": {
+    "en": "obsession / lingering attachment",
+    "sv": "fixering / starkt begär",
+    "pinyin": "",
+    "category": "文言哲学"
+  },
+  "折扇": {
+    "en": "folding fan",
+    "sv": "solfjäder",
+    "pinyin": "",
+    "category": "古装器物"
+  },
+  "报销": {
+    "en": "expense reimbursement",
+    "sv": "utläggsersättning",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "押金": {
+    "en": "security deposit",
+    "sv": "deposition",
+    "pinyin": "",
+    "category": "现代居住"
+  },
+  "掌门": {
+    "en": "sect leader / head of school",
+    "sv": "klanledare / mästare",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "探花": {
+    "en": "third-place imperial exam scholar",
+    "sv": "tredjeplats i kejsarexamen",
+    "pinyin": "",
+    "category": "古装科举"
+  },
+  "擂台": {
+    "en": "fighting arena / ring",
+    "sv": "kamparena",
+    "pinyin": "",
+    "category": "古装江湖"
+  },
+  "方案": {
+    "en": "proposal / plan",
+    "sv": "förslag / plan",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "早高峰": {
+    "en": "morning rush hour",
+    "sv": "morgonrusning",
+    "pinyin": "",
+    "category": "现代通勤"
+  },
+  "晚高峰": {
+    "en": "evening rush hour",
+    "sv": "eftermiddagsrusning",
+    "pinyin": "",
+    "category": "现代通勤"
+  },
+  "暗卫": {
+    "en": "secret shadow guard",
+    "sv": "hemlig livvakt",
+    "pinyin": "",
+    "category": "古装权谋"
+  },
+  "暗器": {
+    "en": "hidden weapon",
+    "sv": "kastvapen / dolt vapen",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "朋友圈": {
+    "en": "WeChat Moments",
+    "sv": "WeChat-flöde",
+    "pinyin": "",
+    "category": "现代社交"
+  },
+  "朝廷": {
+    "en": "imperial court",
+    "sv": "kejsarhovet",
+    "pinyin": "",
+    "category": "古装官场"
+  },
+  "机票": {
+    "en": "flight ticket",
+    "sv": "flygbiljett",
+    "pinyin": "",
+    "category": "现代出行"
+  },
+  "梦境": {
+    "en": "dreamscape / dream",
+    "sv": "drömvärld / dröm",
+    "pinyin": "",
+    "category": "文言意象"
+  },
+  "榜眼": {
+    "en": "second-place imperial exam scholar",
+    "sv": "andraplats i kejsarexamen",
+    "pinyin": "",
+    "category": "古装科举"
+  },
+  "武馆": {
+    "en": "martial arts school",
+    "sv": "kampsportsskola",
+    "pinyin": "",
+    "category": "古装江湖"
+  },
+  "歲数": {
+    "en": "Age",
+    "sv": "Ålder",
+    "pinyin": "",
+    "category": "drama:晴天遇暴雨"
+  },
+  "殿试": {
+    "en": "palace examination",
+    "sv": "palatsexamen",
+    "pinyin": "",
+    "category": "古装科举"
+  },
+  "比武": {
+    "en": "martial arts contest",
+    "sv": "kampsportsturnering",
+    "pinyin": "",
+    "category": "古装江湖"
+  },
+  "气运": {
+    "en": "fortune / aura of luck",
+    "sv": "lycka / ödeskraft",
+    "pinyin": "",
+    "category": "文言哲学"
+  },
+  "法器": {
+    "en": "magical artifact / ritual tool",
+    "sv": "magiskt föremål",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "清名": {
+    "en": "clean reputation / good name",
+    "sv": "gott rykte",
+    "pinyin": "",
+    "category": "文言品德"
+  },
+  "渡劫": {
+    "en": "tribulation ascending to immortality",
+    "sv": "prövning vid uppstigning",
+    "pinyin": "",
+    "category": "仙侠修真"
+  },
+  "灯笼": {
+    "en": "lantern",
+    "sv": "lykta",
+    "pinyin": "",
+    "category": "古装器物"
+  },
+  "灵兽": {
+    "en": "spirit beast",
+    "sv": "andedjur",
+    "pinyin": "",
+    "category": "仙侠修真"
+  },
+  "灵力": {
+    "en": "spiritual power",
+    "sv": "andlig kraft",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "灵根": {
+    "en": "spiritual root / talent",
+    "sv": "andlig rot / talang",
+    "pinyin": "",
+    "category": "仙侠修真"
+  },
+  "烽火台": {
+    "en": "beacon tower",
+    "sv": "vårdkase / signaltorn",
+    "pinyin": "",
+    "category": "古装军事"
+  },
+  "爵位": {
+    "en": "noble title / peerage",
+    "sv": "adlig titel",
+    "pinyin": "",
+    "category": "古装官场"
+  },
+  "物业费": {
+    "en": "property management fee",
+    "sv": "fastighetsavgift",
+    "pinyin": "",
+    "category": "现代居住"
+  },
+  "状元": {
+    "en": "top scholar in imperial exam",
+    "sv": "högsta examensvinnare",
+    "pinyin": "",
+    "category": "古装科举"
+  },
+  "玉佩": {
+    "en": "jade pendant",
+    "sv": "jadehänge",
+    "pinyin": "",
+    "category": "古装器物"
+  },
+  "玉玺": {
+    "en": "imperial jade seal",
+    "sv": "kejserligt jadesigill",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "琴音": {
+    "en": "sound of the guqin zither",
+    "sv": "klangen från guqin-cittra",
+    "pinyin": "",
+    "category": "文言文化"
+  },
+  "生活": {
+    "en": "life",
+    "sv": "livet",
+    "pinyin": "shēng huó",
+    "category": "drama:晴天遇暴雨"
+  },
+  "画舫": {
+    "en": "painted pleasure boat",
+    "sv": "utsmyckad nöjesbåt",
+    "pinyin": "",
+    "category": "古装文化"
+  },
+  "皇室": {
+    "en": "imperial family / royalty",
+    "sv": "kejserliga familjen",
+    "pinyin": "",
+    "category": "古装宫廷"
+  },
+  "盔甲": {
+    "en": "armor",
+    "sv": "rustning",
+    "pinyin": "",
+    "category": "古装军事"
+  },
+  "知己": {
+    "en": "bosom friend / soulmate",
+    "sv": "själsvän / förtrogen",
+    "pinyin": "",
+    "category": "文言意象"
+  },
+  "社稷": {
+    "en": "the state / altars of soil and grain",
+    "sv": "riket / staten",
+    "pinyin": "",
+    "category": "文言政治"
+  },
+  "神剑": {
+    "en": "divine sword",
+    "sv": "gudomligt svärd",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "科举": {
+    "en": "imperial civil service exam",
+    "sv": "kejserligt ämbetsprov",
+    "pinyin": "",
+    "category": "古装科举"
+  },
+  "秘籍": {
+    "en": "secret martial manual",
+    "sv": "hemlig handbok",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "童年": {
+    "en": "childhood",
+    "sv": "barndom",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "简历": {
+    "en": "resume / CV",
+    "sv": "CV",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "粮草": {
+    "en": "army provisions / fodder",
+    "sv": "militär proviant",
+    "pinyin": "",
+    "category": "古装军事"
+  },
+  "红尘": {
+    "en": "mortal world / bustling society",
+    "sv": "världslivet / jordelivet",
+    "pinyin": "",
+    "category": "文言意象"
+  },
+  "红颜": {
+    "en": "beauty / beloved woman",
+    "sv": "skönhet / älskad kvinna",
+    "pinyin": "",
+    "category": "文言意象"
+  },
+  "经脉": {
+    "en": "meridians / energy channels",
+    "sv": "energibanor / meridianer",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "绣帕": {
+    "en": "embroidered handkerchief",
+    "sv": "broderad näsduk",
+    "pinyin": "",
+    "category": "古装器物"
+  },
+  "绩效": {
+    "en": "performance / KPI",
+    "sv": "prestation / resultat",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "绫罗绸缎": {
+    "en": "fine silks and satins",
+    "sv": "fina siden och satiner",
+    "pinyin": "",
+    "category": "古装服饰"
+  },
+  "老太爷": {
+    "en": "old master / patriarch",
+    "sv": "gamle husbonden / patriark",
+    "pinyin": "",
+    "category": "古装宗族"
+  },
+  "耳机": {
+    "en": "earphones / headphones",
+    "sv": "hörlurar",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "聊天记录": {
+    "en": "chat history",
+    "sv": "chatthistorik",
+    "pinyin": "",
+    "category": "现代社交"
+  },
+  "聘礼": {
+    "en": "betrothal gifts",
+    "sv": "förlovningsgåvor",
+    "pinyin": "",
+    "category": "古装婚嫁"
+  },
+  "臣子": {
+    "en": "court minister / subject",
+    "sv": "hovminister / undersåte",
+    "pinyin": "",
+    "category": "古装官场"
+  },
+  "自律": {
+    "en": "self-discipline",
+    "sv": "självdisciplin",
+    "pinyin": "",
+    "category": "现代成长"
+  },
+  "花轿": {
+    "en": "bridal sedan chair",
+    "sv": "brudbärstol",
+    "pinyin": "",
+    "category": "古装婚嫁"
+  },
+  "苍生": {
+    "en": "common people / all living beings",
+    "sv": "folket / alla levande varelser",
+    "pinyin": "",
+    "category": "文言哲学"
+  },
+  "茶馆": {
+    "en": "teahouse",
+    "sv": "tehus",
+    "pinyin": "",
+    "category": "古装生活"
+  },
+  "药材": {
+    "en": "medicinal herbs / ingredients",
+    "sv": "medicinalörter",
+    "pinyin": "",
+    "category": "古装医术"
+  },
+  "药铺": {
+    "en": "apothecary / herbal shop",
+    "sv": "örtapotek",
+    "pinyin": "",
+    "category": "古装医术"
+  },
+  "藩王": {
+    "en": "feudal prince / regional vassal king",
+    "sv": "vasallfurste",
+    "pinyin": "",
+    "category": "古装权谋"
+  },
+  "蘭姨接慣": {
+    "en": "Aunt Lan is used to it.",
+    "sv": "Faster Lan är van vid det.",
+    "pinyin": "",
+    "category": "drama:晴天遇暴雨"
+  },
+  "虎符": {
+    "en": "tiger-shaped military tally",
+    "sv": "tigersigill",
+    "pinyin": "",
+    "category": "古装军事"
+  },
+  "行李箱": {
+    "en": "suitcase",
+    "sv": "resväska",
+    "pinyin": "",
+    "category": "现代出行"
+  },
+  "覺得": {
+    "en": "to think / to feel",
+    "sv": "att tycka / att anse",
+    "pinyin": "",
+    "category": "drama:晴天遇暴雨"
+  },
+  "警官": {
+    "en": "Police Officer",
+    "sv": "Polisman",
+    "pinyin": "jǐng guān",
+    "category": "drama:晴天遇暴雨"
+  },
+  "诗礼传家": {
+    "en": "family tradition of poetry and etiquette",
+    "sv": "familjetradition av poesi och etikett",
+    "pinyin": "",
+    "category": "文言成语"
+  },
+  "诗集": {
+    "en": "collection of poems",
+    "sv": "diktsamling",
+    "pinyin": "",
+    "category": "文言文化"
+  },
+  "账单": {
+    "en": "bill / invoice",
+    "sv": "räkning / faktura",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "身邊": {
+    "en": "Nearby",
+    "sv": "I närheten",
+    "pinyin": "",
+    "category": "drama:晴天遇暴雨"
+  },
+  "轮回": {
+    "en": "reincarnation / cycle of rebirth",
+    "sv": "återfödelse / kretslopp",
+    "pinyin": "",
+    "category": "文言哲学"
+  },
+  "轻功": {
+    "en": "lightness kung fu / leaping skill",
+    "sv": "lätthetsfärdighet",
+    "pinyin": "",
+    "category": "武侠仙侠"
+  },
+  "辛苦": {
+    "en": "thanks for the trouble",
+    "sv": "tack för besväret",
+    "pinyin": "xīn kǔ",
+    "category": "drama:晴天遇暴雨"
+  },
+  "边界感": {
+    "en": "sense of boundaries",
+    "sv": "känsla för gränser",
+    "pinyin": "",
+    "category": "现代情感"
+  },
+  "进度": {
+    "en": "progress / schedule",
+    "sv": "framsteg / tidsplan",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "道心": {
+    "en": "dao heart / spiritual resolve",
+    "sv": "andlig övertygelse",
+    "pinyin": "",
+    "category": "仙侠修真"
+  },
+  "遗憾": {
+    "en": "regret",
+    "sv": "ånger / saknad",
+    "pinyin": "",
+    "category": "现代情感"
+  },
+  "酒店": {
+    "en": "hotel",
+    "sv": "hotell",
+    "pinyin": "",
+    "category": "现代出行"
+  },
+  "酒楼": {
+    "en": "restaurant / tavern",
+    "sv": "restaurang / värdshus",
+    "pinyin": "",
+    "category": "古装生活"
+  },
+  "钥匙": {
+    "en": "key",
+    "sv": "nyckel",
+    "pinyin": "",
+    "category": "现代生活"
+  },
+  "钦差": {
+    "en": "imperial envoy",
+    "sv": "kejserligt sändebud",
+    "pinyin": "",
+    "category": "古装官场"
+  },
+  "锦衣": {
+    "en": "brocade robe",
+    "sv": "brokadmantel",
+    "pinyin": "",
+    "category": "古装服饰"
+  },
+  "镖局": {
+    "en": "escort agency",
+    "sv": "eskortbyrå",
+    "pinyin": "",
+    "category": "古装江湖"
+  },
+  "镖师": {
+    "en": "armed escort / bodyguard",
+    "sv": "eskortvakt",
+    "pinyin": "",
+    "category": "古装江湖"
+  },
+  "长袍": {
+    "en": "long gown / robe",
+    "sv": "lång rock / dräkt",
+    "pinyin": "",
+    "category": "古装服饰"
+  },
+  "闺蜜": {
+    "en": "close female confidante / bestie",
+    "sv": "nära väninna",
+    "pinyin": "",
+    "category": "现代社交"
+  },
+  "青铜器": {
+    "en": "bronze vessel",
+    "sv": "bronskärl",
+    "pinyin": "",
+    "category": "古装器物"
+  },
+  "面试": {
+    "en": "job interview",
+    "sv": "anställningsintervju",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "预算": {
+    "en": "budget",
+    "sv": "budget",
+    "pinyin": "",
+    "category": "现代职场"
+  },
+  "香炉": {
+    "en": "incense burner",
+    "sv": "rökelsekar",
+    "pinyin": "",
+    "category": "古装器物"
+  },
+  "驿站": {
+    "en": "post station / courier relay",
+    "sv": "poststation",
+    "pinyin": "",
+    "category": "古装出行"
+  },
+  "默契": {
+    "en": "tacit understanding",
+    "sv": "outtalad samförståelse",
+    "pinyin": "",
+    "category": "现代情感"
+  },
+  "龙袍": {
+    "en": "imperial dragon robe",
+    "sv": "kejsarens drakdräkt",
+    "pinyin": "",
+    "category": "古装服饰"
+  }
+}

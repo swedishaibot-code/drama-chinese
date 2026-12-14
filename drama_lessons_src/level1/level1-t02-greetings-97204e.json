@@ -1,0 +1,254 @@
+{
+  "id": "level1-t02-greetings-97204e",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 2,
+  "topic_slug": "greetings",
+  "topic_title": {
+    "zh": "打招呼与日常寒暄",
+    "en": "Greetings & Daily Small Talk"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "32:12",
+    "end_timestamp": "32:29",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1932,
+    "youtube_end_sec": 1949,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1932s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #02 Greetings & Daily Small Talk",
+    "sv": "HSK 1 · Ämne #02 Greetings & Daily Small Talk"
+  },
+  "title": {
+    "en": "#02 打招呼与日常寒暄 · Greetings & Daily Small Talk (《River of No Return》)",
+    "sv": "#02 打招呼与日常寒暄 · Greetings & Daily Small Talk (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (32:12–32:29)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (32:12–32:29)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (32:12–32:29) to see how native speakers handle “Greetings & Daily Small Talk”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (32:12–32:29) för att höra autentisk kinesiska kring “Greetings & Daily Small Talk”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Greetings & Daily Small Talk",
+      "sv": "🏮 Kulturanteckning · Greetings & Daily Small Talk"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (打招呼与日常寒暄): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (打招呼与日常寒暄): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (32:12)",
+        "sv": "Lead A (32:12)"
+      },
+      "gender": "female",
+      "zh": "我们叫你回来",
+      "pinyin": "wǒ men jiào nǐ huí lái",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 32:12",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 32:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1932.24,
+      "end_sec": 1933.52
+    },
+    {
+      "speaker": {
+        "en": "Lead B (32:15)",
+        "sv": "Lead B (32:15)"
+      },
+      "gender": "male",
+      "zh": "是为了让你救我们",
+      "pinyin": "shì wèi le ràng nǐ jiù wǒ men",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 32:15",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 32:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1934.84,
+      "end_sec": 1936.6
+    },
+    {
+      "speaker": {
+        "en": "Lead A (32:19)",
+        "sv": "Lead A (32:19)"
+      },
+      "gender": "female",
+      "zh": "你们铁盟手眼通天的",
+      "pinyin": "nǐ men tiě méng shǒu yǎn tōng tiān de",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 32:19",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 32:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1938.8,
+      "end_sec": 1941.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (32:21)",
+        "sv": "Lead B (32:21)"
+      },
+      "gender": "male",
+      "zh": "连袭杀太子的事你们都敢做",
+      "pinyin": "lián xí shā tài zi de shì nǐ men dōu gǎn zuò",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 32:21",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 32:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1941.22,
+      "end_sec": 1943.84
+    },
+    {
+      "speaker": {
+        "en": "Lead A (32:24)",
+        "sv": "Lead A (32:24)"
+      },
+      "gender": "female",
+      "zh": "我就是一个应天府衙的小捕快",
+      "pinyin": "wǒ jiù shì yí gè yīng tiān fǔ yá de xiǎo bǔ kuài",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 32:24",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 32:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1944.08,
+      "end_sec": 1946.24
+    },
+    {
+      "speaker": {
+        "en": "Lead B (32:27)",
+        "sv": "Lead B (32:27)"
+      },
+      "gender": "male",
+      "zh": "我哪有本事救你们的命啊",
+      "pinyin": "wǒ nǎ yǒu běn shì jiù nǐ men de mìng a",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 32:27",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 32:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1946.8,
+      "end_sec": 1948.88
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "应天府衙",
+      "pos": "noun",
+      "pinyin": "yīng tiān fǔ yá",
+      "en": "Yingtian Prefectural Yamen",
+      "sv": "Yingtian-prefekturens ämbete",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “我就是一个应天府衙的小捕快”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “我就是一个应天府衙的小捕快”"
+      }
+    },
+    {
+      "word": "连袭",
+      "pos": "noun",
+      "pinyin": "lián xí",
+      "en": "successive attacks",
+      "sv": "upprepade attacker",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “连袭杀太子的事你们都敢做”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “连袭杀太子的事你们都敢做”"
+      }
+    },
+    {
+      "word": "小捕",
+      "pos": "noun",
+      "pinyin": "xiǎo bǔ",
+      "en": "lowly constable",
+      "sv": "enkel konstapel",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “我就是一个应天府衙的小捕快”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “我就是一个应天府衙的小捕快”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1932s",
+      "start_sec": 1932,
+      "end_sec": 1949
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Greetings & Daily Small Talk",
+        "sv": "🏮 Kulturanteckning · Greetings & Daily Small Talk"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (打招呼与日常寒暄): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (打招呼与日常寒暄): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Greetings & Daily Small Talk): You are chatting with a Chinese friend in a similar situation—adapt the key line from 32:12.",
+        "scenario_sv": "Situation 1 (Greetings & Daily Small Talk): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 32:12.",
+        "target_pattern": "应天府衙",
+        "sample_zh": "我们叫你回来",
+        "sample_pinyin": "wǒ men jiào nǐ huí lái"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Greetings & Daily Small Talk): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Greetings & Daily Small Talk): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "小捕",
+        "sample_zh": "我哪有本事救你们的命啊",
+        "sample_pinyin": "wǒ nǎ yǒu běn shì jiù nǐ men de mìng a"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Greetings & Daily Small Talk): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Greetings & Daily Small Talk): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “连袭杀太子的事你们都敢做”",
+        "sv": "B. “连袭杀太子的事你们都敢做”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “连袭杀太子的事你们都敢做” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “连袭杀太子的事你们都敢做” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

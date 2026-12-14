@@ -1,0 +1,296 @@
+{
+  "id": "level4-t07-family-trauma-bbe758",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 7,
+  "topic_slug": "family-trauma",
+  "topic_title": {
+    "zh": "原生家庭与心理创伤",
+    "en": "Family of Origin & Emotional Healing"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "68:00",
+    "end_timestamp": "68:17",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 4080,
+    "youtube_end_sec": 4097,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4080s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #07 Family of Origin & Emotional Healing",
+    "sv": "HSK 5 · Ämne #07 Family of Origin & Emotional Healing"
+  },
+  "title": {
+    "en": "#07 原生家庭与心理创伤 · Family of Origin & Emotional Healing (《雪中春信》)",
+    "sv": "#07 原生家庭与心理创伤 · Family of Origin & Emotional Healing (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (68:00–68:17)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (68:00–68:17)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (68:00–68:17) to see how native speakers handle “Family of Origin & Emotional Healing”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (68:00–68:17) för att höra autentisk kinesiska kring “Family of Origin & Emotional Healing”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Family of Origin & Emotional Healing",
+      "sv": "🏮 Kulturanteckning · Family of Origin & Emotional Healing"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (原生家庭与心理创伤): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (原生家庭与心理创伤): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (68:01)",
+        "sv": "Lead A (68:01)"
+      },
+      "gender": "female",
+      "zh": "我要把这件事情写到",
+      "pinyin": "wǒ yào bǎ zhè jiàn shì qíng xiě dào",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:01",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4080.93,
+      "end_sec": 4082.17
+    },
+    {
+      "speaker": {
+        "en": "Lead B (68:02)",
+        "sv": "Lead B (68:02)"
+      },
+      "gender": "male",
+      "zh": "萱萱成长日记里去",
+      "pinyin": "xuān xuān chéng zhǎng rì jì lǐ qù",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:02",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4082.17,
+      "end_sec": 4083.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (68:03)",
+        "sv": "Lead A (68:03)"
+      },
+      "gender": "female",
+      "zh": "这下你们两个满意了吧",
+      "pinyin": "zhè xià nǐ men liǎng gè mǎn yì le ba",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:03",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4083.47,
+      "end_sec": 4085.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (68:06)",
+        "sv": "Lead B (68:06)"
+      },
+      "gender": "male",
+      "zh": "全校广播里道歉",
+      "pinyin": "quán xiào guǎng bō lǐ dào qiàn",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:06",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4086.47,
+      "end_sec": 4088.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (68:09)",
+        "sv": "Lead A (68:09)"
+      },
+      "gender": "female",
+      "zh": "林一他受了多大的委屈啊",
+      "pinyin": "lín yī tā shòu le duō dà de wěi qū a",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:09",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4088.6,
+      "end_sec": 4090.5
+    },
+    {
+      "speaker": {
+        "en": "Lead B (68:11)",
+        "sv": "Lead B (68:11)"
+      },
+      "gender": "male",
+      "zh": "他做错什么了吗",
+      "pinyin": "tā zuò cuò shén me le ma",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:11",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:11",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4090.9,
+      "end_sec": 4091.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (68:12)",
+        "sv": "Lead A (68:12)"
+      },
+      "gender": "female",
+      "zh": "他什么都没做错啊",
+      "pinyin": "tā shén me dōu méi zuò cuò a",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:12",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4091.93,
+      "end_sec": 4093.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (68:14)",
+        "sv": "Lead B (68:14)"
+      },
+      "gender": "male",
+      "zh": "我去找他",
+      "pinyin": "wǒ qù zhǎo tā",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:14",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4093.87,
+      "end_sec": 4094.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (68:16)",
+        "sv": "Lead A (68:16)"
+      },
+      "gender": "female",
+      "zh": "李军",
+      "pinyin": "lǐ jūn",
+      "en": "[Family of Origin & Emotional Healing] Authentic line at 68:16",
+      "sv": "[Family of Origin & Emotional Healing] Autentisk replik vid 68:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4095.73,
+      "end_sec": 4096.73
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "李军",
+      "pos": "noun",
+      "pinyin": "lǐ jūn",
+      "en": "Li Jun",
+      "sv": "Li Jun",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “李军”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “李军”"
+      }
+    },
+    {
+      "word": "满意",
+      "pos": "expression",
+      "pinyin": "mǎn yì",
+      "en": "satisfied",
+      "sv": "nöjd",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “这下你们两个满意了吧”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “这下你们两个满意了吧”"
+      }
+    },
+    {
+      "word": "多大",
+      "pos": "expression",
+      "pinyin": "duō dà",
+      "en": "how much",
+      "sv": "hur mycket",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “林一他受了多大的委屈啊”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “林一他受了多大的委屈啊”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4080s",
+      "start_sec": 4080,
+      "end_sec": 4097
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Family of Origin & Emotional Healing",
+        "sv": "🏮 Kulturanteckning · Family of Origin & Emotional Healing"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (原生家庭与心理创伤): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (原生家庭与心理创伤): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Family of Origin & Emotional Healing): You are chatting with a Chinese friend in a similar situation—adapt the key line from 68:00.",
+        "scenario_sv": "Situation 1 (Family of Origin & Emotional Healing): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 68:00.",
+        "target_pattern": "李军",
+        "sample_zh": "我要把这件事情写到",
+        "sample_pinyin": "wǒ yào bǎ zhè jiàn shì qíng xiě dào"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Family of Origin & Emotional Healing): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Family of Origin & Emotional Healing): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "多大",
+        "sample_zh": "李军",
+        "sample_pinyin": "lǐ jūn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Family of Origin & Emotional Healing): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Family of Origin & Emotional Healing): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “林一他受了多大的委屈啊”",
+        "sv": "B. “林一他受了多大的委屈啊”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “林一他受了多大的委屈啊” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “林一他受了多大的委屈啊” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

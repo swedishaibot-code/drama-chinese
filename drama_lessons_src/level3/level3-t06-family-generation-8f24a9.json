@@ -1,0 +1,240 @@
+{
+  "id": "level3-t06-family-generation-8f24a9",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 6,
+  "topic_slug": "family-generation",
+  "topic_title": {
+    "zh": "婆媳关系与代际冲突",
+    "en": "In-Laws & Generational Conflicts"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "36:01",
+    "end_timestamp": "36:20",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 2161,
+    "youtube_end_sec": 2180,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2161s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #06 In-Laws & Generational Conflicts",
+    "sv": "HSK 4 · Ämne #06 In-Laws & Generational Conflicts"
+  },
+  "title": {
+    "en": "A Mother's Heartbreaking Sacrifice",
+    "sv": "En moders hjärtskärande uppoffring"
+  },
+  "subtitle": {
+    "en": "Navigating emotional crisis and family obligations with '但凡' and rhetorical empathy",
+    "sv": "Hantera känslomässiga kriser och familjeband med '但凡' och retorisk empati"
+  },
+  "duration": {
+    "en": "19 sec clip",
+    "sv": "19 sek klipp"
+  },
+  "context": {
+    "en": "Trapped in a life-or-death crisis, a daughter breaks down in tears, unable to bear the thought of surviving alone while her mother stays behind. The mother attempts to comfort her, explaining the agonizing reality of maternal love.",
+    "sv": "Fångad i en livsfarlig kris bryter dottern ihop i tårar, oförmögen att acceptera att hon tvingas överleva ensam medan modern stannar kvar. Modern försöker trösta henne och förklara moderskärlekens smärtsamma val."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "The Rhetoric of Maternal Sacrifice: '但凡' and '哪个当妈的'",
+      "sv": "Modersuppoffringens retorik: '但凡' och '哪个当妈的'"
+    },
+    "body": {
+      "en": "In Chinese familial discourse, direct declarations of love are often replaced by poignant rhetorical structures. The connector '但凡' (dànfán, 'if only there were the slightest...') paired with a rhetorical '哪个当妈的...' ('what mother would ever...') underscores unconditional duty and sacrificial love. Rather than merely stating 'I want to save you', the mother invokes a universal archetype of motherhood to justify an unbearable separation, turning private grief into an undeniable law of devotion.",
+      "sv": "I kinesisk familjekommunikation ersätts direkta kärleksförklaringar ofta av retoriska mönster. Konnektorn '但凡' (dànfán, 'om det så bara fanns minsta lilla...') i kombination med den retoriska frågan '哪个当妈的...' ('vilken mamma skulle någonsin...') understryker ovillkorlig plikt och självuppoffring. Istället för att bara säga 'jag vill rädda dig' hänvisar modern till moderskapets universella instinkt för att rättfärdiga ett outhärdligt beslut."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Daughter",
+        "sv": "Dottern"
+      },
+      "gender": "female",
+      "zh": "为什么只留孩儿一个人活",
+      "pinyin": "wèi shén me zhǐ liú hái ér yí gè rén huó",
+      "en": "Why leave me behind to survive all alone?",
+      "sv": "Varför lämnar ni mig att leva helt ensam?",
+      "acting_cue": "Weeping bitterly, clutching her mother in utter despair",
+      "start_sec": 2161.4,
+      "end_sec": 2165.32
+    },
+    {
+      "speaker": {
+        "en": "Mother",
+        "sv": "Modern"
+      },
+      "gender": "female",
+      "zh": "孩子",
+      "pinyin": "hái zi",
+      "en": "My child...",
+      "sv": "Mitt barn...",
+      "acting_cue": "Gently stroking her daughter's tear-streaked face with trembling hands",
+      "start_sec": 2168.8,
+      "end_sec": 2169.8
+    },
+    {
+      "speaker": {
+        "en": "Mother",
+        "sv": "Modern"
+      },
+      "gender": "female",
+      "zh": "但凡有一线生机",
+      "pinyin": "dàn fán yǒu yī xiàn shēng jī",
+      "en": "If there were even a glimmer of hope...",
+      "sv": "Om det så bara fanns en strimma av hopp...",
+      "acting_cue": "Choked with emotion, voice trembling with desperate conviction",
+      "start_sec": 2172.12,
+      "end_sec": 2173.96
+    },
+    {
+      "speaker": {
+        "en": "Mother",
+        "sv": "Modern"
+      },
+      "gender": "female",
+      "zh": "哪个当妈的",
+      "pinyin": "nǎ ge dāng mā de",
+      "en": "...what mother on earth...",
+      "sv": "...vilken mor i världen...",
+      "acting_cue": "Appealing with tear-filled eyes, emphasizing maternal instinct",
+      "start_sec": 2175.44,
+      "end_sec": 2176.6
+    },
+    {
+      "speaker": {
+        "en": "Mother",
+        "sv": "Modern"
+      },
+      "gender": "female",
+      "zh": "愿意看着自己女儿",
+      "pinyin": "yuàn yì kàn zhe zì jǐ nǚ ér",
+      "en": "...would ever bear to watch her own daughter perish?",
+      "sv": "...skulle vilja se sin egen dotter gå under?",
+      "acting_cue": "Trailing off in anguish, holding back a sob",
+      "start_sec": 2178.32,
+      "end_sec": 2180.0
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "孩儿",
+      "pos": "noun",
+      "pinyin": "hái ér",
+      "en": "child (often filial self-reference)",
+      "sv": "barn (ofta vördnadsfull självbenämning)",
+      "note": {
+        "en": "A classical and period drama term used either by parents fondly or by grown children referring to themselves in front of parents.",
+        "sv": "Ett klassiskt uttryck i historiska dramer som används ömt av föräldrar eller av barn när de talar om sig själva inför föräldrar."
+      }
+    },
+    {
+      "word": "线生机",
+      "pos": "noun",
+      "pinyin": "xiàn shēng jī",
+      "en": "a glimmer of hope / slim chance of survival",
+      "sv": "en strimma av hopp / en sista livlina",
+      "note": {
+        "en": "A fixed nominal expression combining 一线 (a thread/sliver) and 生机 (vitality/chance to live), commonly used in crisis contexts.",
+        "sv": "Ett fast substantiviskt idiom som kombinerar 一线 (en tråd/strimma) och 生机 (livskraft/chans att överleva), vanligt i kriser."
+      }
+    },
+    {
+      "word": "女儿",
+      "pos": "noun",
+      "pinyin": "nǚ ér",
+      "en": "daughter",
+      "sv": "dotter",
+      "note": {
+        "en": "A standard kinship term denoting a female offspring; used here with deep emotional weight.",
+        "sv": "Standardsläktord för dotter; bär här en stark känslomässig laddning i moderns vädjan."
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2161s",
+      "start_sec": 2161,
+      "end_sec": 2180
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "The Rhetoric of Maternal Sacrifice: '但凡' and '哪个当妈的'",
+        "sv": "Modersuppoffringens retorik: '但凡' och '哪个当妈的'"
+      },
+      "body": {
+        "en": "In Chinese familial discourse, direct declarations of love are often replaced by poignant rhetorical structures. The connector '但凡' (dànfán, 'if only there were the slightest...') paired with a rhetorical '哪个当妈的...' ('what mother would ever...') underscores unconditional duty and sacrificial love. Rather than merely stating 'I want to save you', the mother invokes a universal archetype of motherhood to justify an unbearable separation, turning private grief into an undeniable law of devotion.",
+        "sv": "I kinesisk familjekommunikation ersätts direkta kärleksförklaringar ofta av retoriska mönster. Konnektorn '但凡' (dànfán, 'om det så bara fanns minsta lilla...') i kombination med den retoriska frågan '哪个当妈的...' ('vilken mamma skulle någonsin...') understryker ovillkorlig plikt och självuppoffring. Istället för att bara säga 'jag vill rädda dig' hänvisar modern till moderskapets universella instinkt för att rättfärdiga ett outhärdligt beslut."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Explaining to a partner or relative that an agonizing compromise was made only because there were literally no other options.",
+        "scenario_sv": "Förklara för en partner eller släkting att en smärtsam kompromiss gjordes endast för att det inte fanns några andra alternativ.",
+        "target_pattern": "但凡有...，谁又愿意...呢？",
+        "sample_zh": "但凡有一点别的办法，谁又愿意做出这种妥协呢？",
+        "sample_pinyin": "Dànfán yǒu yīdiǎn bié de bànfǎ, shéi yòu yuànyì zuòchū zhè zhǒng tuǒxié ne?"
+      },
+      {
+        "scenario_en": "Refuting an unfair accusation at work by invoking your professional pride and standard duty.",
+        "scenario_sv": "Bemöta en orättvis anklagelse på jobbet genom att hänvisa till din yrkesstolthet och grundläggande plikt.",
+        "target_pattern": "哪个当[角色]的愿意看到...",
+        "sample_zh": "哪个当项目负责人的愿意看着团队的成果被否定？",
+        "sample_pinyin": "Nǎge dāng xiàngmù fùzérén de yuànyì kànzhe tuánduì de chéngguǒ bèi fǒudìng?"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "In lines 2-4, what pragmatic effect does the mother achieve by phrasing her explanation as '但凡有一线生机，哪个当妈的愿意看着自己女儿...'?",
+      "sv": "I rad 2-4, vilken pragmatisk effekt uppnår modern genom att formulera sig med '但凡有一线生机，哪个当妈的愿意看着自己女儿...'?"
+    },
+    "options": [
+      {
+        "en": "She is criticizing her daughter for being ungrateful and questioning parental authority.",
+        "sv": "Hon kritiserar sin dotter för att vara otacksam och ifrågasätta föräldrarnas auktoritet."
+      },
+      {
+        "en": "She uses a counterfactual condition and a rhetorical appeal to show that her sacrifice is an absolute, unavoidable necessity.",
+        "sv": "Hon använder ett kontrafaktiskt villkor och en retorisk vädjan för att visa att uppoffringen är en absolut nödvändighet utan alternativ."
+      },
+      {
+        "en": "She is gently asking her daughter for practical suggestions on how to survive together.",
+        "sv": "Hon ber sin dotter om konkreta förslag på hur de båda ska kunna överleva tillsammans."
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "'但凡' introduces an impossible hypothetical scenario ('if there were even a single glimmer of survival...'), followed by the rhetorical question '哪个当妈的愿意...' ('what mother would want...'). This powerfully frames the painful parting not as an abandonment, but as an inevitable act of maternal love.",
+      "sv": "'但凡' introducerar ett hypotetiskt scenario ('om det så fanns en strimma av hopp...'), följt av den retoriska frågan '哪个当妈的愿意...'. Detta visar tydligt att separationen inte handlar om att överge dottern, utan är en oundviklig och yttersta kärlekshandling."
+    },
+    "retry_hint": {
+      "en": "Notice the rhetorical structure: does the mother genuinely ask a question expecting an answer, or is she justifying an agonizing choice?",
+      "sv": "Lägg märke till den retoriska strukturen: ställer modern en verklig fråga, eller motiverar hon ett plågsamt men nödvändigt val?"
+    }
+  }
+}

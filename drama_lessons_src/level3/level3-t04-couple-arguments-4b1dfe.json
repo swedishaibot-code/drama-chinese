@@ -1,0 +1,268 @@
+{
+  "id": "level3-t04-couple-arguments-4b1dfe",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 4,
+  "topic_slug": "couple-arguments",
+  "topic_title": {
+    "zh": "情侣吵架与冷战和好",
+    "en": "Couple Arguments & Making Up"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "55:08",
+    "end_timestamp": "55:24",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3308,
+    "youtube_end_sec": 3324,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3308s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #04 Couple Arguments & Making Up",
+    "sv": "HSK 4 · Ämne #04 Couple Arguments & Making Up"
+  },
+  "title": {
+    "en": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《雪中春信》)",
+    "sv": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (55:08–55:24)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (55:08–55:24)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (55:08–55:24) to see how native speakers handle “Couple Arguments & Making Up”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (55:08–55:24) för att höra autentisk kinesiska kring “Couple Arguments & Making Up”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+      "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (55:08)",
+        "sv": "Lead A (55:08)"
+      },
+      "gender": "female",
+      "zh": "但是这样如果让你们很困扰的话",
+      "pinyin": "dàn shì zhè yàng rú guǒ ràng nǐ men hěn kùn rǎo de huà",
+      "en": "[Couple Arguments & Making Up] Authentic line at 55:08",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 55:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3308.17,
+      "end_sec": 3310.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (55:10)",
+        "sv": "Lead B (55:10)"
+      },
+      "gender": "male",
+      "zh": "那我给你们道歉",
+      "pinyin": "nà wǒ gěi nǐ men dào qiàn",
+      "en": "[Couple Arguments & Making Up] Authentic line at 55:10",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 55:10",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3310.2,
+      "end_sec": 3311.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (55:12)",
+        "sv": "Lead A (55:12)"
+      },
+      "gender": "female",
+      "zh": "但是我绝对不会向裴尚轩道歉的",
+      "pinyin": "dàn shì wǒ jué duì bú huì xiàng péi shàng xuān dào qiàn de",
+      "en": "[Couple Arguments & Making Up] Authentic line at 55:12",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 55:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3311.93,
+      "end_sec": 3314.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (55:15)",
+        "sv": "Lead B (55:15)"
+      },
+      "gender": "male",
+      "zh": "还有你们要孤立我可以",
+      "pinyin": "hái yǒu nǐ men yào gū lì wǒ kě yǐ",
+      "en": "[Couple Arguments & Making Up] Authentic line at 55:15",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 55:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3314.87,
+      "end_sec": 3317.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (55:17)",
+        "sv": "Lead A (55:17)"
+      },
+      "gender": "female",
+      "zh": "但是别把小欣搅进去",
+      "pinyin": "dàn shì bié bǎ xiǎo xīn jiǎo jìn qù",
+      "en": "[Couple Arguments & Making Up] Authentic line at 55:17",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 55:17",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3317.47,
+      "end_sec": 3319.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (55:21)",
+        "sv": "Lead B (55:21)"
+      },
+      "gender": "male",
+      "zh": "这是我自己惹的麻烦",
+      "pinyin": "zhè shì wǒ zì jǐ rě de má fán",
+      "en": "[Couple Arguments & Making Up] Authentic line at 55:21",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 55:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3321.33,
+      "end_sec": 3322.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (55:23)",
+        "sv": "Lead A (55:23)"
+      },
+      "gender": "female",
+      "zh": "我自己去解决",
+      "pinyin": "wǒ zì jǐ qù jiě jué",
+      "en": "[Couple Arguments & Making Up] Authentic line at 55:23",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 55:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3323.1,
+      "end_sec": 3324.27
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "解决",
+      "pos": "noun",
+      "pinyin": "jiě jué",
+      "en": "resolve",
+      "sv": "lösa",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我自己去解决”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我自己去解决”"
+      }
+    },
+    {
+      "word": "困扰",
+      "pos": "noun",
+      "pinyin": "kùn rǎo",
+      "en": "trouble",
+      "sv": "bekymmer",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “但是这样如果让你们很困扰的话”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “但是这样如果让你们很困扰的话”"
+      }
+    },
+    {
+      "word": "麻烦",
+      "pos": "noun",
+      "pinyin": "má fán",
+      "en": "mess",
+      "sv": "trubbel",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “这是我自己惹的麻烦”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “这是我自己惹的麻烦”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3308s",
+      "start_sec": 3308,
+      "end_sec": 3324
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+        "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Couple Arguments & Making Up): You are chatting with a Chinese friend in a similar situation—adapt the key line from 55:08.",
+        "scenario_sv": "Situation 1 (Couple Arguments & Making Up): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 55:08.",
+        "target_pattern": "解决",
+        "sample_zh": "但是这样如果让你们很困扰的话",
+        "sample_pinyin": "dàn shì zhè yàng rú guǒ ràng nǐ men hěn kùn rǎo de huà"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Couple Arguments & Making Up): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Couple Arguments & Making Up): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "麻烦",
+        "sample_zh": "我自己去解决",
+        "sample_pinyin": "wǒ zì jǐ qù jiě jué"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Couple Arguments & Making Up): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Couple Arguments & Making Up): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “还有你们要孤立我可以”",
+        "sv": "B. “还有你们要孤立我可以”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “还有你们要孤立我可以” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “还有你们要孤立我可以” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

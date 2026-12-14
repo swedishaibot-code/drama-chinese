@@ -1,0 +1,254 @@
+{
+  "id": "level4-t04-idioms-in-speech-a6135a",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 4,
+  "topic_slug": "idioms-in-speech",
+  "topic_title": {
+    "zh": "成语在口语中的自然表达",
+    "en": "Using Four-Character Idioms Naturally"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "52:00",
+    "end_timestamp": "52:16",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3120,
+    "youtube_end_sec": 3136,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3120s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #04 Using Four-Character Idioms Naturally",
+    "sv": "HSK 5 · Ämne #04 Using Four-Character Idioms Naturally"
+  },
+  "title": {
+    "en": "#04 成语在口语中的自然表达 · Using Four-Character Idioms Naturally (《雪中春信》)",
+    "sv": "#04 成语在口语中的自然表达 · Using Four-Character Idioms Naturally (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (52:00–52:16)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (52:00–52:16)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (52:00–52:16) to see how native speakers handle “Using Four-Character Idioms Naturally”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (52:00–52:16) för att höra autentisk kinesiska kring “Using Four-Character Idioms Naturally”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Using Four-Character Idioms Naturally",
+      "sv": "🏮 Kulturanteckning · Using Four-Character Idioms Naturally"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (成语在口语中的自然表达): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (成语在口语中的自然表达): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (52:00)",
+        "sv": "Lead A (52:00)"
+      },
+      "gender": "female",
+      "zh": "我一说我是裴尚轩同桌的好朋友",
+      "pinyin": "wǒ yī shuō wǒ shì péi shàng xuān tóng zhuō de hǎo péng yǒu",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 52:00",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 52:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3120.47,
+      "end_sec": 3122.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (52:03)",
+        "sv": "Lead B (52:03)"
+      },
+      "gender": "male",
+      "zh": "唰的一下就秒杀所有的竞争者",
+      "pinyin": "shuā de yī xià jiù miǎo shā suǒ yǒu de jìng zhēng zhě",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 52:03",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 52:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3123.0,
+      "end_sec": 3125.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (52:05)",
+        "sv": "Lead A (52:05)"
+      },
+      "gender": "female",
+      "zh": "所以你一定要支持我的工作",
+      "pinyin": "suǒ yǐ nǐ yí dìng yào zhī chí wǒ de gōng zuò",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 52:05",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 52:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3125.47,
+      "end_sec": 3127.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (52:08)",
+        "sv": "Lead B (52:08)"
+      },
+      "gender": "male",
+      "zh": "我给你看",
+      "pinyin": "wǒ gěi nǐ kàn",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 52:08",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 52:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3128.2,
+      "end_sec": 3129.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (52:12)",
+        "sv": "Lead A (52:12)"
+      },
+      "gender": "female",
+      "zh": "这个是裴尚轩吃过的糖纸",
+      "pinyin": "zhè ge shì péi shàng xuān chī guò de táng zhǐ",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 52:12",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 52:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3132.0,
+      "end_sec": 3134.5
+    },
+    {
+      "speaker": {
+        "en": "Lead B (52:15)",
+        "sv": "Lead B (52:15)"
+      },
+      "gender": "male",
+      "zh": "我在他床里面翻到的",
+      "pinyin": "wǒ zài tā chuáng lǐ miàn fān dào de",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 52:15",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 52:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3134.77,
+      "end_sec": 3136.3
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "朋友",
+      "pos": "noun",
+      "pinyin": "péng yǒu",
+      "en": "friend",
+      "sv": "vän",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我一说我是裴尚轩同桌的好朋友”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我一说我是裴尚轩同桌的好朋友”"
+      }
+    },
+    {
+      "word": "竞争",
+      "pos": "noun",
+      "pinyin": "jìng zhēng",
+      "en": "competition",
+      "sv": "konkurrens",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “唰的一下就秒杀所有的竞争者”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “唰的一下就秒杀所有的竞争者”"
+      }
+    },
+    {
+      "word": "支持",
+      "pos": "expression",
+      "pinyin": "zhī chí",
+      "en": "support",
+      "sv": "stötta",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “所以你一定要支持我的工作”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “所以你一定要支持我的工作”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3120s",
+      "start_sec": 3120,
+      "end_sec": 3136
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Using Four-Character Idioms Naturally",
+        "sv": "🏮 Kulturanteckning · Using Four-Character Idioms Naturally"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (成语在口语中的自然表达): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (成语在口语中的自然表达): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Using Four-Character Idioms Naturally): You are chatting with a Chinese friend in a similar situation—adapt the key line from 52:00.",
+        "scenario_sv": "Situation 1 (Using Four-Character Idioms Naturally): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 52:00.",
+        "target_pattern": "朋友",
+        "sample_zh": "我一说我是裴尚轩同桌的好朋友",
+        "sample_pinyin": "wǒ yī shuō wǒ shì péi shàng xuān tóng zhuō de hǎo péng yǒu"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Using Four-Character Idioms Naturally): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Using Four-Character Idioms Naturally): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "支持",
+        "sample_zh": "我在他床里面翻到的",
+        "sample_pinyin": "wǒ zài tā chuáng lǐ miàn fān dào de"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Using Four-Character Idioms Naturally): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Using Four-Character Idioms Naturally): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “我给你看”",
+        "sv": "C. “我给你看”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “我给你看” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我给你看” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "id": "level4-t15-life-choices-0e8574",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 15,
+  "topic_slug": "life-choices",
+  "topic_title": {
+    "zh": "人生选择与价值观碰撞",
+    "en": "Life Choices & Clashing Values"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "59:42",
+    "end_timestamp": "59:58",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3582,
+    "youtube_end_sec": 3598,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3582s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #15 Life Choices & Clashing Values",
+    "sv": "HSK 5 · Ämne #15 Life Choices & Clashing Values"
+  },
+  "title": {
+    "en": "#15 人生选择与价值观碰撞 · Life Choices & Clashing Values (《雪中春信》)",
+    "sv": "#15 人生选择与价值观碰撞 · Life Choices & Clashing Values (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (59:42–59:58)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (59:42–59:58)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (59:42–59:58) to see how native speakers handle “Life Choices & Clashing Values”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (59:42–59:58) för att höra autentisk kinesiska kring “Life Choices & Clashing Values”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 Chinese Polite Subtext (客套话)",
+      "sv": "🏮 Chinese Polite Subtext (客套话)"
+    },
+    "body": {
+      "en": "Phrases like '改天吃饭' (let's eat another day) or '哪里哪里' (flattered/not at all) are social lubricants for humility and face-saving rather than literal calendar invites.",
+      "sv": "Phrases like '改天吃饭' (let's eat another day) or '哪里哪里' (flattered/not at all) are social lubricants for humility and face-saving rather than literal calendar invites."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (59:43)",
+        "sv": "Lead A (59:43)"
+      },
+      "gender": "female",
+      "zh": "那好吧李军",
+      "pinyin": "nà hǎo ba lǐ jūn",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:43",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3582.6,
+      "end_sec": 3584.5
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:45)",
+        "sv": "Lead B (59:45)"
+      },
+      "gender": "male",
+      "zh": "我们能同意你留在粉丝团",
+      "pinyin": "wǒ men néng tóng yì nǐ liú zài fěn sī tuán",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:45",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3584.93,
+      "end_sec": 3586.57
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:47)",
+        "sv": "Lead A (59:47)"
+      },
+      "gender": "female",
+      "zh": "已经是网开一面了",
+      "pinyin": "yǐ jīng shì wǎng kāi yí miàn le",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:47",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3586.57,
+      "end_sec": 3587.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:48)",
+        "sv": "Lead B (59:48)"
+      },
+      "gender": "male",
+      "zh": "你别怪我们太严格",
+      "pinyin": "nǐ bié guài wǒ men tài yán gé",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:48",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3587.7,
+      "end_sec": 3589.1
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:49)",
+        "sv": "Lead A (59:49)"
+      },
+      "gender": "female",
+      "zh": "这是你自己的选择",
+      "pinyin": "zhè shì nǐ zì jǐ de xuǎn zé",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:49",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3589.1,
+      "end_sec": 3590.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:51)",
+        "sv": "Lead B (59:51)"
+      },
+      "gender": "male",
+      "zh": "我是心甘情愿的",
+      "pinyin": "wǒ shì xīn gān qíng yuàn de",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:51",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3590.67,
+      "end_sec": 3592.5
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:53)",
+        "sv": "Lead A (59:53)"
+      },
+      "gender": "female",
+      "zh": "但就是还有一件事",
+      "pinyin": "dàn jiù shì hái yǒu yī jiàn shì",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:53",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3592.8,
+      "end_sec": 3595.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:55)",
+        "sv": "Lead B (59:55)"
+      },
+      "gender": "male",
+      "zh": "你们可不可以再考虑一下",
+      "pinyin": "nǐ men kě bù kě yǐ zài kǎo lǜ yī xià",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:55",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3595.27,
+      "end_sec": 3596.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:57)",
+        "sv": "Lead A (59:57)"
+      },
+      "gender": "female",
+      "zh": "你们就原谅李李吧",
+      "pinyin": "nǐ men jiù yuán liàng lǐ lǐ ba",
+      "en": "[Life Choices & Clashing Values] Authentic line at 59:57",
+      "sv": "[Life Choices & Clashing Values] Autentisk replik vid 59:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3596.7,
+      "end_sec": 3598.13
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "李军",
+      "pos": "noun",
+      "pinyin": "lǐ jūn",
+      "en": "Li Jun",
+      "sv": "Li Jun",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “那好吧李军”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “那好吧李军”"
+      }
+    },
+    {
+      "word": "选择",
+      "pos": "noun",
+      "pinyin": "xuǎn zé",
+      "en": "choice",
+      "sv": "val",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “这是你自己的选择”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “这是你自己的选择”"
+      }
+    },
+    {
+      "word": "严格",
+      "pos": "expression",
+      "pinyin": "yán gé",
+      "en": "strict",
+      "sv": "sträng",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你别怪我们太严格”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你别怪我们太严格”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3582s",
+      "start_sec": 3582,
+      "end_sec": 3598
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 Chinese Polite Subtext (客套话)",
+        "sv": "🏮 Chinese Polite Subtext (客套话)"
+      },
+      "body": {
+        "en": "Phrases like '改天吃饭' (let's eat another day) or '哪里哪里' (flattered/not at all) are social lubricants for humility and face-saving rather than literal calendar invites.",
+        "sv": "Phrases like '改天吃饭' (let's eat another day) or '哪里哪里' (flattered/not at all) are social lubricants for humility and face-saving rather than literal calendar invites."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Life Choices & Clashing Values): You are chatting with a Chinese friend in a similar situation—adapt the key line from 59:42.",
+        "scenario_sv": "Situation 1 (Life Choices & Clashing Values): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 59:42.",
+        "target_pattern": "李军",
+        "sample_zh": "那好吧李军",
+        "sample_pinyin": "nà hǎo ba lǐ jūn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Life Choices & Clashing Values): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Life Choices & Clashing Values): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "严格",
+        "sample_zh": "你们就原谅李李吧",
+        "sample_pinyin": "nǐ men jiù yuán liàng lǐ lǐ ba"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “那好吧李军”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “那好吧李军”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “我们能同意你留在粉丝团”",
+        "sv": "C. “我们能同意你留在粉丝团”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “那好吧李军”, the reply is “我们能同意你留在粉丝团”.",
+      "sv": "Precis! Direkt efter “那好吧李军” kommer svaret “我们能同意你留在粉丝团”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “那好吧李军” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “那好吧李军” i ljudklippet."
+    }
+  }
+}

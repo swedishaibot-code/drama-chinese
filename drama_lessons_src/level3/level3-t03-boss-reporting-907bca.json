@@ -1,0 +1,240 @@
+{
+  "id": "level3-t03-boss-reporting-907bca",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 3,
+  "topic_slug": "boss-reporting",
+  "topic_title": {
+    "zh": "上下级沟通与汇报",
+    "en": "Communicating with Bosses & Reporting"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "66:07",
+    "end_timestamp": "66:23",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3967,
+    "youtube_end_sec": 3983,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3967s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #03 Communicating with Bosses & Reporting",
+    "sv": "HSK 4 · Ämne #03 Communicating with Bosses & Reporting"
+  },
+  "title": {
+    "en": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《雪中春信》)",
+    "sv": "#03 上下级沟通与汇报 · Communicating with Bosses & Reporting (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (66:07–66:23)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (66:07–66:23)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (66:07–66:23) to see how native speakers handle “Communicating with Bosses & Reporting”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (66:07–66:23) för att höra autentisk kinesiska kring “Communicating with Bosses & Reporting”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+      "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (66:08)",
+        "sv": "Lead A (66:08)"
+      },
+      "gender": "female",
+      "zh": "我想跟大家说一说关于犯错跟道歉",
+      "pinyin": "wǒ xiǎng gēn dà jiā shuō yī shuō guān yú fàn cuò gēn dào qiàn",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 66:08",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 66:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3967.6,
+      "end_sec": 3970.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:12)",
+        "sv": "Lead B (66:12)"
+      },
+      "gender": "male",
+      "zh": "生活中我们总是会犯很多错误",
+      "pinyin": "shēng huó zhōng wǒ men zǒng shì huì fàn hěn duō cuò wù",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 66:12",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 66:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3972.5,
+      "end_sec": 3975.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (66:16)",
+        "sv": "Lead A (66:16)"
+      },
+      "gender": "female",
+      "zh": "其实犯错并不可怕",
+      "pinyin": "qí shí fàn cuò bìng bù kě pà",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 66:16",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 66:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3975.57,
+      "end_sec": 3977.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:18)",
+        "sv": "Lead B (66:18)"
+      },
+      "gender": "male",
+      "zh": "因为我们就是在犯犯错中悄悄成长",
+      "pinyin": "yīn wèi wǒ men jiù shì zài fàn fàn cuò zhōng qiāo qiāo chéng zhǎng",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 66:18",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 66:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3977.77,
+      "end_sec": 3980.53
+    },
+    {
+      "speaker": {
+        "en": "Lead A (66:22)",
+        "sv": "Lead A (66:22)"
+      },
+      "gender": "female",
+      "zh": "面对错误",
+      "pinyin": "miàn duì cuò wù",
+      "en": "[Communicating with Bosses & Reporting] Authentic line at 66:22",
+      "sv": "[Communicating with Bosses & Reporting] Autentisk replik vid 66:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3981.77,
+      "end_sec": 3982.77
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "犯错",
+      "pos": "expression",
+      "pinyin": "fàn cuò",
+      "en": "making mistakes",
+      "sv": "begå misstag",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我想跟大家说一说关于犯错跟道歉”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我想跟大家说一说关于犯错跟道歉”"
+      }
+    },
+    {
+      "word": "生活",
+      "pos": "noun",
+      "pinyin": "shēng huó",
+      "en": "life",
+      "sv": "livet",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “生活中我们总是会犯很多错误”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “生活中我们总是会犯很多错误”"
+      }
+    },
+    {
+      "word": "成长",
+      "pos": "noun",
+      "pinyin": "chéng zhǎng",
+      "en": "growth",
+      "sv": "utveckling",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “因为我们就是在犯犯错中悄悄成长”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “因为我们就是在犯犯错中悄悄成长”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3967s",
+      "start_sec": 3967,
+      "end_sec": 3983
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Communicating with Bosses & Reporting",
+        "sv": "🏮 Kulturanteckning · Communicating with Bosses & Reporting"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (上下级沟通与汇报): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (上下级沟通与汇报): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Communicating with Bosses & Reporting): You are chatting with a Chinese friend in a similar situation—adapt the key line from 66:07.",
+        "scenario_sv": "Situation 1 (Communicating with Bosses & Reporting): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 66:07.",
+        "target_pattern": "犯错",
+        "sample_zh": "我想跟大家说一说关于犯错跟道歉",
+        "sample_pinyin": "wǒ xiǎng gēn dà jiā shuō yī shuō guān yú fàn cuò gēn dào qiàn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Communicating with Bosses & Reporting): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Communicating with Bosses & Reporting): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "成长",
+        "sample_zh": "面对错误",
+        "sample_pinyin": "miàn duì cuò wù"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “我想跟大家说一说关于犯错跟道歉”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “我想跟大家说一说关于犯错跟道歉”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “生活中我们总是会犯很多错误”",
+        "sv": "C. “生活中我们总是会犯很多错误”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “我想跟大家说一说关于犯错跟道歉”, the reply is “生活中我们总是会犯很多错误”.",
+      "sv": "Precis! Direkt efter “我想跟大家说一说关于犯错跟道歉” kommer svaret “生活中我们总是会犯很多错误”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “我想跟大家说一说关于犯错跟道歉” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “我想跟大家说一说关于犯错跟道歉” i ljudklippet."
+    }
+  }
+}

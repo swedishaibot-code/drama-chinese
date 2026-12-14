@@ -1,0 +1,2217 @@
+{
+  "獨木難支": {
+    "en": "unable to manage alone",
+    "sv": "svårt att klara sig ensam",
+    "pos": "idiom"
+  },
+  "替皇": {
+    "en": "for the Empress",
+    "sv": "för kejsarinnan",
+    "pos": "expression"
+  },
+  "旦夕": {
+    "en": "a matter of moments",
+    "sv": "vilket ögonblick som helst",
+    "pos": "noun"
+  },
+  "生死": {
+    "en": "life and death",
+    "sv": "liv och död",
+    "pos": "noun"
+  },
+  "用心": {
+    "en": "motives",
+    "sv": "avsikter",
+    "pos": "noun"
+  },
+  "什麼": {
+    "en": "what",
+    "sv": "vad",
+    "pos": "expression"
+  },
+  "鐵盟": {
+    "en": "Iron Alliance",
+    "sv": "Järnalliansen",
+    "pos": "noun"
+  },
+  "吳定緣": {
+    "en": "Wu Dingyuan",
+    "sv": "Wu Dingyuan",
+    "pos": "noun"
+  },
+  "說什麼": {
+    "en": "what to say",
+    "sv": "vad man ska säga",
+    "pos": "expression"
+  },
+  "子還": {
+    "en": "the son returns",
+    "sv": "sonen återvänder",
+    "pos": "expression"
+  },
+  "歸京": {
+    "en": "return to the capital",
+    "sv": "återvända till huvudstaden",
+    "pos": "expression"
+  },
+  "皇嫂": {
+    "en": "imperial sister-in-law",
+    "sv": "kejserlig svägerska",
+    "pos": "noun"
+  },
+  "話說": {
+    "en": "speaking of",
+    "sv": "på tal om",
+    "pos": "expression"
+  },
+  "嗣皇帝": {
+    "en": "successor emperor",
+    "sv": "efterträdande kejsare",
+    "pos": "noun"
+  },
+  "這大殮": {
+    "en": "this encoffining ceremony",
+    "sv": "denna kistläggningsceremoni",
+    "pos": "noun"
+  },
+  "百姓": {
+    "en": "common people",
+    "sv": "folket",
+    "pos": "noun"
+  },
+  "賦稅": {
+    "en": "taxes",
+    "sv": "skatter",
+    "pos": "noun"
+  },
+  "當初": {
+    "en": "back then",
+    "sv": "på den tiden",
+    "pos": "expression"
+  },
+  "安危": {
+    "en": "safety",
+    "sv": "säkerhet",
+    "pos": "noun"
+  },
+  "父皇遷": {
+    "en": "Imperial Father relocating",
+    "sv": "kejsarfaderns flytt",
+    "pos": "expression"
+  },
+  "信鐵公嗎": {
+    "en": "believe in Lord Tie?",
+    "sv": "tror på herr Tie?",
+    "pos": "expression"
+  },
+  "著老百姓": {
+    "en": "about the common people",
+    "sv": "om vanligt folk",
+    "pos": "expression"
+  },
+  "為老百姓": {
+    "en": "for the common people",
+    "sv": "för folket",
+    "pos": "expression"
+  },
+  "信與": {
+    "en": "believing and",
+    "sv": "att tro och",
+    "pos": "expression"
+  },
+  "鐵公": {
+    "en": "Lord Tie",
+    "sv": "herr Tie",
+    "pos": "noun"
+  },
+  "時候": {
+    "en": "time",
+    "sv": "tid",
+    "pos": "noun"
+  },
+  "官府裡面": {
+    "en": "within government offices",
+    "sv": "inom myndigheterna",
+    "pos": "noun"
+  },
+  "大礙": {
+    "en": "serious problem",
+    "sv": "allvarlig fara",
+    "pos": "noun"
+  },
+  "精通": {
+    "en": "proficient in",
+    "sv": "vara skicklig i",
+    "pos": "expression"
+  },
+  "畢竟": {
+    "en": "after all",
+    "sv": "trots allt",
+    "pos": "expression"
+  },
+  "醫術": {
+    "en": "medical skill",
+    "sv": "läkekonst",
+    "pos": "noun"
+  },
+  "濟南": {
+    "en": "Jinan",
+    "sv": "Jinan",
+    "pos": "noun"
+  },
+  "蘇大夫": {
+    "en": "Doctor Su",
+    "sv": "Doktor Su",
+    "pos": "noun"
+  },
+  "山東治": {
+    "en": "seat of Shandong",
+    "sv": "Shandongs förvaltningssäte",
+    "pos": "noun"
+  },
+  "靳四": {
+    "en": "Jin Si",
+    "sv": "Jin Si",
+    "pos": "noun"
+  },
+  "們罪": {
+    "en": "crimes",
+    "sv": "brott",
+    "pos": "noun"
+  },
+  "應該": {
+    "en": "should",
+    "sv": "borde",
+    "pos": "expression"
+  },
+  "誅殺": {
+    "en": "execute",
+    "sv": "avrätta",
+    "pos": "expression"
+  },
+  "活生生": {
+    "en": "living",
+    "sv": "levande",
+    "pos": "expression"
+  },
+  "兇險": {
+    "en": "peril",
+    "sv": "fara",
+    "pos": "noun"
+  },
+  "記得": {
+    "en": "remember",
+    "sv": "minnas",
+    "pos": "expression"
+  },
+  "模樣": {
+    "en": "appearance",
+    "sv": "utseende",
+    "pos": "noun"
+  },
+  "活著": {
+    "en": "stay alive",
+    "sv": "hålla sig vid liv",
+    "pos": "expression"
+  },
+  "入京": {
+    "en": "enter the capital",
+    "sv": "anlända till huvudstaden",
+    "pos": "expression"
+  },
+  "应天府衙": {
+    "en": "Yingtian Prefectural Yamen",
+    "sv": "Yingtian-prefekturens ämbete",
+    "pos": "noun"
+  },
+  "连袭": {
+    "en": "successive attacks",
+    "sv": "upprepade attacker",
+    "pos": "noun"
+  },
+  "小捕": {
+    "en": "lowly constable",
+    "sv": "enkel konstapel",
+    "pos": "noun"
+  },
+  "醫館療傷": {
+    "en": "get treated at the clinic",
+    "sv": "behandla skador på kliniken",
+    "pos": "expression"
+  },
+  "紅姨": {
+    "en": "Aunt Hong",
+    "sv": "Tant Hong",
+    "pos": "noun"
+  },
+  "這樣": {
+    "en": "like this",
+    "sv": "så här",
+    "pos": "expression"
+  },
+  "會留疤": {
+    "en": "will leave a scar",
+    "sv": "kommer lämna ärr",
+    "pos": "expression"
+  },
+  "應當": {
+    "en": "should",
+    "sv": "borde",
+    "pos": "expression"
+  },
+  "記錯": {
+    "en": "remember wrongly",
+    "sv": "minnas fel",
+    "pos": "expression"
+  },
+  "日子": {
+    "en": "day",
+    "sv": "dag",
+    "pos": "noun"
+  },
+  "會來": {
+    "en": "will come",
+    "sv": "kommer att komma",
+    "pos": "expression"
+  },
+  "們先": {
+    "en": "first",
+    "sv": "först",
+    "pos": "expression"
+  },
+  "祖塋山": {
+    "en": "Zuying Mountain",
+    "sv": "Zuying-berget",
+    "pos": "noun"
+  },
+  "炷香": {
+    "en": "stick of incense",
+    "sv": "rökelsesticka",
+    "pos": "noun"
+  },
+  "來歷": {
+    "en": "background",
+    "sv": "bakgrund",
+    "pos": "noun"
+  },
+  "農民": {
+    "en": "peasant",
+    "sv": "bonde",
+    "pos": "noun"
+  },
+  "女兒": {
+    "en": "daughter",
+    "sv": "dotter",
+    "pos": "noun"
+  },
+  "來這兒": {
+    "en": "come here",
+    "sv": "komma hit",
+    "pos": "expression"
+  },
+  "轉頭": {
+    "en": "turn around and head",
+    "sv": "vända om och gå",
+    "pos": "expression"
+  },
+  "棄截殺": {
+    "en": "abandon the interception",
+    "sv": "avbryta bakhållet",
+    "pos": "expression"
+  },
+  "鐵盟撤": {
+    "en": "Iron Alliance withdraws",
+    "sv": "Järnalliansen drar sig tillbaka",
+    "pos": "expression"
+  },
+  "著漢王": {
+    "en": "means Prince Han",
+    "sv": "innebär prins Han",
+    "pos": "expression"
+  },
+  "們過": {
+    "en": "we live",
+    "sv": "vi lever",
+    "pos": "expression"
+  },
+  "睜眼": {
+    "en": "open one's eyes",
+    "sv": "öppna ögonen",
+    "pos": "expression"
+  },
+  "閉眼": {
+    "en": "close one's eyes",
+    "sv": "blunda",
+    "pos": "expression"
+  },
+  "說誰": {
+    "en": "who would",
+    "sv": "vem skulle",
+    "pos": "expression"
+  },
+  "讓百姓": {
+    "en": "let the people",
+    "sv": "låta folket",
+    "pos": "expression"
+  },
+  "過舒坦": {
+    "en": "live comfortably",
+    "sv": "leva bekvämt",
+    "pos": "expression"
+  },
+  "這個疤嗎": {
+    "en": "this scar?",
+    "sv": "det här ärret?",
+    "pos": "expression"
+  },
+  "說這道疤": {
+    "en": "talked about this scar",
+    "sv": "talade om det här ärret",
+    "pos": "expression"
+  },
+  "當年": {
+    "en": "back then",
+    "sv": "på den tiden",
+    "pos": "noun"
+  },
+  "還記得": {
+    "en": "still remember",
+    "sv": "minns fortfarande",
+    "pos": "expression"
+  },
+  "提過手": {
+    "en": "mentioned [the] hand",
+    "sv": "nämnde handen",
+    "pos": "expression"
+  },
+  "勸殿": {
+    "en": "advise His Highness",
+    "sv": "råda Ers Höghet",
+    "pos": "expression"
+  },
+  "於大": {
+    "en": "Lord Yu",
+    "sv": "herr Yu",
+    "pos": "noun"
+  },
+  "順症": {
+    "en": "favorable condition",
+    "sv": "gynnsamt sjukdomstillstånd",
+    "pos": "noun"
+  },
+  "蘇荊溪": {
+    "en": "Su Jingxi",
+    "sv": "Su Jingxi",
+    "pos": "noun"
+  },
+  "敬重铁公": {
+    "en": "revere Lord Tie",
+    "sv": "vörda herr Tie",
+    "pos": "expression"
+  },
+  "兄弟们谋": {
+    "en": "seek a path for the brothers",
+    "sv": "ordna för bröderna",
+    "pos": "expression"
+  },
+  "铁盟": {
+    "en": "Iron Alliance",
+    "sv": "Järnalliansen",
+    "pos": "noun"
+  },
+  "活路": {
+    "en": "way to survive",
+    "sv": "utväg",
+    "pos": "noun"
+  },
+  "十传百": {
+    "en": "spread like wildfire",
+    "sv": "spridas som en löpeld",
+    "pos": "idiom"
+  },
+  "拜铁公": {
+    "en": "pay homage to Lord Tie",
+    "sv": "hylla herr Tie",
+    "pos": "expression"
+  },
+  "親爹": {
+    "en": "biological father",
+    "sv": "biologisk far",
+    "pos": "noun"
+  },
+  "會後悔": {
+    "en": "will regret",
+    "sv": "kommer att ångra",
+    "pos": "expression"
+  },
+  "相告訴": {
+    "en": "tell (the truth)",
+    "sv": "berätta (sanningen)",
+    "pos": "expression"
+  },
+  "為什麼嗎": {
+    "en": "why?",
+    "sv": "varför?",
+    "pos": "expression"
+  },
+  "說來話長": {
+    "en": "it's a long story",
+    "sv": "det är en lång historia",
+    "pos": "idiom"
+  },
+  "濟南來": {
+    "en": "come to Jinan",
+    "sv": "komma till Jinan",
+    "pos": "expression"
+  },
+  "清剿完畢": {
+    "en": "fully cleared out",
+    "sv": "helt utrensat",
+    "pos": "expression"
+  },
+  "個老妖婆": {
+    "en": "old hag",
+    "sv": "gammal häxa",
+    "pos": "noun"
+  },
+  "為鐵公子": {
+    "en": "is Master Tie",
+    "sv": "är mäster Tie",
+    "pos": "expression"
+  },
+  "為首": {
+    "en": "the leader",
+    "sv": "ledaren",
+    "pos": "noun"
+  },
+  "年紀": {
+    "en": "age",
+    "sv": "ålder",
+    "pos": "noun"
+  },
+  "聽賊": {
+    "en": "heard from the bandits",
+    "sv": "hörde från banditerna",
+    "pos": "expression"
+  },
+  "唐採兒": {
+    "en": "Tang Cai'er",
+    "sv": "Tang Cai'er",
+    "pos": "noun"
+  },
+  "這個行程": {
+    "en": "this itinerary",
+    "sv": "denna resplan",
+    "pos": "noun"
+  },
+  "點餘裕沒": {
+    "en": "no leeway at all",
+    "sv": "inget spelrum alls",
+    "pos": "expression"
+  },
+  "什麼耽擱": {
+    "en": "any delay",
+    "sv": "någon försening",
+    "pos": "noun"
+  },
+  "們會錯過": {
+    "en": "will miss",
+    "sv": "kommer att missa",
+    "pos": "expression"
+  },
+  "差池": {
+    "en": "mishap",
+    "sv": "missöde",
+    "pos": "noun"
+  },
+  "臨清": {
+    "en": "Linqing",
+    "sv": "Linqing",
+    "pos": "noun"
+  },
+  "於謙": {
+    "en": "Yu Qian",
+    "sv": "Yu Qian",
+    "pos": "noun"
+  },
+  "分開": {
+    "en": "separate",
+    "sv": "skiljas åt",
+    "pos": "expression"
+  },
+  "山東地界": {
+    "en": "Shandong territory",
+    "sv": "Shandongs territorium",
+    "pos": "noun"
+  },
+  "這麼多年": {
+    "en": "all these years",
+    "sv": "alla dessa år",
+    "pos": "expression"
+  },
+  "鐵盟兄弟": {
+    "en": "Iron Alliance brothers",
+    "sv": "Järnalliansens bröder",
+    "pos": "noun"
+  },
+  "血還少嗎": {
+    "en": "hasn't enough blood been shed?",
+    "sv": "har det inte spillts nog med blod?",
+    "pos": "expression"
+  },
+  "活動": {
+    "en": "activities",
+    "sv": "verksamhet",
+    "pos": "noun"
+  },
+  "餘地": {
+    "en": "leeway",
+    "sv": "spelrum",
+    "pos": "noun"
+  },
+  "們安分": {
+    "en": "behave yourselves",
+    "sv": "hålla sig i schack",
+    "pos": "expression"
+  },
+  "天特別冷": {
+    "en": "it was freezing cold",
+    "sv": "det var iskallt",
+    "pos": "expression"
+  },
+  "衙門": {
+    "en": "yamen (government office)",
+    "sv": "yamen (förvaltningskontor)",
+    "pos": "noun"
+  },
+  "結果": {
+    "en": "as a result",
+    "sv": "till slut",
+    "pos": "expression"
+  },
+  "三天": {
+    "en": "three days",
+    "sv": "tre dagar",
+    "pos": "noun"
+  },
+  "怎麼": {
+    "en": "how come",
+    "sv": "hur kommer det sig",
+    "pos": "expression"
+  },
+  "發高燒": {
+    "en": "run a high fever",
+    "sv": "ha hög feber",
+    "pos": "expression"
+  },
+  "什麼關係": {
+    "en": "any business with / connection",
+    "sv": "något att göra med / koppling",
+    "pos": "expression"
+  },
+  "筆撫卹錢": {
+    "en": "sum of condolence money / compensation grant",
+    "sv": "skadeståndssumma / efterlevandebidrag",
+    "pos": "noun"
+  },
+  "盟主": {
+    "en": "alliance leader / chief",
+    "sv": "alliansledare / förbundschef",
+    "pos": "noun"
+  },
+  "說這": {
+    "en": "say this / bring this up",
+    "sv": "säga det här / ta upp det här",
+    "pos": "expression"
+  },
+  "民夫": {
+    "en": "laborers / conscripted workers",
+    "sv": "grovarbetare / tvångsarbetare",
+    "pos": "noun"
+  },
+  "縣裡": {
+    "en": "in the county / county authorities",
+    "sv": "i häradet / häradskontoret",
+    "pos": "noun"
+  },
+  "理應該": {
+    "en": "ought to by rights / rightfully should",
+    "sv": "borde med all rätt / borde rimligtvis",
+    "pos": "expression"
+  },
+  "官府围剿": {
+    "en": "government encirclement",
+    "sv": "myndigheternas inringning",
+    "pos": "noun"
+  },
+  "汉王交易": {
+    "en": "deal with the Prince of Han",
+    "sv": "uppgörelse med prinsen av Han",
+    "pos": "noun"
+  },
+  "山东": {
+    "en": "Shandong",
+    "sv": "Shandong",
+    "pos": "noun"
+  },
+  "子死": {
+    "en": "the prince's death",
+    "sv": "prinsens död",
+    "pos": "expression"
+  },
+  "金陵": {
+    "en": "Jinling",
+    "sv": "Jinling",
+    "pos": "noun"
+  },
+  "身份": {
+    "en": "identity",
+    "sv": "identitet",
+    "pos": "noun"
+  },
+  "汉王": {
+    "en": "Prince of Han",
+    "sv": "prinsen av Han",
+    "pos": "noun"
+  },
+  "什麼變故": {
+    "en": "some unforeseen turn of events",
+    "sv": "en oförutsedd händelse",
+    "pos": "noun"
+  },
+  "淮安": {
+    "en": "Huai'an",
+    "sv": "Huai'an",
+    "pos": "noun"
+  },
+  "這裡頭": {
+    "en": "in this",
+    "sv": "i det här",
+    "pos": "expression"
+  },
+  "們應該": {
+    "en": "should",
+    "sv": "borde",
+    "pos": "expression"
+  },
+  "會落空": {
+    "en": "will fall through",
+    "sv": "kommer att gå i stöpet",
+    "pos": "expression"
+  },
+  "覺得": {
+    "en": "to think / to feel",
+    "sv": "att tycka / att anse",
+    "pos": "expression"
+  },
+  "輩子": {
+    "en": "lifetime",
+    "sv": "livstid",
+    "pos": "noun"
+  },
+  "金陵城": {
+    "en": "Jinling City",
+    "sv": "staden Jinling",
+    "pos": "noun"
+  },
+  "篾篙子": {
+    "en": "bamboo craftsman",
+    "sv": "bambuhantverkare",
+    "pos": "noun"
+  },
+  "沒什麼": {
+    "en": "nothing / not really",
+    "sv": "inget särskilt / inte mycket",
+    "pos": "expression"
+  },
+  "成功失败": {
+    "en": "success and failure",
+    "sv": "framgång och motgång",
+    "pos": "noun"
+  },
+  "学们": {
+    "en": "classmates",
+    "sv": "klasskamrater",
+    "pos": "noun"
+  },
+  "道理": {
+    "en": "principle",
+    "sv": "princip",
+    "pos": "noun"
+  },
+  "作业": {
+    "en": "homework",
+    "sv": "läxa",
+    "pos": "noun"
+  },
+  "灌迷魂汤": {
+    "en": "butter someone up",
+    "sv": "smickra någon",
+    "pos": "idiom"
+  },
+  "当然": {
+    "en": "of course",
+    "sv": "självklart",
+    "pos": "expression"
+  },
+  "够义气": {
+    "en": "a true friend",
+    "sv": "lojal",
+    "pos": "expression"
+  },
+  "李军": {
+    "en": "Li Jun",
+    "sv": "Li Jun",
+    "pos": "noun"
+  },
+  "植入": {
+    "en": "implantation",
+    "sv": "implantation",
+    "pos": "noun"
+  },
+  "先惹": {
+    "en": "start it first",
+    "sv": "börja först",
+    "pos": "expression"
+  },
+  "丑八怪": {
+    "en": "ugly freak",
+    "sv": "fuling",
+    "pos": "noun"
+  },
+  "大帅哥": {
+    "en": "Mr. Handsome",
+    "sv": "snygging",
+    "pos": "noun"
+  },
+  "投桃报李": {
+    "en": "reciprocate",
+    "sv": "återgälda en tjänst",
+    "pos": "idiom"
+  },
+  "含糊": {
+    "en": "slack off",
+    "sv": "slarva",
+    "pos": "expression"
+  },
+  "直接": {
+    "en": "directly",
+    "sv": "direkt",
+    "pos": "expression"
+  },
+  "孙瑜": {
+    "en": "Sun Yu",
+    "sv": "Sun Yu",
+    "pos": "noun"
+  },
+  "大西瓜": {
+    "en": "big watermelon",
+    "sv": "stor vattenmelon",
+    "pos": "noun"
+  },
+  "彩排": {
+    "en": "rehearsal",
+    "sv": "repetition",
+    "pos": "noun"
+  },
+  "新郎官": {
+    "en": "groom",
+    "sv": "brudgum",
+    "pos": "noun"
+  },
+  "秘密武器": {
+    "en": "secret weapon",
+    "sv": "hemligt vapen",
+    "pos": "noun"
+  },
+  "警告": {
+    "en": "warn",
+    "sv": "varna",
+    "pos": "expression"
+  },
+  "鸡毛当": {
+    "en": "abusing petty authority",
+    "sv": "missbruka småbefogenheter",
+    "pos": "idiom"
+  },
+  "句成语": {
+    "en": "an idiom",
+    "sv": "ett idiom",
+    "pos": "noun"
+  },
+  "柳先生吵": {
+    "en": "Mr. Liu is making a scene",
+    "sv": "herr Liu bråkar",
+    "pos": "expression"
+  },
+  "黎黎失踪": {
+    "en": "Lili is missing",
+    "sv": "Lili är försvunnen",
+    "pos": "expression"
+  },
+  "姓李": {
+    "en": "surnamed Li",
+    "sv": "heter Li i efternamn",
+    "pos": "expression"
+  },
+  "姓小": {
+    "en": "surnamed Xiao",
+    "sv": "heter Xiao i efternamn",
+    "pos": "expression"
+  },
+  "认错": {
+    "en": "mistake someone",
+    "sv": "ta fel på person",
+    "pos": "expression"
+  },
+  "友情": {
+    "en": "friendship",
+    "sv": "vänskap",
+    "pos": "noun"
+  },
+  "成仁义": {
+    "en": "preserve goodwill",
+    "sv": "behålla god ton",
+    "pos": "expression"
+  },
+  "实话": {
+    "en": "the truth",
+    "sv": "sanningen",
+    "pos": "noun"
+  },
+  "结婚": {
+    "en": "to get married",
+    "sv": "att gifta sig",
+    "pos": "expression"
+  },
+  "裴少春": {
+    "en": "Pei Shaochun",
+    "sv": "Pei Shaochun",
+    "pos": "noun"
+  },
+  "确定": {
+    "en": "sure",
+    "sv": "säker",
+    "pos": "expression"
+  },
+  "互助": {
+    "en": "mutual help",
+    "sv": "ömsesidig hjälp",
+    "pos": "noun"
+  },
+  "学习": {
+    "en": "academics",
+    "sv": "studier",
+    "pos": "noun"
+  },
+  "用得": {
+    "en": "have need to",
+    "sv": "behöva",
+    "pos": "expression"
+  },
+  "高老师": {
+    "en": "Teacher Gao",
+    "sv": "lärare Gao",
+    "pos": "noun"
+  },
+  "师傅": {
+    "en": "driver / master",
+    "sv": "chaufför / mästare",
+    "pos": "noun"
+  },
+  "高老师提": {
+    "en": "mention to Teacher Gao",
+    "sv": "ta upp med lärare Gao",
+    "pos": "expression"
+  },
+  "互助小组": {
+    "en": "peer study group",
+    "sv": "studiegrupp",
+    "pos": "noun"
+  },
+  "建议": {
+    "en": "suggestion",
+    "sv": "förslag",
+    "pos": "noun"
+  },
+  "抄完": {
+    "en": "finish copying",
+    "sv": "skriva av klart",
+    "pos": "expression"
+  },
+  "热情欺负": {
+    "en": "exploit passion to bully",
+    "sv": "utnyttja entusiasm för att mobba",
+    "pos": "expression"
+  },
+  "解决": {
+    "en": "resolve",
+    "sv": "lösa",
+    "pos": "expression"
+  },
+  "利用": {
+    "en": "take advantage of",
+    "sv": "utnyttja",
+    "pos": "expression"
+  },
+  "足球": {
+    "en": "soccer",
+    "sv": "fotboll",
+    "pos": "noun"
+  },
+  "班女生": {
+    "en": "girls in the class",
+    "sv": "klassens tjejer",
+    "pos": "noun"
+  },
+  "犯错": {
+    "en": "making mistakes",
+    "sv": "begå misstag",
+    "pos": "expression"
+  },
+  "生活": {
+    "en": "life",
+    "sv": "livet",
+    "pos": "noun"
+  },
+  "成长": {
+    "en": "growth",
+    "sv": "utveckling",
+    "pos": "noun"
+  },
+  "错误": {
+    "en": "mistake",
+    "sv": "misstag",
+    "pos": "noun"
+  },
+  "多错误": {
+    "en": "many mistakes",
+    "sv": "många misstag",
+    "pos": "expression"
+  },
+  "犯犯错": {
+    "en": "making little mistakes",
+    "sv": "göra små misstag",
+    "pos": "expression"
+  },
+  "困扰": {
+    "en": "trouble",
+    "sv": "bekymmer",
+    "pos": "noun"
+  },
+  "麻烦": {
+    "en": "mess",
+    "sv": "trubbel",
+    "pos": "noun"
+  },
+  "小欣搅": {
+    "en": "drag Xiaoxin into",
+    "sv": "dra in Xiaoxin",
+    "pos": "expression"
+  },
+  "老公": {
+    "en": "husband",
+    "sv": "make",
+    "pos": "noun"
+  },
+  "嫁早": {
+    "en": "marry early",
+    "sv": "gifta sig tidigt",
+    "pos": "expression"
+  },
+  "多机": {
+    "en": "many opportunities",
+    "sv": "många möjligheter",
+    "pos": "noun"
+  },
+  "小菊": {
+    "en": "Xiaoju",
+    "sv": "Xiaoju",
+    "pos": "noun"
+  },
+  "句裴": {
+    "en": "mention of Pei",
+    "sv": "nämna Pei",
+    "pos": "expression"
+  },
+  "七龙珠": {
+    "en": "Dragon Ball",
+    "sv": "Dragon Ball",
+    "pos": "noun"
+  },
+  "圣斗士": {
+    "en": "Saint Seiya",
+    "sv": "Saint Seiya",
+    "pos": "noun"
+  },
+  "选择接": {
+    "en": "choose to continue",
+    "sv": "välja att fortsätta",
+    "pos": "expression"
+  },
+  "句话": {
+    "en": "sentence",
+    "sv": "mening",
+    "pos": "noun"
+  },
+  "解除": {
+    "en": "disband",
+    "sv": "upplösa",
+    "pos": "expression"
+  },
+  "足球队": {
+    "en": "soccer team",
+    "sv": "fotbollslag",
+    "pos": "noun"
+  },
+  "足球队付": {
+    "en": "giving to the football team",
+    "sv": "insatser för fotbollslaget",
+    "pos": "expression"
+  },
+  "横幅饮料": {
+    "en": "banners and drinks",
+    "sv": "banderoller och drycker",
+    "pos": "noun"
+  },
+  "辛劳": {
+    "en": "toil",
+    "sv": "möda",
+    "pos": "noun"
+  },
+  "冲动": {
+    "en": "impulsiveness",
+    "sv": "impulsivitet",
+    "pos": "noun"
+  },
+  "阻挡": {
+    "en": "block",
+    "sv": "hindra",
+    "pos": "expression"
+  },
+  "卫生": {
+    "en": "sanitation",
+    "sv": "renlighet",
+    "pos": "noun"
+  },
+  "比赛": {
+    "en": "competition",
+    "sv": "tävling",
+    "pos": "noun"
+  },
+  "女生排挤": {
+    "en": "ostracized by girls",
+    "sv": "utfryst av tjejerna",
+    "pos": "expression"
+  },
+  "天诛地灭": {
+    "en": "damned by heaven and earth",
+    "sv": "fördömd av himmel och jord",
+    "pos": "idiom"
+  },
+  "热情": {
+    "en": "passion",
+    "sv": "passion",
+    "pos": "noun"
+  },
+  "疏远": {
+    "en": "estrangement",
+    "sv": "distansering",
+    "pos": "noun"
+  },
+  "阿根廷队": {
+    "en": "Argentine team",
+    "sv": "Argentinas landslag",
+    "pos": "noun"
+  },
+  "世仇": {
+    "en": "arch-rival",
+    "sv": "arvfiende",
+    "pos": "noun"
+  },
+  "劳动": {
+    "en": "manual labor",
+    "sv": "kroppsarbete",
+    "pos": "noun"
+  },
+  "值日": {
+    "en": "cleaning duty",
+    "sv": "ordningspass",
+    "pos": "noun"
+  },
+  "阿根廷": {
+    "en": "Argentina",
+    "sv": "Argentina",
+    "pos": "noun"
+  },
+  "巴西队": {
+    "en": "Brazilian team",
+    "sv": "Brasiliens landslag",
+    "pos": "noun"
+  },
+  "习课": {
+    "en": "study period",
+    "sv": "studielektion",
+    "pos": "noun"
+  },
+  "力气": {
+    "en": "physical effort",
+    "sv": "kroppskrafter",
+    "pos": "noun"
+  },
+  "第几": {
+    "en": "which (in sequence)",
+    "sv": "vilken i ordningen",
+    "pos": "expression"
+  },
+  "助纣": {
+    "en": "aiding the wicked",
+    "sv": "bistå tyrannen",
+    "pos": "idiom"
+  },
+  "班长大": {
+    "en": "honorable class president",
+    "sv": "ärorika klassordförande",
+    "pos": "noun"
+  },
+  "业付": {
+    "en": "give for a career",
+    "sv": "ge för karriären",
+    "pos": "expression"
+  },
+  "值得": {
+    "en": "worth it",
+    "sv": "värt det",
+    "pos": "expression"
+  },
+  "哨响时": {
+    "en": "when the whistle blows",
+    "sv": "när visselpipan ljuder",
+    "pos": "expression"
+  },
+  "然失败": {
+    "en": "still fail",
+    "sv": "fortfarande misslyckas",
+    "pos": "expression"
+  },
+  "新郎": {
+    "en": "groom",
+    "sv": "brudgum",
+    "pos": "noun"
+  },
+  "起码": {
+    "en": "at least",
+    "sv": "åtminstone",
+    "pos": "expression"
+  },
+  "弄清楚": {
+    "en": "figure out",
+    "sv": "ta reda på",
+    "pos": "expression"
+  },
+  "柳千仁": {
+    "en": "Liu Qianren",
+    "sv": "Liu Qianren",
+    "pos": "noun"
+  },
+  "比较重视": {
+    "en": "take quite seriously",
+    "sv": "lägger stor vikt vid",
+    "pos": "expression"
+  },
+  "形象": {
+    "en": "image",
+    "sv": "framtoning",
+    "pos": "noun"
+  },
+  "化妆师": {
+    "en": "makeup artist",
+    "sv": "makeupartist",
+    "pos": "noun"
+  },
+  "您昨晚": {
+    "en": "you last night",
+    "sv": "ni igår kväll",
+    "pos": "expression"
+  },
+  "多远": {
+    "en": "how far",
+    "sv": "hur långt",
+    "pos": "expression"
+  },
+  "原地": {
+    "en": "the same place",
+    "sv": "samma plats",
+    "pos": "noun"
+  },
+  "屈服": {
+    "en": "give in",
+    "sv": "ge efter",
+    "pos": "expression"
+  },
+  "动手": {
+    "en": "get physical",
+    "sv": "bruka våld",
+    "pos": "expression"
+  },
+  "球拦": {
+    "en": "ball block",
+    "sv": "bollblockering",
+    "pos": "noun"
+  },
+  "女孩子": {
+    "en": "girl",
+    "sv": "tjej",
+    "pos": "noun"
+  },
+  "礼拜轮": {
+    "en": "weekly rotation",
+    "sv": "veckorotation",
+    "pos": "noun"
+  },
+  "校鸡鸣狗": {
+    "en": "schoolwide chaos",
+    "sv": "kaos på hela skolan",
+    "pos": "idiom"
+  },
+  "袭击": {
+    "en": "surprise attack",
+    "sv": "överraskningsattack",
+    "pos": "noun"
+  },
+  "子交": {
+    "en": "turn in all at once",
+    "sv": "lämna in på en gång",
+    "pos": "expression"
+  },
+  "弄得": {
+    "en": "cause to be",
+    "sv": "få att bli",
+    "pos": "expression"
+  },
+  "卷子": {
+    "en": "exam papers",
+    "sv": "provpapper",
+    "pos": "noun"
+  },
+  "大老高": {
+    "en": "Big Old Gao",
+    "sv": "Store Gao",
+    "pos": "noun"
+  },
+  "偶像": {
+    "en": "idol",
+    "sv": "idol",
+    "pos": "noun"
+  },
+  "低头": {
+    "en": "lower one's head",
+    "sv": "böja på huvudet",
+    "pos": "expression"
+  },
+  "贪玩": {
+    "en": "fooling around",
+    "sv": "bara vilja leka",
+    "pos": "expression"
+  },
+  "玻璃": {
+    "en": "windowpane",
+    "sv": "fönsterruta",
+    "pos": "noun"
+  },
+  "侮辱": {
+    "en": "insult",
+    "sv": "förolämpning",
+    "pos": "noun"
+  },
+  "球员": {
+    "en": "player",
+    "sv": "spelare",
+    "pos": "noun"
+  },
+  "尊严": {
+    "en": "dignity",
+    "sv": "värdighet",
+    "pos": "noun"
+  },
+  "李迪": {
+    "en": "Li Di",
+    "sv": "Li Di",
+    "pos": "noun"
+  },
+  "神圣": {
+    "en": "sacred",
+    "sv": "helig",
+    "pos": "expression"
+  },
+  "爸小": {
+    "en": "Dad [when I was] little",
+    "sv": "pappa [när jag var] liten",
+    "pos": "expression"
+  },
+  "公平待": {
+    "en": "treat fairly",
+    "sv": "behandla rättvist",
+    "pos": "expression"
+  },
+  "得老天爷": {
+    "en": "God / Heaven",
+    "sv": "Gud / himlen",
+    "pos": "noun"
+  },
+  "女生": {
+    "en": "girls / female students",
+    "sv": "tjejer / skolflickor",
+    "pos": "noun"
+  },
+  "噩梦": {
+    "en": "nightmare",
+    "sv": "mardröm",
+    "pos": "noun"
+  },
+  "妖孽收": {
+    "en": "vanquish this monster",
+    "sv": "förgöra detta odjur",
+    "pos": "expression"
+  },
+  "裴渊渊": {
+    "en": "Pei Yuanyuan",
+    "sv": "Pei Yuanyuan",
+    "pos": "noun"
+  },
+  "担当母校": {
+    "en": "serve one's alma mater",
+    "sv": "representera sin alma mater",
+    "pos": "expression"
+  },
+  "学校": {
+    "en": "school",
+    "sv": "skola",
+    "pos": "noun"
+  },
+  "时光": {
+    "en": "time",
+    "sv": "tid",
+    "pos": "noun"
+  },
+  "荣幸": {
+    "en": "honor",
+    "sv": "ära",
+    "pos": "noun"
+  },
+  "主持": {
+    "en": "host",
+    "sv": "värd",
+    "pos": "noun"
+  },
+  "支持": {
+    "en": "support",
+    "sv": "stötta",
+    "pos": "expression"
+  },
+  "工作": {
+    "en": "work",
+    "sv": "arbete",
+    "pos": "noun"
+  },
+  "糖纸": {
+    "en": "candy wrapper",
+    "sv": "godispapper",
+    "pos": "noun"
+  },
+  "面翻": {
+    "en": "rummage inside",
+    "sv": "rota runt i",
+    "pos": "expression"
+  },
+  "满意": {
+    "en": "satisfied",
+    "sv": "nöjd",
+    "pos": "expression"
+  },
+  "多大": {
+    "en": "how much",
+    "sv": "hur mycket",
+    "pos": "expression"
+  },
+  "校广播": {
+    "en": "school broadcast",
+    "sv": "skolutrop",
+    "pos": "noun"
+  },
+  "欺负女生": {
+    "en": "bullying girls",
+    "sv": "att ge sig på tjejer",
+    "pos": "expression"
+  },
+  "理直气壮": {
+    "en": "self-righteous",
+    "sv": "självrättfärdig",
+    "pos": "idiom"
+  },
+  "制造舆论": {
+    "en": "stir up public opinion",
+    "sv": "skapa opinion",
+    "pos": "expression"
+  },
+  "腿软": {
+    "en": "weak in the knees",
+    "sv": "svag i knäna",
+    "pos": "expression"
+  },
+  "评理": {
+    "en": "judge who is right",
+    "sv": "avgöra vem som har rätt",
+    "pos": "expression"
+  },
+  "您大": {
+    "en": "great/magnanimous person (honorific)",
+    "sv": "ädle/store person (hövlig)",
+    "pos": "expression"
+  },
+  "撑船": {
+    "en": "to pole a boat",
+    "sv": "att staka en båt",
+    "pos": "expression"
+  },
+  "爸妈": {
+    "en": "mom and dad",
+    "sv": "mamma och pappa",
+    "pos": "noun"
+  },
+  "学留": {
+    "en": "left behind for a classmate",
+    "sv": "lämnad åt en klasskamrat",
+    "pos": "expression"
+  },
+  "桶水": {
+    "en": "bucket of water",
+    "sv": "hink med vatten",
+    "pos": "noun"
+  },
+  "宰相肚": {
+    "en": "magnanimous tolerance",
+    "sv": "storsint tolerans",
+    "pos": "idiom"
+  },
+  "男子汉": {
+    "en": "real man",
+    "sv": "riktig man",
+    "pos": "noun"
+  },
+  "理性": {
+    "en": "rationality",
+    "sv": "förnuft",
+    "pos": "noun"
+  },
+  "选择": {
+    "en": "choice",
+    "sv": "val",
+    "pos": "noun"
+  },
+  "收起": {
+    "en": "wipe off",
+    "sv": "torka bort",
+    "pos": "expression"
+  },
+  "团空气": {
+    "en": "pocket of air",
+    "sv": "luftmoln",
+    "pos": "noun"
+  },
+  "团散发": {
+    "en": "cloud exuding",
+    "sv": "moln som sprider",
+    "pos": "expression"
+  },
+  "臭空气": {
+    "en": "foul air",
+    "sv": "stinkande luft",
+    "pos": "noun"
+  },
+  "决赛": {
+    "en": "final",
+    "sv": "final",
+    "pos": "noun"
+  },
+  "世界杯": {
+    "en": "World Cup",
+    "sv": "VM",
+    "pos": "noun"
+  },
+  "冒牌货": {
+    "en": "fake",
+    "sv": "fejk",
+    "pos": "noun"
+  },
+  "像话": {
+    "en": "acceptable / reasonable",
+    "sv": "rimlig / acceptabel",
+    "pos": "expression"
+  },
+  "强词": {
+    "en": "sophistry / quibble",
+    "sv": "sofism / ordklyveri",
+    "pos": "noun"
+  },
+  "加圈": {
+    "en": "add extra laps",
+    "sv": "lägga till varv",
+    "pos": "expression"
+  },
+  "搞埋伏": {
+    "en": "set an ambush / lie in wait",
+    "sv": "ligga i bakhåll",
+    "pos": "expression"
+  },
+  "禁赛": {
+    "en": "suspended from competing",
+    "sv": "avstängd från tävling",
+    "pos": "noun"
+  },
+  "串门": {
+    "en": "drop by to visit",
+    "sv": "hälsa på hemma hos någon",
+    "pos": "expression"
+  },
+  "多规矩": {
+    "en": "so well-behaved",
+    "sv": "så väluppfostrad",
+    "pos": "expression"
+  },
+  "严格": {
+    "en": "strict",
+    "sv": "sträng",
+    "pos": "expression"
+  },
+  "心甘": {
+    "en": "willing",
+    "sv": "villig",
+    "pos": "expression"
+  },
+  "粉丝团": {
+    "en": "fan club",
+    "sv": "fanklubb",
+    "pos": "noun"
+  },
+  "超级粉丝": {
+    "en": "superfan",
+    "sv": "superfan",
+    "pos": "noun"
+  },
+  "哥们": {
+    "en": "buddy",
+    "sv": "polare",
+    "pos": "noun"
+  },
+  "负责任": {
+    "en": "responsible",
+    "sv": "ansvarsfull",
+    "pos": "expression"
+  },
+  "横幅": {
+    "en": "banner",
+    "sv": "banderoll",
+    "pos": "noun"
+  },
+  "接手": {
+    "en": "take over",
+    "sv": "ta över",
+    "pos": "expression"
+  },
+  "王诗晓": {
+    "en": "Wang Shixiao",
+    "sv": "Wang Shixiao",
+    "pos": "noun"
+  },
+  "数学考卷": {
+    "en": "math exam paper",
+    "sv": "matematikprov",
+    "pos": "noun"
+  },
+  "倒车": {
+    "en": "reversing (a vehicle)",
+    "sv": "backning",
+    "pos": "noun"
+  },
+  "轩江湖": {
+    "en": "Xuan in the Jianghu (fragment)",
+    "sv": "Xuan i Jianghu (fragment)",
+    "pos": "expression"
+  },
+  "聪明": {
+    "en": "smart",
+    "sv": "klok",
+    "pos": "expression"
+  },
+  "伟大": {
+    "en": "great",
+    "sv": "storartad",
+    "pos": "expression"
+  },
+  "小学霸": {
+    "en": "little straight-A student",
+    "sv": "liten stjärnelev",
+    "pos": "noun"
+  },
+  "阴阳怪气": {
+    "en": "passive-aggressive",
+    "sv": "passivt aggressiv",
+    "pos": "idiom"
+  },
+  "足球联赛": {
+    "en": "football league",
+    "sv": "fotbollsliga",
+    "pos": "noun"
+  },
+  "心虚": {
+    "en": "guilty conscience",
+    "sv": "dåligt samvete",
+    "pos": "expression"
+  },
+  "两年": {
+    "en": "two years",
+    "sv": "två år",
+    "pos": "noun"
+  },
+  "冠军": {
+    "en": "champion",
+    "sv": "mästare",
+    "pos": "noun"
+  },
+  "停车": {
+    "en": "Parking",
+    "sv": "Parkering",
+    "pos": "noun"
+  },
+  "美国": {
+    "en": "U.S.A.",
+    "sv": "U.S.A.",
+    "pos": "noun"
+  },
+  "定婚纱": {
+    "en": "Wedding Dress Order",
+    "sv": "Beställning av brudklänning",
+    "pos": "noun"
+  },
+  "提示": {
+    "en": "Tip",
+    "sv": "Topp",
+    "pos": "noun"
+  },
+  "攻略": {
+    "en": "Panduan",
+    "sv": "Panduan",
+    "pos": "noun"
+  },
+  "历史": {
+    "en": "HISTORY",
+    "sv": "HISTORIK",
+    "pos": "noun"
+  },
+  "力以赴": {
+    "en": "Do one's utmost",
+    "sv": "Göra sitt yttersta",
+    "pos": "noun"
+  },
+  "辛黄": {
+    "en": "Curcuma longa",
+    "sv": "Gurkmeja",
+    "pos": "noun"
+  },
+  "罗虎": {
+    "en": "Luo Hu",
+    "sv": "Luo Hu",
+    "pos": "noun"
+  },
+  "恬恬生命": {
+    "en": "Tiantian Life",
+    "sv": "Tiantian Life",
+    "pos": "expression"
+  },
+  "表白": {
+    "en": "confess",
+    "sv": "Botens sakrament",
+    "pos": "noun"
+  },
+  "汉堡": {
+    "en": "Hamburg",
+    "sv": "Hamburg",
+    "pos": "noun"
+  },
+  "难道": {
+    "en": "could it be that",
+    "sv": "Hur skulle de kunna vara det?",
+    "pos": "noun"
+  },
+  "歌善舞": {
+    "en": "Singing and Dancing",
+    "sv": "Sjunga och dansa",
+    "pos": "noun"
+  },
+  "学习学疯": {
+    "en": "Study maniac",
+    "sv": "Studiemaniak",
+    "pos": "expression"
+  },
+  "暧昧": {
+    "en": "Ambiguous",
+    "sv": "Tvetydigt",
+    "pos": "noun"
+  },
+  "林梦妍": {
+    "en": "Lin Mengyan",
+    "sv": "Lin Mengyan",
+    "pos": "noun"
+  },
+  "班林文嫣": {
+    "en": "Ban Linwenyan",
+    "sv": "Ban Linwenyan",
+    "pos": "expression"
+  },
+  "封面女郎": {
+    "en": "Cover girl",
+    "sv": "Omslagsflicka",
+    "pos": "expression"
+  },
+  "身材": {
+    "en": "Their figures",
+    "sv": "Deras siffror",
+    "pos": "noun"
+  },
+  "腿法": {
+    "en": "leg technique",
+    "sv": "benteknik",
+    "pos": "noun"
+  },
+  "穆凡": {
+    "en": "Mu Fan",
+    "sv": "Mu Fan",
+    "pos": "noun"
+  },
+  "课程": {
+    "en": "<g id=\"Bold\">Course Title</g>",
+    "sv": "KURSENS RUBRIK",
+    "pos": "noun"
+  },
+  "贝塔": {
+    "en": "Beta",
+    "sv": "Beta",
+    "pos": "noun"
+  },
+  "简单": {
+    "en": "Easy",
+    "sv": "Lätt",
+    "pos": "noun"
+  },
+  "蒋年年": {
+    "en": "Jiang Niannian",
+    "sv": "Jiang Niannian",
+    "pos": "noun"
+  },
+  "温柔": {
+    "en": "Tender",
+    "sv": "Anbud",
+    "pos": "noun"
+  },
+  "整天忙": {
+    "en": "Busy all day",
+    "sv": "Upptagen hela dagen",
+    "pos": "noun"
+  },
+  "青春": {
+    "en": "Young",
+    "sv": "Ung­domligt",
+    "pos": "noun"
+  },
+  "手艺": {
+    "en": "craftsmanship",
+    "sv": "Hantverkare",
+    "pos": "noun"
+  },
+  "代表": {
+    "en": "Agency",
+    "sv": "Byrå",
+    "pos": "noun"
+  },
+  "振华": {
+    "en": "Zhenhua",
+    "sv": "Zhenhua",
+    "pos": "noun"
+  },
+  "三姨父": {
+    "en": "Third Uncle",
+    "sv": "Tredje farbror",
+    "pos": "noun"
+  },
+  "小芳": {
+    "en": "Xiaofang",
+    "sv": "Xiaofang",
+    "pos": "noun"
+  },
+  "先生": {
+    "en": "Mister",
+    "sv": "Herr",
+    "pos": "noun"
+  },
+  "忙完": {
+    "en": "Finish",
+    "sv": "Ytbehandling",
+    "pos": "noun"
+  },
+  "唐律": {
+    "en": "Law of the Tang",
+    "sv": "Tang-dynastins lag",
+    "pos": "noun"
+  },
+  "介绍": {
+    "en": "Introduction",
+    "sv": "Inledning",
+    "pos": "noun"
+  },
+  "姐夫": {
+    "en": "Affinity",
+    "sv": "tillhörighet",
+    "pos": "noun"
+  },
+  "客气": {
+    "en": "polite",
+    "sv": "artigt",
+    "pos": "noun"
+  },
+  "北京": {
+    "en": "Beijing",
+    "sv": "Peking",
+    "pos": "noun"
+  },
+  "平时": {
+    "en": "Peacetime",
+    "sv": "Fredstid",
+    "pos": "noun"
+  },
+  "地儿": {
+    "en": "Place",
+    "sv": "Lägg",
+    "pos": "noun"
+  },
+  "陈默": {
+    "en": "Chen Mo",
+    "sv": "Chen Mo",
+    "pos": "noun"
+  },
+  "清楚": {
+    "en": "Clear",
+    "sv": "Rensa",
+    "pos": "noun"
+  },
+  "万国": {
+    "en": "Totto Land",
+    "sv": "Totto Land",
+    "pos": "noun"
+  },
+  "董秘": {
+    "en": "Secretary of the Board",
+    "sv": "Styrelsens sekreterare",
+    "pos": "noun"
+  },
+  "卡头": {
+    "en": "Header card",
+    "sv": "startkort",
+    "pos": "noun"
+  },
+  "优生": {
+    "en": "Eugenics",
+    "sv": "Rashygien",
+    "pos": "noun"
+  },
+  "分享": {
+    "en": "Share",
+    "sv": "Andel",
+    "pos": "noun"
+  },
+  "知错": {
+    "en": "Acknowledge mistakes",
+    "sv": "Erkänn misstag",
+    "pos": "noun"
+  },
+  "博士": {
+    "en": "Doctor",
+    "sv": "Läkare",
+    "pos": "noun"
+  },
+  "半天": {
+    "en": "Half Day",
+    "sv": "Halvdag",
+    "pos": "noun"
+  },
+  "考清华": {
+    "en": "Take the Tsinghua University entrance exam",
+    "sv": "Gör inträdesprovet till Tsinghua-universitetet",
+    "pos": "noun"
+  },
+  "物理学": {
+    "en": "Physics",
+    "sv": "Fysik",
+    "pos": "noun"
+  },
+  "城市氛围": {
+    "en": "Urban ambience",
+    "sv": "Urban atmosfär",
+    "pos": "expression"
+  },
+  "热闹": {
+    "en": "bustling with noise and excitement",
+    "sv": "fullt av liv och rörelse",
+    "pos": "noun"
+  },
+  "交流": {
+    "en": "Exchange",
+    "sv": "Byt ut",
+    "pos": "noun"
+  },
+  "发现": {
+    "en": "case finding",
+    "sv": "fallidentifiering",
+    "pos": "noun"
+  },
+  "珍贵": {
+    "en": "precious",
+    "sv": "Precious",
+    "pos": "noun"
+  },
+  "首歌": {
+    "en": "Song",
+    "sv": "Låt",
+    "pos": "noun"
+  },
+  "便精彩": {
+    "en": "It's wonderful.",
+    "sv": "Den är underbar.",
+    "pos": "noun"
+  },
+  "篮球": {
+    "en": "Basket",
+    "sv": "Varukorg",
+    "pos": "noun"
+  },
+  "考体校": {
+    "en": "Take the sports school entrance exam",
+    "sv": "Gör inträdesprovet till idrottsskolan",
+    "pos": "noun"
+  },
+  "七八糟": {
+    "en": "Messy",
+    "sv": "Stökig",
+    "pos": "noun"
+  },
+  "小动作": {
+    "en": "little trick",
+    "sv": "litet knep",
+    "pos": "noun"
+  },
+  "小煅": {
+    "en": "Light calcination",
+    "sv": "Lätt kalcinering",
+    "pos": "noun"
+  },
+  "三振": {
+    "en": "Strikeout",
+    "sv": "Stryk över",
+    "pos": "noun"
+  },
+  "大哥": {
+    "en": "Big Brother",
+    "sv": "Storebrorssamhälle",
+    "pos": "noun"
+  },
+  "八道": {
+    "en": "Eighth Dao",
+    "sv": "Åttonde Dao",
+    "pos": "noun"
+  },
+  "失误": {
+    "en": "Lapses",
+    "sv": "Förfall",
+    "pos": "noun"
+  },
+  "平行": {
+    "en": "Flat",
+    "sv": "Plan",
+    "pos": "noun"
+  },
+  "时空": {
+    "en": "Time Space",
+    "sv": "Tidsutrymme",
+    "pos": "noun"
+  },
+  "紫葡萄化": {
+    "en": "Purple grape colouration",
+    "sv": "Lila druvfärgning",
+    "pos": "expression"
+  },
+  "深秋": {
+    "en": "late autumn",
+    "sv": "senhöst",
+    "pos": "noun"
+  },
+  "情怀": {
+    "en": "Sentiment",
+    "sv": "Åsikt",
+    "pos": "noun"
+  },
+  "枯藤": {
+    "en": "withered vine",
+    "sv": "vissnad vinstock",
+    "pos": "noun"
+  },
+  "然固执": {
+    "en": "Stubborn",
+    "sv": "Envis",
+    "pos": "noun"
+  },
+  "用凝霜": {
+    "en": "Use a cream",
+    "sv": "Använd en kräm",
+    "pos": "noun"
+  },
+  "刀布石头": {
+    "en": "Rock-Paper-Scissors",
+    "sv": "Sten, sax, påse.",
+    "pos": "expression"
+  },
+  "石头": {
+    "en": "Rock",
+    "sv": "Rock",
+    "pos": "noun"
+  },
+  "刀布": {
+    "en": "Blade cloth",
+    "sv": "Bladduk",
+    "pos": "noun"
+  },
+  "品颜料": {
+    "en": "Pigment",
+    "sv": "Pigment",
+    "pos": "noun"
+  },
+  "招手": {
+    "en": "Waving hands",
+    "sv": "Vinkande händer",
+    "pos": "noun"
+  },
+  "西天": {
+    "en": "Western Heaven",
+    "sv": "Västra himlen",
+    "pos": "noun"
+  },
+  "云彩": {
+    "en": "Cloud",
+    "sv": "Cloud",
+    "pos": "noun"
+  },
+  "规定男生": {
+    "en": "For boys",
+    "sv": "För pojkar",
+    "pos": "expression"
+  },
+  "当领操员": {
+    "en": "Be the leader of the exercise",
+    "sv": "Var ledare för övningen",
+    "pos": "expression"
+  },
+  "勇于创新": {
+    "en": "Be A Cereal Entrepreneur",
+    "sv": "Bli en flingentreprenör",
+    "pos": "expression"
+  },
+  "男孩": {
+    "en": "Boy",
+    "sv": "Pojke",
+    "pos": "noun"
+  },
+  "青学": {
+    "en": "Seigaku",
+    "sv": "Seigaku",
+    "pos": "noun"
+  },
+  "学生": {
+    "en": "Student",
+    "sv": "Student",
+    "pos": "noun"
+  },
+  "军担任": {
+    "en": "Military Duties",
+    "sv": "Militära skyldigheter",
+    "pos": "noun"
+  },
+  "小煤屑路": {
+    "en": "Small Coal Dust Road",
+    "sv": "Liten väg med kolstoft",
+    "pos": "expression"
+  },
+  "荷塘": {
+    "en": "Lotus Pond",
+    "sv": "Lotusdamm",
+    "pos": "noun"
+  },
+  "曲折": {
+    "en": "Reflector",
+    "sv": "Reflektor",
+    "pos": "noun"
+  },
+  "幽僻": {
+    "en": "Secluded",
+    "sv": "Avskilt",
+    "pos": "noun"
+  },
+  "白天": {
+    "en": "Daytime",
+    "sv": "Dagtid",
+    "pos": "noun"
+  },
+  "寂寞": {
+    "en": "lonely",
+    "sv": "ensam",
+    "pos": "noun"
+  },
+  "起床": {
+    "en": "Rise and shine",
+    "sv": "Dags att vakna",
+    "pos": "noun"
+  },
+  "媳妇": {
+    "en": "daughter-in-law",
+    "sv": "svärdotter",
+    "pos": "noun"
+  },
+  "衣服": {
+    "en": "Armor",
+    "sv": "Rustning",
+    "pos": "noun"
+  },
+  "满月": {
+    "en": "Full moon",
+    "sv": "Fullmåne",
+    "pos": "noun"
+  },
+  "几年": {
+    "en": "several years",
+    "sv": "på flera år.",
+    "pos": "noun"
+  },
+  "当姥姥": {
+    "en": "Becoming a Grandmother",
+    "sv": "Att bli mormor/farmor",
+    "pos": "noun"
+  },
+  "替满月": {
+    "en": "Substitute for the full moon",
+    "sv": "Ersättare för fullmånen",
+    "pos": "noun"
+  },
+  "遭报应": {
+    "en": "Reap what you sow",
+    "sv": "Skörda vad du sår",
+    "pos": "noun"
+  }
+}

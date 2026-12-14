@@ -1,0 +1,281 @@
+{
+  "id": "level1-t09-titles-relations-3655ee",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 9,
+  "topic_slug": "titles-relations",
+  "topic_title": {
+    "zh": "称呼与人物关系",
+    "en": "Titles & Relationships"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "39:31",
+    "end_timestamp": "39:48",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 2371,
+    "youtube_end_sec": 2388,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2371s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #09 Titles & Relationships",
+    "sv": "HSK 1 · Ämne #09 Titles & Relationships"
+  },
+  "title": {
+    "en": "#09 称呼与人物关系 · Titles & Relationships (《蓝色风车》)",
+    "sv": "#09 称呼与人物关系 · Titles & Relationships (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (39:31–39:48)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (39:31–39:48)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (39:31–39:48) to see how native speakers handle “Titles & Relationships”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (39:31–39:48) för att höra autentisk kinesiska kring “Titles & Relationships”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Titles & Relationships",
+      "sv": "🏮 Kulturanteckning · Titles & Relationships"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (称呼与人物关系): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (称呼与人物关系): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (39:32)",
+        "sv": "Lead A (39:32)"
+      },
+      "gender": "female",
+      "zh": "领操员暂时由张军担任",
+      "pinyin": "lǐng cāo yuán zàn shí yóu zhāng jūn dān rèn",
+      "en": "Zhang Jun is temporarily acting as the drill leader.",
+      "sv": "Zhang Jun fungerar tillfälligt som övningsledare.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2371.97,
+      "end_sec": 2375.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (39:39)",
+        "sv": "Lead B (39:39)"
+      },
+      "gender": "male",
+      "zh": "老师我是男孩",
+      "pinyin": "lǎo shī wǒ shì nán hái",
+      "en": "Teacher, I'm a boy.",
+      "sv": "Lärarinna, jag är en pojke.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2378.97,
+      "end_sec": 2380.73
+    },
+    {
+      "speaker": {
+        "en": "Lead A (39:42)",
+        "sv": "Lead A (39:42)"
+      },
+      "gender": "female",
+      "zh": "谁规定男生就不能当领操员了",
+      "pinyin": "shuí guī dìng nán shēng jiù bù néng dāng lǐng cāo yuán le",
+      "en": "Who says boys can't be exercise leaders?",
+      "sv": "Vem säger att pojkar inte kan vara träningsledare?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2381.87,
+      "end_sec": 2384.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (39:45)",
+        "sv": "Lead B (39:45)"
+      },
+      "gender": "male",
+      "zh": "咱们青学的学生就要勇于创新",
+      "pinyin": "zán men qīng xué de xué shēng jiù yào yǒng yú chuàng xīn",
+      "en": "Students at Qingxue should be bold and innovative.",
+      "sv": "Eleverna på Qingxue ska vara djärva och innovativa.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2384.9,
+      "end_sec": 2387.6
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "老师",
+      "pos": "noun",
+      "pinyin": "lǎo shī",
+      "en": "High-freq noun (老师)",
+      "sv": "Högfrekvent substantiv (老师)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “老师我是男孩”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “老师我是男孩”"
+      }
+    },
+    {
+      "word": "规定男生",
+      "pos": "expression",
+      "pinyin": "guī dìng nán shēng",
+      "en": "For boys",
+      "sv": "För pojkar",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “谁规定男生就不能当领操员了”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “谁规定男生就不能当领操员了”"
+      }
+    },
+    {
+      "word": "当领操员",
+      "pos": "expression",
+      "pinyin": "dāng lǐng cāo yuán",
+      "en": "Be the leader of the exercise",
+      "sv": "Var ledare för övningen",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “谁规定男生就不能当领操员了”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “谁规定男生就不能当领操员了”"
+      }
+    },
+    {
+      "word": "勇于创新",
+      "pos": "expression",
+      "pinyin": "yǒng yú chuàng xīn",
+      "en": "Be A Cereal Entrepreneur",
+      "sv": "Bli en flingentreprenör",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “咱们青学的学生就要勇于创新”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “咱们青学的学生就要勇于创新”"
+      }
+    },
+    {
+      "word": "男孩",
+      "pos": "noun",
+      "pinyin": "nán hái",
+      "en": "Boy",
+      "sv": "Pojke",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “老师我是男孩”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “老师我是男孩”"
+      }
+    },
+    {
+      "word": "青学",
+      "pos": "noun",
+      "pinyin": "qīng xué",
+      "en": "Seigaku",
+      "sv": "Seigaku",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “咱们青学的学生就要勇于创新”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “咱们青学的学生就要勇于创新”"
+      }
+    },
+    {
+      "word": "学生",
+      "pos": "noun",
+      "pinyin": "xué shēng",
+      "en": "Student",
+      "sv": "Student",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “咱们青学的学生就要勇于创新”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “咱们青学的学生就要勇于创新”"
+      }
+    },
+    {
+      "word": "军担任",
+      "pos": "noun",
+      "pinyin": "jūn dān rèn",
+      "en": "Military Duties",
+      "sv": "Militära skyldigheter",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “领操员暂时由张军担任”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “领操员暂时由张军担任”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2371s",
+      "start_sec": 2371,
+      "end_sec": 2388
+    },
+    "step2_script_breakdown": {
+      "line_count": 4,
+      "key_vocab_count": 8
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Titles & Relationships",
+        "sv": "🏮 Kulturanteckning · Titles & Relationships"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (称呼与人物关系): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (称呼与人物关系): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Titles & Relationships): You are chatting with a Chinese friend in a similar situation—adapt the key line from 39:31.",
+        "scenario_sv": "Situation 1 (Titles & Relationships): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 39:31.",
+        "target_pattern": "老师",
+        "sample_zh": "领操员暂时由张军担任",
+        "sample_pinyin": "lǐng cāo yuán zàn shí yóu zhāng jūn dān rèn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Titles & Relationships): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Titles & Relationships): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "军担任",
+        "sample_zh": "咱们青学的学生就要勇于创新",
+        "sample_pinyin": "zán men qīng xué de xué shēng jiù yào yǒng yú chuàng xīn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “领操员暂时由张军担任”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “领操员暂时由张军担任”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “老师我是男孩”",
+        "sv": "A. “老师我是男孩”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “我现在很忙，改天再说吧。”",
+        "sv": "C. “我现在很忙，改天再说吧。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “领操员暂时由张军担任”, the reply is “老师我是男孩”.",
+      "sv": "Precis! Direkt efter “领操员暂时由张军担任” kommer svaret “老师我是男孩”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “领操员暂时由张军担任” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “领操员暂时由张军担任” i ljudklippet."
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "level2-t01-weather-outfit-19ef81",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 1,
+  "topic_slug": "weather-outfit",
+  "topic_title": {
+    "zh": "讨论天气与季节穿搭",
+    "en": "Weather & Seasonal Outfits"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "17:33",
+    "end_timestamp": "17:51",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 1053,
+    "youtube_end_sec": 1071,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=1053s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #01 Weather & Seasonal Outfits",
+    "sv": "HSK 2-3 · Ämne #01 Weather & Seasonal Outfits"
+  },
+  "title": {
+    "en": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《丨全能夫人甜又野》)",
+    "sv": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (17:33–17:51)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (17:33–17:51)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (17:33–17:51) to see how native speakers handle “Weather & Seasonal Outfits”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (17:33–17:51) för att höra autentisk kinesiska kring “Weather & Seasonal Outfits”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+      "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (17:33)",
+        "sv": "Lead A (17:33)"
+      },
+      "gender": "female",
+      "zh": "这人到底是吃什么长的呀",
+      "pinyin": "zhè rén dào dǐ shì chī shén me zhǎng de ya",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 17:33",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 17:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1053.33,
+      "end_sec": 1055.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (17:36)",
+        "sv": "Lead B (17:36)"
+      },
+      "gender": "male",
+      "zh": "穿这种一般人都hold不住的衣服",
+      "pinyin": "chuān zhè zhǒng yì bān rén dōu hold bú zhù de yī fú",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 17:36",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 17:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1056.3,
+      "end_sec": 1058.73
+    },
+    {
+      "speaker": {
+        "en": "Lead A (17:39)",
+        "sv": "Lead A (17:39)"
+      },
+      "gender": "female",
+      "zh": "竟然还是这么帅",
+      "pinyin": "jìng rán hái shì zhè me shuài",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 17:39",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 17:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1058.97,
+      "end_sec": 1060.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (17:42)",
+        "sv": "Lead B (17:42)"
+      },
+      "gender": "male",
+      "zh": "我还有事出去一趟",
+      "pinyin": "wǒ hái yǒu shì chū qù yī tàng",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 17:42",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 17:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1061.7,
+      "end_sec": 1062.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (17:43)",
+        "sv": "Lead A (17:43)"
+      },
+      "gender": "female",
+      "zh": "你待在家里乖乖的别闯祸",
+      "pinyin": "nǐ dài zài jiā lǐ guāi guāi de bié chuǎng huò",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 17:43",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 17:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1063.03,
+      "end_sec": 1065.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (17:46)",
+        "sv": "Lead B (17:46)"
+      },
+      "gender": "male",
+      "zh": "时莜萱",
+      "pinyin": "shí yóu xuān",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 17:46",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 17:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1066.23,
+      "end_sec": 1067.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (17:50)",
+        "sv": "Lead A (17:50)"
+      },
+      "gender": "female",
+      "zh": "好啊",
+      "pinyin": "hǎo a",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 17:50",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 17:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1069.63,
+      "end_sec": 1070.63
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "衣服",
+      "pos": "expression",
+      "pinyin": "yī fú",
+      "en": "Expression (衣服)",
+      "sv": "Uttryck (衣服)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “穿这种一般人都hold不住的衣服”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “穿这种一般人都hold不住的衣服”"
+      }
+    },
+    {
+      "word": "闯祸",
+      "pos": "expression",
+      "pinyin": "chuǎng huò",
+      "en": "Expression (闯祸)",
+      "sv": "Uttryck (闯祸)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你待在家里乖乖的别闯祸”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你待在家里乖乖的别闯祸”"
+      }
+    },
+    {
+      "word": "时莜萱",
+      "pos": "expression",
+      "pinyin": "shí yóu xuān",
+      "en": "Expression (时莜萱)",
+      "sv": "Uttryck (时莜萱)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “时莜萱”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “时莜萱”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=1053s",
+      "start_sec": 1053,
+      "end_sec": 1071
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+        "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Weather & Seasonal Outfits): You are chatting with a Chinese friend in a similar situation—adapt the key line from 17:33.",
+        "scenario_sv": "Situation 1 (Weather & Seasonal Outfits): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 17:33.",
+        "target_pattern": "衣服",
+        "sample_zh": "这人到底是吃什么长的呀",
+        "sample_pinyin": "zhè rén dào dǐ shì chī shén me zhǎng de ya"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Weather & Seasonal Outfits): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Weather & Seasonal Outfits): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "时莜萱",
+        "sample_zh": "好啊",
+        "sample_pinyin": "hǎo a"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Weather & Seasonal Outfits): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Weather & Seasonal Outfits): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “我还有事出去一趟”",
+        "sv": "A. “我还有事出去一趟”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “我还有事出去一趟” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我还有事出去一趟” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

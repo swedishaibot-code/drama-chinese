@@ -1,0 +1,268 @@
+{
+  "id": "level2-t01-weather-outfit-33f2ed",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 1,
+  "topic_slug": "weather-outfit",
+  "topic_title": {
+    "zh": "讨论天气与季节穿搭",
+    "en": "Weather & Seasonal Outfits"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "11:16",
+    "end_timestamp": "11:32",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 676,
+    "youtube_end_sec": 692,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=676s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #01 Weather & Seasonal Outfits",
+    "sv": "HSK 2-3 · Ämne #01 Weather & Seasonal Outfits"
+  },
+  "title": {
+    "en": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《蓝色风车》)",
+    "sv": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (11:16–11:32)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (11:16–11:32)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (11:16–11:32) to see how native speakers handle “Weather & Seasonal Outfits”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (11:16–11:32) för att höra autentisk kinesiska kring “Weather & Seasonal Outfits”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+      "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (11:16)",
+        "sv": "Lead A (11:16)"
+      },
+      "gender": "female",
+      "zh": "你可以到班里打听打听我是谁",
+      "pinyin": "nǐ kě yǐ dào bān lǐ dǎ tīng dǎ tīng wǒ shì shuí",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 11:16",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 11:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 676.27,
+      "end_sec": 678.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (11:19)",
+        "sv": "Lead B (11:19)"
+      },
+      "gender": "male",
+      "zh": "在青学不听话",
+      "pinyin": "zài qīng xué bù tīng huà",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 11:19",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 11:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 678.53,
+      "end_sec": 679.9
+    },
+    {
+      "speaker": {
+        "en": "Lead A (11:20)",
+        "sv": "Lead A (11:20)"
+      },
+      "gender": "female",
+      "zh": "不好好学习",
+      "pinyin": "bù hǎo hào xué xí",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 11:20",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 11:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 679.9,
+      "end_sec": 680.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (11:22)",
+        "sv": "Lead B (11:22)"
+      },
+      "gender": "male",
+      "zh": "我可以随时让你转到其他学校去",
+      "pinyin": "wǒ kě yǐ suí shí ràng nǐ zhuǎn dào qí tā xué xiào qù",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 11:22",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 11:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 681.5,
+      "end_sec": 684.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (11:26)",
+        "sv": "Lead A (11:26)"
+      },
+      "gender": "female",
+      "zh": "别紧张我很和蔼可亲的",
+      "pinyin": "bié jǐn zhāng wǒ hěn hé ǎi kě qīn de",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 11:26",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 11:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 685.57,
+      "end_sec": 688.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (11:29)",
+        "sv": "Lead B (11:29)"
+      },
+      "gender": "male",
+      "zh": "来滑板给我",
+      "pinyin": "lái huá bǎn gěi wǒ",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 11:29",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 11:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 688.9,
+      "end_sec": 690.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (11:31)",
+        "sv": "Lead A (11:31)"
+      },
+      "gender": "female",
+      "zh": "衣服穿上",
+      "pinyin": "yī fú chuān shàng",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 11:31",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 11:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 691.0,
+      "end_sec": 692.07
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "学习",
+      "pos": "noun",
+      "pinyin": "xué xí",
+      "en": "academics",
+      "sv": "studier",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “不好好学习”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “不好好学习”"
+      }
+    },
+    {
+      "word": "学校",
+      "pos": "noun",
+      "pinyin": "xué xiào",
+      "en": "school",
+      "sv": "skola",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “我可以随时让你转到其他学校去”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “我可以随时让你转到其他学校去”"
+      }
+    },
+    {
+      "word": "青学",
+      "pos": "expression",
+      "pinyin": "qīng xué",
+      "en": "Expression (青学)",
+      "sv": "Uttryck (青学)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “在青学不听话”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “在青学不听话”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=676s",
+      "start_sec": 676,
+      "end_sec": 692
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+        "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Weather & Seasonal Outfits): You are chatting with a Chinese friend in a similar situation—adapt the key line from 11:16.",
+        "scenario_sv": "Situation 1 (Weather & Seasonal Outfits): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 11:16.",
+        "target_pattern": "学习",
+        "sample_zh": "你可以到班里打听打听我是谁",
+        "sample_pinyin": "nǐ kě yǐ dào bān lǐ dǎ tīng dǎ tīng wǒ shì shuí"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Weather & Seasonal Outfits): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Weather & Seasonal Outfits): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "青学",
+        "sample_zh": "衣服穿上",
+        "sample_pinyin": "yī fú chuān shàng"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Weather & Seasonal Outfits): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Weather & Seasonal Outfits): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “我可以随时让你转到其他学校去”",
+        "sv": "C. “我可以随时让你转到其他学校去”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “我可以随时让你转到其他学校去” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我可以随时让你转到其他学校去” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

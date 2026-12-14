@@ -1,0 +1,273 @@
+{
+  "id": "level1-t04-basic-emotions-7b04b7",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 4,
+  "topic_slug": "basic-emotions",
+  "topic_title": {
+    "zh": "基础情绪表达",
+    "en": "Expressing Basic Emotions"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "盛夏予你",
+      "sv": "盛夏予你"
+    },
+    "title_zh": "盛夏予你",
+    "episode": 1,
+    "timestamp": "79:43",
+    "end_timestamp": "79:59",
+    "youtube_video_id": "uUTyf_95alk",
+    "youtube_start_sec": 4783,
+    "youtube_end_sec": 4799,
+    "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=4783s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
+    "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #04 Expressing Basic Emotions",
+    "sv": "HSK 1 · Ämne #04 Expressing Basic Emotions"
+  },
+  "title": {
+    "en": "#04 基础情绪表达 · Expressing Basic Emotions (《盛夏予你》)",
+    "sv": "#04 基础情绪表达 · Expressing Basic Emotions (《盛夏予你》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (79:43–79:59)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (79:43–79:59)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《盛夏予你》 EP01 (79:43–79:59) to see how native speakers handle “Expressing Basic Emotions”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《盛夏予你》 avsnitt 01 (79:43–79:59) för att höra autentisk kinesiska kring “Expressing Basic Emotions”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Expressing Basic Emotions",
+      "sv": "🏮 Kulturanteckning · Expressing Basic Emotions"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (基础情绪表达): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (基础情绪表达): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (79:44)",
+        "sv": "Lead A (79:44)"
+      },
+      "gender": "female",
+      "zh": "我希望恬恬每一段记忆里都有我",
+      "pinyin": "wǒ xī wàng tián tián měi yī duàn jì yì lǐ dōu yǒu wǒ",
+      "en": "I hope every memory of Tian Tian includes me.",
+      "sv": "Jag hoppas att varje minne av Tian Tian inkluderar mig.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4783.6,
+      "end_sec": 4785.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (79:46)",
+        "sv": "Lead B (79:46)"
+      },
+      "gender": "male",
+      "zh": "又有新的竞争者了",
+      "pinyin": "yòu yǒu xīn de jìng zhēng zhě le",
+      "en": "There's a new competitor",
+      "sv": "Det finns en ny konkurrent",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4786.0,
+      "end_sec": 4787.04
+    },
+    {
+      "speaker": {
+        "en": "Lead A (79:49)",
+        "sv": "Lead A (79:49)"
+      },
+      "gender": "female",
+      "zh": "算不上吧",
+      "pinyin": "suàn bù shàng ba",
+      "en": "now,",
+      "sv": "nu",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4788.84,
+      "end_sec": 4789.84
+    },
+    {
+      "speaker": {
+        "en": "Lead B (79:52)",
+        "sv": "Lead B (79:52)"
+      },
+      "gender": "male",
+      "zh": "那你为什么看起来这么不开心呢",
+      "pinyin": "nà nǐ wèi shén me kàn qǐ lái zhè me bù kāi xīn ne",
+      "en": "but I wouldn't call it that. Why do you look so unhappy?",
+      "sv": "men jag skulle inte kalla det det. Varför ser du så olycklig ut?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4791.56,
+      "end_sec": 4793.64
+    },
+    {
+      "speaker": {
+        "en": "Lead A (79:55)",
+        "sv": "Lead A (79:55)"
+      },
+      "gender": "female",
+      "zh": "我想成为恬恬生命中",
+      "pinyin": "wǒ xiǎng chéng wéi tián tián shēng mìng zhòng",
+      "en": "I want to be the first person in Tian Tian's life to confess to her.",
+      "sv": "Jag vill vara den första personen i Tian Tians liv som friar till henne.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4794.84,
+      "end_sec": 4796.24
+    },
+    {
+      "speaker": {
+        "en": "Lead B (79:56)",
+        "sv": "Lead B (79:56)"
+      },
+      "gender": "male",
+      "zh": "第一个向他表白的人",
+      "pinyin": "dì yí gè xiàng tā biǎo bái de rén",
+      "en": "I want to be the first person in Tian Tian's life to confess to her.",
+      "sv": "Jag vill vara den första personen i Tian Tians liv som friar till henne.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4796.4,
+      "end_sec": 4797.56
+    },
+    {
+      "speaker": {
+        "en": "Lead A (79:58)",
+        "sv": "Lead A (79:58)"
+      },
+      "gender": "female",
+      "zh": "可是你回去",
+      "pinyin": "kě shì nǐ huí qù",
+      "en": "But going back might not change anything.",
+      "sv": "Men att åka tillbaka kanske inte förändrar något.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4798.44,
+      "end_sec": 4799.44
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "竞争",
+      "pos": "noun",
+      "pinyin": "jìng zhēng",
+      "en": "competition",
+      "sv": "konkurrens",
+      "note": {
+        "en": "Key expression in《盛夏予你》EP01: “又有新的竞争者了”",
+        "sv": "Nyckeluttryck i《盛夏予你》avs.01: “又有新的竞争者了”"
+      }
+    },
+    {
+      "word": "恬恬生命",
+      "pos": "expression",
+      "pinyin": "tián tián shēng mìng",
+      "en": "Tiantian Life",
+      "sv": "Tiantian Life",
+      "note": {
+        "en": "Key expression in《盛夏予你》EP01: “我想成为恬恬生命中”",
+        "sv": "Nyckeluttryck i《盛夏予你》avs.01: “我想成为恬恬生命中”"
+      }
+    },
+    {
+      "word": "表白",
+      "pos": "noun",
+      "pinyin": "biǎo bái",
+      "en": "confess",
+      "sv": "Botens sakrament",
+      "note": {
+        "en": "Key expression in《盛夏予你》EP01: “第一个向他表白的人”",
+        "sv": "Nyckeluttryck i《盛夏予你》avs.01: “第一个向他表白的人”"
+      }
+    }
+  ],
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Expressing Basic Emotions): Which line from《盛夏予你》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Expressing Basic Emotions): Vilken replik ur《盛夏予你》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “早知道 早知道”",
+        "sv": "A. “早知道 早知道”"
+      },
+      {
+        "en": "B. “那你为什么看起来这么不开心呢”",
+        "sv": "B. “那你为什么看起来这么不开心呢”"
+      },
+      {
+        "en": "C. “这件事你先别声张，容我再想想。”",
+        "sv": "C. “这件事你先别声张，容我再想想。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “那你为什么看起来这么不开心呢” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “那你为什么看起来这么不开心呢” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  },
+  "_meta": {
+    "source_file": "drama_lessons_src/level1/level1-t04-basic-emotions-7b04b7.json",
+    "fetched_level": "level1",
+    "pipeline": "video-first-5level-75topics"
+  },
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=4783s",
+      "start_sec": 4783,
+      "end_sec": 4799
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Expressing Basic Emotions",
+        "sv": "🏮 Kulturanteckning · Expressing Basic Emotions"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (基础情绪表达): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (基础情绪表达): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Expressing Basic Emotions): You are chatting with a Chinese friend in a similar situation—adapt the key line from 79:43.",
+        "scenario_sv": "Situation 1 (Expressing Basic Emotions): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 79:43.",
+        "target_pattern": "竞争",
+        "sample_zh": "我希望恬恬每一段记忆里都有我",
+        "sample_pinyin": "wǒ xī wàng tián tián měi yī duàn jì yì lǐ dōu yǒu wǒ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Expressing Basic Emotions): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Expressing Basic Emotions): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "表白",
+        "sample_zh": "可是你回去",
+        "sample_pinyin": "kě shì nǐ huí qù"
+      }
+    ]
+  }
+}

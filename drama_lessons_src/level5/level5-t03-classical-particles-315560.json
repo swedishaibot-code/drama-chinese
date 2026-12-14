@@ -1,0 +1,240 @@
+{
+  "id": "level5-t03-classical-particles-315560",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 3,
+  "topic_slug": "classical-particles",
+  "topic_title": {
+    "zh": "文言高频虚词与句式",
+    "en": "Classical Particles & Literary Syntax"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "13:06",
+    "end_timestamp": "13:23",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 786,
+    "youtube_end_sec": 803,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=786s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #03 Classical Particles & Literary Syntax",
+    "sv": "HSK 6+ · Ämne #03 Classical Particles & Literary Syntax"
+  },
+  "title": {
+    "en": "#03 文言高频虚词与句式 · Classical Particles & Literary Syntax (《River of No Return》)",
+    "sv": "#03 文言高频虚词与句式 · Classical Particles & Literary Syntax (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (13:06–13:23)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (13:06–13:23)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (13:06–13:23) to see how native speakers handle “Classical Particles & Literary Syntax”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (13:06–13:23) för att höra autentisk kinesiska kring “Classical Particles & Literary Syntax”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Classical Particles & Literary Syntax",
+      "sv": "🏮 Kulturanteckning · Classical Particles & Literary Syntax"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (文言高频虚词与句式): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (文言高频虚词与句式): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (13:07)",
+        "sv": "Lead A (13:07)"
+      },
+      "gender": "female",
+      "zh": "如今太子還未歸京",
+      "pinyin": "rú jīn tài zi hái wèi guī jīng",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 13:07",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 13:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 786.62,
+      "end_sec": 788.72
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:09)",
+        "sv": "Lead B (13:09)"
+      },
+      "gender": "male",
+      "zh": "嗣皇帝尚未就位",
+      "pinyin": "sì huáng dì shàng wèi jiù wèi",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 13:09",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 13:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 789.44,
+      "end_sec": 791.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:13)",
+        "sv": "Lead A (13:13)"
+      },
+      "gender": "female",
+      "zh": "我看這大殮之儀",
+      "pinyin": "wǒ kàn zhè dà liàn zhī yí",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 13:13",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 13:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 792.98,
+      "end_sec": 794.52
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:15)",
+        "sv": "Lead B (13:15)"
+      },
+      "gender": "male",
+      "zh": "就由本宮這個母親代行其責吧",
+      "pinyin": "jiù yóu běn gōng zhè gè mǔ qīn dài xíng qí zé ba",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 13:15",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 13:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 794.92,
+      "end_sec": 797.72
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:21)",
+        "sv": "Lead A (13:21)"
+      },
+      "gender": "female",
+      "zh": "皇嫂此話說笑了吧",
+      "pinyin": "huáng sǎo cǐ huà shuō xiào le ba",
+      "en": "[Classical Particles & Literary Syntax] Authentic line at 13:21",
+      "sv": "[Classical Particles & Literary Syntax] Autentisk replik vid 13:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 800.96,
+      "end_sec": 802.92
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "子還",
+      "pos": "expression",
+      "pinyin": "zi hái",
+      "en": "the son returns",
+      "sv": "sonen återvänder",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “如今太子還未歸京”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “如今太子還未歸京”"
+      }
+    },
+    {
+      "word": "歸京",
+      "pos": "expression",
+      "pinyin": "guī jīng",
+      "en": "return to the capital",
+      "sv": "återvända till huvudstaden",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “如今太子還未歸京”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “如今太子還未歸京”"
+      }
+    },
+    {
+      "word": "皇嫂",
+      "pos": "noun",
+      "pinyin": "huáng sǎo",
+      "en": "imperial sister-in-law",
+      "sv": "kejserlig svägerska",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “皇嫂此話說笑了吧”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “皇嫂此話說笑了吧”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=786s",
+      "start_sec": 786,
+      "end_sec": 803
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Classical Particles & Literary Syntax",
+        "sv": "🏮 Kulturanteckning · Classical Particles & Literary Syntax"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (文言高频虚词与句式): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (文言高频虚词与句式): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Classical Particles & Literary Syntax): You are chatting with a Chinese friend in a similar situation—adapt the key line from 13:06.",
+        "scenario_sv": "Situation 1 (Classical Particles & Literary Syntax): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 13:06.",
+        "target_pattern": "子還",
+        "sample_zh": "如今太子還未歸京",
+        "sample_pinyin": "rú jīn tài zi hái wèi guī jīng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Classical Particles & Literary Syntax): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Classical Particles & Literary Syntax): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "皇嫂",
+        "sample_zh": "皇嫂此話說笑了吧",
+        "sample_pinyin": "huáng sǎo cǐ huà shuō xiào le ba"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Classical Particles & Literary Syntax): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Classical Particles & Literary Syntax): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “我看這大殮之儀”",
+        "sv": "C. “我看這大殮之儀”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “我看這大殮之儀” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我看這大殮之儀” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

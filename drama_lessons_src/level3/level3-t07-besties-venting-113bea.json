@@ -1,0 +1,296 @@
+{
+  "id": "level3-t07-besties-venting-113bea",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 7,
+  "topic_slug": "besties-venting",
+  "topic_title": {
+    "zh": "闺蜜/兄弟夜话与吐槽",
+    "en": "Late-Night Venting with Besties"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "66:33",
+    "end_timestamp": "66:49",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 3993,
+    "youtube_end_sec": 4009,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3993s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #07 Late-Night Venting with Besties",
+    "sv": "HSK 4 · Ämne #07 Late-Night Venting with Besties"
+  },
+  "title": {
+    "en": "#07 闺蜜/兄弟夜话与吐槽 · Late-Night Venting with Besties (《丨全能夫人甜又野》)",
+    "sv": "#07 闺蜜/兄弟夜话与吐槽 · Late-Night Venting with Besties (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (66:33–66:49)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (66:33–66:49)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (66:33–66:49) to see how native speakers handle “Late-Night Venting with Besties”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (66:33–66:49) för att höra autentisk kinesiska kring “Late-Night Venting with Besties”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Late-Night Venting with Besties",
+      "sv": "🏮 Kulturanteckning · Late-Night Venting with Besties"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (闺蜜/兄弟夜话与吐槽): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (闺蜜/兄弟夜话与吐槽): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (66:34)",
+        "sv": "Lead A (66:34)"
+      },
+      "gender": "female",
+      "zh": "阿钰眼睛不便",
+      "pinyin": "ā yù yǎn jīng bù biàn",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:34",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3993.73,
+      "end_sec": 3995.13
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:35)",
+        "sv": "Lead B (66:35)"
+      },
+      "gender": "male",
+      "zh": "我让你代掌集团",
+      "pinyin": "wǒ ràng nǐ dài zhǎng jí tuán",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:35",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3995.23,
+      "end_sec": 3996.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (66:37)",
+        "sv": "Lead A (66:37)"
+      },
+      "gender": "female",
+      "zh": "不是让你兄弟阋墙的",
+      "pinyin": "bú shì ràng nǐ xiōng dì xì qiáng de",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:37",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:37",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3996.83,
+      "end_sec": 3998.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:39)",
+        "sv": "Lead B (66:39)"
+      },
+      "gender": "male",
+      "zh": "爷爷不是你想象的那样",
+      "pinyin": "yé yé bú shì nǐ xiǎng xiàng de nà yàng",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:39",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3998.6,
+      "end_sec": 4000.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (66:40)",
+        "sv": "Lead A (66:40)"
+      },
+      "gender": "female",
+      "zh": "我老头子眼睛还不瞎",
+      "pinyin": "wǒ lǎo tóu zi yǎn jīng hái bù xiā",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:40",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4000.2,
+      "end_sec": 4002.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:43)",
+        "sv": "Lead B (66:43)"
+      },
+      "gender": "male",
+      "zh": "你敢说那个时雨珂闹事",
+      "pinyin": "nǐ gǎn shuō nà ge shí yǔ kē nào shì",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:43",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4002.8,
+      "end_sec": 4004.87
+    },
+    {
+      "speaker": {
+        "en": "Lead A (66:45)",
+        "sv": "Lead A (66:45)"
+      },
+      "gender": "female",
+      "zh": "不是受了你的指使",
+      "pinyin": "bú shì shòu le nǐ de zhǐ shǐ",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:45",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4004.9,
+      "end_sec": 4006.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (66:46)",
+        "sv": "Lead B (66:46)"
+      },
+      "gender": "male",
+      "zh": "你敢说",
+      "pinyin": "nǐ gǎn shuō",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:46",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4006.5,
+      "end_sec": 4007.5
+    },
+    {
+      "speaker": {
+        "en": "Lead A (66:47)",
+        "sv": "Lead A (66:47)"
+      },
+      "gender": "female",
+      "zh": "你对你大哥没有半分坏心",
+      "pinyin": "nǐ duì nǐ dà gē méi yǒu bàn fēn huài xīn",
+      "en": "[Late-Night Venting with Besties] Authentic line at 66:47",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 66:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4007.3,
+      "end_sec": 4009.3
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "阿钰眼睛",
+      "pos": "expression",
+      "pinyin": "ā yù yǎn jīng",
+      "en": "Expression (阿钰眼睛)",
+      "sv": "Uttryck (阿钰眼睛)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “阿钰眼睛不便”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “阿钰眼睛不便”"
+      }
+    },
+    {
+      "word": "代掌集团",
+      "pos": "expression",
+      "pinyin": "dài zhǎng jí tuán",
+      "en": "Expression (代掌集团)",
+      "sv": "Uttryck (代掌集团)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我让你代掌集团”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我让你代掌集团”"
+      }
+    },
+    {
+      "word": "兄弟阋墙",
+      "pos": "expression",
+      "pinyin": "xiōng dì xì qiáng",
+      "en": "Expression (兄弟阋墙)",
+      "sv": "Uttryck (兄弟阋墙)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “不是让你兄弟阋墙的”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “不是让你兄弟阋墙的”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3993s",
+      "start_sec": 3993,
+      "end_sec": 4009
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Late-Night Venting with Besties",
+        "sv": "🏮 Kulturanteckning · Late-Night Venting with Besties"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (闺蜜/兄弟夜话与吐槽): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (闺蜜/兄弟夜话与吐槽): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Late-Night Venting with Besties): You are chatting with a Chinese friend in a similar situation—adapt the key line from 66:33.",
+        "scenario_sv": "Situation 1 (Late-Night Venting with Besties): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 66:33.",
+        "target_pattern": "阿钰眼睛",
+        "sample_zh": "阿钰眼睛不便",
+        "sample_pinyin": "ā yù yǎn jīng bù biàn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Late-Night Venting with Besties): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Late-Night Venting with Besties): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "兄弟阋墙",
+        "sample_zh": "你对你大哥没有半分坏心",
+        "sample_pinyin": "nǐ duì nǐ dà gē méi yǒu bàn fēn huài xīn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Late-Night Venting with Besties): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Late-Night Venting with Besties): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “我老头子眼睛还不瞎”",
+        "sv": "C. “我老头子眼睛还不瞎”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “我老头子眼睛还不瞎” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我老头子眼睛还不瞎” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

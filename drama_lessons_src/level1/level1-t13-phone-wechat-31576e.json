@@ -1,0 +1,206 @@
+{
+  "id": "level1-t13-phone-wechat-31576e",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 13,
+  "topic_slug": "phone-wechat",
+  "topic_title": {
+    "zh": "打电话与发微信",
+    "en": "Phone Calls & WeChat"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "盛夏予你",
+      "sv": "盛夏予你"
+    },
+    "title_zh": "盛夏予你",
+    "episode": 1,
+    "timestamp": "29:42",
+    "end_timestamp": "29:57",
+    "youtube_video_id": "uUTyf_95alk",
+    "youtube_start_sec": 1782,
+    "youtube_end_sec": 1797,
+    "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=1782s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
+    "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #13 Phone Calls & WeChat",
+    "sv": "HSK 1 · Ämne #13 Phone Calls & WeChat"
+  },
+  "title": {
+    "en": "#13 打电话与发微信 · Phone Calls & WeChat (《盛夏予你》)",
+    "sv": "#13 打电话与发微信 · Phone Calls & WeChat (《盛夏予你》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (29:42–29:57)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (29:42–29:57)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《盛夏予你》 EP01 (29:42–29:57) to see how native speakers handle “Phone Calls & WeChat”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《盛夏予你》 avsnitt 01 (29:42–29:57) för att höra autentisk kinesiska kring “Phone Calls & WeChat”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Phone Calls & WeChat",
+      "sv": "🏮 Kulturanteckning · Phone Calls & WeChat"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1), pay attention to tone particles (啊/吧/呢/嘛) and social hierarchy cues—they carry the speaker's real attitude beyond literal words.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1), lägg märke till tonpartiklar (啊/吧/呢/嘛) och sociala nyanser som visar talarens verkliga attityd."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (29:42)",
+        "sv": "Lead A (29:42)"
+      },
+      "gender": "female",
+      "zh": "可他们都不在",
+      "pinyin": "kě tā men dōu bù zài",
+      "en": "[Phone Calls & WeChat] Authentic line at 29:42",
+      "sv": "[Phone Calls & WeChat] Autentisk replik vid 29:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1782.08,
+      "end_sec": 1784.96
+    },
+    {
+      "speaker": {
+        "en": "Lead B (29:47)",
+        "sv": "Lead B (29:47)"
+      },
+      "gender": "male",
+      "zh": "欢迎你来到这个平行的时空",
+      "pinyin": "huān yíng nǐ lái dào zhè ge píng xíng de shí kōng",
+      "en": "[Phone Calls & WeChat] Authentic line at 29:47",
+      "sv": "[Phone Calls & WeChat] Autentisk replik vid 29:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1786.52,
+      "end_sec": 1788.32
+    },
+    {
+      "speaker": {
+        "en": "Lead A (29:49)",
+        "sv": "Lead A (29:49)"
+      },
+      "gender": "female",
+      "zh": "在一个只有你跟我的空间",
+      "pinyin": "zài yí gè zhǐ yǒu nǐ gēn wǒ de kōng jiān",
+      "en": "[Phone Calls & WeChat] Authentic line at 29:49",
+      "sv": "[Phone Calls & WeChat] Autentisk replik vid 29:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1789.2,
+      "end_sec": 1791.04
+    },
+    {
+      "speaker": {
+        "en": "Lead B (29:53)",
+        "sv": "Lead B (29:53)"
+      },
+      "gender": "male",
+      "zh": "我知道你想说什么",
+      "pinyin": "wǒ zhī dào nǐ xiǎng shuō shén me",
+      "en": "[Phone Calls & WeChat] Authentic line at 29:53",
+      "sv": "[Phone Calls & WeChat] Autentisk replik vid 29:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1793.44,
+      "end_sec": 1794.56
+    },
+    {
+      "speaker": {
+        "en": "Lead A (29:56)",
+        "sv": "Lead A (29:56)"
+      },
+      "gender": "female",
+      "zh": "你想说",
+      "pinyin": "nǐ xiǎng shuō",
+      "en": "[Phone Calls & WeChat] Authentic line at 29:56",
+      "sv": "[Phone Calls & WeChat] Autentisk replik vid 29:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1796.32,
+      "end_sec": 1797.32
+    }
+  ],
+  "vocabulary": [],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=1782s",
+      "start_sec": 1782,
+      "end_sec": 1797
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 0
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Phone Calls & WeChat",
+        "sv": "🏮 Kulturanteckning · Phone Calls & WeChat"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1), pay attention to tone particles (啊/吧/呢/嘛) and social hierarchy cues—they carry the speaker's real attitude beyond literal words.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1), lägg märke till tonpartiklar (啊/吧/呢/嘛) och sociala nyanser som visar talarens verkliga attityd."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Phone Calls & WeChat): You are chatting with a Chinese friend in a similar situation—adapt the key line from 29:42.",
+        "scenario_sv": "Situation 1 (Phone Calls & WeChat): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 29:42.",
+        "target_pattern": "可他们都不在",
+        "sample_zh": "可他们都不在",
+        "sample_pinyin": "kě tā men dōu bù zài"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Phone Calls & WeChat): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Phone Calls & WeChat): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "你想说",
+        "sample_zh": "你想说",
+        "sample_pinyin": "nǐ xiǎng shuō"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Phone Calls & WeChat): Which line from《盛夏予你》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Phone Calls & WeChat): Vilken replik ur《盛夏予你》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “在一个只有你跟我的空间”",
+        "sv": "C. “在一个只有你跟我的空间”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “在一个只有你跟我的空间” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “在一个只有你跟我的空间” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "id": "level2-t05-hospital-symptoms-4dd9e8",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 5,
+  "topic_slug": "hospital-symptoms",
+  "topic_title": {
+    "zh": "去医院看病与描述症状",
+    "en": "Hospital Visits & Symptoms"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "07:26",
+    "end_timestamp": "07:42",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 446,
+    "youtube_end_sec": 462,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=446s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #05 Hospital Visits & Symptoms",
+    "sv": "HSK 2-3 · Ämne #05 Hospital Visits & Symptoms"
+  },
+  "title": {
+    "en": "#05 去医院看病与描述症状 · Hospital Visits & Symptoms (《丨全能夫人甜又野》)",
+    "sv": "#05 去医院看病与描述症状 · Hospital Visits & Symptoms (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (07:26–07:42)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (07:26–07:42)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (07:26–07:42) to see how native speakers handle “Hospital Visits & Symptoms”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (07:26–07:42) för att höra autentisk kinesiska kring “Hospital Visits & Symptoms”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Hospital Visits & Symptoms",
+      "sv": "🏮 Kulturanteckning · Hospital Visits & Symptoms"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (去医院看病与描述症状): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (去医院看病与描述症状): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (07:26)",
+        "sv": "Lead A (07:26)"
+      },
+      "gender": "female",
+      "zh": "躺在床上睡觉",
+      "pinyin": "tǎng zài chuáng shàng shuì jiào",
+      "en": "[Hospital Visits & Symptoms] Authentic line at 07:26",
+      "sv": "[Hospital Visits & Symptoms] Autentisk replik vid 07:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 446.23,
+      "end_sec": 447.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:28)",
+        "sv": "Lead B (07:28)"
+      },
+      "gender": "male",
+      "zh": "然后生宝宝哈哈哈",
+      "pinyin": "rán hòu shēng bǎo bǎo hā hā hā",
+      "en": "[Hospital Visits & Symptoms] Authentic line at 07:28",
+      "sv": "[Hospital Visits & Symptoms] Autentisk replik vid 07:28",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 447.77,
+      "end_sec": 450.43
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:32)",
+        "sv": "Lead A (07:32)"
+      },
+      "gender": "female",
+      "zh": "你为什么不脱呀",
+      "pinyin": "nǐ wèi shén me bù tuō ya",
+      "en": "[Hospital Visits & Symptoms] Authentic line at 07:32",
+      "sv": "[Hospital Visits & Symptoms] Autentisk replik vid 07:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 452.33,
+      "end_sec": 454.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:34)",
+        "sv": "Lead B (07:34)"
+      },
+      "gender": "male",
+      "zh": "你难道不想跟萱萱一起生宝宝吗",
+      "pinyin": "nǐ nán dào bù xiǎng gēn xuān xuān yì qǐ shēng bǎo bǎo ma",
+      "en": "[Hospital Visits & Symptoms] Authentic line at 07:34",
+      "sv": "[Hospital Visits & Symptoms] Autentisk replik vid 07:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 454.3,
+      "end_sec": 457.23
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:37)",
+        "sv": "Lead A (07:37)"
+      },
+      "gender": "female",
+      "zh": "哈哈哈你脱下来吧哎呀",
+      "pinyin": "hā hā hā nǐ tuō xià lái ba āi yā",
+      "en": "[Hospital Visits & Symptoms] Authentic line at 07:37",
+      "sv": "[Hospital Visits & Symptoms] Autentisk replik vid 07:37",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 457.27,
+      "end_sec": 460.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:41)",
+        "sv": "Lead B (07:41)"
+      },
+      "gender": "male",
+      "zh": "我警告你",
+      "pinyin": "wǒ jǐng gào nǐ",
+      "en": "[Hospital Visits & Symptoms] Authentic line at 07:41",
+      "sv": "[Hospital Visits & Symptoms] Autentisk replik vid 07:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 460.67,
+      "end_sec": 461.67
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "警告",
+      "pos": "expression",
+      "pinyin": "jǐng gào",
+      "en": "warn",
+      "sv": "varna",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我警告你”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我警告你”"
+      }
+    },
+    {
+      "word": "难道",
+      "pos": "expression",
+      "pinyin": "nán dào",
+      "en": "Expression (难道)",
+      "sv": "Uttryck (难道)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你难道不想跟萱萱一起生宝宝吗”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你难道不想跟萱萱一起生宝宝吗”"
+      }
+    },
+    {
+      "word": "生宝宝",
+      "pos": "expression",
+      "pinyin": "shēng bǎo bǎo",
+      "en": "Expression (生宝宝)",
+      "sv": "Uttryck (生宝宝)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “然后生宝宝哈哈哈”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “然后生宝宝哈哈哈”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=446s",
+      "start_sec": 446,
+      "end_sec": 462
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Hospital Visits & Symptoms",
+        "sv": "🏮 Kulturanteckning · Hospital Visits & Symptoms"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (去医院看病与描述症状): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (去医院看病与描述症状): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Hospital Visits & Symptoms): You are chatting with a Chinese friend in a similar situation—adapt the key line from 07:26.",
+        "scenario_sv": "Situation 1 (Hospital Visits & Symptoms): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 07:26.",
+        "target_pattern": "警告",
+        "sample_zh": "躺在床上睡觉",
+        "sample_pinyin": "tǎng zài chuáng shàng shuì jiào"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Hospital Visits & Symptoms): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Hospital Visits & Symptoms): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "生宝宝",
+        "sample_zh": "我警告你",
+        "sample_pinyin": "wǒ jǐng gào nǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Hospital Visits & Symptoms): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Hospital Visits & Symptoms): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “你难道不想跟萱萱一起生宝宝吗”",
+        "sv": "A. “你难道不想跟萱萱一起生宝宝吗”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “你难道不想跟萱萱一起生宝宝吗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你难道不想跟萱萱一起生宝宝吗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

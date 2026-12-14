@@ -1,0 +1,268 @@
+{
+  "id": "level5-t11-tcm-wellness-8dc267",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 11,
+  "topic_slug": "tcm-wellness",
+  "topic_title": {
+    "zh": "中医养生与传统智慧",
+    "en": "Traditional Chinese Medicine & Wisdom"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "09:49",
+    "end_timestamp": "10:06",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 589,
+    "youtube_end_sec": 606,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=589s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #11 Traditional Chinese Medicine & Wisdom",
+    "sv": "HSK 6+ · Ämne #11 Traditional Chinese Medicine & Wisdom"
+  },
+  "title": {
+    "en": "#11 中医养生与传统智慧 · Traditional Chinese Medicine & Wisdom (《River of No Return》)",
+    "sv": "#11 中医养生与传统智慧 · Traditional Chinese Medicine & Wisdom (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (09:49–10:06)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (09:49–10:06)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (09:49–10:06) to see how native speakers handle “Traditional Chinese Medicine & Wisdom”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (09:49–10:06) för att höra autentisk kinesiska kring “Traditional Chinese Medicine & Wisdom”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Traditional Chinese Medicine & Wisdom",
+      "sv": "🏮 Kulturanteckning · Traditional Chinese Medicine & Wisdom"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (中医养生与传统智慧): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (中医养生与传统智慧): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (09:49)",
+        "sv": "Lead A (09:49)"
+      },
+      "gender": "female",
+      "zh": "不會有大礙的",
+      "pinyin": "bù huì yǒu dà ài de",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 09:49",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 09:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 589.36,
+      "end_sec": 590.36
+    },
+    {
+      "speaker": {
+        "en": "Lead B (09:51)",
+        "sv": "Lead B (09:51)"
+      },
+      "gender": "male",
+      "zh": "放心",
+      "pinyin": "fàng xīn",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 09:51",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 09:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 591.08,
+      "end_sec": 592.08
+    },
+    {
+      "speaker": {
+        "en": "Lead A (09:55)",
+        "sv": "Lead A (09:55)"
+      },
+      "gender": "female",
+      "zh": "可是殿下",
+      "pinyin": "kě shì diàn xià",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 09:55",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 09:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 595.44,
+      "end_sec": 596.44
+    },
+    {
+      "speaker": {
+        "en": "Lead B (09:57)",
+        "sv": "Lead B (09:57)"
+      },
+      "gender": "male",
+      "zh": "蘇大夫她精通的畢竟是醫術",
+      "pinyin": "sū dà fū tā jīng tōng de bì jìng shì yī shù",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 09:57",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 09:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 596.84,
+      "end_sec": 599.16
+    },
+    {
+      "speaker": {
+        "en": "Lead A (09:59)",
+        "sv": "Lead A (09:59)"
+      },
+      "gender": "female",
+      "zh": "官府裡面的事情她根本就不熟悉",
+      "pinyin": "guān fǔ lǐ miàn de shì qíng tā gēn běn jiù bù shú xī",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 09:59",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 09:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 599.46,
+      "end_sec": 601.64
+    },
+    {
+      "speaker": {
+        "en": "Lead B (10:02)",
+        "sv": "Lead B (10:02)"
+      },
+      "gender": "male",
+      "zh": "濟南又是山東治所",
+      "pinyin": "jì nán yòu shì shān dōng zhì suǒ",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 10:02",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 10:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 601.8,
+      "end_sec": 603.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (10:04)",
+        "sv": "Lead A (10:04)"
+      },
+      "gender": "female",
+      "zh": "跟那些個官吏交接折衝",
+      "pinyin": "gēn nà xiē gè guān lì jiāo jiē zhé chōng",
+      "en": "[Traditional Chinese Medicine & Wisdom] Authentic line at 10:04",
+      "sv": "[Traditional Chinese Medicine & Wisdom] Autentisk replik vid 10:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 603.86,
+      "end_sec": 605.96
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "官府裡面",
+      "pos": "noun",
+      "pinyin": "guān fǔ lǐ miàn",
+      "en": "within government offices",
+      "sv": "inom myndigheterna",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “官府裡面的事情她根本就不熟悉”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “官府裡面的事情她根本就不熟悉”"
+      }
+    },
+    {
+      "word": "大礙",
+      "pos": "noun",
+      "pinyin": "dà ài",
+      "en": "serious problem",
+      "sv": "allvarlig fara",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “不會有大礙的”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “不會有大礙的”"
+      }
+    },
+    {
+      "word": "精通",
+      "pos": "expression",
+      "pinyin": "jīng tōng",
+      "en": "proficient in",
+      "sv": "vara skicklig i",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “蘇大夫她精通的畢竟是醫術”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “蘇大夫她精通的畢竟是醫術”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=589s",
+      "start_sec": 589,
+      "end_sec": 606
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Traditional Chinese Medicine & Wisdom",
+        "sv": "🏮 Kulturanteckning · Traditional Chinese Medicine & Wisdom"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (中医养生与传统智慧): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (中医养生与传统智慧): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Traditional Chinese Medicine & Wisdom): You are chatting with a Chinese friend in a similar situation—adapt the key line from 09:49.",
+        "scenario_sv": "Situation 1 (Traditional Chinese Medicine & Wisdom): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 09:49.",
+        "target_pattern": "官府裡面",
+        "sample_zh": "不會有大礙的",
+        "sample_pinyin": "bù huì yǒu dà ài de"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Traditional Chinese Medicine & Wisdom): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Traditional Chinese Medicine & Wisdom): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "精通",
+        "sample_zh": "跟那些個官吏交接折衝",
+        "sample_pinyin": "gēn nà xiē gè guān lì jiāo jiē zhé chōng"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “不會有大礙的”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “不會有大礙的”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “放心”",
+        "sv": "A. “放心”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “不會有大礙的”, the reply is “放心”.",
+      "sv": "Precis! Direkt efter “不會有大礙的” kommer svaret “放心”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “不會有大礙的” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “不會有大礙的” i ljudklippet."
+    }
+  }
+}

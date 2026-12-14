@@ -1,0 +1,240 @@
+{
+  "id": "level5-t01-court-intrigue-4b5d2b",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 1,
+  "topic_slug": "court-intrigue",
+  "topic_title": {
+    "zh": "朝堂权谋与明争暗斗",
+    "en": "Court Intrigue & Power Struggles"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "01:39",
+    "end_timestamp": "01:56",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 99,
+    "youtube_end_sec": 116,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=99s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #01 Court Intrigue & Power Struggles",
+    "sv": "HSK 6+ · Ämne #01 Court Intrigue & Power Struggles"
+  },
+  "title": {
+    "en": "#01 朝堂权谋与明争暗斗 · Court Intrigue & Power Struggles (《River of No Return》)",
+    "sv": "#01 朝堂权谋与明争暗斗 · Court Intrigue & Power Struggles (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (01:39–01:56)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (01:39–01:56)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (01:39–01:56) to see how native speakers handle “Court Intrigue & Power Struggles”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (01:39–01:56) för att höra autentisk kinesiska kring “Court Intrigue & Power Struggles”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Court Intrigue & Power Struggles",
+      "sv": "🏮 Kulturanteckning · Court Intrigue & Power Struggles"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (朝堂权谋与明争暗斗): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (朝堂权谋与明争暗斗): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (01:40)",
+        "sv": "Lead A (01:40)"
+      },
+      "gender": "female",
+      "zh": "替皇后娘娘想一想",
+      "pinyin": "tì huáng hòu niáng niáng xiǎng yī xiǎng",
+      "en": "[Court Intrigue & Power Struggles] Authentic line at 01:40",
+      "sv": "[Court Intrigue & Power Struggles] Autentisk replik vid 01:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 99.7,
+      "end_sec": 102.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (01:45)",
+        "sv": "Lead B (01:45)"
+      },
+      "gender": "male",
+      "zh": "陛下現在命在旦夕",
+      "pinyin": "bì xià xiàn zài mìng zài dàn xī",
+      "en": "[Court Intrigue & Power Struggles] Authentic line at 01:45",
+      "sv": "[Court Intrigue & Power Struggles] Autentisk replik vid 01:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 104.88,
+      "end_sec": 106.76
+    },
+    {
+      "speaker": {
+        "en": "Lead A (01:48)",
+        "sv": "Lead A (01:48)"
+      },
+      "gender": "female",
+      "zh": "殿下又生死未卜",
+      "pinyin": "diàn xià yòu shēng sǐ wèi bǔ",
+      "en": "[Court Intrigue & Power Struggles] Authentic line at 01:48",
+      "sv": "[Court Intrigue & Power Struggles] Autentisk replik vid 01:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 107.5,
+      "end_sec": 108.88
+    },
+    {
+      "speaker": {
+        "en": "Lead B (01:49)",
+        "sv": "Lead B (01:49)"
+      },
+      "gender": "male",
+      "zh": "皇后娘娘本就獨木難支",
+      "pinyin": "huáng hòu niáng niáng běn jiù dú mù nán zhī",
+      "en": "[Court Intrigue & Power Struggles] Authentic line at 01:49",
+      "sv": "[Court Intrigue & Power Struggles] Autentisk replik vid 01:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 109.12,
+      "end_sec": 111.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (01:54)",
+        "sv": "Lead A (01:54)"
+      },
+      "gender": "female",
+      "zh": "一旦別有用心者",
+      "pinyin": "yí dàn bié yǒu yòng xīn zhě",
+      "en": "[Court Intrigue & Power Struggles] Authentic line at 01:54",
+      "sv": "[Court Intrigue & Power Struggles] Autentisk replik vid 01:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 114.32,
+      "end_sec": 115.68
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "獨木難支",
+      "pos": "idiom",
+      "pinyin": "dú mù nán zhī",
+      "en": "unable to manage alone",
+      "sv": "svårt att klara sig ensam",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “皇后娘娘本就獨木難支”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “皇后娘娘本就獨木難支”"
+      }
+    },
+    {
+      "word": "替皇",
+      "pos": "expression",
+      "pinyin": "tì huáng",
+      "en": "for the Empress",
+      "sv": "för kejsarinnan",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “替皇后娘娘想一想”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “替皇后娘娘想一想”"
+      }
+    },
+    {
+      "word": "旦夕",
+      "pos": "noun",
+      "pinyin": "dàn xī",
+      "en": "a matter of moments",
+      "sv": "vilket ögonblick som helst",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “陛下現在命在旦夕”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “陛下現在命在旦夕”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=99s",
+      "start_sec": 99,
+      "end_sec": 116
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Court Intrigue & Power Struggles",
+        "sv": "🏮 Kulturanteckning · Court Intrigue & Power Struggles"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (朝堂权谋与明争暗斗): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (朝堂权谋与明争暗斗): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Court Intrigue & Power Struggles): You are chatting with a Chinese friend in a similar situation—adapt the key line from 01:39.",
+        "scenario_sv": "Situation 1 (Court Intrigue & Power Struggles): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 01:39.",
+        "target_pattern": "獨木難支",
+        "sample_zh": "替皇后娘娘想一想",
+        "sample_pinyin": "tì huáng hòu niáng niáng xiǎng yī xiǎng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Court Intrigue & Power Struggles): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Court Intrigue & Power Struggles): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "旦夕",
+        "sample_zh": "一旦別有用心者",
+        "sample_pinyin": "yí dàn bié yǒu yòng xīn zhě"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Court Intrigue & Power Struggles): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Court Intrigue & Power Struggles): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “殿下又生死未卜”",
+        "sv": "C. “殿下又生死未卜”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “殿下又生死未卜” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “殿下又生死未卜” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

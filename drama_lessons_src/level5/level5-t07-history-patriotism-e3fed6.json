@@ -1,0 +1,268 @@
+{
+  "id": "level5-t07-history-patriotism-e3fed6",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 7,
+  "topic_slug": "history-patriotism",
+  "topic_title": {
+    "zh": "历史兴衰与家国情怀",
+    "en": "Rise and Fall of Dynasties & Patriotism"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "61:48",
+    "end_timestamp": "62:04",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3708,
+    "youtube_end_sec": 3724,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3708s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #07 Rise and Fall of Dynasties & Patriotism",
+    "sv": "HSK 6+ · Ämne #07 Rise and Fall of Dynasties & Patriotism"
+  },
+  "title": {
+    "en": "#07 历史兴衰与家国情怀 · Rise and Fall of Dynasties & Patriotism (《雪中春信》)",
+    "sv": "#07 历史兴衰与家国情怀 · Rise and Fall of Dynasties & Patriotism (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (61:48–62:04)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (61:48–62:04)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (61:48–62:04) to see how native speakers handle “Rise and Fall of Dynasties & Patriotism”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (61:48–62:04) för att höra autentisk kinesiska kring “Rise and Fall of Dynasties & Patriotism”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Rise and Fall of Dynasties & Patriotism",
+      "sv": "🏮 Kulturanteckning · Rise and Fall of Dynasties & Patriotism"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (历史兴衰与家国情怀): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (历史兴衰与家国情怀): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (61:48)",
+        "sv": "Lead A (61:48)"
+      },
+      "gender": "female",
+      "zh": "当然选朋友了",
+      "pinyin": "dāng rán xuǎn péng yǒu le",
+      "en": "[Rise and Fall of Dynasties & Patriotism] Authentic line at 61:48",
+      "sv": "[Rise and Fall of Dynasties & Patriotism] Autentisk replik vid 61:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3708.2,
+      "end_sec": 3709.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (61:50)",
+        "sv": "Lead B (61:50)"
+      },
+      "gender": "male",
+      "zh": "你自己心里都已经选好了",
+      "pinyin": "nǐ zì jǐ xīn lǐ dōu yǐ jīng xuǎn hǎo le",
+      "en": "[Rise and Fall of Dynasties & Patriotism] Authentic line at 61:50",
+      "sv": "[Rise and Fall of Dynasties & Patriotism] Autentisk replik vid 61:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3710.3,
+      "end_sec": 3712.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (61:55)",
+        "sv": "Lead A (61:55)"
+      },
+      "gender": "female",
+      "zh": "舅舅你真聪明",
+      "pinyin": "jiù jiù nǐ zhēn cōng míng",
+      "en": "[Rise and Fall of Dynasties & Patriotism] Authentic line at 61:55",
+      "sv": "[Rise and Fall of Dynasties & Patriotism] Autentisk replik vid 61:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3715.37,
+      "end_sec": 3716.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (61:57)",
+        "sv": "Lead B (61:57)"
+      },
+      "gender": "male",
+      "zh": "我觉得能绑上我们家的小学霸",
+      "pinyin": "wǒ jué de néng bǎng shàng wǒ men jiā de xiǎo xué bà",
+      "en": "[Rise and Fall of Dynasties & Patriotism] Authentic line at 61:57",
+      "sv": "[Rise and Fall of Dynasties & Patriotism] Autentisk replik vid 61:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3717.07,
+      "end_sec": 3719.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (61:59)",
+        "sv": "Lead A (61:59)"
+      },
+      "gender": "female",
+      "zh": "我真的很伟大",
+      "pinyin": "wǒ zhēn de hěn wěi dà",
+      "en": "[Rise and Fall of Dynasties & Patriotism] Authentic line at 61:59",
+      "sv": "[Rise and Fall of Dynasties & Patriotism] Autentisk replik vid 61:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3719.33,
+      "end_sec": 3720.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (62:01)",
+        "sv": "Lead B (62:01)"
+      },
+      "gender": "male",
+      "zh": "舅舅",
+      "pinyin": "jiù jiù",
+      "en": "[Rise and Fall of Dynasties & Patriotism] Authentic line at 62:01",
+      "sv": "[Rise and Fall of Dynasties & Patriotism] Autentisk replik vid 62:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3720.6,
+      "end_sec": 3722.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (62:02)",
+        "sv": "Lead A (62:02)"
+      },
+      "gender": "female",
+      "zh": "你是我们家最聪明的人",
+      "pinyin": "nǐ shì wǒ men jiā zuì cōng míng de rén",
+      "en": "[Rise and Fall of Dynasties & Patriotism] Authentic line at 62:02",
+      "sv": "[Rise and Fall of Dynasties & Patriotism] Autentisk replik vid 62:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3722.27,
+      "end_sec": 3723.67
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "聪明",
+      "pos": "expression",
+      "pinyin": "cōng míng",
+      "en": "smart",
+      "sv": "klok",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “舅舅你真聪明”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “舅舅你真聪明”"
+      }
+    },
+    {
+      "word": "伟大",
+      "pos": "expression",
+      "pinyin": "wěi dà",
+      "en": "great",
+      "sv": "storartad",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我真的很伟大”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我真的很伟大”"
+      }
+    },
+    {
+      "word": "小学霸",
+      "pos": "noun",
+      "pinyin": "xiǎo xué bà",
+      "en": "little straight-A student",
+      "sv": "liten stjärnelev",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我觉得能绑上我们家的小学霸”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我觉得能绑上我们家的小学霸”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3708s",
+      "start_sec": 3708,
+      "end_sec": 3724
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Rise and Fall of Dynasties & Patriotism",
+        "sv": "🏮 Kulturanteckning · Rise and Fall of Dynasties & Patriotism"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (历史兴衰与家国情怀): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (历史兴衰与家国情怀): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Rise and Fall of Dynasties & Patriotism): You are chatting with a Chinese friend in a similar situation—adapt the key line from 61:48.",
+        "scenario_sv": "Situation 1 (Rise and Fall of Dynasties & Patriotism): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 61:48.",
+        "target_pattern": "聪明",
+        "sample_zh": "当然选朋友了",
+        "sample_pinyin": "dāng rán xuǎn péng yǒu le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Rise and Fall of Dynasties & Patriotism): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Rise and Fall of Dynasties & Patriotism): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "小学霸",
+        "sample_zh": "你是我们家最聪明的人",
+        "sample_pinyin": "nǐ shì wǒ men jiā zuì cōng míng de rén"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “当然选朋友了”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “当然选朋友了”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “你自己心里都已经选好了”",
+        "sv": "C. “你自己心里都已经选好了”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “当然选朋友了”, the reply is “你自己心里都已经选好了”.",
+      "sv": "Precis! Direkt efter “当然选朋友了” kommer svaret “你自己心里都已经选好了”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “当然选朋友了” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “当然选朋友了” i ljudklippet."
+    }
+  }
+}

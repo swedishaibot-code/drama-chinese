@@ -1,0 +1,215 @@
+{
+  "id": "level1-t08-time-dating-a0618a",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 8,
+  "topic_slug": "time-dating",
+  "topic_title": {
+    "zh": "数字、时间与约会",
+    "en": "Numbers, Time & Making Plans"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "27:31",
+    "end_timestamp": "27:46",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 1651,
+    "youtube_end_sec": 1666,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1651s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #08 Numbers, Time & Making Plans",
+    "sv": "HSK 1 · Ämne #08 Numbers, Time & Making Plans"
+  },
+  "title": {
+    "en": "#08 数字、时间与约会 · Numbers, Time & Making Plans (《雪中春信》)",
+    "sv": "#08 数字、时间与约会 · Numbers, Time & Making Plans (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (27:31–27:46)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (27:31–27:46)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (27:31–27:46) to see how native speakers handle “Numbers, Time & Making Plans”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (27:31–27:46) för att höra autentisk kinesiska kring “Numbers, Time & Making Plans”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Numbers, Time & Making Plans",
+      "sv": "🏮 Kulturanteckning · Numbers, Time & Making Plans"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (数字、时间与约会): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (数字、时间与约会): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (27:31)",
+        "sv": "Lead A (27:31)"
+      },
+      "gender": "female",
+      "zh": "新郎官做好准备了吗",
+      "pinyin": "xīn láng guān zuò hǎo zhǔn bèi le ma",
+      "en": "[Numbers, Time & Making Plans] Authentic line at 27:31",
+      "sv": "[Numbers, Time & Making Plans] Autentisk replik vid 27:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1651.1,
+      "end_sec": 1652.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:33)",
+        "sv": "Lead B (27:33)"
+      },
+      "gender": "male",
+      "zh": "我们开始彩排",
+      "pinyin": "wǒ men kāi shǐ cǎi pái",
+      "en": "[Numbers, Time & Making Plans] Authentic line at 27:33",
+      "sv": "[Numbers, Time & Making Plans] Autentisk replik vid 27:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1652.97,
+      "end_sec": 1654.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:38)",
+        "sv": "Lead A (27:38)"
+      },
+      "gender": "female",
+      "zh": "好开始吧",
+      "pinyin": "hǎo kāi shǐ ba",
+      "en": "[Numbers, Time & Making Plans] Authentic line at 27:38",
+      "sv": "[Numbers, Time & Making Plans] Autentisk replik vid 27:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1658.33,
+      "end_sec": 1659.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:43)",
+        "sv": "Lead B (27:43)"
+      },
+      "gender": "male",
+      "zh": "现在我们有请新郎柳千仁先生上场",
+      "pinyin": "xiàn zài wǒ men yǒu qǐng xīn láng liǔ qiān rén xiān shēng shàng chǎng",
+      "en": "[Numbers, Time & Making Plans] Authentic line at 27:43",
+      "sv": "[Numbers, Time & Making Plans] Autentisk replik vid 27:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1662.67,
+      "end_sec": 1666.47
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "彩排",
+      "pos": "noun",
+      "pinyin": "cǎi pái",
+      "en": "rehearsal",
+      "sv": "repetition",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我们开始彩排”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我们开始彩排”"
+      }
+    },
+    {
+      "word": "新郎官",
+      "pos": "noun",
+      "pinyin": "xīn láng guān",
+      "en": "groom",
+      "sv": "brudgum",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “新郎官做好准备了吗”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “新郎官做好准备了吗”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1651s",
+      "start_sec": 1651,
+      "end_sec": 1666
+    },
+    "step2_script_breakdown": {
+      "line_count": 4,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Numbers, Time & Making Plans",
+        "sv": "🏮 Kulturanteckning · Numbers, Time & Making Plans"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (数字、时间与约会): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (数字、时间与约会): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Numbers, Time & Making Plans): You are chatting with a Chinese friend in a similar situation—adapt the key line from 27:31.",
+        "scenario_sv": "Situation 1 (Numbers, Time & Making Plans): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 27:31.",
+        "target_pattern": "彩排",
+        "sample_zh": "新郎官做好准备了吗",
+        "sample_pinyin": "xīn láng guān zuò hǎo zhǔn bèi le ma"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Numbers, Time & Making Plans): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Numbers, Time & Making Plans): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "新郎官",
+        "sample_zh": "现在我们有请新郎柳千仁先生上场",
+        "sample_pinyin": "xiàn zài wǒ men yǒu qǐng xīn láng liǔ qiān rén xiān shēng shàng chǎng"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Numbers, Time & Making Plans): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Numbers, Time & Making Plans): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “好开始吧”",
+        "sv": "B. “好开始吧”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “好开始吧” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “好开始吧” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

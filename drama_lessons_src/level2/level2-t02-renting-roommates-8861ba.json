@@ -1,0 +1,296 @@
+{
+  "id": "level2-t02-renting-roommates-8861ba",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 2,
+  "topic_slug": "renting-roommates",
+  "topic_title": {
+    "zh": "租房、搬家与合租日常",
+    "en": "Renting, Moving & Roommate Life"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "117:19",
+    "end_timestamp": "117:36",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 7039,
+    "youtube_end_sec": 7056,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=7039s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #02 Renting, Moving & Roommate Life",
+    "sv": "HSK 2-3 · Ämne #02 Renting, Moving & Roommate Life"
+  },
+  "title": {
+    "en": "#02 租房、搬家与合租日常 · Renting, Moving & Roommate Life (《丨全能夫人甜又野》)",
+    "sv": "#02 租房、搬家与合租日常 · Renting, Moving & Roommate Life (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (117:19–117:36)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (117:19–117:36)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (117:19–117:36) to see how native speakers handle “Renting, Moving & Roommate Life”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (117:19–117:36) för att höra autentisk kinesiska kring “Renting, Moving & Roommate Life”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Renting, Moving & Roommate Life",
+      "sv": "🏮 Kulturanteckning · Renting, Moving & Roommate Life"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (租房、搬家与合租日常): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (租房、搬家与合租日常): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (117:20)",
+        "sv": "Lead A (117:20)"
+      },
+      "gender": "female",
+      "zh": "这套别墅",
+      "pinyin": "zhè tào bié shù",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:20",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7039.97,
+      "end_sec": 7040.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (117:21)",
+        "sv": "Lead B (117:21)"
+      },
+      "gender": "male",
+      "zh": "本来就是阿钰",
+      "pinyin": "běn lái jiù shì ā yù",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:21",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7040.8,
+      "end_sec": 7041.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (117:22)",
+        "sv": "Lead A (117:22)"
+      },
+      "gender": "female",
+      "zh": "为我们准备的婚房",
+      "pinyin": "wèi wǒ men zhǔn bèi de hūn fáng",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:22",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7041.7,
+      "end_sec": 7043.23
+    },
+    {
+      "speaker": {
+        "en": "Lead B (117:24)",
+        "sv": "Lead B (117:24)"
+      },
+      "gender": "male",
+      "zh": "房子里的每一样设计",
+      "pinyin": "fáng zi lǐ de měi yī yàng shè jì",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:24",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7043.8,
+      "end_sec": 7045.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (117:25)",
+        "sv": "Lead A (117:25)"
+      },
+      "gender": "female",
+      "zh": "都是当初我们一起完成的",
+      "pinyin": "dōu shì dāng chū wǒ men yì qǐ wán chéng de",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:25",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7045.17,
+      "end_sec": 7047.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (117:28)",
+        "sv": "Lead B (117:28)"
+      },
+      "gender": "male",
+      "zh": "你鸠占鹊巢了这么久",
+      "pinyin": "nǐ jiū zhàn què cháo le zhè me jiǔ",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:28",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:28",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7048.0,
+      "end_sec": 7049.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (117:30)",
+        "sv": "Lead A (117:30)"
+      },
+      "gender": "female",
+      "zh": "早就应该让位了",
+      "pinyin": "zǎo jiù yīng gāi ràng wèi le",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:30",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7050.17,
+      "end_sec": 7051.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (117:34)",
+        "sv": "Lead B (117:34)"
+      },
+      "gender": "male",
+      "zh": "我跟你说话呢",
+      "pinyin": "wǒ gēn nǐ shuō huà ne",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:34",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7053.9,
+      "end_sec": 7054.9
+    },
+    {
+      "speaker": {
+        "en": "Lead A (117:35)",
+        "sv": "Lead A (117:35)"
+      },
+      "gender": "female",
+      "zh": "你听不到吗",
+      "pinyin": "nǐ tīng bú dào ma",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 117:35",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 117:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7054.73,
+      "end_sec": 7055.73
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "房子",
+      "pos": "noun",
+      "pinyin": "fáng zi",
+      "en": "house / apartment",
+      "sv": "hus / lägenhet",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “房子里的每一样设计”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “房子里的每一样设计”"
+      }
+    },
+    {
+      "word": "鸠占鹊巢",
+      "pos": "expression",
+      "pinyin": "jiū zhàn què cháo",
+      "en": "Expression (鸠占鹊巢)",
+      "sv": "Uttryck (鸠占鹊巢)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你鸠占鹊巢了这么久”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你鸠占鹊巢了这么久”"
+      }
+    },
+    {
+      "word": "阿钰",
+      "pos": "expression",
+      "pinyin": "ā yù",
+      "en": "Expression (阿钰)",
+      "sv": "Uttryck (阿钰)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “本来就是阿钰”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “本来就是阿钰”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=7039s",
+      "start_sec": 7039,
+      "end_sec": 7056
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Renting, Moving & Roommate Life",
+        "sv": "🏮 Kulturanteckning · Renting, Moving & Roommate Life"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (租房、搬家与合租日常): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (租房、搬家与合租日常): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Renting, Moving & Roommate Life): You are chatting with a Chinese friend in a similar situation—adapt the key line from 117:19.",
+        "scenario_sv": "Situation 1 (Renting, Moving & Roommate Life): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 117:19.",
+        "target_pattern": "房子",
+        "sample_zh": "这套别墅",
+        "sample_pinyin": "zhè tào bié shù"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Renting, Moving & Roommate Life): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Renting, Moving & Roommate Life): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "阿钰",
+        "sample_zh": "你听不到吗",
+        "sample_pinyin": "nǐ tīng bú dào ma"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “这套别墅”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “这套别墅”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “本来就是阿钰”",
+        "sv": "C. “本来就是阿钰”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “这套别墅”, the reply is “本来就是阿钰”.",
+      "sv": "Precis! Direkt efter “这套别墅” kommer svaret “本来就是阿钰”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “这套别墅” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “这套别墅” i ljudklippet."
+    }
+  }
+}

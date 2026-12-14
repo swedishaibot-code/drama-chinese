@@ -1,0 +1,310 @@
+{
+  "id": "level2-t06-delivery-takeout-b3978b",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 6,
+  "topic_slug": "delivery-takeout",
+  "topic_title": {
+    "zh": "网购、快递与外卖文化",
+    "en": "Online Shopping, Express & Takeout"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "17:52",
+    "end_timestamp": "18:08",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1072,
+    "youtube_end_sec": 1088,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1072s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #06 Online Shopping, Express & Takeout",
+    "sv": "HSK 2-3 · Ämne #06 Online Shopping, Express & Takeout"
+  },
+  "title": {
+    "en": "#06 网购、快递与外卖文化 · Online Shopping, Express & Takeout (《River of No Return》)",
+    "sv": "#06 网购、快递与外卖文化 · Online Shopping, Express & Takeout (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (17:52–18:08)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (17:52–18:08)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (17:52–18:08) to see how native speakers handle “Online Shopping, Express & Takeout”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (17:52–18:08) för att höra autentisk kinesiska kring “Online Shopping, Express & Takeout”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Online Shopping, Express & Takeout",
+      "sv": "🏮 Kulturanteckning · Online Shopping, Express & Takeout"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (网购、快递与外卖文化): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (网购、快递与外卖文化): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (17:52)",
+        "sv": "Lead A (17:52)"
+      },
+      "gender": "female",
+      "zh": "天特別冷",
+      "pinyin": "tiān tè bié lěng",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 17:52",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 17:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1072.2,
+      "end_sec": 1073.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (17:53)",
+        "sv": "Lead B (17:53)"
+      },
+      "gender": "male",
+      "zh": "然後爹冒雨",
+      "pinyin": "rán hòu diē mào yǔ",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 17:53",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 17:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1073.26,
+      "end_sec": 1074.26
+    },
+    {
+      "speaker": {
+        "en": "Lead A (17:54)",
+        "sv": "Lead A (17:54)"
+      },
+      "gender": "female",
+      "zh": "就買了碗熱餛飩給你",
+      "pinyin": "jiù mǎi le wǎn rè hún tún gěi nǐ",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 17:54",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 17:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1074.42,
+      "end_sec": 1075.68
+    },
+    {
+      "speaker": {
+        "en": "Lead B (17:56)",
+        "sv": "Lead B (17:56)"
+      },
+      "gender": "male",
+      "zh": "送到衙門了",
+      "pinyin": "sòng dào yá mén le",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 17:56",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 17:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1075.68,
+      "end_sec": 1076.68
+    },
+    {
+      "speaker": {
+        "en": "Lead A (17:57)",
+        "sv": "Lead A (17:57)"
+      },
+      "gender": "female",
+      "zh": "結果自己回到家裡凍得直說胡話",
+      "pinyin": "jié guǒ zì jǐ huí dào jiā lǐ dòng dé zhí shuō hú huà",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 17:57",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 17:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1077.0,
+      "end_sec": 1079.48
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:00)",
+        "sv": "Lead B (18:00)"
+      },
+      "gender": "male",
+      "zh": "在床上連躺了三天",
+      "pinyin": "zài chuáng shàng lián tǎng le sān tiān",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 18:00",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 18:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1079.68,
+      "end_sec": 1081.16
+    },
+    {
+      "speaker": {
+        "en": "Lead A (18:02)",
+        "sv": "Lead A (18:02)"
+      },
+      "gender": "female",
+      "zh": "這事",
+      "pinyin": "zhè shì",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 18:02",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 18:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1081.72,
+      "end_sec": 1082.72
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:03)",
+        "sv": "Lead B (18:03)"
+      },
+      "gender": "male",
+      "zh": "我怎麼可能忘",
+      "pinyin": "wǒ zěn me kě néng wàng",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 18:03",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 18:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1082.76,
+      "end_sec": 1083.76
+    },
+    {
+      "speaker": {
+        "en": "Lead A (18:05)",
+        "sv": "Lead A (18:05)"
+      },
+      "gender": "female",
+      "zh": "再說你啊",
+      "pinyin": "zài shuō nǐ a",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 18:05",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 18:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1084.92,
+      "end_sec": 1085.92
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:06)",
+        "sv": "Lead B (18:06)"
+      },
+      "gender": "male",
+      "zh": "那回你半夜發高燒",
+      "pinyin": "nà huí nǐ bàn yè fā gāo shāo",
+      "en": "[Online Shopping, Express & Takeout] Authentic line at 18:06",
+      "sv": "[Online Shopping, Express & Takeout] Autentisk replik vid 18:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1086.06,
+      "end_sec": 1087.96
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "天特別冷",
+      "pos": "expression",
+      "pinyin": "tiān tè bié lěng",
+      "en": "it was freezing cold",
+      "sv": "det var iskallt",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “天特別冷”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “天特別冷”"
+      }
+    },
+    {
+      "word": "衙門",
+      "pos": "noun",
+      "pinyin": "yá mén",
+      "en": "yamen (government office)",
+      "sv": "yamen (förvaltningskontor)",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “送到衙門了”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “送到衙門了”"
+      }
+    },
+    {
+      "word": "結果",
+      "pos": "expression",
+      "pinyin": "jié guǒ",
+      "en": "as a result",
+      "sv": "till slut",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “結果自己回到家裡凍得直說胡話”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “結果自己回到家裡凍得直說胡話”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1072s",
+      "start_sec": 1072,
+      "end_sec": 1088
+    },
+    "step2_script_breakdown": {
+      "line_count": 10,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Online Shopping, Express & Takeout",
+        "sv": "🏮 Kulturanteckning · Online Shopping, Express & Takeout"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (网购、快递与外卖文化): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (网购、快递与外卖文化): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Online Shopping, Express & Takeout): You are chatting with a Chinese friend in a similar situation—adapt the key line from 17:52.",
+        "scenario_sv": "Situation 1 (Online Shopping, Express & Takeout): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 17:52.",
+        "target_pattern": "天特別冷",
+        "sample_zh": "天特別冷",
+        "sample_pinyin": "tiān tè bié lěng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Online Shopping, Express & Takeout): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Online Shopping, Express & Takeout): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "結果",
+        "sample_zh": "那回你半夜發高燒",
+        "sample_pinyin": "nà huí nǐ bàn yè fā gāo shāo"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “天特別冷”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “天特別冷”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “然後爹冒雨”",
+        "sv": "A. “然後爹冒雨”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “天特別冷”, the reply is “然後爹冒雨”.",
+      "sv": "Precis! Direkt efter “天特別冷” kommer svaret “然後爹冒雨”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “天特別冷” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “天特別冷” i ljudklippet."
+    }
+  }
+}

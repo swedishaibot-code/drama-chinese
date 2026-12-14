@@ -1,0 +1,296 @@
+{
+  "id": "level2-t01-weather-outfit-bee68f",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 1,
+  "topic_slug": "weather-outfit",
+  "topic_title": {
+    "zh": "讨论天气与季节穿搭",
+    "en": "Weather & Seasonal Outfits"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "23:04",
+    "end_timestamp": "23:21",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 1384,
+    "youtube_end_sec": 1401,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1384s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #01 Weather & Seasonal Outfits",
+    "sv": "HSK 2-3 · Ämne #01 Weather & Seasonal Outfits"
+  },
+  "title": {
+    "en": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《雪中春信》)",
+    "sv": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (23:04–23:21)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (23:04–23:21)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (23:04–23:21) to see how native speakers handle “Weather & Seasonal Outfits”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (23:04–23:21) för att höra autentisk kinesiska kring “Weather & Seasonal Outfits”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+      "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (23:05)",
+        "sv": "Lead A (23:05)"
+      },
+      "gender": "female",
+      "zh": "我喜欢的是阿根廷谢谢",
+      "pinyin": "wǒ xǐ huān de shì ā gēn tíng xiè xiè",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:05",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1384.8,
+      "end_sec": 1386.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (23:07)",
+        "sv": "Lead B (23:07)"
+      },
+      "gender": "male",
+      "zh": "你喜欢阿根廷队",
+      "pinyin": "nǐ xǐ huān ā gēn tíng duì",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:07",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1386.9,
+      "end_sec": 1387.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (23:08)",
+        "sv": "Lead A (23:08)"
+      },
+      "gender": "female",
+      "zh": "那你正好你看他",
+      "pinyin": "nà nǐ zhèng hǎo nǐ kàn tā",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:08",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1387.97,
+      "end_sec": 1389.17
+    },
+    {
+      "speaker": {
+        "en": "Lead B (23:09)",
+        "sv": "Lead B (23:09)"
+      },
+      "gender": "male",
+      "zh": "我们的对手是巴西队",
+      "pinyin": "wǒ men de duì shǒu shì bā xī duì",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:09",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1389.47,
+      "end_sec": 1391.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (23:11)",
+        "sv": "Lead A (23:11)"
+      },
+      "gender": "female",
+      "zh": "阿根廷的世仇",
+      "pinyin": "ā gēn tíng de shì chóu",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:11",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:11",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1391.17,
+      "end_sec": 1392.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (23:13)",
+        "sv": "Lead B (23:13)"
+      },
+      "gender": "male",
+      "zh": "你就是想逃避劳动",
+      "pinyin": "nǐ jiù shì xiǎng táo bì láo dòng",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:13",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1392.53,
+      "end_sec": 1393.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (23:15)",
+        "sv": "Lead A (23:15)"
+      },
+      "gender": "female",
+      "zh": "我认真的跟你说一遍啊",
+      "pinyin": "wǒ rèn zhēn de gēn nǐ shuō yī biàn a",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:15",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1394.6,
+      "end_sec": 1396.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (23:17)",
+        "sv": "Lead B (23:17)"
+      },
+      "gender": "male",
+      "zh": "我是因为热爱足球才不去值日的",
+      "pinyin": "wǒ shì yīn wèi rè ài zú qiú cái bù qù zhí rì de",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:17",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:17",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1396.73,
+      "end_sec": 1398.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (23:19)",
+        "sv": "Lead A (23:19)"
+      },
+      "gender": "female",
+      "zh": "不是因为不爱扫地所以故意来踢球的",
+      "pinyin": "bú shì yīn wèi bù ài sǎo dì suǒ yǐ gù yì lái tī qiú de",
+      "en": "[Weather & Seasonal Outfits] Authentic line at 23:19",
+      "sv": "[Weather & Seasonal Outfits] Autentisk replik vid 23:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1398.8,
+      "end_sec": 1401.0
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "足球",
+      "pos": "noun",
+      "pinyin": "zú qiú",
+      "en": "soccer",
+      "sv": "fotboll",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我是因为热爱足球才不去值日的”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我是因为热爱足球才不去值日的”"
+      }
+    },
+    {
+      "word": "阿根廷队",
+      "pos": "noun",
+      "pinyin": "ā gēn tíng duì",
+      "en": "Argentine team",
+      "sv": "Argentinas landslag",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你喜欢阿根廷队”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你喜欢阿根廷队”"
+      }
+    },
+    {
+      "word": "世仇",
+      "pos": "noun",
+      "pinyin": "shì chóu",
+      "en": "arch-rival",
+      "sv": "arvfiende",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “阿根廷的世仇”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “阿根廷的世仇”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1384s",
+      "start_sec": 1384,
+      "end_sec": 1401
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+        "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Weather & Seasonal Outfits): You are chatting with a Chinese friend in a similar situation—adapt the key line from 23:04.",
+        "scenario_sv": "Situation 1 (Weather & Seasonal Outfits): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 23:04.",
+        "target_pattern": "足球",
+        "sample_zh": "我喜欢的是阿根廷谢谢",
+        "sample_pinyin": "wǒ xǐ huān de shì ā gēn tíng xiè xiè"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Weather & Seasonal Outfits): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Weather & Seasonal Outfits): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "世仇",
+        "sample_zh": "不是因为不爱扫地所以故意来踢球的",
+        "sample_pinyin": "bú shì yīn wèi bù ài sǎo dì suǒ yǐ gù yì lái tī qiú de"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “我喜欢的是阿根廷谢谢”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “我喜欢的是阿根廷谢谢”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “你喜欢阿根廷队”",
+        "sv": "C. “你喜欢阿根廷队”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “我喜欢的是阿根廷谢谢”, the reply is “你喜欢阿根廷队”.",
+      "sv": "Precis! Direkt efter “我喜欢的是阿根廷谢谢” kommer svaret “你喜欢阿根廷队”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “我喜欢的是阿根廷谢谢” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “我喜欢的是阿根廷谢谢” i ljudklippet."
+    }
+  }
+}

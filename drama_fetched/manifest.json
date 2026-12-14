@@ -1,0 +1,62 @@
+{
+  "levels": [
+    "level1",
+    "level2",
+    "level3",
+    "level4",
+    "level5"
+  ],
+  "items": [
+    {
+      "id": "level1-t01-intro-1de2f6",
+      "level": "level1",
+      "hsk_level": "HSK 1",
+      "topic_no": 1,
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "温情大院",
+      "drama_en": "温情大院",
+      "episode": 1,
+      "timestamp": "33:57",
+      "end_timestamp": "34:14",
+      "platform": "youtube",
+      "youtube_video_id": "gGyWe1dY2bo",
+      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=2037s",
+      "output_path": "drama_fetched/level1/level1-t01-intro-1de2f6/lesson.json"
+    },
+    {
+      "id": "level2-t03-hobbies-weekend-cc7bc4",
+      "level": "level2",
+      "hsk_level": "HSK 2-3",
+      "topic_no": 3,
+      "topic_zh": "兴趣爱好与周末计划",
+      "topic_en": "Hobbies & Weekend Plans",
+      "drama_zh": "最好的我们",
+      "drama_en": "最好的我们",
+      "episode": 1,
+      "timestamp": "128:17",
+      "end_timestamp": "128:33",
+      "platform": "youtube",
+      "youtube_video_id": "3Xg3Q3ACGis",
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s",
+      "output_path": "drama_fetched/level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
+    },
+    {
+      "id": "level2-t02-renting-roommates-c0a9cd",
+      "level": "level2",
+      "hsk_level": "HSK 2-3",
+      "topic_no": 2,
+      "topic_zh": "租房、搬家与合租日常",
+      "topic_en": "Renting, Moving & Roommate Life",
+      "drama_zh": "最好的我们",
+      "drama_en": "最好的我们",
+      "episode": 1,
+      "timestamp": "183:05",
+      "end_timestamp": "183:23",
+      "platform": "youtube",
+      "youtube_video_id": "3Xg3Q3ACGis",
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=10985s",
+      "output_path": "drama_fetched/level2/level2-t02-renting-roommates-c0a9cd/lesson.json"
+    }
+  ]
+}

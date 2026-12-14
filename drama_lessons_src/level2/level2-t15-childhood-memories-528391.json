@@ -1,0 +1,296 @@
+{
+  "id": "level2-t15-childhood-memories-528391",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 15,
+  "topic_slug": "childhood-memories",
+  "topic_title": {
+    "zh": "回忆过去与童年趣事",
+    "en": "Memories & Childhood Stories"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "57:35",
+    "end_timestamp": "57:51",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 3455,
+    "youtube_end_sec": 3471,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3455s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #15 Memories & Childhood Stories",
+    "sv": "HSK 2-3 · Ämne #15 Memories & Childhood Stories"
+  },
+  "title": {
+    "en": "#15 回忆过去与童年趣事 · Memories & Childhood Stories (《丨全能夫人甜又野》)",
+    "sv": "#15 回忆过去与童年趣事 · Memories & Childhood Stories (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (57:35–57:51)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (57:35–57:51)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (57:35–57:51) to see how native speakers handle “Memories & Childhood Stories”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (57:35–57:51) för att höra autentisk kinesiska kring “Memories & Childhood Stories”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Memories & Childhood Stories",
+      "sv": "🏮 Kulturanteckning · Memories & Childhood Stories"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (回忆过去与童年趣事): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (回忆过去与童年趣事): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (57:35)",
+        "sv": "Lead A (57:35)"
+      },
+      "gender": "female",
+      "zh": "哦对",
+      "pinyin": "ó duì",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:35",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3455.4,
+      "end_sec": 3456.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:36)",
+        "sv": "Lead B (57:36)"
+      },
+      "gender": "male",
+      "zh": "你现在就是个傻子",
+      "pinyin": "nǐ xiàn zài jiù shì gè shǎ zi",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:36",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3456.5,
+      "end_sec": 3458.03
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:38)",
+        "sv": "Lead A (57:38)"
+      },
+      "gender": "female",
+      "zh": "不记得小时候的事情",
+      "pinyin": "bú jì dé xiǎo shí hòu de shì qíng",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:38",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3458.07,
+      "end_sec": 3459.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:39)",
+        "sv": "Lead B (57:39)"
+      },
+      "gender": "male",
+      "zh": "也正常",
+      "pinyin": "yě zhèng cháng",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:39",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3459.4,
+      "end_sec": 3460.4
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:41)",
+        "sv": "Lead A (57:41)"
+      },
+      "gender": "female",
+      "zh": "那还真是有点遗憾呢",
+      "pinyin": "nà hái zhēn shì yǒu diǎn yí hàn ne",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:41",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3461.27,
+      "end_sec": 3462.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:44)",
+        "sv": "Lead B (57:44)"
+      },
+      "gender": "male",
+      "zh": "哈哈",
+      "pinyin": "hā hā",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:44",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3463.87,
+      "end_sec": 3465.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:47)",
+        "sv": "Lead A (57:47)"
+      },
+      "gender": "female",
+      "zh": "好啊",
+      "pinyin": "hǎo a",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:47",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3466.6,
+      "end_sec": 3467.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:48)",
+        "sv": "Lead B (57:48)"
+      },
+      "gender": "male",
+      "zh": "既然姐姐喜欢学狗叫的话",
+      "pinyin": "jì rán jiě jiě xǐ huān xué gǒu jiào de huà",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:48",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3468.13,
+      "end_sec": 3470.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:50)",
+        "sv": "Lead A (57:50)"
+      },
+      "gender": "female",
+      "zh": "那我成全你",
+      "pinyin": "nà wǒ chéng quán nǐ",
+      "en": "[Memories & Childhood Stories] Authentic line at 57:50",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 57:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3470.13,
+      "end_sec": 3471.13
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "遗憾",
+      "pos": "noun",
+      "pinyin": "yí hàn",
+      "en": "regret",
+      "sv": "ånger / saknad",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “那还真是有点遗憾呢”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “那还真是有点遗憾呢”"
+      }
+    },
+    {
+      "word": "傻子",
+      "pos": "expression",
+      "pinyin": "shǎ zi",
+      "en": "Expression (傻子)",
+      "sv": "Uttryck (傻子)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你现在就是个傻子”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你现在就是个傻子”"
+      }
+    },
+    {
+      "word": "学狗",
+      "pos": "expression",
+      "pinyin": "xué gǒu",
+      "en": "Expression (学狗)",
+      "sv": "Uttryck (学狗)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “既然姐姐喜欢学狗叫的话”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “既然姐姐喜欢学狗叫的话”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3455s",
+      "start_sec": 3455,
+      "end_sec": 3471
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Memories & Childhood Stories",
+        "sv": "🏮 Kulturanteckning · Memories & Childhood Stories"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (回忆过去与童年趣事): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (回忆过去与童年趣事): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Memories & Childhood Stories): You are chatting with a Chinese friend in a similar situation—adapt the key line from 57:35.",
+        "scenario_sv": "Situation 1 (Memories & Childhood Stories): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 57:35.",
+        "target_pattern": "遗憾",
+        "sample_zh": "哦对",
+        "sample_pinyin": "ó duì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Memories & Childhood Stories): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Memories & Childhood Stories): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "学狗",
+        "sample_zh": "那我成全你",
+        "sample_pinyin": "nà wǒ chéng quán nǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Memories & Childhood Stories): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Memories & Childhood Stories): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “那还真是有点遗憾呢”",
+        "sv": "C. “那还真是有点遗憾呢”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “那还真是有点遗憾呢” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “那还真是有点遗憾呢” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

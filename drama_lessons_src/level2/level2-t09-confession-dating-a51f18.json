@@ -1,0 +1,296 @@
+{
+  "id": "level2-t09-confession-dating-a51f18",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 9,
+  "topic_slug": "confession-dating",
+  "topic_title": {
+    "zh": "表白与确立关系",
+    "en": "Confessing Feelings & Becoming Official"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "137:29",
+    "end_timestamp": "137:45",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 8249,
+    "youtube_end_sec": 8265,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8249s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #09 Confessing Feelings & Becoming Official",
+    "sv": "HSK 2-3 · Ämne #09 Confessing Feelings & Becoming Official"
+  },
+  "title": {
+    "en": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《丨全能夫人甜又野》)",
+    "sv": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (137:29–137:45)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (137:29–137:45)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (137:29–137:45) to see how native speakers handle “Confessing Feelings & Becoming Official”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (137:29–137:45) för att höra autentisk kinesiska kring “Confessing Feelings & Becoming Official”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+      "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (137:30)",
+        "sv": "Lead A (137:30)"
+      },
+      "gender": "female",
+      "zh": "时莜萱",
+      "pinyin": "shí yóu xuān",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:30",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8249.63,
+      "end_sec": 8250.63
+    },
+    {
+      "speaker": {
+        "en": "Lead B (137:31)",
+        "sv": "Lead B (137:31)"
+      },
+      "gender": "male",
+      "zh": "你以后不准再喝酒了",
+      "pinyin": "nǐ yǐ hòu bù zhǔn zài hē jiǔ le",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:31",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8251.43,
+      "end_sec": 8253.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (137:33)",
+        "sv": "Lead A (137:33)"
+      },
+      "gender": "female",
+      "zh": "尤其是孤男寡女的情况之下",
+      "pinyin": "yóu qí shì gū nán guǎ nǚ de qíng kuàng zhī xià",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:33",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8253.3,
+      "end_sec": 8255.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (137:36)",
+        "sv": "Lead B (137:36)"
+      },
+      "gender": "male",
+      "zh": "你一个女孩子",
+      "pinyin": "nǐ yí gè nǚ hái zi",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:36",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8255.77,
+      "end_sec": 8256.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (137:37)",
+        "sv": "Lead A (137:37)"
+      },
+      "gender": "female",
+      "zh": "能不能有点安全意识啊",
+      "pinyin": "néng bù néng yǒu diǎn ān quán yì shí a",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:37",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:37",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8256.6,
+      "end_sec": 8258.1
+    },
+    {
+      "speaker": {
+        "en": "Lead B (137:39)",
+        "sv": "Lead B (137:39)"
+      },
+      "gender": "male",
+      "zh": "我跟宜宁在一起",
+      "pinyin": "wǒ gēn yí níng zài yì qǐ",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:39",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8259.2,
+      "end_sec": 8260.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (137:41)",
+        "sv": "Lead A (137:41)"
+      },
+      "gender": "female",
+      "zh": "我有什么安全意识啊",
+      "pinyin": "wǒ yǒu shén me ān quán yì shí a",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:41",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8260.67,
+      "end_sec": 8262.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (137:42)",
+        "sv": "Lead B (137:42)"
+      },
+      "gender": "male",
+      "zh": "他",
+      "pinyin": "tā",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:42",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8262.37,
+      "end_sec": 8263.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (137:44)",
+        "sv": "Lead A (137:44)"
+      },
+      "gender": "female",
+      "zh": "盛翰钰",
+      "pinyin": "shèng hàn yù",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 137:44",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 137:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8263.83,
+      "end_sec": 8264.83
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "孩子",
+      "pos": "noun",
+      "pinyin": "hái zi",
+      "en": "High-freq noun (孩子)",
+      "sv": "Högfrekvent substantiv (孩子)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你一个女孩子”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你一个女孩子”"
+      }
+    },
+    {
+      "word": "意识",
+      "pos": "expression",
+      "pinyin": "yì shí",
+      "en": "Expression (意识)",
+      "sv": "Uttryck (意识)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “能不能有点安全意识啊”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “能不能有点安全意识啊”"
+      }
+    },
+    {
+      "word": "宜宁",
+      "pos": "expression",
+      "pinyin": "yí níng",
+      "en": "Expression (宜宁)",
+      "sv": "Uttryck (宜宁)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我跟宜宁在一起”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我跟宜宁在一起”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8249s",
+      "start_sec": 8249,
+      "end_sec": 8265
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+        "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Confessing Feelings & Becoming Official): You are chatting with a Chinese friend in a similar situation—adapt the key line from 137:29.",
+        "scenario_sv": "Situation 1 (Confessing Feelings & Becoming Official): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 137:29.",
+        "target_pattern": "孩子",
+        "sample_zh": "时莜萱",
+        "sample_pinyin": "shí yóu xuān"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Confessing Feelings & Becoming Official): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Confessing Feelings & Becoming Official): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "宜宁",
+        "sample_zh": "盛翰钰",
+        "sample_pinyin": "shèng hàn yù"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “时莜萱”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “时莜萱”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “你以后不准再喝酒了”",
+        "sv": "C. “你以后不准再喝酒了”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “时莜萱”, the reply is “你以后不准再喝酒了”.",
+      "sv": "Precis! Direkt efter “时莜萱” kommer svaret “你以后不准再喝酒了”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “时莜萱” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “时莜萱” i ljudklippet."
+    }
+  }
+}

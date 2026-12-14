@@ -1,0 +1,282 @@
+{
+  "id": "level4-t13-betrayal-revenge-bc4fbb",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 13,
+  "topic_slug": "betrayal-revenge",
+  "topic_title": {
+    "zh": "背叛、信任与复仇心理",
+    "en": "Betrayal, Trust & Revenge"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "30:12",
+    "end_timestamp": "30:28",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 1812,
+    "youtube_end_sec": 1828,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1812s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #13 Betrayal, Trust & Revenge",
+    "sv": "HSK 5 · Ämne #13 Betrayal, Trust & Revenge"
+  },
+  "title": {
+    "en": "#13 背叛、信任与复仇心理 · Betrayal, Trust & Revenge (《雪中春信》)",
+    "sv": "#13 背叛、信任与复仇心理 · Betrayal, Trust & Revenge (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (30:12–30:28)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (30:12–30:28)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (30:12–30:28) to see how native speakers handle “Betrayal, Trust & Revenge”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (30:12–30:28) för att höra autentisk kinesiska kring “Betrayal, Trust & Revenge”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Betrayal, Trust & Revenge",
+      "sv": "🏮 Kulturanteckning · Betrayal, Trust & Revenge"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (背叛、信任与复仇心理): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (背叛、信任与复仇心理): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (30:12)",
+        "sv": "Lead A (30:12)"
+      },
+      "gender": "female",
+      "zh": "裴尚轩你太不像话了",
+      "pinyin": "péi shàng xuān nǐ tài bù xiàng huà le",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:12",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1812.4,
+      "end_sec": 1815.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:16)",
+        "sv": "Lead B (30:16)"
+      },
+      "gender": "male",
+      "zh": "不好好上晚自习你搞埋伏",
+      "pinyin": "bù hǎo hǎo shàng wǎn zì xí nǐ gǎo mái fú",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:16",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1815.9,
+      "end_sec": 1818.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:18)",
+        "sv": "Lead A (30:18)"
+      },
+      "gender": "female",
+      "zh": "我罚你到操场给我跑10圈去",
+      "pinyin": "wǒ fá nǐ dào cāo chǎng gěi wǒ pǎo 10 quān qù",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:18",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1818.5,
+      "end_sec": 1820.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:21)",
+        "sv": "Lead B (30:21)"
+      },
+      "gender": "male",
+      "zh": "高老师不是给你准备的",
+      "pinyin": "gāo lǎo shī bú shì gěi nǐ zhǔn bèi de",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:21",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1821.37,
+      "end_sec": 1823.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:24)",
+        "sv": "Lead A (30:24)"
+      },
+      "gender": "female",
+      "zh": "不是给我准备的",
+      "pinyin": "bú shì gěi wǒ zhǔn bèi de",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:24",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1823.5,
+      "end_sec": 1824.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:25)",
+        "sv": "Lead B (30:25)"
+      },
+      "gender": "male",
+      "zh": "给谁准备的啊",
+      "pinyin": "gěi shuí zhǔn bèi de a",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:25",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1824.53,
+      "end_sec": 1825.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:26)",
+        "sv": "Lead A (30:26)"
+      },
+      "gender": "female",
+      "zh": "太强词夺理了",
+      "pinyin": "tài qiǎng cí duó lǐ le",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:26",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1826.37,
+      "end_sec": 1827.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:27)",
+        "sv": "Lead B (30:27)"
+      },
+      "gender": "male",
+      "zh": "再加10圈",
+      "pinyin": "zài jiā 10 quān",
+      "en": "[Betrayal, Trust & Revenge] Authentic line at 30:27",
+      "sv": "[Betrayal, Trust & Revenge] Autentisk replik vid 30:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1827.37,
+      "end_sec": 1828.37
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "高老师",
+      "pos": "noun",
+      "pinyin": "gāo lǎo shī",
+      "en": "Teacher Gao",
+      "sv": "lärare Gao",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “高老师不是给你准备的”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “高老师不是给你准备的”"
+      }
+    },
+    {
+      "word": "像话",
+      "pos": "expression",
+      "pinyin": "xiàng huà",
+      "en": "acceptable / reasonable",
+      "sv": "rimlig / acceptabel",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “裴尚轩你太不像话了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “裴尚轩你太不像话了”"
+      }
+    },
+    {
+      "word": "强词",
+      "pos": "noun",
+      "pinyin": "qiǎng cí",
+      "en": "sophistry / quibble",
+      "sv": "sofism / ordklyveri",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “太强词夺理了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “太强词夺理了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1812s",
+      "start_sec": 1812,
+      "end_sec": 1828
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Betrayal, Trust & Revenge",
+        "sv": "🏮 Kulturanteckning · Betrayal, Trust & Revenge"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (背叛、信任与复仇心理): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (背叛、信任与复仇心理): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Betrayal, Trust & Revenge): You are chatting with a Chinese friend in a similar situation—adapt the key line from 30:12.",
+        "scenario_sv": "Situation 1 (Betrayal, Trust & Revenge): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 30:12.",
+        "target_pattern": "高老师",
+        "sample_zh": "裴尚轩你太不像话了",
+        "sample_pinyin": "péi shàng xuān nǐ tài bù xiàng huà le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Betrayal, Trust & Revenge): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Betrayal, Trust & Revenge): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "强词",
+        "sample_zh": "再加10圈",
+        "sample_pinyin": "zài jiā 10 quān"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “裴尚轩你太不像话了”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “裴尚轩你太不像话了”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “不好好上晚自习你搞埋伏”",
+        "sv": "A. “不好好上晚自习你搞埋伏”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “裴尚轩你太不像话了”, the reply is “不好好上晚自习你搞埋伏”.",
+      "sv": "Precis! Direkt efter “裴尚轩你太不像话了” kommer svaret “不好好上晚自习你搞埋伏”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “裴尚轩你太不像话了” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “裴尚轩你太不像话了” i ljudklippet."
+    }
+  }
+}

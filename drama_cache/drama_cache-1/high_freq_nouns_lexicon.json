@@ -1,0 +1,1332 @@
+{
+  "version": 2,
+  "min_corpus_freq": 2,
+  "nouns": {
+    "老师": {
+      "en": "High-freq noun (老师)",
+      "sv": "Högfrekvent substantiv (老师)",
+      "count": 25,
+      "source": "lessons_scan"
+    },
+    "殿下": {
+      "en": "Your Royal Highness",
+      "sv": "Ers Kungliga Höghet",
+      "count": 22,
+      "source": "builtin"
+    },
+    "同学": {
+      "en": "classmate / schoolmate",
+      "sv": "klasskamrat",
+      "count": 21,
+      "source": "builtin"
+    },
+    "父母": {
+      "en": "parents",
+      "sv": "föräldrar",
+      "count": 20,
+      "source": "builtin"
+    },
+    "陛下": {
+      "en": "Your Majesty",
+      "sv": "Ers Majestät",
+      "count": 16,
+      "source": "builtin"
+    },
+    "一面": {
+      "en": "a brief meeting / one glance",
+      "sv": "ett kort möte / en snabb träff",
+      "count": 14,
+      "source": "builtin"
+    },
+    "朋友": {
+      "en": "friend",
+      "sv": "vän",
+      "count": 14,
+      "source": "builtin"
+    },
+    "女儿": {
+      "en": "High-freq noun (女儿)",
+      "sv": "Högfrekvent substantiv (女儿)",
+      "count": 12,
+      "source": "lessons_scan"
+    },
+    "公司": {
+      "en": "company / office",
+      "sv": "företag / kontor",
+      "count": 11,
+      "source": "builtin"
+    },
+    "银子": {
+      "en": "silver taels / money (historical)",
+      "sv": "silver / pengar",
+      "count": 11,
+      "source": "builtin"
+    },
+    "误会": {
+      "en": "misunderstand / misunderstanding",
+      "sv": "missförstånd",
+      "count": 10,
+      "source": "builtin"
+    },
+    "娘娘": {
+      "en": "Your Highness / Imperial Consort",
+      "sv": "Ers Höghet",
+      "count": 9,
+      "source": "builtin"
+    },
+    "爸爸": {
+      "en": "dad",
+      "sv": "pappa",
+      "count": 9,
+      "source": "builtin"
+    },
+    "礼物": {
+      "en": "gift / present",
+      "sv": "present",
+      "count": 9,
+      "source": "builtin"
+    },
+    "兄弟": {
+      "en": "brother / bro",
+      "sv": "bror / kompis",
+      "count": 8,
+      "source": "builtin"
+    },
+    "医生": {
+      "en": "doctor",
+      "sv": "läkare",
+      "count": 8,
+      "source": "builtin"
+    },
+    "压力": {
+      "en": "pressure / stress",
+      "sv": "press / stress",
+      "count": 8,
+      "source": "builtin"
+    },
+    "孩子": {
+      "en": "High-freq noun (孩子)",
+      "sv": "Högfrekvent substantiv (孩子)",
+      "count": 8,
+      "source": "lessons_scan"
+    },
+    "机会": {
+      "en": "opportunity / chance",
+      "sv": "möjlighet / chans",
+      "count": 8,
+      "source": "builtin"
+    },
+    "牛奶": {
+      "en": "milk",
+      "sv": "mjölk",
+      "count": 8,
+      "source": "builtin"
+    },
+    "老板": {
+      "en": "boss",
+      "sv": "chef",
+      "count": 8,
+      "source": "builtin"
+    },
+    "家人": {
+      "en": "family",
+      "sv": "familj",
+      "count": 7,
+      "source": "builtin"
+    },
+    "义气": {
+      "en": "personal loyalty / brotherhood",
+      "sv": "lojalitet",
+      "count": 3,
+      "source": "builtin"
+    },
+    "人情": {
+      "en": "human touch / social favor & reciprocity",
+      "sv": "mänsklig hänsyn / gentjänst",
+      "count": 3,
+      "source": "builtin"
+    },
+    "人设": {
+      "en": "public persona / character image",
+      "sv": "offentlig image",
+      "count": 3,
+      "source": "builtin"
+    },
+    "代沟": {
+      "en": "generation gap",
+      "sv": "generationsklyfta",
+      "count": 3,
+      "source": "builtin"
+    },
+    "体面": {
+      "en": "dignity / decency / face",
+      "sv": "värdighet / anseende",
+      "count": 3,
+      "source": "builtin"
+    },
+    "侠义": {
+      "en": "chivalry and justice",
+      "sv": "ridderlighet och rättvisa",
+      "count": 3,
+      "source": "builtin"
+    },
+    "公子": {
+      "en": "young master / milord",
+      "sv": "unge herre",
+      "count": 3,
+      "source": "builtin"
+    },
+    "分寸": {
+      "en": "sense of propriety / measured restraint",
+      "sv": "måttfullhet / omdöme",
+      "count": 3,
+      "source": "builtin"
+    },
+    "初心": {
+      "en": "original aspiration / initial intention",
+      "sv": "ursprunglig avsikt",
+      "count": 3,
+      "source": "builtin"
+    },
+    "制衡": {
+      "en": "checks and balances / counterbalance",
+      "sv": "maktbalans",
+      "count": 3,
+      "source": "builtin"
+    },
+    "前任": {
+      "en": "ex-partner",
+      "sv": "ex",
+      "count": 3,
+      "source": "builtin"
+    },
+    "动机": {
+      "en": "motive",
+      "sv": "motiv",
+      "count": 3,
+      "source": "builtin"
+    },
+    "医院": {
+      "en": "hospital",
+      "sv": "sjukhus",
+      "count": 3,
+      "source": "builtin"
+    },
+    "原生家庭": {
+      "en": "family of origin",
+      "sv": "ursprungsfamilj",
+      "count": 3,
+      "source": "builtin"
+    },
+    "口味": {
+      "en": "flavor / taste / preference",
+      "sv": "smak / preferens",
+      "count": 3,
+      "source": "builtin"
+    },
+    "合同": {
+      "en": "contract",
+      "sv": "kontrakt",
+      "count": 3,
+      "source": "builtin"
+    },
+    "同事": {
+      "en": "colleague",
+      "sv": "kollega",
+      "count": 3,
+      "source": "builtin"
+    },
+    "周末": {
+      "en": "weekend",
+      "sv": "helg",
+      "count": 3,
+      "source": "builtin"
+    },
+    "咖啡": {
+      "en": "coffee",
+      "sv": "kaffe",
+      "count": 3,
+      "source": "builtin"
+    },
+    "因果": {
+      "en": "karma / cause and effect",
+      "sv": "karma / orsak och verkan",
+      "count": 3,
+      "source": "builtin"
+    },
+    "地铁": {
+      "en": "subway / metro",
+      "sv": "tunnelbana",
+      "count": 3,
+      "source": "builtin"
+    },
+    "外卖": {
+      "en": "food delivery / takeout",
+      "sv": "hämtmat / hemkörning",
+      "count": 3,
+      "source": "builtin"
+    },
+    "外套": {
+      "en": "coat / jacket",
+      "sv": "jacka",
+      "count": 3,
+      "source": "builtin"
+    },
+    "天命": {
+      "en": "Mandate of Heaven / destiny",
+      "sv": "himlens vilja / öde",
+      "count": 3,
+      "source": "builtin"
+    },
+    "天气": {
+      "en": "weather",
+      "sv": "väder",
+      "count": 3,
+      "source": "builtin"
+    },
+    "女朋友": {
+      "en": "girlfriend",
+      "sv": "flickvän",
+      "count": 3,
+      "source": "builtin"
+    },
+    "奶茶": {
+      "en": "milk tea / bubble tea",
+      "sv": "mjölkte",
+      "count": 3,
+      "source": "builtin"
+    },
+    "妈妈": {
+      "en": "mom",
+      "sv": "mamma",
+      "count": 3,
+      "source": "builtin"
+    },
+    "姑娘": {
+      "en": "young lady / miss",
+      "sv": "unga dam",
+      "count": 3,
+      "source": "builtin"
+    },
+    "安全感": {
+      "en": "sense of security",
+      "sv": "trygghetskänsla",
+      "count": 3,
+      "source": "builtin"
+    },
+    "客官": {
+      "en": "dear guest / sir (traditional innkeeper address)",
+      "sv": "ärade gäst",
+      "count": 3,
+      "source": "builtin"
+    },
+    "室友": {
+      "en": "roommate",
+      "sv": "rumskompis",
+      "count": 3,
+      "source": "builtin"
+    },
+    "宿命": {
+      "en": "predestined fate",
+      "sv": "förutbestämt öde",
+      "count": 3,
+      "source": "builtin"
+    },
+    "底线": {
+      "en": "bottom line / red line",
+      "sv": "smärtgräns / röd linje",
+      "count": 3,
+      "source": "builtin"
+    },
+    "微信": {
+      "en": "WeChat",
+      "sv": "WeChat",
+      "count": 3,
+      "source": "builtin"
+    },
+    "心跳": {
+      "en": "heartbeat",
+      "sv": "hjärtslag",
+      "count": 3,
+      "source": "builtin"
+    },
+    "快递": {
+      "en": "express delivery / parcel",
+      "sv": "expressleverans / paket",
+      "count": 3,
+      "source": "builtin"
+    },
+    "性价比": {
+      "en": "cost-performance ratio / value for money",
+      "sv": "prisvärdhet",
+      "count": 3,
+      "source": "builtin"
+    },
+    "房子": {
+      "en": "house / apartment",
+      "sv": "hus / lägenhet",
+      "count": 3,
+      "source": "builtin"
+    },
+    "房租": {
+      "en": "rent (for housing)",
+      "sv": "hyra",
+      "count": 3,
+      "source": "builtin"
+    },
+    "执念": {
+      "en": "obsession / deep-seated attachment",
+      "sv": "besatthet / fasthållande",
+      "count": 3,
+      "source": "builtin"
+    },
+    "掌柜": {
+      "en": "shopkeeper / innkeeper",
+      "sv": "värdshusvärd / handlare",
+      "count": 3,
+      "source": "builtin"
+    },
+    "方案": {
+      "en": "proposal / plan / solution",
+      "sv": "förslag / plan",
+      "count": 3,
+      "source": "builtin"
+    },
+    "朋友圈": {
+      "en": "WeChat Moments (social feed)",
+      "sv": "WeChat Moments",
+      "count": 3,
+      "source": "builtin"
+    },
+    "服化道": {
+      "en": "costumes, makeup, and props (production design)",
+      "sv": "kostym, smink och rekvisita",
+      "count": 3,
+      "source": "builtin"
+    },
+    "朝堂": {
+      "en": "imperial court",
+      "sv": "kejserliga hovet",
+      "count": 3,
+      "source": "builtin"
+    },
+    "机场": {
+      "en": "airport",
+      "sv": "flygplats",
+      "count": 3,
+      "source": "builtin"
+    },
+    "柴米油盐": {
+      "en": "daily necessities / mundane realities of married life",
+      "sv": "vardagens måsten",
+      "count": 3,
+      "source": "builtin"
+    },
+    "气血": {
+      "en": "qi and blood (vital energy in TCM)",
+      "sv": "qi och blod (livsenergi)",
+      "count": 3,
+      "source": "builtin"
+    },
+    "江湖": {
+      "en": "jianghu (the martial arts / itinerant world)",
+      "sv": "jianghu (kampsportsvärlden)",
+      "count": 3,
+      "source": "builtin"
+    },
+    "消息": {
+      "en": "message / news",
+      "sv": "meddelande / nyhet",
+      "count": 3,
+      "source": "builtin"
+    },
+    "热搜": {
+      "en": "trending search topic",
+      "sv": "trendande ämne",
+      "count": 3,
+      "source": "builtin"
+    },
+    "电话": {
+      "en": "phone / phone call",
+      "sv": "telefon / telefonsamtal",
+      "count": 3,
+      "source": "builtin"
+    },
+    "男朋友": {
+      "en": "boyfriend",
+      "sv": "pojkvän",
+      "count": 3,
+      "source": "builtin"
+    },
+    "真相": {
+      "en": "the truth",
+      "sv": "sanningen",
+      "count": 3,
+      "source": "builtin"
+    },
+    "社稷": {
+      "en": "the state / country",
+      "sv": "riket / staten",
+      "count": 3,
+      "source": "builtin"
+    },
+    "秘密": {
+      "en": "secret",
+      "sv": "hemlighet",
+      "count": 3,
+      "source": "builtin"
+    },
+    "竞争力": {
+      "en": "competitiveness",
+      "sv": "konkurrenskraft",
+      "count": 3,
+      "source": "builtin"
+    },
+    "简历": {
+      "en": "resume / CV",
+      "sv": "CV / meritförteckning",
+      "count": 3,
+      "source": "builtin"
+    },
+    "线索": {
+      "en": "clue / lead",
+      "sv": "ledtråd",
+      "count": 3,
+      "source": "builtin"
+    },
+    "聚会": {
+      "en": "gathering / party",
+      "sv": "träff / fest",
+      "count": 3,
+      "source": "builtin"
+    },
+    "苍生": {
+      "en": "the common people / all living beings",
+      "sv": "alla levande varelser",
+      "count": 3,
+      "source": "builtin"
+    },
+    "菜单": {
+      "en": "menu",
+      "sv": "meny",
+      "count": 3,
+      "source": "builtin"
+    },
+    "规矩": {
+      "en": "rule / etiquette",
+      "sv": "regel / sed",
+      "count": 3,
+      "source": "builtin"
+    },
+    "证据": {
+      "en": "evidence / proof",
+      "sv": "bevis",
+      "count": 3,
+      "source": "builtin"
+    },
+    "试用期": {
+      "en": "probation period",
+      "sv": "provanställning",
+      "count": 3,
+      "source": "builtin"
+    },
+    "责任": {
+      "en": "responsibility",
+      "sv": "ansvar",
+      "count": 3,
+      "source": "builtin"
+    },
+    "起跑线": {
+      "en": "starting line",
+      "sv": "startlinje",
+      "count": 3,
+      "source": "builtin"
+    },
+    "钥匙": {
+      "en": "key",
+      "sv": "nyckel",
+      "count": 3,
+      "source": "builtin"
+    },
+    "门口": {
+      "en": "doorway / entrance",
+      "sv": "dörröppning / entré",
+      "count": 3,
+      "source": "builtin"
+    },
+    "门当户对": {
+      "en": "well-matched in social and economic status",
+      "sv": "jämbördig bakgrund",
+      "count": 3,
+      "source": "builtin"
+    },
+    "闺蜜": {
+      "en": "bestie / close female friend",
+      "sv": "bästa väninna",
+      "count": 3,
+      "source": "builtin"
+    },
+    "面子": {
+      "en": "face / dignity / social standing",
+      "sv": "anseende / heder",
+      "count": 3,
+      "source": "builtin"
+    },
+    "面试": {
+      "en": "job interview",
+      "sv": "anställningsintervju",
+      "count": 3,
+      "source": "builtin"
+    },
+    "项目": {
+      "en": "project",
+      "sv": "projekt",
+      "count": 3,
+      "source": "builtin"
+    },
+    "领导": {
+      "en": "leader / supervisor",
+      "sv": "chef / ledare",
+      "count": 3,
+      "source": "builtin"
+    },
+    "高峰": {
+      "en": "rush hour / peak",
+      "sv": "rusningstid",
+      "count": 3,
+      "source": "builtin"
+    },
+    "一个把醉鱼": {
+      "en": "Trending term (一个把醉鱼)",
+      "sv": "Trendterm (一个把醉鱼)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "三丁目": {
+      "en": "Trending term (三丁目)",
+      "sv": "Trendterm (三丁目)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "东区人": {
+      "en": "Drama noun (东区人)",
+      "sv": "Dramasubstantiv (东区人)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "个群类": {
+      "en": "Trending term (个群类)",
+      "sv": "Trendterm (个群类)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "中国有约": {
+      "en": "Trending term (中国有约)",
+      "sv": "Trendterm (中国有约)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "中央": {
+      "en": "Trending term (中央)",
+      "sv": "Trendterm (中央)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "中央線快速": {
+      "en": "Trending term (中央線快速)",
+      "sv": "Trendterm (中央線快速)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "为雌雄同株": {
+      "en": "Trending term (为雌雄同株)",
+      "sv": "Trendterm (为雌雄同株)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "也有几个种": {
+      "en": "Trending term (也有几个种)",
+      "sv": "Trendterm (也有几个种)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "也有少数种": {
+      "en": "Trending term (也有少数种)",
+      "sv": "Trendterm (也有少数种)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "京都杉並區": {
+      "en": "Trending term (京都杉並區)",
+      "sv": "Trendterm (京都杉並區)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "人口": {
+      "en": "Trending term (人口)",
+      "sv": "Trendterm (人口)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "休斯顿博士": {
+      "en": "Trending term (休斯顿博士)",
+      "sv": "Trendterm (休斯顿博士)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "但一般不足": {
+      "en": "Trending term (但一般不足)",
+      "sv": "Trendterm (但一般不足)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "位于东佛兰": {
+      "en": "Trending term (位于东佛兰)",
+      "sv": "Trendterm (位于东佛兰)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "位於日本東": {
+      "en": "Trending term (位於日本東)",
+      "sv": "Trendterm (位於日本東)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "余种": {
+      "en": "Trending term (余种)",
+      "sv": "Trendterm (余种)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "佛兰德省奧": {
+      "en": "Trending term (佛兰德省奧)",
+      "sv": "Trendterm (佛兰德省奧)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "假面骑士": {
+      "en": "Drama noun (假面骑士)",
+      "sv": "Dramasubstantiv (假面骑士)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "停車是": {
+      "en": "Trending term (停車是)",
+      "sv": "Trendterm (停車是)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "克莱斯贝亨": {
+      "en": "Trending term (克莱斯贝亨)",
+      "sv": "Trendterm (克莱斯贝亨)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "全世界热带": {
+      "en": "Trending term (全世界热带)",
+      "sv": "Trendterm (全世界热带)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "兰德省市镇": {
+      "en": "Trending term (兰德省市镇)",
+      "sv": "Trendterm (兰德省市镇)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "兰的人": {
+      "en": "Trending term (兰的人)",
+      "sv": "Trendterm (兰的人)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "出臺中市街": {
+      "en": "Trending term (出臺中市街)",
+      "sv": "Trendterm (出臺中市街)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "分布在南方": {
+      "en": "Trending term (分布在南方)",
+      "sv": "Trendterm (分布在南方)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "列表": {
+      "en": "Trending term (列表)",
+      "sv": "Trendterm (列表)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "加冕街": {
+      "en": "Drama noun (加冕街)",
+      "sv": "Dramasubstantiv (加冕街)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "加油": {
+      "en": "High-freq expression (加油)",
+      "sv": "Högfrekvent uttryck (加油)",
+      "count": 2,
+      "source": "lessons_scan"
+    },
+    "區阿佐谷南": {
+      "en": "Trending term (區阿佐谷南)",
+      "sv": "Trendterm (區阿佐谷南)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "半球的一般": {
+      "en": "Trending term (半球的一般)",
+      "sv": "Trendterm (半球的一般)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "博士的建议": {
+      "en": "Trending term (博士的建议)",
+      "sv": "Trendterm (博士的建议)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "参科的一属": {
+      "en": "Trending term (参科的一属)",
+      "sv": "Trendterm (参科的一属)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "各地": {
+      "en": "Trending term (各地)",
+      "sv": "Trendterm (各地)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "名侦探柯南": {
+      "en": "Drama noun (名侦探柯南)",
+      "sv": "Dramasubstantiv (名侦探柯南)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "和亚热带等": {
+      "en": "Trending term (和亚热带等)",
+      "sv": "Trendterm (和亚热带等)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "和摩洛哥": {
+      "en": "Trending term (和摩洛哥)",
+      "sv": "Trendterm (和摩洛哥)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "埃诺三省交": {
+      "en": "Trending term (埃诺三省交)",
+      "sv": "Trendterm (埃诺三省交)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "基本分为两": {
+      "en": "Trending term (基本分为两)",
+      "sv": "Trendterm (基本分为两)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "塔尔萨之王": {
+      "en": "Drama noun (塔尔萨之王)",
+      "sv": "Dramasubstantiv (塔尔萨之王)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "大部分醉鱼": {
+      "en": "Trending term (大部分醉鱼)",
+      "sv": "Trendterm (大部分醉鱼)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "央本線的鐵": {
+      "en": "Trending term (央本線的鐵)",
+      "sv": "Trendterm (央本線的鐵)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "好时光坏时光": {
+      "en": "Drama noun (好时光坏时光)",
+      "sv": "Dramasubstantiv (好时光坏时光)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "如此大的太阳": {
+      "en": "Drama noun (如此大的太阳)",
+      "sv": "Dramasubstantiv (如此大的太阳)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "属植物": {
+      "en": "Trending term (属植物)",
+      "sv": "Trendterm (属植物)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "属蝴蝶": {
+      "en": "Trending term (属蝴蝶)",
+      "sv": "Trendterm (属蝴蝶)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "屬於東日本": {
+      "en": "Trending term (屬於東日本)",
+      "sv": "Trendterm (屬於東日本)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "巴德尔": {
+      "en": "Trending term (巴德尔)",
+      "sv": "Trendterm (巴德尔)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "席灰蝶屬": {
+      "en": "Trending term (席灰蝶屬)",
+      "sv": "Trendterm (席灰蝶屬)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "平方千米": {
+      "en": "Trending term (平方千米)",
+      "sv": "Trendterm (平方千米)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "广泛分布在": {
+      "en": "Trending term (广泛分布在)",
+      "sv": "Trendterm (广泛分布在)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "德省": {
+      "en": "Trending term (德省)",
+      "sv": "Trendterm (德省)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "德納爾德區": {
+      "en": "Trending term (德納爾德區)",
+      "sv": "Trendterm (德納爾德區)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "怪奇物语": {
+      "en": "Drama noun (怪奇物语)",
+      "sv": "Dramasubstantiv (怪奇物语)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "惊人的星期六": {
+      "en": "Drama noun (惊人的星期六)",
+      "sv": "Dramasubstantiv (惊人的星期六)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "我独自生活": {
+      "en": "Drama noun (我独自生活)",
+      "sv": "Dramasubstantiv (我独自生活)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "抢答": {
+      "en": "Drama noun (抢答)",
+      "sv": "Dramasubstantiv (抢答)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "拉丁名": {
+      "en": "Trending term (拉丁名)",
+      "sv": "Trendterm (拉丁名)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "拉芒大區东": {
+      "en": "Trending term (拉芒大區东)",
+      "sv": "Trendterm (拉芒大區东)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "旅客鐵道中": {
+      "en": "Trending term (旅客鐵道中)",
+      "sv": "Trendterm (旅客鐵道中)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "明天属于我们": {
+      "en": "Drama noun (明天属于我们)",
+      "sv": "Dramasubstantiv (明天属于我们)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "是位於日本": {
+      "en": "Trending term (是位於日本)",
+      "sv": "Trendterm (是位於日本)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "是唇形目玄": {
+      "en": "Trending term (是唇形目玄)",
+      "sv": "Trendterm (是唇形目玄)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "是弗拉芒社": {
+      "en": "Trending term (是弗拉芒社)",
+      "sv": "Trendterm (是弗拉芒社)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "是林奈为了": {
+      "en": "Trending term (是林奈为了)",
+      "sv": "Trendterm (是林奈为了)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "是比利时弗": {
+      "en": "Trending term (是比利时弗)",
+      "sv": "Trendterm (是比利时弗)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "是灰蝶科噩": {
+      "en": "Trending term (是灰蝶科噩)",
+      "sv": "Trendterm (是灰蝶科噩)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "本人则是第": {
+      "en": "Trending term (本人则是第)",
+      "sv": "Trendterm (本人则是第)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "東京都杉並": {
+      "en": "Trending term (東京都杉並)",
+      "sv": "Trendterm (東京都杉並)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "樱桃小丸子": {
+      "en": "Drama noun (樱桃小丸子)",
+      "sv": "Dramasubstantiv (樱桃小丸子)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "每日新闻": {
+      "en": "Drama noun (每日新闻)",
+      "sv": "Dramasubstantiv (每日新闻)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "每日秀": {
+      "en": "Drama noun (每日秀)",
+      "sv": "Dramasubstantiv (每日秀)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "比利时东佛": {
+      "en": "Trending term (比利时东佛)",
+      "sv": "Trendterm (比利时东佛)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "法律与秩序": {
+      "en": "Drama noun (法律与秩序)",
+      "sv": "Dramasubstantiv (法律与秩序)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "温暖地区": {
+      "en": "Trending term (温暖地区)",
+      "sv": "Trendterm (温暖地区)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "灰蝶亞科中": {
+      "en": "Trending term (灰蝶亞科中)",
+      "sv": "Trendterm (灰蝶亞科中)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "灰蝶科的一": {
+      "en": "Trending term (灰蝶科的一)",
+      "sv": "Trendterm (灰蝶科的一)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "爱的风暴": {
+      "en": "Drama noun (爱的风暴)",
+      "sv": "Dramasubstantiv (爱的风暴)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "物学家亚当": {
+      "en": "Trending term (物学家亚当)",
+      "sv": "Trendterm (物学家亚当)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "物種分佈於": {
+      "en": "Trending term (物種分佈於)",
+      "sv": "Trendterm (物種分佈於)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "玄参科的一": {
+      "en": "Trending term (玄参科的一)",
+      "sv": "Trendterm (玄参科的一)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "生长在美洲": {
+      "en": "Trending term (生长在美洲)",
+      "sv": "Trendterm (生长在美洲)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "界处": {
+      "en": "Trending term (界处)",
+      "sv": "Trendterm (界处)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "的一个市镇": {
+      "en": "Trending term (的一个市镇)",
+      "sv": "Trendterm (的一个市镇)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "的一個屬": {
+      "en": "Trending term (的一個屬)",
+      "sv": "Trendterm (的一個屬)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "的一般为雌": {
+      "en": "Trending term (的一般为雌)",
+      "sv": "Trendterm (的一般为雌)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "的鐵道車站": {
+      "en": "Trending term (的鐵道車站)",
+      "sv": "Trendterm (的鐵道車站)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "米高": {
+      "en": "Trending term (米高)",
+      "sv": "Trendterm (米高)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "类为乔木": {
+      "en": "Trending term (类为乔木)",
+      "sv": "Trendterm (类为乔木)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "类会超过": {
+      "en": "Trending term (类会超过)",
+      "sv": "Trendterm (类会超过)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "維基媒體列": {
+      "en": "Trending term (維基媒體列)",
+      "sv": "Trendterm (維基媒體列)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "編號是": {
+      "en": "Trending term (編號是)",
+      "sv": "Trendterm (編號是)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "總武線各站": {
+      "en": "Trending term (總武線各站)",
+      "sv": "Trendterm (總武線各站)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "纪念英国植": {
+      "en": "Trending term (纪念英国植)",
+      "sv": "Trendterm (纪念英国植)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "群的一部分": {
+      "en": "Trending term (群的一部分)",
+      "sv": "Trendterm (群的一部分)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "而取得": {
+      "en": "Trending term (而取得)",
+      "sv": "Trendterm (而取得)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "而根据": {
+      "en": "Trending term (而根据)",
+      "sv": "Trendterm (而根据)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "而生长在东": {
+      "en": "Trending term (而生长在东)",
+      "sv": "Trendterm (而生长在东)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "肥伦今夜秀": {
+      "en": "Drama noun (肥伦今夜秀)",
+      "sv": "Dramasubstantiv (肥伦今夜秀)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "自成一个醉": {
+      "en": "Trending term (自成一个醉)",
+      "sv": "Trendterm (自成一个醉)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "臺中市主要": {
+      "en": "Trending term (臺中市主要)",
+      "sv": "Trendterm (臺中市主要)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "臺中市道路": {
+      "en": "Trending term (臺中市道路)",
+      "sv": "Trendterm (臺中市道路)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "芝麻街": {
+      "en": "Drama noun (芝麻街)",
+      "sv": "Dramasubstantiv (芝麻街)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "草为灌木": {
+      "en": "Trending term (草为灌木)",
+      "sv": "Trendterm (草为灌木)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "草带到英格": {
+      "en": "Trending term (草带到英格)",
+      "sv": "Trendterm (草带到英格)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "行尸走肉": {
+      "en": "Drama noun (行尸走肉)",
+      "sv": "Dramasubstantiv (行尸走肉)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "表條目": {
+      "en": "Trending term (表條目)",
+      "sv": "Trendterm (表條目)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "西佛兰德": {
+      "en": "Trending term (西佛兰德)",
+      "sv": "Trendterm (西佛兰德)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "认识的哥哥": {
+      "en": "Drama noun (认识的哥哥)",
+      "sv": "Dramasubstantiv (认识的哥哥)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "路車站": {
+      "en": "Trending term (路車站)",
+      "sv": "Trendterm (路車站)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "辛普森一家": {
+      "en": "Drama noun (辛普森一家)",
+      "sv": "Dramasubstantiv (辛普森一家)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "通行荷蘭語": {
+      "en": "Trending term (通行荷蘭語)",
+      "sv": "Trendterm (通行荷蘭語)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "道的命名方": {
+      "en": "Trending term (道的命名方)",
+      "sv": "Trendterm (道的命名方)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "道路列表列": {
+      "en": "Trending term (道路列表列)",
+      "sv": "Trendterm (道路列表列)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "醉鱼草属": {
+      "en": "Trending term (醉鱼草属)",
+      "sv": "Trendterm (醉鱼草属)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "醉鱼草科的": {
+      "en": "Trending term (醉鱼草科的)",
+      "sv": "Trendterm (醉鱼草科的)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "阿佐谷站": {
+      "en": "Trending term (阿佐谷站)",
+      "sv": "Trendterm (阿佐谷站)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "阿爾及利亞": {
+      "en": "Trending term (阿爾及利亞)",
+      "sv": "Trendterm (阿爾及利亞)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "雄异株": {
+      "en": "Trending term (雄异株)",
+      "sv": "Trendterm (雄异株)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "電車的車站": {
+      "en": "Trending term (電車的車站)",
+      "sv": "Trendterm (電車的車站)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "面积": {
+      "en": "Trending term (面积)",
+      "sv": "Trendterm (面积)",
+      "count": 2,
+      "source": "online_hot_feed"
+    },
+    "鱼草族": {
+      "en": "Trending term (鱼草族)",
+      "sv": "Trendterm (鱼草族)",
+      "count": 2,
+      "source": "online_hot_feed"
+    }
+  }
+}

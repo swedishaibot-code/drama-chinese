@@ -1,0 +1,240 @@
+{
+  "id": "level3-t08-social-subtext-5578a6",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 8,
+  "topic_slug": "social-subtext",
+  "topic_title": {
+    "zh": "社交潜台词与客套话",
+    "en": "Social Subtext & Polite Excuses"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "182:53",
+    "end_timestamp": "183:10",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 10973,
+    "youtube_end_sec": 10990,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10973s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #08 Social Subtext & Polite Excuses",
+    "sv": "HSK 4 · Ämne #08 Social Subtext & Polite Excuses"
+  },
+  "title": {
+    "en": "#08 社交潜台词与客套话 · Social Subtext & Polite Excuses (《丨全能夫人甜又野》)",
+    "sv": "#08 社交潜台词与客套话 · Social Subtext & Polite Excuses (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (182:53–183:10)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (182:53–183:10)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (182:53–183:10) to see how native speakers handle “Social Subtext & Polite Excuses”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (182:53–183:10) för att höra autentisk kinesiska kring “Social Subtext & Polite Excuses”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Social Subtext & Polite Excuses",
+      "sv": "🏮 Kulturanteckning · Social Subtext & Polite Excuses"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (社交潜台词与客套话): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (社交潜台词与客套话): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (182:54)",
+        "sv": "Lead A (182:54)"
+      },
+      "gender": "female",
+      "zh": "你说什么",
+      "pinyin": "nǐ shuō shén me",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 182:54",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 182:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10973.87,
+      "end_sec": 10974.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (182:59)",
+        "sv": "Lead B (182:59)"
+      },
+      "gender": "male",
+      "zh": "哦 忘了告诉你了",
+      "pinyin": "ó   wàng le gào sù nǐ le",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 182:59",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 182:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10978.9,
+      "end_sec": 10981.63
+    },
+    {
+      "speaker": {
+        "en": "Lead A (183:03)",
+        "sv": "Lead A (183:03)"
+      },
+      "gender": "female",
+      "zh": "你刚才说你怀孕了",
+      "pinyin": "nǐ gāng cái shuō nǐ huái yùn le",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 183:03",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 183:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10983.4,
+      "end_sec": 10985.1
+    },
+    {
+      "speaker": {
+        "en": "Lead B (183:06)",
+        "sv": "Lead B (183:06)"
+      },
+      "gender": "male",
+      "zh": "我要当爸爸了",
+      "pinyin": "wǒ yào dāng bà bà le",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 183:06",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 183:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10986.03,
+      "end_sec": 10987.23
+    },
+    {
+      "speaker": {
+        "en": "Lead A (183:08)",
+        "sv": "Lead A (183:08)"
+      },
+      "gender": "female",
+      "zh": "对啊 便宜你小子",
+      "pinyin": "duì a   pián yi nǐ xiǎo zi",
+      "en": "[Social Subtext & Polite Excuses] Authentic line at 183:08",
+      "sv": "[Social Subtext & Polite Excuses] Autentisk replik vid 183:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10987.63,
+      "end_sec": 10989.57
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "便宜",
+      "pos": "noun_or_expr",
+      "pinyin": "pián yi",
+      "en": "cheap / inexpensive",
+      "sv": "billig",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “对啊 便宜你小子”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “对啊 便宜你小子”"
+      }
+    },
+    {
+      "word": "怀孕",
+      "pos": "expression",
+      "pinyin": "huái yùn",
+      "en": "Expression (怀孕)",
+      "sv": "Uttryck (怀孕)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你刚才说你怀孕了”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你刚才说你怀孕了”"
+      }
+    },
+    {
+      "word": "小子",
+      "pos": "expression",
+      "pinyin": "xiǎo zi",
+      "en": "Expression (小子)",
+      "sv": "Uttryck (小子)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “对啊 便宜你小子”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “对啊 便宜你小子”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10973s",
+      "start_sec": 10973,
+      "end_sec": 10990
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Social Subtext & Polite Excuses",
+        "sv": "🏮 Kulturanteckning · Social Subtext & Polite Excuses"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (社交潜台词与客套话): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (社交潜台词与客套话): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Social Subtext & Polite Excuses): You are chatting with a Chinese friend in a similar situation—adapt the key line from 182:53.",
+        "scenario_sv": "Situation 1 (Social Subtext & Polite Excuses): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 182:53.",
+        "target_pattern": "便宜",
+        "sample_zh": "你说什么",
+        "sample_pinyin": "nǐ shuō shén me"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Social Subtext & Polite Excuses): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Social Subtext & Polite Excuses): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "小子",
+        "sample_zh": "对啊 便宜你小子",
+        "sample_pinyin": "duì a   pián yi nǐ xiǎo zi"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “你说什么”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “你说什么”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “哦 忘了告诉你了”",
+        "sv": "C. “哦 忘了告诉你了”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “你说什么”, the reply is “哦 忘了告诉你了”.",
+      "sv": "Precis! Direkt efter “你说什么” kommer svaret “哦 忘了告诉你了”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “你说什么” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “你说什么” i ljudklippet."
+    }
+  }
+}

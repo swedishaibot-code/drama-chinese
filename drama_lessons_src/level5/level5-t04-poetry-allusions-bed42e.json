@@ -1,0 +1,254 @@
+{
+  "id": "level5-t04-poetry-allusions-bed42e",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 4,
+  "topic_slug": "poetry-allusions",
+  "topic_title": {
+    "zh": "诗词歌赋在台词中的化用",
+    "en": "Poetry & Literary Allusions in Dialogue"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "10:39",
+    "end_timestamp": "10:54",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 639,
+    "youtube_end_sec": 654,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=639s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #04 Poetry & Literary Allusions in Dialogue",
+    "sv": "HSK 6+ · Ämne #04 Poetry & Literary Allusions in Dialogue"
+  },
+  "title": {
+    "en": "#04 诗词歌赋在台词中的化用 · Poetry & Literary Allusions in Dialogue (《蓝色风车》)",
+    "sv": "#04 诗词歌赋在台词中的化用 · Poetry & Literary Allusions in Dialogue (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (10:39–10:54)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (10:39–10:54)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (10:39–10:54) to see how native speakers handle “Poetry & Literary Allusions in Dialogue”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (10:39–10:54) för att höra autentisk kinesiska kring “Poetry & Literary Allusions in Dialogue”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Poetry & Literary Allusions in Dialogue",
+      "sv": "🏮 Kulturanteckning · Poetry & Literary Allusions in Dialogue"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (诗词歌赋在台词中的化用): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (诗词歌赋在台词中的化用): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (10:39)",
+        "sv": "Lead A (10:39)"
+      },
+      "gender": "female",
+      "zh": "两个参赛名额同时啊",
+      "pinyin": "liǎng gè cān sài míng é tóng shí a",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 10:39",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 10:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 639.07,
+      "end_sec": 641.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (10:41)",
+        "sv": "Lead B (10:41)"
+      },
+      "gender": "male",
+      "zh": "还要配合做一期有关于诗歌的黑板报",
+      "pinyin": "hái yào pèi hé zuò yī qī yǒu guān yú shī gē de hēi bǎn bào",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 10:41",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 10:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 641.27,
+      "end_sec": 644.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (10:45)",
+        "sv": "Lead A (10:45)"
+      },
+      "gender": "female",
+      "zh": "所以我希望大家朗诵好的",
+      "pinyin": "suǒ yǐ wǒ xī wàng dà jiā lǎng sòng hǎo de",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 10:45",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 10:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 645.33,
+      "end_sec": 648.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (10:48)",
+        "sv": "Lead B (10:48)"
+      },
+      "gender": "male",
+      "zh": "会画画的",
+      "pinyin": "huì huà huà de",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 10:48",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 10:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 648.2,
+      "end_sec": 649.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (10:49)",
+        "sv": "Lead A (10:49)"
+      },
+      "gender": "female",
+      "zh": "都能够踊跃参与",
+      "pinyin": "dōu néng gòu yǒng yuè cān yù",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 10:49",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 10:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 649.37,
+      "end_sec": 650.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (10:53)",
+        "sv": "Lead B (10:53)"
+      },
+      "gender": "male",
+      "zh": "是",
+      "pinyin": "shì",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 10:53",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 10:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 653.37,
+      "end_sec": 654.37
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "参赛",
+      "pos": "expression",
+      "pinyin": "cān sài",
+      "en": "Expression (参赛)",
+      "sv": "Uttryck (参赛)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “两个参赛名额同时啊”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “两个参赛名额同时啊”"
+      }
+    },
+    {
+      "word": "配合",
+      "pos": "expression",
+      "pinyin": "pèi hé",
+      "en": "Expression (配合)",
+      "sv": "Uttryck (配合)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “还要配合做一期有关于诗歌的黑板报”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “还要配合做一期有关于诗歌的黑板报”"
+      }
+    },
+    {
+      "word": "诗歌",
+      "pos": "expression",
+      "pinyin": "shī gē",
+      "en": "Expression (诗歌)",
+      "sv": "Uttryck (诗歌)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “还要配合做一期有关于诗歌的黑板报”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “还要配合做一期有关于诗歌的黑板报”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=639s",
+      "start_sec": 639,
+      "end_sec": 654
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Poetry & Literary Allusions in Dialogue",
+        "sv": "🏮 Kulturanteckning · Poetry & Literary Allusions in Dialogue"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (诗词歌赋在台词中的化用): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (诗词歌赋在台词中的化用): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Poetry & Literary Allusions in Dialogue): You are chatting with a Chinese friend in a similar situation—adapt the key line from 10:39.",
+        "scenario_sv": "Situation 1 (Poetry & Literary Allusions in Dialogue): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 10:39.",
+        "target_pattern": "参赛",
+        "sample_zh": "两个参赛名额同时啊",
+        "sample_pinyin": "liǎng gè cān sài míng é tóng shí a"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Poetry & Literary Allusions in Dialogue): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Poetry & Literary Allusions in Dialogue): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "诗歌",
+        "sample_zh": "是",
+        "sample_pinyin": "shì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Poetry & Literary Allusions in Dialogue): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Poetry & Literary Allusions in Dialogue): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “会画画的”",
+        "sv": "C. “会画画的”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “会画画的” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “会画画的” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

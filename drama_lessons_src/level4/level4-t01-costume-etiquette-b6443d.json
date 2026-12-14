@@ -1,0 +1,206 @@
+{
+  "id": "level4-t01-costume-etiquette-b6443d",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 1,
+  "topic_slug": "costume-etiquette",
+  "topic_title": {
+    "zh": "古装称谓与礼仪入门",
+    "en": "Costume Drama Titles & Etiquette"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "09:56",
+    "end_timestamp": "10:13",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 596,
+    "youtube_end_sec": 613,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=596s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #01 Costume Drama Titles & Etiquette",
+    "sv": "HSK 5 · Ämne #01 Costume Drama Titles & Etiquette"
+  },
+  "title": {
+    "en": "#01 古装称谓与礼仪入门 · Costume Drama Titles & Etiquette (《兰香如故》)",
+    "sv": "#01 古装称谓与礼仪入门 · Costume Drama Titles & Etiquette (《兰香如故》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (09:56–10:13)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (09:56–10:13)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《兰香如故》 EP01 (09:56–10:13) to see how native speakers handle “Costume Drama Titles & Etiquette”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《兰香如故》 avsnitt 01 (09:56–10:13) för att höra autentisk kinesiska kring “Costume Drama Titles & Etiquette”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Costume Drama Titles & Etiquette",
+      "sv": "🏮 Kulturanteckning · Costume Drama Titles & Etiquette"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装称谓与礼仪入门): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装称谓与礼仪入门): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (09:57)",
+        "sv": "Lead A (09:57)"
+      },
+      "gender": "female",
+      "zh": "是不是你拿去读了",
+      "pinyin": "shì bú shì nǐ ná qù dú le",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 09:57",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 09:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 596.84,
+      "end_sec": 598.84
+    },
+    {
+      "speaker": {
+        "en": "Lead B (10:02)",
+        "sv": "Lead B (10:02)"
+      },
+      "gender": "male",
+      "zh": "女儿有一事",
+      "pinyin": "nǚ ér yǒu yī shì",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 10:02",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 10:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 601.92,
+      "end_sec": 603.44
+    },
+    {
+      "speaker": {
+        "en": "Lead A (10:04)",
+        "sv": "Lead A (10:04)"
+      },
+      "gender": "female",
+      "zh": "向父亲请教",
+      "pinyin": "xiàng fù qīn qǐng jiào",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 10:04",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 10:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 603.6,
+      "end_sec": 604.88
+    },
+    {
+      "speaker": {
+        "en": "Lead B (10:07)",
+        "sv": "Lead B (10:07)"
+      },
+      "gender": "male",
+      "zh": "你说",
+      "pinyin": "nǐ shuō",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 10:07",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 10:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 606.64,
+      "end_sec": 607.64
+    },
+    {
+      "speaker": {
+        "en": "Lead A (10:09)",
+        "sv": "Lead A (10:09)"
+      },
+      "gender": "female",
+      "zh": "何为奴",
+      "pinyin": "hé wèi nú",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 10:09",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 10:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 608.72,
+      "end_sec": 612.76
+    }
+  ],
+  "vocabulary": [],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=596s",
+      "start_sec": 596,
+      "end_sec": 613
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 0
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Costume Drama Titles & Etiquette",
+        "sv": "🏮 Kulturanteckning · Costume Drama Titles & Etiquette"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装称谓与礼仪入门): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装称谓与礼仪入门): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Costume Drama Titles & Etiquette): You are chatting with a Chinese friend in a similar situation—adapt the key line from 09:56.",
+        "scenario_sv": "Situation 1 (Costume Drama Titles & Etiquette): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 09:56.",
+        "target_pattern": "是不是你拿去读了",
+        "sample_zh": "是不是你拿去读了",
+        "sample_pinyin": "shì bú shì nǐ ná qù dú le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Costume Drama Titles & Etiquette): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Costume Drama Titles & Etiquette): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "何为奴",
+        "sample_zh": "何为奴",
+        "sample_pinyin": "hé wèi nú"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Costume Drama Titles & Etiquette): Which line from《兰香如故》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Costume Drama Titles & Etiquette): Vilken replik ur《兰香如故》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “向父亲请教”",
+        "sv": "B. “向父亲请教”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “向父亲请教” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “向父亲请教” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

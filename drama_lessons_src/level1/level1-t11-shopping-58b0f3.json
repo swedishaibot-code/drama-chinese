@@ -1,0 +1,310 @@
+{
+  "id": "level1-t11-shopping-58b0f3",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 11,
+  "topic_slug": "shopping",
+  "topic_title": {
+    "zh": "购物与讨价还价",
+    "en": "Shopping & Bargaining"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "46:50",
+    "end_timestamp": "47:06",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 2810,
+    "youtube_end_sec": 2826,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2810s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #11 Shopping & Bargaining",
+    "sv": "HSK 1 · Ämne #11 Shopping & Bargaining"
+  },
+  "title": {
+    "en": "#11 购物与讨价还价 · Shopping & Bargaining (《雪中春信》)",
+    "sv": "#11 购物与讨价还价 · Shopping & Bargaining (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (46:50–47:06)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (46:50–47:06)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (46:50–47:06) to see how native speakers handle “Shopping & Bargaining”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (46:50–47:06) för att höra autentisk kinesiska kring “Shopping & Bargaining”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Shopping & Bargaining",
+      "sv": "🏮 Kulturanteckning · Shopping & Bargaining"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (购物与讨价还价): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (购物与讨价还价): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (46:50)",
+        "sv": "Lead A (46:50)"
+      },
+      "gender": "female",
+      "zh": "我姓李不姓小",
+      "pinyin": "wǒ xìng lǐ bù xìng xiǎo",
+      "en": "[Shopping & Bargaining] Authentic line at 46:50",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 46:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2810.4,
+      "end_sec": 2811.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (46:51)",
+        "sv": "Lead B (46:51)"
+      },
+      "gender": "male",
+      "zh": "你认错人了",
+      "pinyin": "nǐ rèn cuò rén le",
+      "en": "[Shopping & Bargaining] Authentic line at 46:51",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 46:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2811.47,
+      "end_sec": 2812.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (46:53)",
+        "sv": "Lead A (46:53)"
+      },
+      "gender": "female",
+      "zh": "好歹同学一场",
+      "pinyin": "hǎo dǎi tóng xué yī cháng",
+      "en": "[Shopping & Bargaining] Authentic line at 46:53",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 46:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2813.0,
+      "end_sec": 2814.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (46:54)",
+        "sv": "Lead B (46:54)"
+      },
+      "gender": "male",
+      "zh": "友情还是在的何必呢",
+      "pinyin": "yǒu qíng hái shì zài de hé bì ne",
+      "en": "[Shopping & Bargaining] Authentic line at 46:54",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 46:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2814.2,
+      "end_sec": 2816.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (46:57)",
+        "sv": "Lead A (46:57)"
+      },
+      "gender": "female",
+      "zh": "男人真是洒脱啊",
+      "pinyin": "nán rén zhēn shì sǎ tuō a",
+      "en": "[Shopping & Bargaining] Authentic line at 46:57",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 46:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2817.33,
+      "end_sec": 2818.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (46:59)",
+        "sv": "Lead B (46:59)"
+      },
+      "gender": "male",
+      "zh": "买卖不成仁义在是吗",
+      "pinyin": "mǎi mài bù chéng rén yì zài shì ma",
+      "en": "[Shopping & Bargaining] Authentic line at 46:59",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 46:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2818.53,
+      "end_sec": 2819.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (47:00)",
+        "sv": "Lead A (47:00)"
+      },
+      "gender": "female",
+      "zh": "你跟李商春真不愧是好朋友",
+      "pinyin": "nǐ gēn lǐ shāng chūn zhēn bù kuì shì hǎo péng yǒu",
+      "en": "[Shopping & Bargaining] Authentic line at 47:00",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 47:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2819.97,
+      "end_sec": 2821.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (47:02)",
+        "sv": "Lead B (47:02)"
+      },
+      "gender": "male",
+      "zh": "刚才裴商春跑了过来",
+      "pinyin": "gāng cái péi shāng chūn pǎo le guò lái",
+      "en": "[Shopping & Bargaining] Authentic line at 47:02",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 47:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2822.1,
+      "end_sec": 2823.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (47:03)",
+        "sv": "Lead A (47:03)"
+      },
+      "gender": "female",
+      "zh": "跟柳先生吵了起来",
+      "pinyin": "gēn liǔ xiān shēng chǎo le qǐ lái",
+      "en": "[Shopping & Bargaining] Authentic line at 47:03",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 47:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2823.37,
+      "end_sec": 2824.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (47:05)",
+        "sv": "Lead B (47:05)"
+      },
+      "gender": "male",
+      "zh": "还说说黎黎失踪了",
+      "pinyin": "hái shuō shuō lí lí shī zōng le",
+      "en": "[Shopping & Bargaining] Authentic line at 47:05",
+      "sv": "[Shopping & Bargaining] Autentisk replik vid 47:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2824.57,
+      "end_sec": 2826.07
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "朋友",
+      "pos": "noun",
+      "pinyin": "péng yǒu",
+      "en": "friend",
+      "sv": "vän",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你跟李商春真不愧是好朋友”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你跟李商春真不愧是好朋友”"
+      }
+    },
+    {
+      "word": "柳先生吵",
+      "pos": "expression",
+      "pinyin": "liǔ xiān shēng chǎo",
+      "en": "Mr. Liu is making a scene",
+      "sv": "herr Liu bråkar",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “跟柳先生吵了起来”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “跟柳先生吵了起来”"
+      }
+    },
+    {
+      "word": "黎黎失踪",
+      "pos": "expression",
+      "pinyin": "lí lí shī zōng",
+      "en": "Lili is missing",
+      "sv": "Lili är försvunnen",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “还说说黎黎失踪了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “还说说黎黎失踪了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2810s",
+      "start_sec": 2810,
+      "end_sec": 2826
+    },
+    "step2_script_breakdown": {
+      "line_count": 10,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Shopping & Bargaining",
+        "sv": "🏮 Kulturanteckning · Shopping & Bargaining"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (购物与讨价还价): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (购物与讨价还价): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Shopping & Bargaining): You are chatting with a Chinese friend in a similar situation—adapt the key line from 46:50.",
+        "scenario_sv": "Situation 1 (Shopping & Bargaining): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 46:50.",
+        "target_pattern": "朋友",
+        "sample_zh": "我姓李不姓小",
+        "sample_pinyin": "wǒ xìng lǐ bù xìng xiǎo"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Shopping & Bargaining): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Shopping & Bargaining): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "黎黎失踪",
+        "sample_zh": "还说说黎黎失踪了",
+        "sample_pinyin": "hái shuō shuō lí lí shī zōng le"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Shopping & Bargaining): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Shopping & Bargaining): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “买卖不成仁义在是吗”",
+        "sv": "B. “买卖不成仁义在是吗”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “买卖不成仁义在是吗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “买卖不成仁义在是吗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

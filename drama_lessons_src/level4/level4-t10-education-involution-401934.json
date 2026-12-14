@@ -1,0 +1,254 @@
+{
+  "id": "level4-t10-education-involution-401934",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 10,
+  "topic_slug": "education-involution",
+  "topic_title": {
+    "zh": "教育焦虑与内卷现象",
+    "en": "Education Anxiety & Involution"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "02:58",
+    "end_timestamp": "03:14",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 178,
+    "youtube_end_sec": 194,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=178s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #10 Education Anxiety & Involution",
+    "sv": "HSK 5 · Ämne #10 Education Anxiety & Involution"
+  },
+  "title": {
+    "en": "#10 教育焦虑与内卷现象 · Education Anxiety & Involution (《丨全能夫人甜又野》)",
+    "sv": "#10 教育焦虑与内卷现象 · Education Anxiety & Involution (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (02:58–03:14)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (02:58–03:14)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (02:58–03:14) to see how native speakers handle “Education Anxiety & Involution”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (02:58–03:14) för att höra autentisk kinesiska kring “Education Anxiety & Involution”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Education Anxiety & Involution",
+      "sv": "🏮 Kulturanteckning · Education Anxiety & Involution"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (教育焦虑与内卷现象): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (教育焦虑与内卷现象): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (02:59)",
+        "sv": "Lead A (02:59)"
+      },
+      "gender": "female",
+      "zh": "我爸妈临终前",
+      "pinyin": "wǒ bà mā lín zhōng qián",
+      "en": "[Education Anxiety & Involution] Authentic line at 02:59",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 02:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 178.9,
+      "end_sec": 180.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:00)",
+        "sv": "Lead B (03:00)"
+      },
+      "gender": "male",
+      "zh": "把我和我们家家产都托付给你们",
+      "pinyin": "bǎ wǒ hé wǒ men jiā jiā chǎn dōu tuō fù gěi nǐ men",
+      "en": "[Education Anxiety & Involution] Authentic line at 03:00",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 03:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 180.2,
+      "end_sec": 182.63
+    },
+    {
+      "speaker": {
+        "en": "Lead A (03:04)",
+        "sv": "Lead A (03:04)"
+      },
+      "gender": "female",
+      "zh": "你们不仅侵吞了全部的财产",
+      "pinyin": "nǐ men bù jǐn qīn tūn le quán bù de cái chǎn",
+      "en": "[Education Anxiety & Involution] Authentic line at 03:04",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 03:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 183.67,
+      "end_sec": 185.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:06)",
+        "sv": "Lead B (03:06)"
+      },
+      "gender": "male",
+      "zh": "你们有好好照顾过我一天吗",
+      "pinyin": "nǐ men yǒu hǎo hǎo zhào gù guò wǒ yī tiān ma",
+      "en": "[Education Anxiety & Involution] Authentic line at 03:06",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 03:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 185.8,
+      "end_sec": 188.43
+    },
+    {
+      "speaker": {
+        "en": "Lead A (03:10)",
+        "sv": "Lead A (03:10)"
+      },
+      "gender": "female",
+      "zh": "要不是为了查明爸妈的死因",
+      "pinyin": "yào bú shì wèi le chá míng bà mā de sǐ yīn",
+      "en": "[Education Anxiety & Involution] Authentic line at 03:10",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 03:10",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 189.5,
+      "end_sec": 191.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:12)",
+        "sv": "Lead B (03:12)"
+      },
+      "gender": "male",
+      "zh": "我会留你们到现在",
+      "pinyin": "wǒ huì liú nǐ men dào xiàn zài",
+      "en": "[Education Anxiety & Involution] Authentic line at 03:12",
+      "sv": "[Education Anxiety & Involution] Autentisk replik vid 03:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 191.63,
+      "end_sec": 193.93
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "爸妈临终",
+      "pos": "expression",
+      "pinyin": "bà mā lín zhōng",
+      "en": "Expression (爸妈临终)",
+      "sv": "Uttryck (爸妈临终)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我爸妈临终前”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我爸妈临终前”"
+      }
+    },
+    {
+      "word": "查明爸妈",
+      "pos": "expression",
+      "pinyin": "chá míng bà mā",
+      "en": "Expression (查明爸妈)",
+      "sv": "Uttryck (查明爸妈)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “要不是为了查明爸妈的死因”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “要不是为了查明爸妈的死因”"
+      }
+    },
+    {
+      "word": "托付",
+      "pos": "expression",
+      "pinyin": "tuō fù",
+      "en": "Expression (托付)",
+      "sv": "Uttryck (托付)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “把我和我们家家产都托付给你们”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “把我和我们家家产都托付给你们”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=178s",
+      "start_sec": 178,
+      "end_sec": 194
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Education Anxiety & Involution",
+        "sv": "🏮 Kulturanteckning · Education Anxiety & Involution"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (教育焦虑与内卷现象): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (教育焦虑与内卷现象): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Education Anxiety & Involution): You are chatting with a Chinese friend in a similar situation—adapt the key line from 02:58.",
+        "scenario_sv": "Situation 1 (Education Anxiety & Involution): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 02:58.",
+        "target_pattern": "爸妈临终",
+        "sample_zh": "我爸妈临终前",
+        "sample_pinyin": "wǒ bà mā lín zhōng qián"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Education Anxiety & Involution): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Education Anxiety & Involution): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "托付",
+        "sample_zh": "我会留你们到现在",
+        "sample_pinyin": "wǒ huì liú nǐ men dào xiàn zài"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Education Anxiety & Involution): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Education Anxiety & Involution): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “你们有好好照顾过我一天吗”",
+        "sv": "B. “你们有好好照顾过我一天吗”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “你们有好好照顾过我一天吗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你们有好好照顾过我一天吗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

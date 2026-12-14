@@ -1,0 +1,282 @@
+{
+  "id": "level3-t01-job-interview-8fbee0",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 1,
+  "topic_slug": "job-interview",
+  "topic_title": {
+    "zh": "求职面试与自我推销",
+    "en": "Job Interviews & Self-Pitching"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "27:40",
+    "end_timestamp": "27:56",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 1660,
+    "youtube_end_sec": 1676,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1660s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #01 Job Interviews & Self-Pitching",
+    "sv": "HSK 4 · Ämne #01 Job Interviews & Self-Pitching"
+  },
+  "title": {
+    "en": "#01 求职面试与自我推销 · Job Interviews & Self-Pitching (《蓝色风车》)",
+    "sv": "#01 求职面试与自我推销 · Job Interviews & Self-Pitching (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (27:40–27:56)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (27:40–27:56)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (27:40–27:56) to see how native speakers handle “Job Interviews & Self-Pitching”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (27:40–27:56) för att höra autentisk kinesiska kring “Job Interviews & Self-Pitching”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Job Interviews & Self-Pitching",
+      "sv": "🏮 Kulturanteckning · Job Interviews & Self-Pitching"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (求职面试与自我推销): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (求职面试与自我推销): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (27:40)",
+        "sv": "Lead A (27:40)"
+      },
+      "gender": "female",
+      "zh": "回队",
+      "pinyin": "huí duì",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:40",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1660.33,
+      "end_sec": 1661.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:44)",
+        "sv": "Lead B (27:44)"
+      },
+      "gender": "male",
+      "zh": "同学们解散",
+      "pinyin": "tóng xué men jiě sàn",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:44",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1663.87,
+      "end_sec": 1665.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:49)",
+        "sv": "Lead A (27:49)"
+      },
+      "gender": "female",
+      "zh": "热死了",
+      "pinyin": "rè sǐ le",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:49",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1668.97,
+      "end_sec": 1669.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:50)",
+        "sv": "Lead B (27:50)"
+      },
+      "gender": "male",
+      "zh": "累死了累死了累死了",
+      "pinyin": "lèi sǐ le lèi sǐ le lèi sǐ le",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:50",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1669.97,
+      "end_sec": 1671.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:51)",
+        "sv": "Lead A (27:51)"
+      },
+      "gender": "female",
+      "zh": "王哲好渴呀",
+      "pinyin": "wáng zhé hǎo kě ya",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:51",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1671.33,
+      "end_sec": 1672.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:52)",
+        "sv": "Lead B (27:52)"
+      },
+      "gender": "male",
+      "zh": "我去买两瓶水",
+      "pinyin": "wǒ qù mǎi liǎng píng shuǐ",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:52",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1672.27,
+      "end_sec": 1673.27
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:53)",
+        "sv": "Lead A (27:53)"
+      },
+      "gender": "female",
+      "zh": "去去去去",
+      "pinyin": "qù qù qù qù",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:53",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1672.97,
+      "end_sec": 1673.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:54)",
+        "sv": "Lead B (27:54)"
+      },
+      "gender": "male",
+      "zh": "我要冰可乐啊",
+      "pinyin": "wǒ yào bīng kě lè a",
+      "en": "[Job Interviews & Self-Pitching] Authentic line at 27:54",
+      "sv": "[Job Interviews & Self-Pitching] Autentisk replik vid 27:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1674.37,
+      "end_sec": 1675.93
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "解散",
+      "pos": "expression",
+      "pinyin": "jiě sàn",
+      "en": "Expression (解散)",
+      "sv": "Uttryck (解散)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “同学们解散”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “同学们解散”"
+      }
+    },
+    {
+      "word": "热死",
+      "pos": "expression",
+      "pinyin": "rè sǐ",
+      "en": "Expression (热死)",
+      "sv": "Uttryck (热死)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “热死了”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “热死了”"
+      }
+    },
+    {
+      "word": "累死",
+      "pos": "expression",
+      "pinyin": "lèi sǐ",
+      "en": "Expression (累死)",
+      "sv": "Uttryck (累死)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “累死了累死了累死了”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “累死了累死了累死了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1660s",
+      "start_sec": 1660,
+      "end_sec": 1676
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Job Interviews & Self-Pitching",
+        "sv": "🏮 Kulturanteckning · Job Interviews & Self-Pitching"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (求职面试与自我推销): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (求职面试与自我推销): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Job Interviews & Self-Pitching): You are chatting with a Chinese friend in a similar situation—adapt the key line from 27:40.",
+        "scenario_sv": "Situation 1 (Job Interviews & Self-Pitching): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 27:40.",
+        "target_pattern": "解散",
+        "sample_zh": "回队",
+        "sample_pinyin": "huí duì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Job Interviews & Self-Pitching): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Job Interviews & Self-Pitching): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "累死",
+        "sample_zh": "我要冰可乐啊",
+        "sample_pinyin": "wǒ yào bīng kě lè a"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Job Interviews & Self-Pitching): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Job Interviews & Self-Pitching): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “王哲好渴呀”",
+        "sv": "B. “王哲好渴呀”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “王哲好渴呀” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “王哲好渴呀” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

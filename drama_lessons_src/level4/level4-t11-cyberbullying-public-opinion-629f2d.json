@@ -1,0 +1,254 @@
+{
+  "id": "level4-t11-cyberbullying-public-opinion-629f2d",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 11,
+  "topic_slug": "cyberbullying-public-opinion",
+  "topic_title": {
+    "zh": "网络暴力与舆论风波",
+    "en": "Cyberbullying & Public Opinion Storms"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "21:42",
+    "end_timestamp": "21:59",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 1302,
+    "youtube_end_sec": 1319,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1302s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #11 Cyberbullying & Public Opinion Storms",
+    "sv": "HSK 5 · Ämne #11 Cyberbullying & Public Opinion Storms"
+  },
+  "title": {
+    "en": "#11 网络暴力与舆论风波 · Cyberbullying & Public Opinion Storms (《雪中春信》)",
+    "sv": "#11 网络暴力与舆论风波 · Cyberbullying & Public Opinion Storms (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (21:42–21:59)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (21:42–21:59)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (21:42–21:59) to see how native speakers handle “Cyberbullying & Public Opinion Storms”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (21:42–21:59) för att höra autentisk kinesiska kring “Cyberbullying & Public Opinion Storms”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Cyberbullying & Public Opinion Storms",
+      "sv": "🏮 Kulturanteckning · Cyberbullying & Public Opinion Storms"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (网络暴力与舆论风波): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (网络暴力与舆论风波): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (21:43)",
+        "sv": "Lead A (21:43)"
+      },
+      "gender": "female",
+      "zh": "手里的东西回来找你了",
+      "pinyin": "shǒu lǐ de dōng xī huí lái zhǎo nǐ le",
+      "en": "[Cyberbullying & Public Opinion Storms] Authentic line at 21:43",
+      "sv": "[Cyberbullying & Public Opinion Storms] Autentisk replik vid 21:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1302.67,
+      "end_sec": 1304.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:47)",
+        "sv": "Lead B (21:47)"
+      },
+      "gender": "male",
+      "zh": "你知道我们现在在干什么吗",
+      "pinyin": "nǐ zhī dào wǒ men xiàn zài zài gàn shén me ma",
+      "en": "[Cyberbullying & Public Opinion Storms] Authentic line at 21:47",
+      "sv": "[Cyberbullying & Public Opinion Storms] Autentisk replik vid 21:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1307.2,
+      "end_sec": 1309.07
+    },
+    {
+      "speaker": {
+        "en": "Lead A (21:49)",
+        "sv": "Lead A (21:49)"
+      },
+      "gender": "female",
+      "zh": "我们这是世界杯的决赛",
+      "pinyin": "wǒ men zhè shì shì jiè bēi de jué sài",
+      "en": "[Cyberbullying & Public Opinion Storms] Authentic line at 21:49",
+      "sv": "[Cyberbullying & Public Opinion Storms] Autentisk replik vid 21:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1309.27,
+      "end_sec": 1311.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:53)",
+        "sv": "Lead B (21:53)"
+      },
+      "gender": "male",
+      "zh": "世界杯决赛",
+      "pinyin": "shì jiè bēi jué sài",
+      "en": "[Cyberbullying & Public Opinion Storms] Authentic line at 21:53",
+      "sv": "[Cyberbullying & Public Opinion Storms] Autentisk replik vid 21:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1312.93,
+      "end_sec": 1314.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (21:54)",
+        "sv": "Lead A (21:54)"
+      },
+      "gender": "female",
+      "zh": "那已经是4个月之前的事了吧",
+      "pinyin": "nà yǐ jīng shì 4 gè yuè zhī qián de shì le ba",
+      "en": "[Cyberbullying & Public Opinion Storms] Authentic line at 21:54",
+      "sv": "[Cyberbullying & Public Opinion Storms] Autentisk replik vid 21:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1314.5,
+      "end_sec": 1316.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:57)",
+        "sv": "Lead B (21:57)"
+      },
+      "gender": "male",
+      "zh": "你的世界杯是个冒牌货吧",
+      "pinyin": "nǐ de shì jiè bēi shì gè mào pái huò ba",
+      "en": "[Cyberbullying & Public Opinion Storms] Authentic line at 21:57",
+      "sv": "[Cyberbullying & Public Opinion Storms] Autentisk replik vid 21:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1316.77,
+      "end_sec": 1318.67
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "决赛",
+      "pos": "noun",
+      "pinyin": "jué sài",
+      "en": "final",
+      "sv": "final",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我们这是世界杯的决赛”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我们这是世界杯的决赛”"
+      }
+    },
+    {
+      "word": "世界杯",
+      "pos": "noun",
+      "pinyin": "shì jiè bēi",
+      "en": "World Cup",
+      "sv": "VM",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我们这是世界杯的决赛”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我们这是世界杯的决赛”"
+      }
+    },
+    {
+      "word": "冒牌货",
+      "pos": "noun",
+      "pinyin": "mào pái huò",
+      "en": "fake",
+      "sv": "fejk",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你的世界杯是个冒牌货吧”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你的世界杯是个冒牌货吧”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1302s",
+      "start_sec": 1302,
+      "end_sec": 1319
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Cyberbullying & Public Opinion Storms",
+        "sv": "🏮 Kulturanteckning · Cyberbullying & Public Opinion Storms"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (网络暴力与舆论风波): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (网络暴力与舆论风波): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Cyberbullying & Public Opinion Storms): You are chatting with a Chinese friend in a similar situation—adapt the key line from 21:42.",
+        "scenario_sv": "Situation 1 (Cyberbullying & Public Opinion Storms): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 21:42.",
+        "target_pattern": "决赛",
+        "sample_zh": "手里的东西回来找你了",
+        "sample_pinyin": "shǒu lǐ de dōng xī huí lái zhǎo nǐ le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Cyberbullying & Public Opinion Storms): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Cyberbullying & Public Opinion Storms): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "冒牌货",
+        "sample_zh": "你的世界杯是个冒牌货吧",
+        "sample_pinyin": "nǐ de shì jiè bēi shì gè mào pái huò ba"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Cyberbullying & Public Opinion Storms): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Cyberbullying & Public Opinion Storms): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “世界杯决赛”",
+        "sv": "B. “世界杯决赛”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “世界杯决赛” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “世界杯决赛” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

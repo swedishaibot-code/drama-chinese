@@ -1,0 +1,268 @@
+{
+  "id": "level5-t10-life-death-fate-7ecd4a",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 10,
+  "topic_slug": "life-death-fate",
+  "topic_title": {
+    "zh": "生死观与宿命感探讨",
+    "en": "Views on Life, Death & Destiny"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "37:20",
+    "end_timestamp": "37:37",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 2240,
+    "youtube_end_sec": 2257,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=2240s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #10 Views on Life, Death & Destiny",
+    "sv": "HSK 6+ · Ämne #10 Views on Life, Death & Destiny"
+  },
+  "title": {
+    "en": "#10 生死观与宿命感探讨 · Views on Life, Death & Destiny (《丨全能夫人甜又野》)",
+    "sv": "#10 生死观与宿命感探讨 · Views on Life, Death & Destiny (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (37:20–37:37)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (37:20–37:37)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (37:20–37:37) to see how native speakers handle “Views on Life, Death & Destiny”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (37:20–37:37) för att höra autentisk kinesiska kring “Views on Life, Death & Destiny”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Views on Life, Death & Destiny",
+      "sv": "🏮 Kulturanteckning · Views on Life, Death & Destiny"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (生死观与宿命感探讨): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (生死观与宿命感探讨): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (37:20)",
+        "sv": "Lead A (37:20)"
+      },
+      "gender": "female",
+      "zh": "我要去给仔仔洗白白",
+      "pinyin": "wǒ yào qù gěi zǎi zǎi xǐ bái bái",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 37:20",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 37:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2240.4,
+      "end_sec": 2241.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (37:23)",
+        "sv": "Lead B (37:23)"
+      },
+      "gender": "male",
+      "zh": "想拖延时间是没用的",
+      "pinyin": "xiǎng tuō yán shí jiān shì méi yòng de",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 37:23",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 37:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2242.8,
+      "end_sec": 2244.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (37:28)",
+        "sv": "Lead A (37:28)"
+      },
+      "gender": "female",
+      "zh": "我一个傻子你也下得去手",
+      "pinyin": "wǒ yí gè shǎ zi nǐ yě xià dé qù shǒu",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 37:28",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 37:28",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2247.77,
+      "end_sec": 2249.63
+    },
+    {
+      "speaker": {
+        "en": "Lead B (37:30)",
+        "sv": "Lead B (37:30)"
+      },
+      "gender": "male",
+      "zh": "盛翰钰你变态吧你",
+      "pinyin": "shèng hàn yù nǐ biàn tài ba nǐ",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 37:30",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 37:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2250.2,
+      "end_sec": 2251.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (37:32)",
+        "sv": "Lead A (37:32)"
+      },
+      "gender": "female",
+      "zh": "你现在这个样子",
+      "pinyin": "nǐ xiàn zài zhè ge yàng zi",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 37:32",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 37:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2252.33,
+      "end_sec": 2253.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (37:34)",
+        "sv": "Lead B (37:34)"
+      },
+      "gender": "male",
+      "zh": "可不像是个傻子",
+      "pinyin": "kě bù xiàng shì gè shǎ zi",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 37:34",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 37:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2253.8,
+      "end_sec": 2254.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (37:36)",
+        "sv": "Lead A (37:36)"
+      },
+      "gender": "female",
+      "zh": "你是自己主动交代",
+      "pinyin": "nǐ shì zì jǐ zhǔ dòng jiāo dài",
+      "en": "[Views on Life, Death & Destiny] Authentic line at 37:36",
+      "sv": "[Views on Life, Death & Destiny] Autentisk replik vid 37:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2255.77,
+      "end_sec": 2257.43
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "拖延",
+      "pos": "expression",
+      "pinyin": "tuō yán",
+      "en": "Expression (拖延)",
+      "sv": "Uttryck (拖延)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “想拖延时间是没用的”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “想拖延时间是没用的”"
+      }
+    },
+    {
+      "word": "傻子",
+      "pos": "expression",
+      "pinyin": "shǎ zi",
+      "en": "Expression (傻子)",
+      "sv": "Uttryck (傻子)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我一个傻子你也下得去手”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我一个傻子你也下得去手”"
+      }
+    },
+    {
+      "word": "变态",
+      "pos": "expression",
+      "pinyin": "biàn tài",
+      "en": "Expression (变态)",
+      "sv": "Uttryck (变态)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “盛翰钰你变态吧你”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “盛翰钰你变态吧你”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=2240s",
+      "start_sec": 2240,
+      "end_sec": 2257
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Views on Life, Death & Destiny",
+        "sv": "🏮 Kulturanteckning · Views on Life, Death & Destiny"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (生死观与宿命感探讨): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (生死观与宿命感探讨): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Views on Life, Death & Destiny): You are chatting with a Chinese friend in a similar situation—adapt the key line from 37:20.",
+        "scenario_sv": "Situation 1 (Views on Life, Death & Destiny): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 37:20.",
+        "target_pattern": "拖延",
+        "sample_zh": "我要去给仔仔洗白白",
+        "sample_pinyin": "wǒ yào qù gěi zǎi zǎi xǐ bái bái"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Views on Life, Death & Destiny): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Views on Life, Death & Destiny): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "变态",
+        "sample_zh": "你是自己主动交代",
+        "sample_pinyin": "nǐ shì zì jǐ zhǔ dòng jiāo dài"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Views on Life, Death & Destiny): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Views on Life, Death & Destiny): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “盛翰钰你变态吧你”",
+        "sv": "C. “盛翰钰你变态吧你”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “盛翰钰你变态吧你” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “盛翰钰你变态吧你” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

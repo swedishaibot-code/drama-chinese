@@ -1,0 +1,268 @@
+{
+  "id": "level1-t06-milk-tea-coffee-a32b89",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 6,
+  "topic_slug": "milk-tea-coffee",
+  "topic_title": {
+    "zh": "喝奶茶与咖啡文化",
+    "en": "Milk Tea & Coffee Culture"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "128:12",
+    "end_timestamp": "128:28",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 7692,
+    "youtube_end_sec": 7708,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=7692s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #06 Milk Tea & Coffee Culture",
+    "sv": "HSK 1 · Ämne #06 Milk Tea & Coffee Culture"
+  },
+  "title": {
+    "en": "#06 喝奶茶与咖啡文化 · Milk Tea & Coffee Culture (《丨全能夫人甜又野》)",
+    "sv": "#06 喝奶茶与咖啡文化 · Milk Tea & Coffee Culture (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (128:12–128:28)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (128:12–128:28)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (128:12–128:28) to see how native speakers handle “Milk Tea & Coffee Culture”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (128:12–128:28) för att höra autentisk kinesiska kring “Milk Tea & Coffee Culture”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Milk Tea & Coffee Culture",
+      "sv": "🏮 Kulturanteckning · Milk Tea & Coffee Culture"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (喝奶茶与咖啡文化): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (喝奶茶与咖啡文化): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (128:13)",
+        "sv": "Lead A (128:13)"
+      },
+      "gender": "female",
+      "zh": "盛翰钰",
+      "pinyin": "shèng hàn yù",
+      "en": "[Milk Tea & Coffee Culture] Authentic line at 128:13",
+      "sv": "[Milk Tea & Coffee Culture] Autentisk replik vid 128:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7692.7,
+      "end_sec": 7693.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (128:14)",
+        "sv": "Lead B (128:14)"
+      },
+      "gender": "male",
+      "zh": "我就不信我拿不下你",
+      "pinyin": "wǒ jiù bù xìn wǒ ná bù xià nǐ",
+      "en": "[Milk Tea & Coffee Culture] Authentic line at 128:14",
+      "sv": "[Milk Tea & Coffee Culture] Autentisk replik vid 128:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7693.77,
+      "end_sec": 7695.57
+    },
+    {
+      "speaker": {
+        "en": "Lead A (128:19)",
+        "sv": "Lead A (128:19)"
+      },
+      "gender": "female",
+      "zh": "我这是怎么回事",
+      "pinyin": "wǒ zhè shì zěn me huí shì",
+      "en": "[Milk Tea & Coffee Culture] Authentic line at 128:19",
+      "sv": "[Milk Tea & Coffee Culture] Autentisk replik vid 128:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7699.07,
+      "end_sec": 7700.27
+    },
+    {
+      "speaker": {
+        "en": "Lead B (128:23)",
+        "sv": "Lead B (128:23)"
+      },
+      "gender": "male",
+      "zh": "怎么这么热啊",
+      "pinyin": "zěn me zhè me rè a",
+      "en": "[Milk Tea & Coffee Culture] Authentic line at 128:23",
+      "sv": "[Milk Tea & Coffee Culture] Autentisk replik vid 128:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7703.03,
+      "end_sec": 7704.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (128:25)",
+        "sv": "Lead A (128:25)"
+      },
+      "gender": "female",
+      "zh": "阿钰",
+      "pinyin": "ā yù",
+      "en": "[Milk Tea & Coffee Culture] Authentic line at 128:25",
+      "sv": "[Milk Tea & Coffee Culture] Autentisk replik vid 128:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7704.97,
+      "end_sec": 7705.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (128:26)",
+        "sv": "Lead B (128:26)"
+      },
+      "gender": "male",
+      "zh": "怡心",
+      "pinyin": "yí xīn",
+      "en": "[Milk Tea & Coffee Culture] Authentic line at 128:26",
+      "sv": "[Milk Tea & Coffee Culture] Autentisk replik vid 128:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7705.93,
+      "end_sec": 7706.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (128:27)",
+        "sv": "Lead A (128:27)"
+      },
+      "gender": "female",
+      "zh": "你怎么进来了",
+      "pinyin": "nǐ zěn me jìn lái le",
+      "en": "[Milk Tea & Coffee Culture] Authentic line at 128:27",
+      "sv": "[Milk Tea & Coffee Culture] Autentisk replik vid 128:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7706.77,
+      "end_sec": 7707.77
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "阿钰",
+      "pos": "expression",
+      "pinyin": "ā yù",
+      "en": "Expression (阿钰)",
+      "sv": "Uttryck (阿钰)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “阿钰”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “阿钰”"
+      }
+    },
+    {
+      "word": "怡心",
+      "pos": "expression",
+      "pinyin": "yí xīn",
+      "en": "Expression (怡心)",
+      "sv": "Uttryck (怡心)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “怡心”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “怡心”"
+      }
+    },
+    {
+      "word": "盛翰钰",
+      "pos": "expression",
+      "pinyin": "shèng hàn yù",
+      "en": "Expression (盛翰钰)",
+      "sv": "Uttryck (盛翰钰)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “盛翰钰”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “盛翰钰”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=7692s",
+      "start_sec": 7692,
+      "end_sec": 7708
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Milk Tea & Coffee Culture",
+        "sv": "🏮 Kulturanteckning · Milk Tea & Coffee Culture"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (喝奶茶与咖啡文化): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (喝奶茶与咖啡文化): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Milk Tea & Coffee Culture): You are chatting with a Chinese friend in a similar situation—adapt the key line from 128:12.",
+        "scenario_sv": "Situation 1 (Milk Tea & Coffee Culture): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 128:12.",
+        "target_pattern": "阿钰",
+        "sample_zh": "盛翰钰",
+        "sample_pinyin": "shèng hàn yù"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Milk Tea & Coffee Culture): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Milk Tea & Coffee Culture): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "盛翰钰",
+        "sample_zh": "你怎么进来了",
+        "sample_pinyin": "nǐ zěn me jìn lái le"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Milk Tea & Coffee Culture): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Milk Tea & Coffee Culture): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “怎么这么热啊”",
+        "sv": "B. “怎么这么热啊”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “怎么这么热啊” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “怎么这么热啊” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "version": 2,
+  "min_corpus_freq": 2,
+  "nouns": {
+    "人设": {
+      "en": "public persona / character image",
+      "sv": "offentlig image",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "公司": {
+      "en": "company / office",
+      "sv": "företag / kontor",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "刚正不阿": {
+      "en": "upright and incorruptible",
+      "sv": "rättrådig och omutlig",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "前任": {
+      "en": "ex-partner",
+      "sv": "ex",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "同事": {
+      "en": "colleague",
+      "sv": "kollega",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "同学": {
+      "en": "classmate",
+      "sv": "klasskamrat",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "咖啡": {
+      "en": "coffee",
+      "sv": "kaffe",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "外卖": {
+      "en": "takeout / food delivery",
+      "sv": "hämtmat",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "奶茶": {
+      "en": "milk tea / bubble tea",
+      "sv": "mjölkte",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "微信": {
+      "en": "WeChat",
+      "sv": "WeChat",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "志士": {
+      "en": "person of high ideals / patriot",
+      "sv": "idealist / patriot",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "快递": {
+      "en": "express delivery / parcel",
+      "sv": "paket / leverans",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "朋友": {
+      "en": "friend",
+      "sv": "vän",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "服化道": {
+      "en": "costumes, makeup, and props",
+      "sv": "kostym, smink och rekvisita",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "朝堂": {
+      "en": "imperial court",
+      "sv": "kejserliga hovet",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "江湖": {
+      "en": "jianghu (martial arts / itinerant world)",
+      "sv": "jianghu (kampsportsvärlden)",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "清名": {
+      "en": "clean reputation / good name",
+      "sv": "gott rykte",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "热搜": {
+      "en": "trending search topic",
+      "sv": "trendande ämne",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "牛奶": {
+      "en": "milk",
+      "sv": "mjölk",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "电话": {
+      "en": "phone / phone call",
+      "sv": "telefon / telefonsamtal",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "真相": {
+      "en": "the truth",
+      "sv": "sanningen",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "秘密": {
+      "en": "secret",
+      "sv": "hemlighet",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "线索": {
+      "en": "clue / lead",
+      "sv": "ledtråd",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "老太爷": {
+      "en": "old master / patriarch",
+      "sv": "gamle husbonden / patriark",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "老板": {
+      "en": "boss",
+      "sv": "chef",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "证据": {
+      "en": "evidence / proof",
+      "sv": "bevis",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "诗礼传家": {
+      "en": "family tradition of poetry and etiquette",
+      "sv": "familjetradition av poesi och etikett",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "误会": {
+      "en": "misunderstanding",
+      "sv": "missförstånd",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "门口": {
+      "en": "doorway / entrance",
+      "sv": "dörröppning / entré",
+      "count": 3,
+      "source": "seeds_json"
+    },
+    "东区人": {
+      "en": "Drama term (东区人)",
+      "sv": "Dramaterm (东区人)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "假面骑士": {
+      "en": "Drama term (假面骑士)",
+      "sv": "Dramaterm (假面骑士)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "加冕街": {
+      "en": "Drama term (加冕街)",
+      "sv": "Dramaterm (加冕街)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "塔尔萨之王": {
+      "en": "Drama term (塔尔萨之王)",
+      "sv": "Dramaterm (塔尔萨之王)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "好时光坏时光": {
+      "en": "Drama term (好时光坏时光)",
+      "sv": "Dramaterm (好时光坏时光)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "如此大的太阳": {
+      "en": "Drama term (如此大的太阳)",
+      "sv": "Dramaterm (如此大的太阳)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "怪奇物语": {
+      "en": "Drama term (怪奇物语)",
+      "sv": "Dramaterm (怪奇物语)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "恶搞之家": {
+      "en": "Drama term (恶搞之家)",
+      "sv": "Dramaterm (恶搞之家)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "我独自生活": {
+      "en": "Drama term (我独自生活)",
+      "sv": "Dramaterm (我独自生活)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "抢答": {
+      "en": "Drama term (抢答)",
+      "sv": "Dramaterm (抢答)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "明天属于我们": {
+      "en": "Drama term (明天属于我们)",
+      "sv": "Dramaterm (明天属于我们)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "樱桃小丸子": {
+      "en": "Drama term (樱桃小丸子)",
+      "sv": "Dramaterm (樱桃小丸子)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "每日新闻": {
+      "en": "Drama term (每日新闻)",
+      "sv": "Dramaterm (每日新闻)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "每日秀": {
+      "en": "Drama term (每日秀)",
+      "sv": "Dramaterm (每日秀)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "法律与秩序": {
+      "en": "Drama term (法律与秩序)",
+      "sv": "Dramaterm (法律与秩序)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "爱的风暴": {
+      "en": "Drama term (爱的风暴)",
+      "sv": "Dramaterm (爱的风暴)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "肥伦今夜秀": {
+      "en": "Drama term (肥伦今夜秀)",
+      "sv": "Dramaterm (肥伦今夜秀)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "芝麻街": {
+      "en": "Drama term (芝麻街)",
+      "sv": "Dramaterm (芝麻街)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "行尸走肉": {
+      "en": "Drama term (行尸走肉)",
+      "sv": "Dramaterm (行尸走肉)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "认识的哥哥": {
+      "en": "Drama term (认识的哥哥)",
+      "sv": "Dramaterm (认识的哥哥)",
+      "count": 2,
+      "source": "tmdb_expand"
+    },
+    "辛普森一家": {
+      "en": "Drama term (辛普森一家)",
+      "sv": "Dramaterm (辛普森一家)",
+      "count": 2,
+      "source": "tmdb_expand"
+    }
+  }
+}

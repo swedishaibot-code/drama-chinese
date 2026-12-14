@@ -1,0 +1,240 @@
+{
+  "id": "level3-t02-overtime-office-40ea34",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 2,
+  "topic_slug": "overtime-office",
+  "topic_title": {
+    "zh": "职场日常与加班文化",
+    "en": "Office Routine & Overtime Culture"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "63:10",
+    "end_timestamp": "63:27",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3790,
+    "youtube_end_sec": 3807,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3790s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #02 Office Routine & Overtime Culture",
+    "sv": "HSK 4 · Ämne #02 Office Routine & Overtime Culture"
+  },
+  "title": {
+    "en": "#02 职场日常与加班文化 · Office Routine & Overtime Culture (《雪中春信》)",
+    "sv": "#02 职场日常与加班文化 · Office Routine & Overtime Culture (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (63:10–63:27)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (63:10–63:27)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (63:10–63:27) to see how native speakers handle “Office Routine & Overtime Culture”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (63:10–63:27) för att höra autentisk kinesiska kring “Office Routine & Overtime Culture”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Office Routine & Overtime Culture",
+      "sv": "🏮 Kulturanteckning · Office Routine & Overtime Culture"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (职场日常与加班文化): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (职场日常与加班文化): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (63:10)",
+        "sv": "Lead A (63:10)"
+      },
+      "gender": "female",
+      "zh": "行吧",
+      "pinyin": "xíng ba",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 63:10",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 63:10",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3790.4,
+      "end_sec": 3791.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (63:14)",
+        "sv": "Lead B (63:14)"
+      },
+      "gender": "male",
+      "zh": "那这件事就这么解决了",
+      "pinyin": "nà zhè jiàn shì jiù zhè me jiě jué le",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 63:14",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 63:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3793.6,
+      "end_sec": 3795.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (63:18)",
+        "sv": "Lead A (63:18)"
+      },
+      "gender": "female",
+      "zh": "但是你们足球队欺负我们班女生的事",
+      "pinyin": "dàn shì nǐ men zú qiú duì qī fù wǒ men bān nǚ shēng de shì",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 63:18",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 63:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3797.77,
+      "end_sec": 3800.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (63:20)",
+        "sv": "Lead B (63:20)"
+      },
+      "gender": "male",
+      "zh": "你和孙瑜要向她们道歉",
+      "pinyin": "nǐ hé sūn yú yào xiàng tā men dào qiàn",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 63:20",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 63:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3800.37,
+      "end_sec": 3802.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (63:24)",
+        "sv": "Lead A (63:24)"
+      },
+      "gender": "female",
+      "zh": "你们利用她们对足球的热情欺负她们",
+      "pinyin": "nǐ men lì yòng tā men duì zú qiú de rè qíng qī fù tā men",
+      "en": "[Office Routine & Overtime Culture] Authentic line at 63:24",
+      "sv": "[Office Routine & Overtime Culture] Autentisk replik vid 63:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3804.5,
+      "end_sec": 3806.93
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "孙瑜",
+      "pos": "noun",
+      "pinyin": "sūn yú",
+      "en": "Sun Yu",
+      "sv": "Sun Yu",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你和孙瑜要向她们道歉”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你和孙瑜要向她们道歉”"
+      }
+    },
+    {
+      "word": "热情欺负",
+      "pos": "expression",
+      "pinyin": "rè qíng qī fù",
+      "en": "exploit passion to bully",
+      "sv": "utnyttja entusiasm för att mobba",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你们利用她们对足球的热情欺负她们”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你们利用她们对足球的热情欺负她们”"
+      }
+    },
+    {
+      "word": "解决",
+      "pos": "expression",
+      "pinyin": "jiě jué",
+      "en": "resolve",
+      "sv": "lösa",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “那这件事就这么解决了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “那这件事就这么解决了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3790s",
+      "start_sec": 3790,
+      "end_sec": 3807
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Office Routine & Overtime Culture",
+        "sv": "🏮 Kulturanteckning · Office Routine & Overtime Culture"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (职场日常与加班文化): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (职场日常与加班文化): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Office Routine & Overtime Culture): You are chatting with a Chinese friend in a similar situation—adapt the key line from 63:10.",
+        "scenario_sv": "Situation 1 (Office Routine & Overtime Culture): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 63:10.",
+        "target_pattern": "孙瑜",
+        "sample_zh": "行吧",
+        "sample_pinyin": "xíng ba"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Office Routine & Overtime Culture): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Office Routine & Overtime Culture): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "解决",
+        "sample_zh": "你们利用她们对足球的热情欺负她们",
+        "sample_pinyin": "nǐ men lì yòng tā men duì zú qiú de rè qíng qī fù tā men"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “行吧”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “行吧”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “那这件事就这么解决了”",
+        "sv": "A. “那这件事就这么解决了”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “我现在很忙，改天再说吧。”",
+        "sv": "C. “我现在很忙，改天再说吧。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “行吧”, the reply is “那这件事就这么解决了”.",
+      "sv": "Precis! Direkt efter “行吧” kommer svaret “那这件事就这么解决了”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “行吧” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “行吧” i ljudklippet."
+    }
+  }
+}

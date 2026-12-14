@@ -1,0 +1,229 @@
+{
+  "id": "level3-t14-money-spending-8fa6b4",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 14,
+  "topic_slug": "money-spending",
+  "topic_title": {
+    "zh": "金钱观与消费观念",
+    "en": "Views on Money & Spending"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "179:37",
+    "end_timestamp": "179:53",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 10777,
+    "youtube_end_sec": 10793,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10777s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #14 Views on Money & Spending",
+    "sv": "HSK 4 · Ämne #14 Views on Money & Spending"
+  },
+  "title": {
+    "en": "#14 金钱观与消费观念 · Views on Money & Spending (《丨全能夫人甜又野》)",
+    "sv": "#14 金钱观与消费观念 · Views on Money & Spending (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (179:37–179:53)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (179:37–179:53)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (179:37–179:53) to see how native speakers handle “Views on Money & Spending”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (179:37–179:53) för att höra autentisk kinesiska kring “Views on Money & Spending”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Views on Money & Spending",
+      "sv": "🏮 Kulturanteckning · Views on Money & Spending"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (金钱观与消费观念): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (金钱观与消费观念): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (179:38)",
+        "sv": "Lead A (179:38)"
+      },
+      "gender": "female",
+      "zh": "原来你一直在我身边",
+      "pinyin": "yuán lái nǐ yì zhí zài wǒ shēn biān",
+      "en": "[Views on Money & Spending] Authentic line at 179:38",
+      "sv": "[Views on Money & Spending] Autentisk replik vid 179:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10777.57,
+      "end_sec": 10779.23
+    },
+    {
+      "speaker": {
+        "en": "Lead B (179:42)",
+        "sv": "Lead B (179:42)"
+      },
+      "gender": "male",
+      "zh": "对不起",
+      "pinyin": "duì bù qǐ",
+      "en": "[Views on Money & Spending] Authentic line at 179:42",
+      "sv": "[Views on Money & Spending] Autentisk replik vid 179:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10782.13,
+      "end_sec": 10783.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (179:46)",
+        "sv": "Lead A (179:46)"
+      },
+      "gender": "female",
+      "zh": "我可差点被那个冒牌货",
+      "pinyin": "wǒ kě chà diǎn bèi nà ge mào pái huò",
+      "en": "[Views on Money & Spending] Authentic line at 179:46",
+      "sv": "[Views on Money & Spending] Autentisk replik vid 179:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10786.33,
+      "end_sec": 10787.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (179:48)",
+        "sv": "Lead B (179:48)"
+      },
+      "gender": "male",
+      "zh": "给骗了",
+      "pinyin": "gěi piàn le",
+      "en": "[Views on Money & Spending] Authentic line at 179:48",
+      "sv": "[Views on Money & Spending] Autentisk replik vid 179:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10787.97,
+      "end_sec": 10788.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (179:51)",
+        "sv": "Lead A (179:51)"
+      },
+      "gender": "female",
+      "zh": "老大你真是我姐",
+      "pinyin": "lǎo dà nǐ zhēn shì wǒ jiě",
+      "en": "[Views on Money & Spending] Authentic line at 179:51",
+      "sv": "[Views on Money & Spending] Autentisk replik vid 179:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10791.17,
+      "end_sec": 10793.1
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "冒牌货",
+      "pos": "noun",
+      "pinyin": "mào pái huò",
+      "en": "fake",
+      "sv": "fejk",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我可差点被那个冒牌货”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我可差点被那个冒牌货”"
+      }
+    },
+    {
+      "word": "老大",
+      "pos": "expression",
+      "pinyin": "lǎo dà",
+      "en": "Expression (老大)",
+      "sv": "Uttryck (老大)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “老大你真是我姐”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “老大你真是我姐”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10777s",
+      "start_sec": 10777,
+      "end_sec": 10793
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Views on Money & Spending",
+        "sv": "🏮 Kulturanteckning · Views on Money & Spending"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (金钱观与消费观念): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (金钱观与消费观念): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Views on Money & Spending): You are chatting with a Chinese friend in a similar situation—adapt the key line from 179:37.",
+        "scenario_sv": "Situation 1 (Views on Money & Spending): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 179:37.",
+        "target_pattern": "冒牌货",
+        "sample_zh": "原来你一直在我身边",
+        "sample_pinyin": "yuán lái nǐ yì zhí zài wǒ shēn biān"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Views on Money & Spending): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Views on Money & Spending): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "老大",
+        "sample_zh": "老大你真是我姐",
+        "sample_pinyin": "lǎo dà nǐ zhēn shì wǒ jiě"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “原来你一直在我身边”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “原来你一直在我身边”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “对不起”",
+        "sv": "C. “对不起”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “原来你一直在我身边”, the reply is “对不起”.",
+      "sv": "Precis! Direkt efter “原来你一直在我身边” kommer svaret “对不起”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “原来你一直在我身边” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “原来你一直在我身边” i ljudklippet."
+    }
+  }
+}

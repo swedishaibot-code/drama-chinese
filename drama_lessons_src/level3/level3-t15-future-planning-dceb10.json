@@ -1,0 +1,254 @@
+{
+  "id": "level3-t15-future-planning-dceb10",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 15,
+  "topic_slug": "future-planning",
+  "topic_title": {
+    "zh": "制定计划与未来展望",
+    "en": "Planning Ahead & Future Outlook"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "19:17",
+    "end_timestamp": "19:34",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1157,
+    "youtube_end_sec": 1174,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1157s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #15 Planning Ahead & Future Outlook",
+    "sv": "HSK 4 · Ämne #15 Planning Ahead & Future Outlook"
+  },
+  "title": {
+    "en": "#15 制定计划与未来展望 · Planning Ahead & Future Outlook (《River of No Return》)",
+    "sv": "#15 制定计划与未来展望 · Planning Ahead & Future Outlook (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (19:17–19:34)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (19:17–19:34)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (19:17–19:34) to see how native speakers handle “Planning Ahead & Future Outlook”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (19:17–19:34) för att höra autentisk kinesiska kring “Planning Ahead & Future Outlook”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Planning Ahead & Future Outlook",
+      "sv": "🏮 Kulturanteckning · Planning Ahead & Future Outlook"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (制定计划与未来展望): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (制定计划与未来展望): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (19:18)",
+        "sv": "Lead A (19:18)"
+      },
+      "gender": "female",
+      "zh": "紅姨",
+      "pinyin": "hóng yí",
+      "en": "[Planning Ahead & Future Outlook] Authentic line at 19:18",
+      "sv": "[Planning Ahead & Future Outlook] Autentisk replik vid 19:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1157.6,
+      "end_sec": 1158.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (19:19)",
+        "sv": "Lead B (19:19)"
+      },
+      "gender": "male",
+      "zh": "這鐵盟大費周折的",
+      "pinyin": "zhè tiě méng dà fèi zhōu zhé de",
+      "en": "[Planning Ahead & Future Outlook] Authentic line at 19:19",
+      "sv": "[Planning Ahead & Future Outlook] Autentisk replik vid 19:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1159.2,
+      "end_sec": 1161.52
+    },
+    {
+      "speaker": {
+        "en": "Lead A (19:22)",
+        "sv": "Lead A (19:22)"
+      },
+      "gender": "female",
+      "zh": "要把我帶到濟南來",
+      "pinyin": "yào bǎ wǒ dài dào jì nán lái",
+      "en": "[Planning Ahead & Future Outlook] Authentic line at 19:22",
+      "sv": "[Planning Ahead & Future Outlook] Autentisk replik vid 19:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1161.9,
+      "end_sec": 1163.28
+    },
+    {
+      "speaker": {
+        "en": "Lead B (19:24)",
+        "sv": "Lead B (19:24)"
+      },
+      "gender": "male",
+      "zh": "你知道為什麼嗎",
+      "pinyin": "nǐ zhī dào wèi shén me ma",
+      "en": "[Planning Ahead & Future Outlook] Authentic line at 19:24",
+      "sv": "[Planning Ahead & Future Outlook] Autentisk replik vid 19:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1164.44,
+      "end_sec": 1165.56
+    },
+    {
+      "speaker": {
+        "en": "Lead A (19:29)",
+        "sv": "Lead A (19:29)"
+      },
+      "gender": "female",
+      "zh": "這件事情說來話長",
+      "pinyin": "zhè jiàn shì qíng shuō lái huà zhǎng",
+      "en": "[Planning Ahead & Future Outlook] Authentic line at 19:29",
+      "sv": "[Planning Ahead & Future Outlook] Autentisk replik vid 19:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1169.46,
+      "end_sec": 1171.12
+    },
+    {
+      "speaker": {
+        "en": "Lead B (19:32)",
+        "sv": "Lead B (19:32)"
+      },
+      "gender": "male",
+      "zh": "現在呢最重要的就是",
+      "pinyin": "xiàn zài ne zuì zhòng yào de jiù shì",
+      "en": "[Planning Ahead & Future Outlook] Authentic line at 19:32",
+      "sv": "[Planning Ahead & Future Outlook] Autentisk replik vid 19:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1171.8,
+      "end_sec": 1173.64
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "紅姨",
+      "pos": "noun",
+      "pinyin": "hóng yí",
+      "en": "Aunt Hong",
+      "sv": "Tant Hong",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “紅姨”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “紅姨”"
+      }
+    },
+    {
+      "word": "為什麼嗎",
+      "pos": "expression",
+      "pinyin": "wèi shén me ma",
+      "en": "why?",
+      "sv": "varför?",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “你知道為什麼嗎”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “你知道為什麼嗎”"
+      }
+    },
+    {
+      "word": "說來話長",
+      "pos": "idiom",
+      "pinyin": "shuō lái huà zhǎng",
+      "en": "it's a long story",
+      "sv": "det är en lång historia",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “這件事情說來話長”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “這件事情說來話長”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1157s",
+      "start_sec": 1157,
+      "end_sec": 1174
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Planning Ahead & Future Outlook",
+        "sv": "🏮 Kulturanteckning · Planning Ahead & Future Outlook"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (制定计划与未来展望): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (制定计划与未来展望): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Planning Ahead & Future Outlook): You are chatting with a Chinese friend in a similar situation—adapt the key line from 19:17.",
+        "scenario_sv": "Situation 1 (Planning Ahead & Future Outlook): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 19:17.",
+        "target_pattern": "紅姨",
+        "sample_zh": "紅姨",
+        "sample_pinyin": "hóng yí"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Planning Ahead & Future Outlook): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Planning Ahead & Future Outlook): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "說來話長",
+        "sample_zh": "現在呢最重要的就是",
+        "sample_pinyin": "xiàn zài ne zuì zhòng yào de jiù shì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Planning Ahead & Future Outlook): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Planning Ahead & Future Outlook): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “你知道為什麼嗎”",
+        "sv": "A. “你知道為什麼嗎”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “你知道為什麼嗎” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你知道為什麼嗎” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

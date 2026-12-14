@@ -1,0 +1,229 @@
+{
+  "id": "level3-t04-couple-arguments-033c47",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 4,
+  "topic_slug": "couple-arguments",
+  "topic_title": {
+    "zh": "情侣吵架与冷战和好",
+    "en": "Couple Arguments & Making Up"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "15:44",
+    "end_timestamp": "16:00",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 944,
+    "youtube_end_sec": 960,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=944s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #04 Couple Arguments & Making Up",
+    "sv": "HSK 4 · Ämne #04 Couple Arguments & Making Up"
+  },
+  "title": {
+    "en": "Family Flattery & High-Stakes Courtesies",
+    "sv": "Familjens finess och artiga komplimanger"
+  },
+  "subtitle": {
+    "en": "Mastering praise, kinship terms, and discourse markers like 到底 and 不愧",
+    "sv": "Bemästra beröm, släktskapstermer och diskursmarkörer som 到底 och 不愧"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "During a family gathering, a relative serves a well-timed digestive remedy. An aunt seizes the moment to heap praise on the young lady, indirectly flattering her mother to cultivate goodwill.",
+    "sv": "Under en familjesammankomst serveras en vältajmad kur för matsmältningen. En släkting tar tillfället i akt att berömma den unga flickan och indirekt smickra hennes mor för att skapa god stämning."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "Indirect Flattery: Praising the Junior to Honor the Elder",
+      "sv": "Indirekt smicker: Beröm den yngre för att hedra den äldre"
+    },
+    "body": {
+      "en": "In Chinese high-context social etiquette, directly praising an elder for their parenting can sound clumsy. Instead, relatives praise the younger generation's attentiveness ('细心妥帖') and immediately bridge it to the elder with '不愧是……' ('worthy of being...'). This delivers 'face' (面子) to the mother while subtly scoring social points for the speaker.",
+      "sv": "I kinesisk högkontextuell etikett kan det låta klumpigt att direkt berömma en förälder för deras uppfostran. Istället berömmer man den yngre generationens omtänksamhet ('细心妥帖') och kopplar det genast till föräldern med '不愧是……' ('hon brås verkligen på...'). Detta ger 'ansikte' (面子) till modern samtidigt som talaren själv plockar sociala poäng."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Aunt / Relative",
+        "sv": "Faster / Släkting"
+      },
+      "gender": "female",
+      "zh": "也能健胃消食",
+      "pinyin": "yě néng jiàn wèi xiāo shí",
+      "en": "It also invigorates the stomach and aids digestion.",
+      "sv": "Det stärker också magen och främjar matsmältningen.",
+      "acting_cue": "Speaking in a warm, approving domestic tone while gesturing toward the remedy.",
+      "start_sec": 944.28,
+      "end_sec": 945.6
+    },
+    {
+      "speaker": {
+        "en": "Aunt / Relative",
+        "sv": "Faster / Släkting"
+      },
+      "gender": "female",
+      "zh": "看看",
+      "pinyin": "kàn kàn",
+      "en": "Just look at that.",
+      "sv": "Titta bara.",
+      "acting_cue": "Looking around at the family to draw everyone's attention.",
+      "start_sec": 948.64,
+      "end_sec": 950.16
+    },
+    {
+      "speaker": {
+        "en": "Aunt / Relative",
+        "sv": "Faster / Släkting"
+      },
+      "gender": "female",
+      "zh": "到底是我们嘉兰细心妥帖",
+      "pinyin": "dào dǐ shì wǒ men jiā lán xì xīn tuǒ tiē",
+      "en": "It truly goes to show our Jialan is the most thoughtful and considerate.",
+      "sv": "Det visar verkligen att vår Jialan är så omtänksam och noggrann.",
+      "acting_cue": "Smiling widely, nodding in genuine or calculated admiration.",
+      "start_sec": 950.88,
+      "end_sec": 953.32
+    },
+    {
+      "speaker": {
+        "en": "Aunt / Relative",
+        "sv": "Faster / Släkting"
+      },
+      "gender": "female",
+      "zh": "不愧啊 是大嫂您的女儿",
+      "pinyin": "bù kuì a   shì dà sǎo nín de nǚ ér",
+      "en": "She truly lives up to being your daughter, eldest sister-in-law!",
+      "sv": "Hon lever sannerligen upp till att vara din dotter, svägerska!",
+      "acting_cue": "Turning directly to the mother with an affectionate, respectful gaze.",
+      "start_sec": 953.8,
+      "end_sec": 956.2
+    },
+    {
+      "speaker": {
+        "en": "Mother (Eldest Sister-in-law)",
+        "sv": "Modern (Äldsta svägerskan)"
+      },
+      "gender": "female",
+      "zh": "要说心细啊",
+      "pinyin": "yào shuō xīn xì a",
+      "en": "Well, speaking of being attentive...",
+      "sv": "På tal om att vara omtänksam...",
+      "acting_cue": "Pleased yet modestly waving off the praise before continuing the conversation.",
+      "start_sec": 958.52,
+      "end_sec": 959.84
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "大嫂",
+      "pos": "noun",
+      "pinyin": "dà sǎo",
+      "en": "eldest sister-in-law / older brother's wife",
+      "sv": "äldsta svägerska / storebrors fru",
+      "note": {
+        "en": "A traditional kinship term addressing the wife of the eldest brother; carries seniority and domestic authority in extended families.",
+        "sv": "En traditionell släktskapsterm för den äldsta broderns hustru; bär respekt och viss hushållsauktoritet i storfamiljer."
+      }
+    },
+    {
+      "word": "女儿",
+      "pos": "noun",
+      "pinyin": "nǚ ér",
+      "en": "daughter",
+      "sv": "dotter",
+      "note": {
+        "en": "Standard noun for daughter. In domestic conversations, mentioning someone's daughter often leads to discussing marital prospects or filial piety.",
+        "sv": "Standardord för dotter. I familjesamtal leder nämnandet av någons dotter ofta till samtal om framtid, äktenskap eller barnslig vördnad."
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=944s",
+      "start_sec": 944,
+      "end_sec": 960
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "Indirect Flattery: Praising the Junior to Honor the Elder",
+        "sv": "Indirekt smicker: Beröm den yngre för att hedra den äldre"
+      },
+      "body": {
+        "en": "In Chinese high-context social etiquette, directly praising an elder for their parenting can sound clumsy. Instead, relatives praise the younger generation's attentiveness ('细心妥帖') and immediately bridge it to the elder with '不愧是……' ('worthy of being...'). This delivers 'face' (面子) to the mother while subtly scoring social points for the speaker.",
+        "sv": "I kinesisk högkontextuell etikett kan det låta klumpigt att direkt berömma en förälder för deras uppfostran. Istället berömmer man den yngre generationens omtänksamhet ('细心妥帖') och kopplar det genast till föräldern med '不愧是……' ('hon brås verkligen på...'). Detta ger 'ansikte' (面子) till modern samtidigt som talaren själv plockar sociala poäng."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Praising a colleague's thorough preparation during a meeting while giving credit to their department head.",
+        "scenario_sv": "Berömma en kollegas noggranna förberedelser under ett möte och samtidigt ge ära till avdelningschefen.",
+        "target_pattern": "到底是……细心，不愧是…… (After all, ... is so attentive; truly worthy of ...)",
+        "sample_zh": "到底是我们小李细心妥帖，不愧是王经理带出来的人。",
+        "sample_pinyin": "Dàodǐ shì wǒmen Xiǎo Lǐ xìxīn tuǒtiē, bùkuì shì Wáng jīnglǐ dài chūlái de rén."
+      },
+      {
+        "scenario_en": "Responding modestly when someone compliments your child or team member's careful work.",
+        "scenario_sv": "Svara ödmjukt när någon berömmer ditt barns eller din teammedlems noggrannhet.",
+        "target_pattern": "要说……啊，其实…… (Speaking of ..., actually ...)",
+        "sample_zh": "要说心细啊，其实他平时也很粗心，这次是多亏了大家帮忙。",
+        "sample_pinyin": "Yào shuō xīnxì a, qíshí tā píngshí yě hěn cūxīn, zhè cì shì duōkuī le dàjiā bāngmáng."
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "In Line 2 ('到底是我们嘉兰细心妥帖'), what communicative purpose does the discourse marker '到底' serve here?",
+      "sv": "I rad 2 ('到底是我们嘉兰细心妥帖'), vilket kommunikativt syfte tjänar diskursmarkören '到底' här?"
+    },
+    "options": [
+      {
+        "en": "It expresses irritation or impatience, demanding to know the truth.",
+        "sv": "Den uttrycker irritation eller otålighet och kräver att få veta sanningen."
+      },
+      {
+        "en": "It reinforces validation and praise, meaning 'as expected / after all, it proves that...'.",
+        "sv": "Den förstärker bekräftelse och beröm, med innebörden 'som väntat / det visar sig ju verkligen att...'."
+      },
+      {
+        "en": "It indicates sharp skepticism about whether Jialan really did it herself.",
+        "sv": "Den signalerar skarp skepsis mot huruvida Jialan verkligen gjorde det själv."
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "While '到底' can mean 'on earth / in the end' in questions expressing impatience (e.g., '你到底想怎样?'), in declarative compliments it functions as 'after all / truly proves to be', highlighting an undeniable positive trait.",
+      "sv": "Medan '到底' kan betyda 'egentligen / vad i hela friden' i otåliga frågor (t.ex. '你到底想怎样?'), fungerar det i påståenden med beröm som 'när allt kommer omkring / det visar sig sannerligen', vilket understryker en positiv egenskap."
+    },
+    "retry_hint": {
+      "en": "Look at the admiring tone and the words '细心妥帖' (thoughtful and proper) that follow.",
+      "sv": "Titta på den beundrande tonen och orden '细心妥帖' (omtänksam och noggrann) som följer."
+    }
+  }
+}

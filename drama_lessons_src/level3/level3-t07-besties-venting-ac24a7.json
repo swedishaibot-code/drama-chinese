@@ -1,0 +1,240 @@
+{
+  "id": "level3-t07-besties-venting-ac24a7",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 7,
+  "topic_slug": "besties-venting",
+  "topic_title": {
+    "zh": "闺蜜/兄弟夜话与吐槽",
+    "en": "Late-Night Venting with Besties"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "52:41",
+    "end_timestamp": "52:57",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 3161,
+    "youtube_end_sec": 3177,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3161s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #07 Late-Night Venting with Besties",
+    "sv": "HSK 4 · Ämne #07 Late-Night Venting with Besties"
+  },
+  "title": {
+    "en": "#07 闺蜜/兄弟夜话与吐槽 · Late-Night Venting with Besties (《雪中春信》)",
+    "sv": "#07 闺蜜/兄弟夜话与吐槽 · Late-Night Venting with Besties (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (52:41–52:57)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (52:41–52:57)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (52:41–52:57) to see how native speakers handle “Late-Night Venting with Besties”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (52:41–52:57) för att höra autentisk kinesiska kring “Late-Night Venting with Besties”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Late-Night Venting with Besties",
+      "sv": "🏮 Kulturanteckning · Late-Night Venting with Besties"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (闺蜜/兄弟夜话与吐槽): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (闺蜜/兄弟夜话与吐槽): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (52:41)",
+        "sv": "Lead A (52:41)"
+      },
+      "gender": "female",
+      "zh": "是七龙珠还是圣斗士",
+      "pinyin": "shì qī lóng zhū hái shì shèng dòu shì",
+      "en": "[Late-Night Venting with Besties] Authentic line at 52:41",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 52:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3161.3,
+      "end_sec": 3163.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (52:45)",
+        "sv": "Lead B (52:45)"
+      },
+      "gender": "male",
+      "zh": "还有他今天中午哪个菜没吃完",
+      "pinyin": "hái yǒu tā jīn tiān zhōng wǔ nǎ ge cài méi chī wán",
+      "en": "[Late-Night Venting with Besties] Authentic line at 52:45",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 52:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3165.07,
+      "end_sec": 3167.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (52:49)",
+        "sv": "Lead A (52:49)"
+      },
+      "gender": "female",
+      "zh": "快回答我嘛",
+      "pinyin": "kuài huí dá wǒ ma",
+      "en": "[Late-Night Venting with Besties] Authentic line at 52:49",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 52:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3169.1,
+      "end_sec": 3170.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (52:52)",
+        "sv": "Lead B (52:52)"
+      },
+      "gender": "male",
+      "zh": "小菊我宁愿回答你10道数学大题",
+      "pinyin": "xiǎo jú wǒ nìng yuàn huí dá nǐ 10 dào shù xué dà tí",
+      "en": "[Late-Night Venting with Besties] Authentic line at 52:52",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 52:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3171.57,
+      "end_sec": 3174.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (52:55)",
+        "sv": "Lead A (52:55)"
+      },
+      "gender": "female",
+      "zh": "也不愿意再听你提一句裴尚轩",
+      "pinyin": "yě bù yuàn yì zài tīng nǐ tí yī jù péi shàng xuān",
+      "en": "[Late-Night Venting with Besties] Authentic line at 52:55",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 52:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3174.77,
+      "end_sec": 3176.7
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "小菊",
+      "pos": "noun",
+      "pinyin": "xiǎo jú",
+      "en": "Xiaoju",
+      "sv": "Xiaoju",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “小菊我宁愿回答你10道数学大题”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “小菊我宁愿回答你10道数学大题”"
+      }
+    },
+    {
+      "word": "句裴",
+      "pos": "expression",
+      "pinyin": "jù péi",
+      "en": "mention of Pei",
+      "sv": "nämna Pei",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “也不愿意再听你提一句裴尚轩”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “也不愿意再听你提一句裴尚轩”"
+      }
+    },
+    {
+      "word": "七龙珠",
+      "pos": "noun",
+      "pinyin": "qī lóng zhū",
+      "en": "Dragon Ball",
+      "sv": "Dragon Ball",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “是七龙珠还是圣斗士”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “是七龙珠还是圣斗士”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=3161s",
+      "start_sec": 3161,
+      "end_sec": 3177
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Late-Night Venting with Besties",
+        "sv": "🏮 Kulturanteckning · Late-Night Venting with Besties"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (闺蜜/兄弟夜话与吐槽): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (闺蜜/兄弟夜话与吐槽): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Late-Night Venting with Besties): You are chatting with a Chinese friend in a similar situation—adapt the key line from 52:41.",
+        "scenario_sv": "Situation 1 (Late-Night Venting with Besties): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 52:41.",
+        "target_pattern": "小菊",
+        "sample_zh": "是七龙珠还是圣斗士",
+        "sample_pinyin": "shì qī lóng zhū hái shì shèng dòu shì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Late-Night Venting with Besties): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Late-Night Venting with Besties): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "七龙珠",
+        "sample_zh": "也不愿意再听你提一句裴尚轩",
+        "sample_pinyin": "yě bù yuàn yì zài tīng nǐ tí yī jù péi shàng xuān"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Late-Night Venting with Besties): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Late-Night Venting with Besties): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “快回答我嘛”",
+        "sv": "A. “快回答我嘛”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “快回答我嘛” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “快回答我嘛” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

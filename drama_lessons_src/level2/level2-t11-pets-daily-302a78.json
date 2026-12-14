@@ -1,0 +1,243 @@
+{
+  "id": "level2-t11-pets-daily-302a78",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 11,
+  "topic_slug": "pets-daily",
+  "topic_title": {
+    "zh": "宠物日常与萌宠互动",
+    "en": "Pets & Cute Animal Interactions"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "160:26",
+    "end_timestamp": "160:43",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 9626,
+    "youtube_end_sec": 9643,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=9626s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #11 Pets & Cute Animal Interactions",
+    "sv": "HSK 2-3 · Ämne #11 Pets & Cute Animal Interactions"
+  },
+  "title": {
+    "en": "#11 宠物日常与萌宠互动 · Pets & Cute Animal Interactions (《丨全能夫人甜又野》)",
+    "sv": "#11 宠物日常与萌宠互动 · Pets & Cute Animal Interactions (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (160:26–160:43)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (160:26–160:43)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (160:26–160:43) to see how native speakers handle “Pets & Cute Animal Interactions”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (160:26–160:43) för att höra autentisk kinesiska kring “Pets & Cute Animal Interactions”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Pets & Cute Animal Interactions",
+      "sv": "🏮 Kulturanteckning · Pets & Cute Animal Interactions"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (宠物日常与萌宠互动): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (宠物日常与萌宠互动): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (160:27)",
+        "sv": "Lead A (160:27)"
+      },
+      "gender": "female",
+      "zh": "萱萱",
+      "pinyin": "xuān xuān",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 160:27",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 160:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 9626.63,
+      "end_sec": 9627.63
+    },
+    {
+      "speaker": {
+        "en": "Lead B (160:30)",
+        "sv": "Lead B (160:30)"
+      },
+      "gender": "male",
+      "zh": "你是狗皮膏药吗",
+      "pinyin": "nǐ shì gǒu pí gāo yào ma",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 160:30",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 160:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 9629.9,
+      "end_sec": 9631.1
+    },
+    {
+      "speaker": {
+        "en": "Lead A (160:32)",
+        "sv": "Lead A (160:32)"
+      },
+      "gender": "female",
+      "zh": "我都跟你说了",
+      "pinyin": "wǒ dōu gēn nǐ shuō le",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 160:32",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 160:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 9632.33,
+      "end_sec": 9633.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (160:33)",
+        "sv": "Lead B (160:33)"
+      },
+      "gender": "male",
+      "zh": "咱们两个已经没关系了",
+      "pinyin": "zán men liǎng gè yǐ jīng méi guān xì le",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 160:33",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 160:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 9633.07,
+      "end_sec": 9634.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (160:36)",
+        "sv": "Lead A (160:36)"
+      },
+      "gender": "female",
+      "zh": "这么死缠烂打的有意思吗",
+      "pinyin": "zhè me sǐ chán làn dǎ dī yǒu yì si ma",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 160:36",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 160:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 9636.27,
+      "end_sec": 9637.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (160:42)",
+        "sv": "Lead B (160:42)"
+      },
+      "gender": "male",
+      "zh": "我给你准备了一些",
+      "pinyin": "wǒ gěi nǐ zhǔn bèi le yī xiē",
+      "en": "[Pets & Cute Animal Interactions] Authentic line at 160:42",
+      "sv": "[Pets & Cute Animal Interactions] Autentisk replik vid 160:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 9641.83,
+      "end_sec": 9642.97
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "狗皮膏药",
+      "pos": "expression",
+      "pinyin": "gǒu pí gāo yào",
+      "en": "Expression (狗皮膏药)",
+      "sv": "Uttryck (狗皮膏药)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你是狗皮膏药吗”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你是狗皮膏药吗”"
+      }
+    },
+    {
+      "word": "死缠",
+      "pos": "expression",
+      "pinyin": "sǐ chán",
+      "en": "Expression (死缠)",
+      "sv": "Uttryck (死缠)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “这么死缠烂打的有意思吗”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “这么死缠烂打的有意思吗”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=9626s",
+      "start_sec": 9626,
+      "end_sec": 9643
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Pets & Cute Animal Interactions",
+        "sv": "🏮 Kulturanteckning · Pets & Cute Animal Interactions"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (宠物日常与萌宠互动): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (宠物日常与萌宠互动): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Pets & Cute Animal Interactions): You are chatting with a Chinese friend in a similar situation—adapt the key line from 160:26.",
+        "scenario_sv": "Situation 1 (Pets & Cute Animal Interactions): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 160:26.",
+        "target_pattern": "狗皮膏药",
+        "sample_zh": "萱萱",
+        "sample_pinyin": "xuān xuān"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Pets & Cute Animal Interactions): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Pets & Cute Animal Interactions): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "死缠",
+        "sample_zh": "我给你准备了一些",
+        "sample_pinyin": "wǒ gěi nǐ zhǔn bèi le yī xiē"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Pets & Cute Animal Interactions): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Pets & Cute Animal Interactions): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “咱们两个已经没关系了”",
+        "sv": "C. “咱们两个已经没关系了”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “咱们两个已经没关系了” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “咱们两个已经没关系了” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

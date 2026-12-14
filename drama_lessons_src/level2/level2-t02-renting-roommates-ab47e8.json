@@ -1,0 +1,282 @@
+{
+  "id": "level2-t02-renting-roommates-ab47e8",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 2,
+  "topic_slug": "renting-roommates",
+  "topic_title": {
+    "zh": "租房、搬家与合租日常",
+    "en": "Renting, Moving & Roommate Life"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "18:44",
+    "end_timestamp": "19:00",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 1124,
+    "youtube_end_sec": 1140,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1124s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #02 Renting, Moving & Roommate Life",
+    "sv": "HSK 2-3 · Ämne #02 Renting, Moving & Roommate Life"
+  },
+  "title": {
+    "en": "#02 租房、搬家与合租日常 · Renting, Moving & Roommate Life (《雪中春信》)",
+    "sv": "#02 租房、搬家与合租日常 · Renting, Moving & Roommate Life (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (18:44–19:00)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (18:44–19:00)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (18:44–19:00) to see how native speakers handle “Renting, Moving & Roommate Life”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (18:44–19:00) för att höra autentisk kinesiska kring “Renting, Moving & Roommate Life”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Renting, Moving & Roommate Life",
+      "sv": "🏮 Kulturanteckning · Renting, Moving & Roommate Life"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (租房、搬家与合租日常): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (租房、搬家与合租日常): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (18:45)",
+        "sv": "Lead A (18:45)"
+      },
+      "gender": "female",
+      "zh": "你不上自习课跑来打扫卫生做什么",
+      "pinyin": "nǐ bù shàng zì xí kè pǎo lái dǎ sǎo wèi shēng zuò shén me",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:45",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1124.53,
+      "end_sec": 1127.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:47)",
+        "sv": "Lead B (18:47)"
+      },
+      "gender": "male",
+      "zh": "我热爱劳动嘛",
+      "pinyin": "wǒ rè ài láo dòng ma",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:47",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1127.3,
+      "end_sec": 1128.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (18:49)",
+        "sv": "Lead A (18:49)"
+      },
+      "gender": "female",
+      "zh": "而且班长大人你是我最好的朋友",
+      "pinyin": "ér qiě bān zhǎng dà rén nǐ shì wǒ zuì hǎo de péng yǒu",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:49",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1129.37,
+      "end_sec": 1131.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:52)",
+        "sv": "Lead B (18:52)"
+      },
+      "gender": "male",
+      "zh": "我卖点力气也是应该的",
+      "pinyin": "wǒ mài diǎn lì qì yě shì yīng gāi de",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:52",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1131.67,
+      "end_sec": 1133.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (18:54)",
+        "sv": "Lead A (18:54)"
+      },
+      "gender": "female",
+      "zh": "这都是第几次了",
+      "pinyin": "zhè dōu shì dì jǐ cì le",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:54",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1133.57,
+      "end_sec": 1135.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:55)",
+        "sv": "Lead B (18:55)"
+      },
+      "gender": "male",
+      "zh": "你这叫助纣为虐知道吗",
+      "pinyin": "nǐ zhè jiào zhù zhòu wéi nüè zhī dào ma",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:55",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1135.0,
+      "end_sec": 1136.9
+    },
+    {
+      "speaker": {
+        "en": "Lead A (18:57)",
+        "sv": "Lead A (18:57)"
+      },
+      "gender": "female",
+      "zh": "这这这这",
+      "pinyin": "zhè zhè zhè zhè",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:57",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1137.3,
+      "end_sec": 1138.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:59)",
+        "sv": "Lead B (18:59)"
+      },
+      "gender": "male",
+      "zh": "这个词我好像没学过",
+      "pinyin": "zhè ge cí wǒ hǎo xiàng méi xué guò",
+      "en": "[Renting, Moving & Roommate Life] Authentic line at 18:59",
+      "sv": "[Renting, Moving & Roommate Life] Autentisk replik vid 18:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1138.53,
+      "end_sec": 1139.97
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "卫生",
+      "pos": "noun",
+      "pinyin": "wèi shēng",
+      "en": "sanitation",
+      "sv": "renlighet",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你不上自习课跑来打扫卫生做什么”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你不上自习课跑来打扫卫生做什么”"
+      }
+    },
+    {
+      "word": "劳动",
+      "pos": "noun",
+      "pinyin": "láo dòng",
+      "en": "manual labor",
+      "sv": "kroppsarbete",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我热爱劳动嘛”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我热爱劳动嘛”"
+      }
+    },
+    {
+      "word": "朋友",
+      "pos": "noun",
+      "pinyin": "péng yǒu",
+      "en": "friend",
+      "sv": "vän",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “而且班长大人你是我最好的朋友”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “而且班长大人你是我最好的朋友”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1124s",
+      "start_sec": 1124,
+      "end_sec": 1140
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Renting, Moving & Roommate Life",
+        "sv": "🏮 Kulturanteckning · Renting, Moving & Roommate Life"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (租房、搬家与合租日常): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (租房、搬家与合租日常): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Renting, Moving & Roommate Life): You are chatting with a Chinese friend in a similar situation—adapt the key line from 18:44.",
+        "scenario_sv": "Situation 1 (Renting, Moving & Roommate Life): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 18:44.",
+        "target_pattern": "卫生",
+        "sample_zh": "你不上自习课跑来打扫卫生做什么",
+        "sample_pinyin": "nǐ bù shàng zì xí kè pǎo lái dǎ sǎo wèi shēng zuò shén me"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Renting, Moving & Roommate Life): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Renting, Moving & Roommate Life): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "朋友",
+        "sample_zh": "这个词我好像没学过",
+        "sample_pinyin": "zhè ge cí wǒ hǎo xiàng méi xué guò"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Renting, Moving & Roommate Life): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Renting, Moving & Roommate Life): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “这都是第几次了”",
+        "sv": "A. “这都是第几次了”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “这都是第几次了” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “这都是第几次了” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

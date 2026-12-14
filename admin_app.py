@@ -549,7 +549,7 @@ elif page == "🎥 剧集索引与生成":
                     interactive_pick=False,
                 )
             sync_paths_to_github([lg.CACHE_ROOT / "drama_index.json"], "batch index dramas")
-            st.success(f"检索完成，本次新增索引 {len(added)} 部剧集。")
+            st.success(f"检索完成，本次新增索引 {added_count} 部剧集。")
 
     with tab_gen:
         store = lg.load_drama_index()

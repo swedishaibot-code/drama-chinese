@@ -1,0 +1,254 @@
+{
+  "id": "level2-t03-hobbies-weekend-a79873",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 3,
+  "topic_slug": "hobbies-weekend",
+  "topic_title": {
+    "zh": "兴趣爱好与周末计划",
+    "en": "Hobbies & Weekend Plans"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "13:48",
+    "end_timestamp": "14:06",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 828,
+    "youtube_end_sec": 846,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=828s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #03 Hobbies & Weekend Plans",
+    "sv": "HSK 2-3 · Ämne #03 Hobbies & Weekend Plans"
+  },
+  "title": {
+    "en": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《雪中春信》)",
+    "sv": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (13:48–14:06)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (13:48–14:06)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (13:48–14:06) to see how native speakers handle “Hobbies & Weekend Plans”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (13:48–14:06) för att höra autentisk kinesiska kring “Hobbies & Weekend Plans”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans",
+      "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (13:48)",
+        "sv": "Lead A (13:48)"
+      },
+      "gender": "female",
+      "zh": "我也许就有机会进一个",
+      "pinyin": "wǒ yě xǔ jiù yǒu jī huì jìn yí gè",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 13:48",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 13:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 828.2,
+      "end_sec": 830.17
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:51)",
+        "sv": "Lead B (13:51)"
+      },
+      "gender": "male",
+      "zh": "就算中场哨响时",
+      "pinyin": "jiù suàn zhōng chǎng shào xiǎng shí",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 13:51",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 13:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 831.17,
+      "end_sec": 833.1
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:53)",
+        "sv": "Lead A (13:53)"
+      },
+      "gender": "female",
+      "zh": "我依然失败",
+      "pinyin": "wǒ yī rán shī bài",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 13:53",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 13:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 833.3,
+      "end_sec": 834.5
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:56)",
+        "sv": "Lead B (13:56)"
+      },
+      "gender": "male",
+      "zh": "但我已经为我喜欢的事业付出了一切",
+      "pinyin": "dàn wǒ yǐ jīng wèi wǒ xǐ huān de shì yè fù chū le yī qiè",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 13:56",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 13:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 835.87,
+      "end_sec": 838.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (14:00)",
+        "sv": "Lead A (14:00)"
+      },
+      "gender": "female",
+      "zh": "所以这都是值得的",
+      "pinyin": "suǒ yǐ zhè dōu shì zhí de de",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 14:00",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 14:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 839.87,
+      "end_sec": 841.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (14:02)",
+        "sv": "Lead B (14:02)"
+      },
+      "gender": "male",
+      "zh": "好好好",
+      "pinyin": "hǎo hǎo hǎo",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 14:02",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 14:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 841.67,
+      "end_sec": 846.1
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "业付",
+      "pos": "expression",
+      "pinyin": "yè fù",
+      "en": "give for a career",
+      "sv": "ge för karriären",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “但我已经为我喜欢的事业付出了一切”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “但我已经为我喜欢的事业付出了一切”"
+      }
+    },
+    {
+      "word": "值得",
+      "pos": "expression",
+      "pinyin": "zhí de",
+      "en": "worth it",
+      "sv": "värt det",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “所以这都是值得的”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “所以这都是值得的”"
+      }
+    },
+    {
+      "word": "哨响时",
+      "pos": "expression",
+      "pinyin": "shào xiǎng shí",
+      "en": "when the whistle blows",
+      "sv": "när visselpipan ljuder",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “就算中场哨响时”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “就算中场哨响时”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=828s",
+      "start_sec": 828,
+      "end_sec": 846
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans",
+        "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Hobbies & Weekend Plans): You are chatting with a Chinese friend in a similar situation—adapt the key line from 13:48.",
+        "scenario_sv": "Situation 1 (Hobbies & Weekend Plans): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 13:48.",
+        "target_pattern": "业付",
+        "sample_zh": "我也许就有机会进一个",
+        "sample_pinyin": "wǒ yě xǔ jiù yǒu jī huì jìn yí gè"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Hobbies & Weekend Plans): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Hobbies & Weekend Plans): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "哨响时",
+        "sample_zh": "好好好",
+        "sample_pinyin": "hǎo hǎo hǎo"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “我也许就有机会进一个”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “我也许就有机会进一个”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “就算中场哨响时”",
+        "sv": "B. “就算中场哨响时”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “我也许就有机会进一个”, the reply is “就算中场哨响时”.",
+      "sv": "Precis! Direkt efter “我也许就有机会进一个” kommer svaret “就算中场哨响时”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “我也许就有机会进一个” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “我也许就有机会进一个” i ljudklippet."
+    }
+  }
+}

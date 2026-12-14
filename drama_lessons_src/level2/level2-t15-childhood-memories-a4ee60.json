@@ -1,0 +1,240 @@
+{
+  "id": "level2-t15-childhood-memories-a4ee60",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 15,
+  "topic_slug": "childhood-memories",
+  "topic_title": {
+    "zh": "回忆过去与童年趣事",
+    "en": "Memories & Childhood Stories"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "12:00",
+    "end_timestamp": "12:16",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 720,
+    "youtube_end_sec": 736,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=720s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #15 Memories & Childhood Stories",
+    "sv": "HSK 2-3 · Ämne #15 Memories & Childhood Stories"
+  },
+  "title": {
+    "en": "Unearthing the Past: Shadows of Family Duty",
+    "sv": "Att gräva upp det förflutna: Familjepliktens skuggor"
+  },
+  "subtitle": {
+    "en": "How characters recount family history and justify past actions using idiomatic reflections",
+    "sv": "Hur karaktärer återger familjehistoria och motiverar dåtida handlingar genom idiomatiska reflektioner"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "A somber reflection unfolds as the speaker recounts a pivotal turning point in family history—how long-buried decisions made decades ago resurfaced to trigger an unexpected imperial crisis.",
+    "sv": "En dämpad tillbakablick utspelar sig när talaren berättar om en avgörande vändpunkt i familjens historia – hur länge begravda beslut från förr dök upp till ytan och utlöste en oväntad kris."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "Invoking the Past: 'Old Affairs' and Duty in Chinese Storytelling",
+      "sv": "Att åberopa det förflutna: Gamla historier och pliktkänsla"
+    },
+    "body": {
+      "en": "In Chinese narrative tradition, dredging up 'old affairs' (陈年旧事) is a common plot catalyst where forgotten deeds return to test the younger generation. Notice the famous Confucian aphorism '在其位，谋其政' (zài qí wèi, móu qí zhèng)—meaning 'in one's position, one must fulfill one's duties.' Even in everyday modern Chinese, this phrase is widely used to defend someone's professional decisions: they weren't being malicious; they were simply doing what their job required.",
+      "sv": "Inom kinesisk berättartradition är det att gräva upp 'gamla historier' (陈年旧事) en klassisk intrigkatalysator där glömda gärningar återvänder för att pröva den yngre generationen. Lägg märke till det kända konfucianistiska uttrycket '在其位，谋其政' (zài qí wèi, móu qí zhèng) – 'på sin post sköter man sitt ämbete'. Än idag används detta uttryck i vardagligt tal för att försvara någons professionella agerande: personen menade inget illa, utan gjorde bara vad rollen krävde."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Male Lead",
+        "sv": "Manlig huvudroll"
+      },
+      "gender": "male",
+      "zh": "没想到",
+      "pinyin": "méi xiǎng dào",
+      "en": "Who would have thought...",
+      "sv": "Vem hade kunnat ana...",
+      "acting_cue": "sighing quietly, laden with heavy nostalgia and regret",
+      "start_sec": 720.44,
+      "end_sec": 721.44
+    },
+    {
+      "speaker": {
+        "en": "Male Lead",
+        "sv": "Manlig huvudroll"
+      },
+      "gender": "male",
+      "zh": "有人将此陈年旧事翻了出来",
+      "pinyin": "yǒu rén jiāng cǐ chén nián jiù shì fān le chū lái",
+      "en": "...that someone would dredge up this long-buried matter.",
+      "sv": "...att någon skulle gräva upp denna gamla historia.",
+      "acting_cue": "frowning with subdued bitterness",
+      "start_sec": 722.72,
+      "end_sec": 726.28
+    },
+    {
+      "speaker": {
+        "en": "Male Lead",
+        "sv": "Manlig huvudroll"
+      },
+      "gender": "male",
+      "zh": "今上 震怒",
+      "pinyin": "jīn shàng   zhèn nù",
+      "en": "The Emperor was utterly enraged.",
+      "sv": "Kejsaren blev rasande.",
+      "acting_cue": "pausing solemnly to emphasize the gravity",
+      "start_sec": 727.76,
+      "end_sec": 730.6
+    },
+    {
+      "speaker": {
+        "en": "Male Lead",
+        "sv": "Manlig huvudroll"
+      },
+      "gender": "male",
+      "zh": "在其位 谋其政",
+      "pinyin": "zài qí wèi   móu qí zhèng",
+      "en": "A official must do his duty in his post.",
+      "sv": "I sin ställning måste man sköta sitt ämbete.",
+      "acting_cue": "speaking firmly, defending a family member's integrity",
+      "start_sec": 732.32,
+      "end_sec": 734.36
+    },
+    {
+      "speaker": {
+        "en": "Male Lead",
+        "sv": "Manlig huvudroll"
+      },
+      "gender": "male",
+      "zh": "祖父当年谏言撤藩",
+      "pinyin": "zǔ fù dāng nián jiàn yán chè fān",
+      "en": "Back then, my grandfather was simply advising the crown to abolish the feudatories.",
+      "sv": "På den tiden rådde min farfar bara kronan att avskaffa feodalvasallerna.",
+      "acting_cue": "explaining earnestly with respect toward his elder",
+      "start_sec": 734.68,
+      "end_sec": 736.24
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "陈年旧事",
+      "pos": "noun",
+      "pinyin": "chén nián jiù shì",
+      "en": "old past events; long-buried matter",
+      "sv": "gammal historia; sedan länge svunnen händelse",
+      "note": {
+        "en": "A four-character nominal phrase combining '陈年' (aged/old) and '旧事' (past matter). Often implies old memories or secrets that have been forgotten until stirred up again.",
+        "sv": "En fyrateckens nominalfras som kombinerar '陈年' (gammal/mogen) och '旧事' (dåtida händelse). Syftar ofta på gamla minnen eller hemligheter som legat begravda länge."
+      }
+    },
+    {
+      "word": "祖父",
+      "pos": "noun",
+      "pinyin": "zǔ fù",
+      "en": "grandfather (paternal)",
+      "sv": "farfar",
+      "note": {
+        "en": "The formal, written, and dignified noun for paternal grandfather, equivalent to the modern colloquial '爷爷' (yéye).",
+        "sv": "Ett formellt och mer traditionellt substantiv för farfar, motsvarande det moderna talspråkliga '爷爷' (yéye)."
+      }
+    },
+    {
+      "word": "当年",
+      "pos": "noun",
+      "pinyin": "dāng nián",
+      "en": "Core Memories & Childhood Stories noun",
+      "sv": "Nyckelord (Memories & Childhood Stories)",
+      "note": {
+        "en": "Topic [Memories & Childhood Stories] usage in line: “祖父当年谏言撤藩”",
+        "sv": "Ämne [Memories & Childhood Stories] i repliken: “祖父当年谏言撤藩”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=720s",
+      "start_sec": 720,
+      "end_sec": 736
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "Invoking the Past: 'Old Affairs' and Duty in Chinese Storytelling",
+        "sv": "Att åberopa det förflutna: Gamla historier och pliktkänsla"
+      },
+      "body": {
+        "en": "In Chinese narrative tradition, dredging up 'old affairs' (陈年旧事) is a common plot catalyst where forgotten deeds return to test the younger generation. Notice the famous Confucian aphorism '在其位，谋其政' (zài qí wèi, móu qí zhèng)—meaning 'in one's position, one must fulfill one's duties.' Even in everyday modern Chinese, this phrase is widely used to defend someone's professional decisions: they weren't being malicious; they were simply doing what their job required.",
+        "sv": "Inom kinesisk berättartradition är det att gräva upp 'gamla historier' (陈年旧事) en klassisk intrigkatalysator där glömda gärningar återvänder för att pröva den yngre generationen. Lägg märke till det kända konfucianistiska uttrycket '在其位，谋其政' (zài qí wèi, móu qí zhèng) – 'på sin post sköter man sitt ämbete'. Än idag används detta uttryck i vardagligt tal för att försvara någons professionella agerande: personen menade inget illa, utan gjorde bara vad rollen krävde."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "You are sharing a childhood memory with a close friend and express surprise that someone remembered an obscure event from years ago.",
+        "scenario_sv": "Du delar ett barndomsminne med en nära vän och uttrycker förvåning över att någon kom ihåg en obskyr händelse från förr.",
+        "target_pattern": "没想到... 翻了出来",
+        "sample_zh": "真没想到，他们居然还记得这桩陈年旧事！",
+        "sample_pinyin": "Zhēn méi xiǎngdào, tāmen jūrán hái jìdé zhè zhuāng chénnián jiùshì!"
+      },
+      {
+        "scenario_en": "At work, you explain to a colleague that someone made a tough decision simply because their role demanded it.",
+        "scenario_sv": "På jobbet förklarar du för en kollega att någon fattade ett tufft beslut helt enkelt för att rollen krävde det.",
+        "target_pattern": "在其位 谋其政",
+        "sample_zh": "别怪他了，在其位谋其政，他当时也是没办法。",
+        "sample_pinyin": "Bié guài tā le, zài qí wèi móu qí zhèng, tā dāngshí yě shì méi bànfǎ."
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Why does the speaker recite the proverb '在其位，谋其政' (zài qí wèi, móu qí zhèng) when recounting his grandfather's past actions?",
+      "sv": "Varför citerar talaren ordspråket '在其位，谋其政' (zài qí wèi, móu qí zhèng) när han berättar om sin farfars tidigare handlingar?"
+    },
+    "options": [
+      {
+        "en": "He is admitting that his grandfather overstepped his authority out of personal ambition.",
+        "sv": "Han medger att hans farfar överskred sina befogenheter av personlig ambition."
+      },
+      {
+        "en": "He is defending his grandfather, explaining that his petition was merely doing his lawful duty as a minister.",
+        "sv": "Han försvarar sin farfar och förklarar att rådet bara var att fullgöra sin officiella plikt som ämbetsman."
+      },
+      {
+        "en": "He is complaining that his grandfather refused to share power with other imperial officials.",
+        "sv": "Han klagar över att hans farfar vägrade dela makten med andra kejserliga ämbetsmän."
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "The classical phrase '在其位，谋其政' means 'in one's post, one attends to one's responsibilities.' The speaker uses it to justify his grandfather's controversial advice as professional duty rather than malicious insubordination.",
+      "sv": "Det klassiska uttrycket '在其位，谋其政' betyder 'på sin post sköter man sina plikter'. Talaren använder det för att motivera sin farfars kontroversiella råd som professionell plikt snarare än upproriskhet."
+    },
+    "retry_hint": {
+      "en": "Look closely at the phrase '在其位' (in one's position) and consider whether the speaker is defending or blaming his grandfather.",
+      "sv": "Titta noga på frasen '在其位' (i sin ställning) och fundera på om talaren försvarar eller kritiserar sin farfar."
+    }
+  }
+}

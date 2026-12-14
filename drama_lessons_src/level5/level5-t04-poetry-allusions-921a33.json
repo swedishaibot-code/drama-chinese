@@ -1,0 +1,296 @@
+{
+  "id": "level5-t04-poetry-allusions-921a33",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 4,
+  "topic_slug": "poetry-allusions",
+  "topic_title": {
+    "zh": "诗词歌赋在台词中的化用",
+    "en": "Poetry & Literary Allusions in Dialogue"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "73:32",
+    "end_timestamp": "73:49",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 4412,
+    "youtube_end_sec": 4429,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4412s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #04 Poetry & Literary Allusions in Dialogue",
+    "sv": "HSK 6+ · Ämne #04 Poetry & Literary Allusions in Dialogue"
+  },
+  "title": {
+    "en": "#04 诗词歌赋在台词中的化用 · Poetry & Literary Allusions in Dialogue (《雪中春信》)",
+    "sv": "#04 诗词歌赋在台词中的化用 · Poetry & Literary Allusions in Dialogue (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (73:32–73:49)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (73:32–73:49)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (73:32–73:49) to see how native speakers handle “Poetry & Literary Allusions in Dialogue”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (73:32–73:49) för att höra autentisk kinesiska kring “Poetry & Literary Allusions in Dialogue”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Poetry & Literary Allusions in Dialogue",
+      "sv": "🏮 Kulturanteckning · Poetry & Literary Allusions in Dialogue"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (诗词歌赋在台词中的化用): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (诗词歌赋在台词中的化用): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (73:33)",
+        "sv": "Lead A (73:33)"
+      },
+      "gender": "female",
+      "zh": "对了我可以问你一个问题吗",
+      "pinyin": "duì le wǒ kě yǐ wèn nǐ yí gè wèn tí ma",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:33",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4412.6,
+      "end_sec": 4415.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (73:36)",
+        "sv": "Lead B (73:36)"
+      },
+      "gender": "male",
+      "zh": "说",
+      "pinyin": "shuō",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:36",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4415.53,
+      "end_sec": 4416.53
+    },
+    {
+      "speaker": {
+        "en": "Lead A (73:36)",
+        "sv": "Lead A (73:36)"
+      },
+      "gender": "female",
+      "zh": "其实啦啦队那些拉横幅啊",
+      "pinyin": "qí shí la la duì nà xiē lā héng fú a",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:36",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4416.37,
+      "end_sec": 4418.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (73:39)",
+        "sv": "Lead B (73:39)"
+      },
+      "gender": "male",
+      "zh": "买水之类的事情",
+      "pinyin": "mǎi shuǐ zhī lèi de shì qíng",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:39",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4418.97,
+      "end_sec": 4420.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (73:40)",
+        "sv": "Lead A (73:40)"
+      },
+      "gender": "female",
+      "zh": "以前都是王诗晓做的",
+      "pinyin": "yǐ qián dōu shì wáng shī xiǎo zuò de",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:40",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4420.3,
+      "end_sec": 4421.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (73:42)",
+        "sv": "Lead B (73:42)"
+      },
+      "gender": "male",
+      "zh": "我只不过是最近才接手而已",
+      "pinyin": "wǒ zhǐ bù guò shì zuì jìn cái jiē shǒu ér yǐ",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:42",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4422.1,
+      "end_sec": 4424.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (73:45)",
+        "sv": "Lead A (73:45)"
+      },
+      "gender": "female",
+      "zh": "而且做值日的事",
+      "pinyin": "ér qiě zuò zhí rì de shì",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:45",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4424.53,
+      "end_sec": 4426.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (73:46)",
+        "sv": "Lead B (73:46)"
+      },
+      "gender": "male",
+      "zh": "我也才帮你做了4次",
+      "pinyin": "wǒ yě cái bāng nǐ zuò le 4 cì",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:46",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4426.3,
+      "end_sec": 4427.6
+    },
+    {
+      "speaker": {
+        "en": "Lead A (73:48)",
+        "sv": "Lead A (73:48)"
+      },
+      "gender": "female",
+      "zh": "还差一次呢",
+      "pinyin": "hái chà yī cì ne",
+      "en": "[Poetry & Literary Allusions in Dialogue] Authentic line at 73:48",
+      "sv": "[Poetry & Literary Allusions in Dialogue] Autentisk replik vid 73:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4427.6,
+      "end_sec": 4428.73
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "值日",
+      "pos": "noun",
+      "pinyin": "zhí rì",
+      "en": "cleaning duty",
+      "sv": "ordningspass",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “而且做值日的事”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “而且做值日的事”"
+      }
+    },
+    {
+      "word": "横幅",
+      "pos": "noun",
+      "pinyin": "héng fú",
+      "en": "banner",
+      "sv": "banderoll",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “其实啦啦队那些拉横幅啊”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “其实啦啦队那些拉横幅啊”"
+      }
+    },
+    {
+      "word": "接手",
+      "pos": "expression",
+      "pinyin": "jiē shǒu",
+      "en": "take over",
+      "sv": "ta över",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我只不过是最近才接手而已”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我只不过是最近才接手而已”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=4412s",
+      "start_sec": 4412,
+      "end_sec": 4429
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Poetry & Literary Allusions in Dialogue",
+        "sv": "🏮 Kulturanteckning · Poetry & Literary Allusions in Dialogue"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (诗词歌赋在台词中的化用): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (诗词歌赋在台词中的化用): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Poetry & Literary Allusions in Dialogue): You are chatting with a Chinese friend in a similar situation—adapt the key line from 73:32.",
+        "scenario_sv": "Situation 1 (Poetry & Literary Allusions in Dialogue): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 73:32.",
+        "target_pattern": "值日",
+        "sample_zh": "对了我可以问你一个问题吗",
+        "sample_pinyin": "duì le wǒ kě yǐ wèn nǐ yí gè wèn tí ma"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Poetry & Literary Allusions in Dialogue): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Poetry & Literary Allusions in Dialogue): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "接手",
+        "sample_zh": "还差一次呢",
+        "sample_pinyin": "hái chà yī cì ne"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Poetry & Literary Allusions in Dialogue): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Poetry & Literary Allusions in Dialogue): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “以前都是王诗晓做的”",
+        "sv": "A. “以前都是王诗晓做的”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “以前都是王诗晓做的” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “以前都是王诗晓做的” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "id": "level2-t15-childhood-memories-8be2b9",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 15,
+  "topic_slug": "childhood-memories",
+  "topic_title": {
+    "zh": "回忆过去与童年趣事",
+    "en": "Memories & Childhood Stories"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "21:39",
+    "end_timestamp": "21:54",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1299,
+    "youtube_end_sec": 1314,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1299s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #15 Memories & Childhood Stories",
+    "sv": "HSK 2-3 · Ämne #15 Memories & Childhood Stories"
+  },
+  "title": {
+    "en": "#15 回忆过去与童年趣事 · Memories & Childhood Stories (《River of No Return》)",
+    "sv": "#15 回忆过去与童年趣事 · Memories & Childhood Stories (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (21:39–21:54)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (21:39–21:54)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (21:39–21:54) to see how native speakers handle “Memories & Childhood Stories”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (21:39–21:54) för att höra autentisk kinesiska kring “Memories & Childhood Stories”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Memories & Childhood Stories",
+      "sv": "🏮 Kulturanteckning · Memories & Childhood Stories"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (回忆过去与童年趣事): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (回忆过去与童年趣事): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (21:39)",
+        "sv": "Lead A (21:39)"
+      },
+      "gender": "female",
+      "zh": "其實我跟吳不平一直覺得",
+      "pinyin": "qí shí wǒ gēn wú bù píng yì zhí jué dé",
+      "en": "[Memories & Childhood Stories] Authentic line at 21:39",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 21:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1299.36,
+      "end_sec": 1301.48
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:42)",
+        "sv": "Lead B (21:42)"
+      },
+      "gender": "male",
+      "zh": "以前那些事",
+      "pinyin": "yǐ qián nà xiē shì",
+      "en": "[Memories & Childhood Stories] Authentic line at 21:42",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 21:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1302.06,
+      "end_sec": 1303.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (21:44)",
+        "sv": "Lead A (21:44)"
+      },
+      "gender": "female",
+      "zh": "你忘了也挺好的",
+      "pinyin": "nǐ wàng le yě tǐng hǎo de",
+      "en": "[Memories & Childhood Stories] Authentic line at 21:44",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 21:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1303.5,
+      "end_sec": 1304.72
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:46)",
+        "sv": "Lead B (21:46)"
+      },
+      "gender": "male",
+      "zh": "在金陵城快快樂樂的",
+      "pinyin": "zài jīn líng chéng kuài kuài lè lè de",
+      "en": "[Memories & Childhood Stories] Authentic line at 21:46",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 21:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1306.08,
+      "end_sec": 1308.36
+    },
+    {
+      "speaker": {
+        "en": "Lead A (21:49)",
+        "sv": "Lead A (21:49)"
+      },
+      "gender": "female",
+      "zh": "就算一輩子做篾篙子",
+      "pinyin": "jiù suàn yī bèi zi zuò miè gāo zi",
+      "en": "[Memories & Childhood Stories] Authentic line at 21:49",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 21:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1309.32,
+      "end_sec": 1310.68
+    },
+    {
+      "speaker": {
+        "en": "Lead B (21:51)",
+        "sv": "Lead B (21:51)"
+      },
+      "gender": "male",
+      "zh": "也沒什麼不好",
+      "pinyin": "yě méi shén me bù hǎo",
+      "en": "[Memories & Childhood Stories] Authentic line at 21:51",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 21:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1310.68,
+      "end_sec": 1311.84
+    },
+    {
+      "speaker": {
+        "en": "Lead A (21:53)",
+        "sv": "Lead A (21:53)"
+      },
+      "gender": "female",
+      "zh": "至少還活著",
+      "pinyin": "zhì shǎo hái huó zhù",
+      "en": "[Memories & Childhood Stories] Authentic line at 21:53",
+      "sv": "[Memories & Childhood Stories] Autentisk replik vid 21:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1313.4,
+      "end_sec": 1314.48
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "覺得",
+      "pos": "expression",
+      "pinyin": "jué dé",
+      "en": "to think / to feel",
+      "sv": "att tycka / att anse",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “其實我跟吳不平一直覺得”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “其實我跟吳不平一直覺得”"
+      }
+    },
+    {
+      "word": "輩子",
+      "pos": "noun",
+      "pinyin": "bèi zi",
+      "en": "lifetime",
+      "sv": "livstid",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “就算一輩子做篾篙子”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “就算一輩子做篾篙子”"
+      }
+    },
+    {
+      "word": "金陵城",
+      "pos": "noun",
+      "pinyin": "jīn líng chéng",
+      "en": "Jinling City",
+      "sv": "staden Jinling",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “在金陵城快快樂樂的”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “在金陵城快快樂樂的”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1299s",
+      "start_sec": 1299,
+      "end_sec": 1314
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Memories & Childhood Stories",
+        "sv": "🏮 Kulturanteckning · Memories & Childhood Stories"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (回忆过去与童年趣事): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (回忆过去与童年趣事): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Memories & Childhood Stories): You are chatting with a Chinese friend in a similar situation—adapt the key line from 21:39.",
+        "scenario_sv": "Situation 1 (Memories & Childhood Stories): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 21:39.",
+        "target_pattern": "覺得",
+        "sample_zh": "其實我跟吳不平一直覺得",
+        "sample_pinyin": "qí shí wǒ gēn wú bù píng yì zhí jué dé"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Memories & Childhood Stories): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Memories & Childhood Stories): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "金陵城",
+        "sample_zh": "至少還活著",
+        "sample_pinyin": "zhì shǎo hái huó zhù"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Memories & Childhood Stories): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Memories & Childhood Stories): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “在金陵城快快樂樂的”",
+        "sv": "C. “在金陵城快快樂樂的”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “在金陵城快快樂樂的” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “在金陵城快快樂樂的” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

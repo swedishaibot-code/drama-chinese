@@ -1,0 +1,1037 @@
+{
+  "你好": {
+    "en": "hello / hi",
+    "sv": "hej",
+    "pos": "noun_or_expr"
+  },
+  "认识": {
+    "en": "to know / to meet",
+    "sv": "känna / träffa",
+    "pos": "verb_or_phrase"
+  },
+  "同学": {
+    "en": "classmate / schoolmate",
+    "sv": "klasskamrat",
+    "pos": "noun_or_expr"
+  },
+  "好久不见": {
+    "en": "long time no see",
+    "sv": "länge sedan sist",
+    "pos": "noun_or_expr"
+  },
+  "谢谢": {
+    "en": "thank you",
+    "sv": "tack",
+    "pos": "noun_or_expr"
+  },
+  "不客气": {
+    "en": "you're welcome",
+    "sv": "varsågod",
+    "pos": "noun_or_expr"
+  },
+  "对不起": {
+    "en": "I'm sorry",
+    "sv": "förlåt",
+    "pos": "noun_or_expr"
+  },
+  "没关系": {
+    "en": "it's okay / never mind",
+    "sv": "det gör inget",
+    "pos": "noun_or_expr"
+  },
+  "不好意思": {
+    "en": "excuse me / embarrassed / sorry",
+    "sv": "ursäkta / generad",
+    "pos": "noun_or_expr"
+  },
+  "抱歉": {
+    "en": "apologies / sorry",
+    "sv": "beklagar / ursäkta",
+    "pos": "noun_or_expr"
+  },
+  "开心": {
+    "en": "happy / joyful",
+    "sv": "glad",
+    "pos": "noun_or_expr"
+  },
+  "生气": {
+    "en": "angry / upset",
+    "sv": "arg",
+    "pos": "noun_or_expr"
+  },
+  "难过": {
+    "en": "sad / upset",
+    "sv": "ledsen",
+    "pos": "noun_or_expr"
+  },
+  "害怕": {
+    "en": "afraid / scared",
+    "sv": "rädd",
+    "pos": "noun_or_expr"
+  },
+  "买单": {
+    "en": "pay the bill / check please",
+    "sv": "betala notan",
+    "pos": "verb_or_phrase"
+  },
+  "菜单": {
+    "en": "menu",
+    "sv": "meny",
+    "pos": "noun_or_expr"
+  },
+  "点菜": {
+    "en": "order food",
+    "sv": "beställa mat",
+    "pos": "verb_or_phrase"
+  },
+  "奶茶": {
+    "en": "milk tea / bubble tea",
+    "sv": "mjölkte",
+    "pos": "noun_or_expr"
+  },
+  "咖啡": {
+    "en": "coffee",
+    "sv": "kaffe",
+    "pos": "noun_or_expr"
+  },
+  "请客": {
+    "en": "treat someone (pay for the meal/drinks)",
+    "sv": "bjuda på mat/dryck",
+    "pos": "noun_or_expr"
+  },
+  "没错": {
+    "en": "that's right / exactly",
+    "sv": "precis / stämmer",
+    "pos": "noun_or_expr"
+  },
+  "没问题": {
+    "en": "no problem",
+    "sv": "inga problem",
+    "pos": "noun_or_expr"
+  },
+  "明天见": {
+    "en": "see you tomorrow",
+    "sv": "vi ses imorgon",
+    "pos": "noun_or_expr"
+  },
+  "等一下": {
+    "en": "wait a moment",
+    "sv": "vänta lite",
+    "pos": "noun_or_expr"
+  },
+  "打车": {
+    "en": "take a taxi / hail a ride",
+    "sv": "ta en taxi",
+    "pos": "verb_or_phrase"
+  },
+  "多少钱": {
+    "en": "how much does it cost",
+    "sv": "hur mycket kostar det",
+    "pos": "noun_or_expr"
+  },
+  "便宜": {
+    "en": "cheap / inexpensive",
+    "sv": "billig",
+    "pos": "noun_or_expr"
+  },
+  "多喝热水": {
+    "en": "drink more hot water",
+    "sv": "drick mer varmt vatten",
+    "pos": "verb_or_phrase"
+  },
+  "感冒": {
+    "en": "catch a cold",
+    "sv": "bli förkyld",
+    "pos": "noun_or_expr"
+  },
+  "发烧": {
+    "en": "have a fever",
+    "sv": "ha feber",
+    "pos": "verb_or_phrase"
+  },
+  "微信": {
+    "en": "WeChat",
+    "sv": "WeChat",
+    "pos": "noun_or_expr"
+  },
+  "厉害": {
+    "en": "awesome / impressive",
+    "sv": "grym / imponerande",
+    "pos": "noun_or_expr"
+  },
+  "一路平安": {
+    "en": "have a safe trip",
+    "sv": "trevlig resa",
+    "pos": "verb_or_phrase"
+  },
+  "加油": {
+    "en": "keep it up / you got this",
+    "sv": "kämpa på",
+    "pos": "noun_or_expr"
+  },
+  "天气": {
+    "en": "weather",
+    "sv": "väder",
+    "pos": "noun_or_expr"
+  },
+  "外套": {
+    "en": "coat / jacket",
+    "sv": "jacka",
+    "pos": "noun_or_expr"
+  },
+  "房租": {
+    "en": "rent (for housing)",
+    "sv": "hyra",
+    "pos": "noun_or_expr"
+  },
+  "室友": {
+    "en": "roommate",
+    "sv": "rumskompis",
+    "pos": "noun_or_expr"
+  },
+  "搬家": {
+    "en": "move house",
+    "sv": "flytta",
+    "pos": "noun_or_expr"
+  },
+  "合租": {
+    "en": "share an apartment",
+    "sv": "dela lägenhet",
+    "pos": "noun_or_expr"
+  },
+  "追剧": {
+    "en": "binge-watch dramas",
+    "sv": "sträckkolla serier",
+    "pos": "noun_or_expr"
+  },
+  "逛街": {
+    "en": "go shopping / window-shopping",
+    "sv": "gå på stan",
+    "pos": "verb_or_phrase"
+  },
+  "周末": {
+    "en": "weekend",
+    "sv": "helg",
+    "pos": "noun_or_expr"
+  },
+  "高峰": {
+    "en": "rush hour / peak",
+    "sv": "rusningstid",
+    "pos": "noun_or_expr"
+  },
+  "堵车": {
+    "en": "traffic jam",
+    "sv": "trafikstockning",
+    "pos": "noun_or_expr"
+  },
+  "迟到": {
+    "en": "be late",
+    "sv": "komma för sent",
+    "pos": "verb_or_phrase"
+  },
+  "挂号": {
+    "en": "register at a hospital/clinic",
+    "sv": "skriva in sig på sjukhus",
+    "pos": "noun_or_expr"
+  },
+  "快递": {
+    "en": "express delivery / parcel",
+    "sv": "expressleverans / paket",
+    "pos": "noun_or_expr"
+  },
+  "外卖": {
+    "en": "food delivery / takeout",
+    "sv": "hämtmat / hemkörning",
+    "pos": "noun_or_expr"
+  },
+  "退货": {
+    "en": "return a purchase",
+    "sv": "returnera en vara",
+    "pos": "noun_or_expr"
+  },
+  "素颜": {
+    "en": "without makeup / bare-faced",
+    "sv": "osminkad",
+    "pos": "noun_or_expr"
+  },
+  "减肥": {
+    "en": "lose weight / go on a diet",
+    "sv": "banta / gå ner i vikt",
+    "pos": "verb_or_phrase"
+  },
+  "害羞": {
+    "en": "shy / bashful",
+    "sv": "blyg",
+    "pos": "noun_or_expr"
+  },
+  "心跳": {
+    "en": "heartbeat",
+    "sv": "hjärtslag",
+    "pos": "noun_or_expr"
+  },
+  "心动": {
+    "en": "heart-fluttering / be smitten",
+    "sv": "få hjärtat att slå snabbare",
+    "pos": "noun_or_expr"
+  },
+  "在一起": {
+    "en": "be together (as a couple)",
+    "sv": "vara tillsammans",
+    "pos": "verb_or_phrase"
+  },
+  "脱单": {
+    "en": "leave singlehood / find a partner",
+    "sv": "bli tillsammans med någon",
+    "pos": "noun_or_expr"
+  },
+  "干杯": {
+    "en": "cheers / bottom's up",
+    "sv": "skål",
+    "pos": "noun_or_expr"
+  },
+  "聚会": {
+    "en": "gathering / party",
+    "sv": "träff / fest",
+    "pos": "noun_or_expr"
+  },
+  "朋友圈": {
+    "en": "WeChat Moments (social feed)",
+    "sv": "WeChat Moments",
+    "pos": "noun_or_expr"
+  },
+  "纠结": {
+    "en": "feel conflicted / agonize over a choice",
+    "sv": "vela / ha beslutsångest",
+    "pos": "verb_or_phrase"
+  },
+  "小时候": {
+    "en": "in childhood / when one was young",
+    "sv": "när man var liten",
+    "pos": "noun_or_expr"
+  },
+  "怀念": {
+    "en": "miss / cherish memories of",
+    "sv": "sakna / minnas med värme",
+    "pos": "noun_or_expr"
+  },
+  "简历": {
+    "en": "resume / CV",
+    "sv": "CV / meritförteckning",
+    "pos": "noun_or_expr"
+  },
+  "面试": {
+    "en": "job interview",
+    "sv": "anställningsintervju",
+    "pos": "noun_or_expr"
+  },
+  "竞争力": {
+    "en": "competitiveness",
+    "sv": "konkurrenskraft",
+    "pos": "noun_or_expr"
+  },
+  "试用期": {
+    "en": "probation period",
+    "sv": "provanställning",
+    "pos": "noun_or_expr"
+  },
+  "方案": {
+    "en": "proposal / plan / solution",
+    "sv": "förslag / plan",
+    "pos": "noun_or_expr"
+  },
+  "加班": {
+    "en": "work overtime",
+    "sv": "jobba övertid",
+    "pos": "noun_or_expr"
+  },
+  "摸鱼": {
+    "en": "slack off at work",
+    "sv": "maska på jobbet",
+    "pos": "noun_or_expr"
+  },
+  "甩锅": {
+    "en": "shift blame onto others",
+    "sv": "skylla ifrån sig",
+    "pos": "noun_or_expr"
+  },
+  "汇报": {
+    "en": "report to a superior",
+    "sv": "rapportera",
+    "pos": "noun_or_expr"
+  },
+  "黑锅": {
+    "en": "unfair blame / scapegoat",
+    "sv": "orättvis skuld",
+    "pos": "noun_or_expr"
+  },
+  "冷静": {
+    "en": "calm down / cool-headed",
+    "sv": "lugna ner sig",
+    "pos": "noun_or_expr"
+  },
+  "吵架": {
+    "en": "quarrel / have an argument",
+    "sv": "bråka",
+    "pos": "noun_or_expr"
+  },
+  "前任": {
+    "en": "ex-partner",
+    "sv": "ex",
+    "pos": "noun_or_expr"
+  },
+  "放下": {
+    "en": "let go (emotionally)",
+    "sv": "släppa taget",
+    "pos": "verb_or_phrase"
+  },
+  "催婚": {
+    "en": "urge someone to get married",
+    "sv": "pressa att gifta sig",
+    "pos": "noun_or_expr"
+  },
+  "代沟": {
+    "en": "generation gap",
+    "sv": "generationsklyfta",
+    "pos": "noun_or_expr"
+  },
+  "倾诉": {
+    "en": "pour one's heart out / confide",
+    "sv": "öppna sitt hjärta",
+    "pos": "noun_or_expr"
+  },
+  "义气": {
+    "en": "personal loyalty / brotherhood",
+    "sv": "lojalitet",
+    "pos": "noun_or_expr"
+  },
+  "改天": {
+    "en": "another day (often a polite brush-off)",
+    "sv": "en annan dag",
+    "pos": "noun_or_expr"
+  },
+  "哪里哪里": {
+    "en": "you flatter me / not at all",
+    "sv": "åh, inte alls",
+    "pos": "noun_or_expr"
+  },
+  "听我解释": {
+    "en": "listen to my explanation",
+    "sv": "lyssna på min förklaring",
+    "pos": "noun_or_expr"
+  },
+  "误会": {
+    "en": "misunderstand / misunderstanding",
+    "sv": "missförstånd",
+    "pos": "noun_or_expr"
+  },
+  "眼见为实": {
+    "en": "seeing is believing",
+    "sv": "att se är att tro",
+    "pos": "noun_or_expr"
+  },
+  "真相": {
+    "en": "the truth",
+    "sv": "sanningen",
+    "pos": "noun_or_expr"
+  },
+  "失望": {
+    "en": "disappointed / disappointment",
+    "sv": "besviken",
+    "pos": "noun_or_expr"
+  },
+  "心寒": {
+    "en": "bitterly disappointed / chilled to the heart",
+    "sv": "djupt besviken",
+    "pos": "noun_or_expr"
+  },
+  "忍无可忍": {
+    "en": "reach the limit of one's patience",
+    "sv": "tålamodet är slut",
+    "pos": "noun_or_expr"
+  },
+  "吃瓜": {
+    "en": "follow gossip / watch drama unfold",
+    "sv": "följa skvaller",
+    "pos": "noun_or_expr"
+  },
+  "热搜": {
+    "en": "trending search topic",
+    "sv": "trendande ämne",
+    "pos": "noun_or_expr"
+  },
+  "人设": {
+    "en": "public persona / character image",
+    "sv": "offentlig image",
+    "pos": "noun_or_expr"
+  },
+  "真香": {
+    "en": "eating one's own words (ending up loving what one rejected)",
+    "sv": "ändra sig och älska det man först avvisade",
+    "pos": "noun_or_expr"
+  },
+  "熬夜": {
+    "en": "stay up late",
+    "sv": "vara uppe sent",
+    "pos": "verb_or_phrase"
+  },
+  "养生": {
+    "en": "health preservation / wellness",
+    "sv": "hälsovård",
+    "pos": "noun_or_expr"
+  },
+  "自律": {
+    "en": "self-discipline",
+    "sv": "självdisciplin",
+    "pos": "noun_or_expr"
+  },
+  "性价比": {
+    "en": "cost-performance ratio / value for money",
+    "sv": "prisvärdhet",
+    "pos": "noun_or_expr"
+  },
+  "顺其自然": {
+    "en": "let nature take its course",
+    "sv": "låta det ha sin gång",
+    "pos": "verb_or_phrase"
+  },
+  "公子": {
+    "en": "young master / milord",
+    "sv": "unge herre",
+    "pos": "noun_or_expr"
+  },
+  "姑娘": {
+    "en": "young lady / miss",
+    "sv": "unga dam",
+    "pos": "noun_or_expr"
+  },
+  "在下": {
+    "en": "I (humble form in historical dramas)",
+    "sv": "jag (ödmjuk form)",
+    "pos": "noun_or_expr"
+  },
+  "告辞": {
+    "en": "take one's leave / farewell",
+    "sv": "ta farväl",
+    "pos": "verb_or_phrase"
+  },
+  "请安": {
+    "en": "pay respects to an elder/superior",
+    "sv": "hälsa vördnadsfullt",
+    "pos": "verb_or_phrase"
+  },
+  "客官": {
+    "en": "dear guest / sir (traditional innkeeper address)",
+    "sv": "ärade gäst",
+    "pos": "noun_or_expr"
+  },
+  "银子": {
+    "en": "silver taels / money (historical)",
+    "sv": "silver / pengar",
+    "pos": "noun_or_expr"
+  },
+  "江湖": {
+    "en": "jianghu (the martial arts / itinerant world)",
+    "sv": "jianghu (kampsportsvärlden)",
+    "pos": "noun_or_expr"
+  },
+  "掌柜": {
+    "en": "shopkeeper / innkeeper",
+    "sv": "värdshusvärd / handlare",
+    "pos": "noun_or_expr"
+  },
+  "纸包不住火": {
+    "en": "paper cannot wrap fire (the truth will out)",
+    "sv": "sanningen kommer alltid fram",
+    "pos": "noun_or_expr"
+  },
+  "哑巴吃黄连": {
+    "en": "suffer in silence without being able to complain",
+    "sv": "lida i tystnad",
+    "pos": "verb_or_phrase"
+  },
+  "莫名奇妙": {
+    "en": "baffling / inexplicable",
+    "sv": "obegriplig / märklig",
+    "pos": "noun_or_expr"
+  },
+  "理所当然": {
+    "en": "take for granted / as a matter of course",
+    "sv": "självklar",
+    "pos": "verb_or_phrase"
+  },
+  "哭笑不得": {
+    "en": "not know whether to laugh or cry",
+    "sv": "varken veta om man ska skratta eller gråta",
+    "pos": "noun_or_expr"
+  },
+  "不可思议": {
+    "en": "unbelievable / inconceivable",
+    "sv": "otrolig",
+    "pos": "noun_or_expr"
+  },
+  "双赢": {
+    "en": "win-win",
+    "sv": "vinn-vinn",
+    "pos": "noun_or_expr"
+  },
+  "底线": {
+    "en": "bottom line / red line",
+    "sv": "smärtgräns / röd linje",
+    "pos": "noun_or_expr"
+  },
+  "合作愉快": {
+    "en": "pleasure doing business with you",
+    "sv": "trevligt samarbete",
+    "pos": "noun_or_expr"
+  },
+  "线索": {
+    "en": "clue / lead",
+    "sv": "ledtråd",
+    "pos": "noun_or_expr"
+  },
+  "动机": {
+    "en": "motive",
+    "sv": "motiv",
+    "pos": "noun_or_expr"
+  },
+  "证据": {
+    "en": "evidence / proof",
+    "sv": "bevis",
+    "pos": "noun_or_expr"
+  },
+  "安全感": {
+    "en": "sense of security",
+    "sv": "trygghetskänsla",
+    "pos": "noun_or_expr"
+  },
+  "原生家庭": {
+    "en": "family of origin",
+    "sv": "ursprungsfamilj",
+    "pos": "noun_or_expr"
+  },
+  "柴米油盐": {
+    "en": "daily necessities / mundane realities of married life",
+    "sv": "vardagens måsten",
+    "pos": "noun_or_expr"
+  },
+  "门当户对": {
+    "en": "well-matched in social and economic status",
+    "sv": "jämbördig bakgrund",
+    "pos": "noun_or_expr"
+  },
+  "起跑线": {
+    "en": "starting line",
+    "sv": "startlinje",
+    "pos": "noun_or_expr"
+  },
+  "躺平": {
+    "en": "lie flat (opt out of the rat race)",
+    "sv": "lägga sig platt / hoppa av ekorrhjulet",
+    "pos": "noun_or_expr"
+  },
+  "内卷": {
+    "en": "involution (hyper-competitive rat race)",
+    "sv": "hyperkonkurrens / ekorrhjul",
+    "pos": "noun_or_expr"
+  },
+  "清者自清": {
+    "en": "the innocent need no defense",
+    "sv": "den oskyldige behöver inget försvar",
+    "pos": "noun_or_expr"
+  },
+  "将计就计": {
+    "en": "turn someone's trick against them",
+    "sv": "vända någons plan emot dem",
+    "pos": "verb_or_phrase"
+  },
+  "随机应变": {
+    "en": "adapt to changing circumstances",
+    "sv": "anpassa sig efter läget",
+    "pos": "noun_or_expr"
+  },
+  "面子": {
+    "en": "face / dignity / social standing",
+    "sv": "anseende / heder",
+    "pos": "noun_or_expr"
+  },
+  "人情": {
+    "en": "human touch / social favor & reciprocity",
+    "sv": "mänsklig hänsyn / gentjänst",
+    "pos": "noun_or_expr"
+  },
+  "初心": {
+    "en": "original aspiration / initial intention",
+    "sv": "ursprunglig avsikt",
+    "pos": "noun_or_expr"
+  },
+  "朝堂": {
+    "en": "imperial court",
+    "sv": "kejserliga hovet",
+    "pos": "noun_or_expr"
+  },
+  "站队": {
+    "en": "take sides (in a power struggle)",
+    "sv": "välja sida",
+    "pos": "verb_or_phrase"
+  },
+  "制衡": {
+    "en": "checks and balances / counterbalance",
+    "sv": "maktbalans",
+    "pos": "noun_or_expr"
+  },
+  "借刀杀人": {
+    "en": "murder with a borrowed knife (harm via a third party)",
+    "sv": "skada någon genom en tredje part",
+    "pos": "noun_or_expr"
+  },
+  "明哲保身": {
+    "en": "play it safe to protect oneself",
+    "sv": "hålla sig undan för att skydda sig själv",
+    "pos": "noun_or_expr"
+  },
+  "陛下": {
+    "en": "Your Majesty",
+    "sv": "Ers Majestät",
+    "pos": "noun_or_expr"
+  },
+  "殿下": {
+    "en": "Your Royal Highness",
+    "sv": "Ers Kungliga Höghet",
+    "pos": "noun_or_expr"
+  },
+  "娘娘": {
+    "en": "Your Highness / Imperial Consort",
+    "sv": "Ers Höghet",
+    "pos": "noun_or_expr"
+  },
+  "本宫": {
+    "en": "I / We (used by an empress or high-ranking consort)",
+    "sv": "jag (kejserlig gemål)",
+    "pos": "noun_or_expr"
+  },
+  "敲打": {
+    "en": "give a veiled warning",
+    "sv": "ge en förtäckt varning",
+    "pos": "noun_or_expr"
+  },
+  "步步为营": {
+    "en": "advance cautiously step by step",
+    "sv": "gå försiktigt fram steg för steg",
+    "pos": "verb_or_phrase"
+  },
+  "分寸": {
+    "en": "sense of propriety / measured restraint",
+    "sv": "måttfullhet / omdöme",
+    "pos": "noun_or_expr"
+  },
+  "岂有此理": {
+    "en": "outrageous / preposterous",
+    "sv": "upprörande / orimligt",
+    "pos": "noun_or_expr"
+  },
+  "足矣": {
+    "en": "that is enough / suffices",
+    "sv": "det räcker gott",
+    "pos": "noun_or_expr"
+  },
+  "渡劫": {
+    "en": "undergo a heavenly tribulation (xianxia)",
+    "sv": "genomgå en himmelsk prövning",
+    "pos": "verb_or_phrase"
+  },
+  "因果": {
+    "en": "karma / cause and effect",
+    "sv": "karma / orsak och verkan",
+    "pos": "noun_or_expr"
+  },
+  "执念": {
+    "en": "obsession / deep-seated attachment",
+    "sv": "besatthet / fasthållande",
+    "pos": "noun_or_expr"
+  },
+  "苍生": {
+    "en": "the common people / all living beings",
+    "sv": "alla levande varelser",
+    "pos": "noun_or_expr"
+  },
+  "天命": {
+    "en": "Mandate of Heaven / destiny",
+    "sv": "himlens vilja / öde",
+    "pos": "noun_or_expr"
+  },
+  "身不由己": {
+    "en": "involuntarily / having no control over one's fate",
+    "sv": "utlämnad åt omständigheterna",
+    "pos": "noun_or_expr"
+  },
+  "侠义": {
+    "en": "chivalry and justice",
+    "sv": "ridderlighet och rättvisa",
+    "pos": "noun_or_expr"
+  },
+  "社稷": {
+    "en": "the state / country",
+    "sv": "riket / staten",
+    "pos": "noun_or_expr"
+  },
+  "反客为主": {
+    "en": "turn from guest into host (seize the initiative)",
+    "sv": "ta över initiativet",
+    "pos": "verb_or_phrase"
+  },
+  "以退为进": {
+    "en": "retreat in order to advance",
+    "sv": "backa för att vinna mark",
+    "pos": "verb_or_phrase"
+  },
+  "水至清则无鱼": {
+    "en": "water too pure holds no fish (excessive strictness alienates people)",
+    "sv": "alltför stränga krav stöter bort folk",
+    "pos": "noun_or_expr"
+  },
+  "体面": {
+    "en": "dignity / decency / face",
+    "sv": "värdighet / anseende",
+    "pos": "noun_or_expr"
+  },
+  "宿命": {
+    "en": "predestined fate",
+    "sv": "förutbestämt öde",
+    "pos": "noun_or_expr"
+  },
+  "调理": {
+    "en": "recuperate / regulate body balance (TCM)",
+    "sv": "återställa balansen i kroppen",
+    "pos": "noun_or_expr"
+  },
+  "气血": {
+    "en": "qi and blood (vital energy in TCM)",
+    "sv": "qi och blod (livsenergi)",
+    "pos": "noun_or_expr"
+  },
+  "服化道": {
+    "en": "costumes, makeup, and props (production design)",
+    "sv": "kostym, smink och rekvisita",
+    "pos": "noun_or_expr"
+  },
+  "terms": [
+    "detective",
+    "sexual abuse",
+    "sex scandal",
+    "domestic abuse",
+    "sexual violence",
+    "domestic violence",
+    "criminal",
+    "sex trafficking",
+    "interrogation",
+    "district attorney",
+    "courtroom",
+    "assistant district attorney",
+    "sex crime",
+    "sexual assault",
+    "sex trade",
+    "sex slavery",
+    "sex offender",
+    "criminal justice system",
+    "suspicious",
+    "dark",
+    "police procedural",
+    "gritty",
+    "comedian",
+    "mission",
+    "game",
+    "race",
+    "variety show",
+    "pop culture",
+    "talk show",
+    "live",
+    "navy",
+    "marine corps",
+    "u.s. navy",
+    "naval officer",
+    "medical examiner",
+    "ex-marine",
+    "criminal investigation",
+    "veteran",
+    "virginia",
+    "crime investigation",
+    "special agent",
+    "pet",
+    "nuclear power plant",
+    "chaos",
+    "middle class",
+    "cartoon",
+    "satire",
+    "friends",
+    "parody",
+    "dysfunctional family",
+    "school",
+    "adult humor",
+    "social satire",
+    "family",
+    "family conflict",
+    "adult animation",
+    "sitcom",
+    "kids",
+    "city",
+    "farce",
+    "animation",
+    "adventures",
+    "hilarious",
+    "comedy",
+    "donuts",
+    "late-night show",
+    "new york city",
+    "celebrity",
+    "audience",
+    "monster",
+    "small town",
+    "indiana, usa",
+    "experiment",
+    "halloween",
+    "friendship",
+    "supernatural",
+    "coming of age",
+    "parallel world",
+    "super power",
+    "government conspiracy",
+    "teen drama",
+    "1980s",
+    "supernatural horror",
+    "teen horror",
+    "horror",
+    "depressing",
+    "sarcasm",
+    "interview",
+    "politics",
+    "political satire",
+    "irreverent",
+    "informative",
+    "news",
+    "current affairs",
+    "gadget",
+    "time travel",
+    "elementary school",
+    "remake",
+    "slice of life",
+    "based on manga",
+    "robot",
+    "anime",
+    "animal robot",
+    "post-apocalyptic future",
+    "gore",
+    "undead",
+    "survival",
+    "zombie",
+    "based on graphic novel",
+    "afrikaans",
+    "hospital",
+    "soap",
+    "drama",
+    "police",
+    "lawyer",
+    "homicide detective",
+    "criminal law",
+    "legal drama",
+    "anthology",
+    "romance",
+    "telenovela",
+    "music",
+    "teenager",
+    "comforting",
+    "germany",
+    "hotel",
+    "mountain",
+    "europe",
+    "love",
+    "Running Man",
+    "安迪·科恩的现场观察",
+    "辛普森一家",
+    "哆啦A梦",
+    "比勒陀利亚医院",
+    "好时光坏时光",
+    "假面骑士",
+    "artificial intelligence (a.i.)",
+    "cyborg",
+    "martial arts",
+    "hero",
+    "secret organization",
+    "villain",
+    "biker",
+    "superhero",
+    "tribe",
+    "conspiracy",
+    "swordsman",
+    "memory loss",
+    "impostor",
+    "motorcycle",
+    "masked superhero",
+    "supervillain",
+    "mysterious death",
+    "masked villain",
+    "death of hero",
+    "superhero teamup",
+    "mysterious disappearance",
+    "henshin heroes",
+    "friends to enemies",
+    "tokusatsu",
+    "evil dad",
+    "WWE Raw",
+    "superstar",
+    "sports entertainment",
+    "competitive",
+    "professional wrestling",
+    "黄金渔场之明星电台",
+    "加冕街",
+    "northern england",
+    "community",
+    "british pub",
+    "manchester",
+    "soap opera",
+    "樱桃小丸子",
+    "classmate",
+    "nostalgic",
+    "shoujo",
+    "elementary school student",
+    "shizuoka, japan",
+    "认识的哥哥",
+    "classroom",
+    "lighthearted",
+    "明天属于我们",
+    "police officer",
+    "wonder",
+    "东区人",
+    "london, england",
+    "east end of london",
+    "cockneys",
+    "east london",
+    "如此大的太阳",
+    "exuberant",
+    "抢答",
+    "game show",
+    "quiz",
+    "jeopardy",
+    "trivia",
+    "matter of fact",
+    "芝麻街",
+    "puppet",
+    "educational",
+    "edutainment",
+    "muppets",
+    "一切从这里开始",
+    "名侦探柯南",
+    "japan",
+    "secret identity",
+    "cop",
+    "whodunit",
+    "vexed",
+    "shounen",
+    "japanese high school",
+    "age change",
+    "gang solves mysteries",
+    "deduction",
+    "adventure",
+    "惊人的星期六",
+    "k-pop"
+  ]
+}

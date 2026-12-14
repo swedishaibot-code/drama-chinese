@@ -1,0 +1,268 @@
+{
+  "id": "level4-t02-jianghu-slang-b8c612",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 2,
+  "topic_slug": "jianghu-slang",
+  "topic_title": {
+    "zh": "古装日常与江湖黑话",
+    "en": "Ancient Daily Life & Jianghu Slang"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "43:54",
+    "end_timestamp": "44:10",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 2634,
+    "youtube_end_sec": 2650,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2634s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #02 Ancient Daily Life & Jianghu Slang",
+    "sv": "HSK 5 · Ämne #02 Ancient Daily Life & Jianghu Slang"
+  },
+  "title": {
+    "en": "#02 古装日常与江湖黑话 · Ancient Daily Life & Jianghu Slang (《雪中春信》)",
+    "sv": "#02 古装日常与江湖黑话 · Ancient Daily Life & Jianghu Slang (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (43:54–44:10)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (43:54–44:10)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (43:54–44:10) to see how native speakers handle “Ancient Daily Life & Jianghu Slang”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (43:54–44:10) för att höra autentisk kinesiska kring “Ancient Daily Life & Jianghu Slang”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Ancient Daily Life & Jianghu Slang",
+      "sv": "🏮 Kulturanteckning · Ancient Daily Life & Jianghu Slang"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装日常与江湖黑话): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装日常与江湖黑话): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (43:55)",
+        "sv": "Lead A (43:55)"
+      },
+      "gender": "female",
+      "zh": "我巴不得老天爷赶紧把这妖孽收了",
+      "pinyin": "wǒ bā bù dé lǎo tiān yé gǎn jǐn bǎ zhè yāo niè shōu le",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 43:55",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 43:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2634.67,
+      "end_sec": 2637.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (43:58)",
+        "sv": "Lead B (43:58)"
+      },
+      "gender": "male",
+      "zh": "真是身在福中不知福",
+      "pinyin": "zhēn shì shēn zài fú zhōng bù zhī fú",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 43:58",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 43:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2638.0,
+      "end_sec": 2639.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (44:00)",
+        "sv": "Lead A (44:00)"
+      },
+      "gender": "female",
+      "zh": "你不知道全校有多少女生",
+      "pinyin": "nǐ bù zhī dào quán xiào yǒu duō shǎo nǚ shēng",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 44:00",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 44:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2640.13,
+      "end_sec": 2641.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (44:02)",
+        "sv": "Lead B (44:02)"
+      },
+      "gender": "male",
+      "zh": "做梦都想跟裴渊渊同桌吗",
+      "pinyin": "zuò mèng dōu xiǎng gēn péi yuān yuān tóng zhuō ma",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 44:02",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 44:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2641.77,
+      "end_sec": 2643.5
+    },
+    {
+      "speaker": {
+        "en": "Lead A (44:04)",
+        "sv": "Lead A (44:04)"
+      },
+      "gender": "female",
+      "zh": "那一定是她们最可怕的噩梦",
+      "pinyin": "nà yí dìng shì tā men zuì kě pà de è mèng",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 44:04",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 44:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2644.2,
+      "end_sec": 2646.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (44:08)",
+        "sv": "Lead B (44:08)"
+      },
+      "gender": "male",
+      "zh": "算了算了",
+      "pinyin": "suàn le suàn le",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 44:08",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 44:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2648.47,
+      "end_sec": 2649.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (44:09)",
+        "sv": "Lead A (44:09)"
+      },
+      "gender": "female",
+      "zh": "我真的是说不过你",
+      "pinyin": "wǒ zhēn de shì shuō bù guò nǐ",
+      "en": "[Ancient Daily Life & Jianghu Slang] Authentic line at 44:09",
+      "sv": "[Ancient Daily Life & Jianghu Slang] Autentisk replik vid 44:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2649.07,
+      "end_sec": 2650.47
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "得老天爷",
+      "pos": "noun",
+      "pinyin": "dé lǎo tiān yé",
+      "en": "God / Heaven",
+      "sv": "Gud / himlen",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我巴不得老天爷赶紧把这妖孽收了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我巴不得老天爷赶紧把这妖孽收了”"
+      }
+    },
+    {
+      "word": "女生",
+      "pos": "noun",
+      "pinyin": "nǚ shēng",
+      "en": "girls / female students",
+      "sv": "tjejer / skolflickor",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你不知道全校有多少女生”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你不知道全校有多少女生”"
+      }
+    },
+    {
+      "word": "噩梦",
+      "pos": "noun",
+      "pinyin": "è mèng",
+      "en": "nightmare",
+      "sv": "mardröm",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “那一定是她们最可怕的噩梦”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “那一定是她们最可怕的噩梦”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2634s",
+      "start_sec": 2634,
+      "end_sec": 2650
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Ancient Daily Life & Jianghu Slang",
+        "sv": "🏮 Kulturanteckning · Ancient Daily Life & Jianghu Slang"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装日常与江湖黑话): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装日常与江湖黑话): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Ancient Daily Life & Jianghu Slang): You are chatting with a Chinese friend in a similar situation—adapt the key line from 43:54.",
+        "scenario_sv": "Situation 1 (Ancient Daily Life & Jianghu Slang): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 43:54.",
+        "target_pattern": "得老天爷",
+        "sample_zh": "我巴不得老天爷赶紧把这妖孽收了",
+        "sample_pinyin": "wǒ bā bù dé lǎo tiān yé gǎn jǐn bǎ zhè yāo niè shōu le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Ancient Daily Life & Jianghu Slang): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Ancient Daily Life & Jianghu Slang): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "噩梦",
+        "sample_zh": "我真的是说不过你",
+        "sample_pinyin": "wǒ zhēn de shì shuō bù guò nǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Ancient Daily Life & Jianghu Slang): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Ancient Daily Life & Jianghu Slang): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “做梦都想跟裴渊渊同桌吗”",
+        "sv": "A. “做梦都想跟裴渊渊同桌吗”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “做梦都想跟裴渊渊同桌吗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “做梦都想跟裴渊渊同桌吗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

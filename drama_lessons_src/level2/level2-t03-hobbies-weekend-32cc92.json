@@ -1,0 +1,215 @@
+{
+  "id": "level2-t03-hobbies-weekend-32cc92",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 3,
+  "topic_slug": "hobbies-weekend",
+  "topic_title": {
+    "zh": "兴趣爱好与周末计划",
+    "en": "Hobbies & Weekend Plans"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "25:09",
+    "end_timestamp": "25:26",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 1509,
+    "youtube_end_sec": 1526,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1509s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #03 Hobbies & Weekend Plans",
+    "sv": "HSK 2-3 · Ämne #03 Hobbies & Weekend Plans"
+  },
+  "title": {
+    "en": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《蓝色风车》)",
+    "sv": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (25:09–25:26)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (25:09–25:26)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (25:09–25:26) to see how native speakers handle “Hobbies & Weekend Plans”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (25:09–25:26) för att höra autentisk kinesiska kring “Hobbies & Weekend Plans”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans",
+      "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (25:10)",
+        "sv": "Lead A (25:10)"
+      },
+      "gender": "female",
+      "zh": "齐步走",
+      "pinyin": "qí bù zǒu",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 25:10",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 25:10",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1509.77,
+      "end_sec": 1511.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (25:12)",
+        "sv": "Lead B (25:12)"
+      },
+      "gender": "male",
+      "zh": "一二一一二一",
+      "pinyin": "yī èr yī yī èr yī",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 25:12",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 25:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1512.0,
+      "end_sec": 1515.57
+    },
+    {
+      "speaker": {
+        "en": "Lead A (25:16)",
+        "sv": "Lead A (25:16)"
+      },
+      "gender": "female",
+      "zh": "一二三四",
+      "pinyin": "yī èr sān sì",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 25:16",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 25:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1516.33,
+      "end_sec": 1521.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (25:22)",
+        "sv": "Lead B (25:22)"
+      },
+      "gender": "male",
+      "zh": "五六七八",
+      "pinyin": "wǔ liù qī bā",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 25:22",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 25:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1521.6,
+      "end_sec": 1525.87
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "五六七八",
+      "pos": "expression",
+      "pinyin": "wǔ liù qī bā",
+      "en": "Expression (五六七八)",
+      "sv": "Uttryck (五六七八)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “五六七八”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “五六七八”"
+      }
+    },
+    {
+      "word": "二三四",
+      "pos": "expression",
+      "pinyin": "èr sān sì",
+      "en": "Expression (二三四)",
+      "sv": "Uttryck (二三四)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “一二三四”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “一二三四”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1509s",
+      "start_sec": 1509,
+      "end_sec": 1526
+    },
+    "step2_script_breakdown": {
+      "line_count": 4,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans",
+        "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Hobbies & Weekend Plans): You are chatting with a Chinese friend in a similar situation—adapt the key line from 25:09.",
+        "scenario_sv": "Situation 1 (Hobbies & Weekend Plans): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 25:09.",
+        "target_pattern": "五六七八",
+        "sample_zh": "齐步走",
+        "sample_pinyin": "qí bù zǒu"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Hobbies & Weekend Plans): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Hobbies & Weekend Plans): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "二三四",
+        "sample_zh": "五六七八",
+        "sample_pinyin": "wǔ liù qī bā"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “齐步走”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “齐步走”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “一二一一二一”",
+        "sv": "A. “一二一一二一”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “齐步走”, the reply is “一二一一二一”.",
+      "sv": "Precis! Direkt efter “齐步走” kommer svaret “一二一一二一”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “齐步走” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “齐步走” i ljudklippet."
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "id": "level1-t05-ordering-food-945b38",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 5,
+  "topic_slug": "ordering-food",
+  "topic_title": {
+    "zh": "点餐与吃货用语",
+    "en": "Ordering Food & Foodie Phrases"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "海王许子诠飞机搭讪漂亮白领唐",
+      "sv": "海王许子诠飞机搭讪漂亮白领唐"
+    },
+    "title_zh": "海王许子诠飞机搭讪漂亮白领唐",
+    "episode": 1,
+    "timestamp": "49:08",
+    "end_timestamp": "49:24",
+    "youtube_video_id": "9UlOeShMxv4",
+    "youtube_start_sec": 2948,
+    "youtube_end_sec": 2964,
+    "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=2948s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20EP01",
+    "source_video_title": "【MULTI SUB】EP1 ✈️海王许子诠飞机搭讪漂亮白领唐影😎｜#装腔启示录 Fake It Till You Make It｜#蔡文静 #韩东君 极限互撩 ｜MangoTV Monsoon"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #05 Ordering Food & Foodie Phrases",
+    "sv": "HSK 1 · Ämne #05 Ordering Food & Foodie Phrases"
+  },
+  "title": {
+    "en": "#05 点餐与吃货用语 · Ordering Food & Foodie Phrases (《海王许子诠飞机搭讪漂亮白领唐》)",
+    "sv": "#05 点餐与吃货用语 · Ordering Food & Foodie Phrases (《海王许子诠飞机搭讪漂亮白领唐》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (49:08–49:24)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (49:08–49:24)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《海王许子诠飞机搭讪漂亮白领唐》 EP01 (49:08–49:24) to see how native speakers handle “Ordering Food & Foodie Phrases”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《海王许子诠飞机搭讪漂亮白领唐》 avsnitt 01 (49:08–49:24) för att höra autentisk kinesiska kring “Ordering Food & Foodie Phrases”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Ordering Food & Foodie Phrases",
+      "sv": "🏮 Kulturanteckning · Ordering Food & Foodie Phrases"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (点餐与吃货用语): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (点餐与吃货用语): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (49:09)",
+        "sv": "Lead A (49:09)"
+      },
+      "gender": "female",
+      "zh": "你清楚吗",
+      "pinyin": "nǐ qīng chǔ ma",
+      "en": "Richard Green Energy wants to go public Are you clear",
+      "sv": "Richard Green Energy vill börsnoteras. Är du med?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2948.82,
+      "end_sec": 2949.82
+    },
+    {
+      "speaker": {
+        "en": "Lead B (49:11)",
+        "sv": "Lead B (49:11)"
+      },
+      "gender": "male",
+      "zh": "之前怎么没查出来",
+      "pinyin": "zhī qián zěn me méi chá chū lái",
+      "en": "Are you clear Why didn't you find out before",
+      "sv": "Är det klart för dig? Varför fick du inte reda på det tidigare?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2950.6,
+      "end_sec": 2951.96
+    },
+    {
+      "speaker": {
+        "en": "Lead A (49:13)",
+        "sv": "Lead A (49:13)"
+      },
+      "gender": "female",
+      "zh": "我也是刚知道",
+      "pinyin": "wǒ yě shì gāng zhī dào",
+      "en": "Why didn't you find out before I just found out, too",
+      "sv": "Varför fick du inte reda på det innan jag fick reda på det?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2953.44,
+      "end_sec": 2954.52
+    },
+    {
+      "speaker": {
+        "en": "Lead B (49:18)",
+        "sv": "Lead B (49:18)"
+      },
+      "gender": "male",
+      "zh": "跟万国的人联系上了吗",
+      "pinyin": "gēn wàn guó de rén lián xì shàng le ma",
+      "en": "Have you got in touch with people from all over the world",
+      "sv": "Har du kommit i kontakt med människor från hela världen",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2957.88,
+      "end_sec": 2959.44
+    },
+    {
+      "speaker": {
+        "en": "Lead A (49:22)",
+        "sv": "Lead A (49:22)"
+      },
+      "gender": "female",
+      "zh": "万国的董秘",
+      "pinyin": "wàn guó de dǒng mì",
+      "en": "Secretary of the Nations",
+      "sv": "Sekreterare för nationerna",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2961.68,
+      "end_sec": 2962.68
+    },
+    {
+      "speaker": {
+        "en": "Lead B (49:23)",
+        "sv": "Lead B (49:23)"
+      },
+      "gender": "male",
+      "zh": "我会尽快联系",
+      "pinyin": "wǒ huì jǐn kuài lián xì",
+      "en": "Secretary of the Nations I'll contact you as soon as possible",
+      "sv": "Sekreterare för Nationerna Jag kommer att kontakta dig så snart som möjligt",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2963.04,
+      "end_sec": 2964.04
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "清楚",
+      "pos": "noun",
+      "pinyin": "qīng chǔ",
+      "en": "Clear",
+      "sv": "Rensa",
+      "note": {
+        "en": "Key expression in《海王许子诠飞机搭讪漂亮白领唐》EP01: “你清楚吗”",
+        "sv": "Nyckeluttryck i《海王许子诠飞机搭讪漂亮白领唐》avs.01: “你清楚吗”"
+      }
+    },
+    {
+      "word": "万国",
+      "pos": "noun",
+      "pinyin": "wàn guó",
+      "en": "Totto Land",
+      "sv": "Totto Land",
+      "note": {
+        "en": "Key expression in《海王许子诠飞机搭讪漂亮白领唐》EP01: “跟万国的人联系上了吗”",
+        "sv": "Nyckeluttryck i《海王许子诠飞机搭讪漂亮白领唐》avs.01: “跟万国的人联系上了吗”"
+      }
+    },
+    {
+      "word": "董秘",
+      "pos": "noun",
+      "pinyin": "dǒng mì",
+      "en": "Secretary of the Board",
+      "sv": "Styrelsens sekreterare",
+      "note": {
+        "en": "Key expression in《海王许子诠飞机搭讪漂亮白领唐》EP01: “万国的董秘”",
+        "sv": "Nyckeluttryck i《海王许子诠飞机搭讪漂亮白领唐》avs.01: “万国的董秘”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=2948s",
+      "start_sec": 2948,
+      "end_sec": 2964
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Ordering Food & Foodie Phrases",
+        "sv": "🏮 Kulturanteckning · Ordering Food & Foodie Phrases"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (点餐与吃货用语): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (点餐与吃货用语): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Ordering Food & Foodie Phrases): You are chatting with a Chinese friend in a similar situation—adapt the key line from 49:08.",
+        "scenario_sv": "Situation 1 (Ordering Food & Foodie Phrases): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 49:08.",
+        "target_pattern": "清楚",
+        "sample_zh": "你清楚吗",
+        "sample_pinyin": "nǐ qīng chǔ ma"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Ordering Food & Foodie Phrases): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Ordering Food & Foodie Phrases): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "董秘",
+        "sample_zh": "我会尽快联系",
+        "sample_pinyin": "wǒ huì jǐn kuài lián xì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Cloze Fill-in (Ordering Food & Foodie Phrases): Choose the missing key expression to complete this line from《海王许子诠飞机搭讪漂亮白领唐》: “你____吗”",
+      "sv": "Lucktext (Ordering Food & Foodie Phrases): Välj rätt nyckeluttryck som saknas i repliken ur《海王许子诠飞机搭讪漂亮白领唐》: “你____吗”"
+    },
+    "options": [
+      {
+        "en": "A. “清楚” (qīng chǔ)",
+        "sv": "A. “清楚” (qīng chǔ)"
+      },
+      {
+        "en": "B. “世子” (shì zi)",
+        "sv": "B. “世子” (shì zi)"
+      },
+      {
+        "en": "C. “红颜” (hóng yán)",
+        "sv": "C. “红颜” (hóng yán)"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Spot on! The complete line is “你清楚吗” — “清楚” (qīng chǔ) fits the exact tone and meaning here.",
+      "sv": "Mitt i prick! Hela repliken är “你清楚吗” — “清楚” (qīng chǔ) ger rätt ton och betydelse."
+    },
+    "retry_hint": {
+      "en": "Check the dialogue script and Key Expressions to see which word completes “你____吗”.",
+      "sv": "Kolla dialogmanuset och Viktiga uttryck för att se vilket ord som passar i “你____吗”."
+    }
+  }
+}

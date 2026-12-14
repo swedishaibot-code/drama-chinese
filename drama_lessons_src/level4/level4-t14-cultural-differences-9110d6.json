@@ -1,0 +1,206 @@
+{
+  "id": "level4-t14-cultural-differences-9110d6",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 14,
+  "topic_slug": "cultural-differences",
+  "topic_title": {
+    "zh": "文化差异与中西碰撞",
+    "en": "Cultural Differences & East-West Nuances"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "31:49",
+    "end_timestamp": "32:05",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 1909,
+    "youtube_end_sec": 1925,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=1909s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #14 Cultural Differences & East-West Nuances",
+    "sv": "HSK 5 · Ämne #14 Cultural Differences & East-West Nuances"
+  },
+  "title": {
+    "en": "#14 文化差异与中西碰撞 · Cultural Differences & East-West Nuances (《丨全能夫人甜又野》)",
+    "sv": "#14 文化差异与中西碰撞 · Cultural Differences & East-West Nuances (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (31:49–32:05)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (31:49–32:05)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (31:49–32:05) to see how native speakers handle “Cultural Differences & East-West Nuances”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (31:49–32:05) för att höra autentisk kinesiska kring “Cultural Differences & East-West Nuances”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Cultural Differences & East-West Nuances",
+      "sv": "🏮 Kulturanteckning · Cultural Differences & East-West Nuances"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (文化差异与中西碰撞): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (文化差异与中西碰撞): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (31:50)",
+        "sv": "Lead A (31:50)"
+      },
+      "gender": "female",
+      "zh": "你不会是在外面",
+      "pinyin": "nǐ bú huì shì zài wài miàn",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 31:50",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 31:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1909.77,
+      "end_sec": 1911.43
+    },
+    {
+      "speaker": {
+        "en": "Lead B (31:51)",
+        "sv": "Lead B (31:51)"
+      },
+      "gender": "male",
+      "zh": "看到了跟萱萱很像的人吧",
+      "pinyin": "kàn dào le gēn xuān xuān hěn xiàng de rén ba",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 31:51",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 31:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1911.43,
+      "end_sec": 1914.03
+    },
+    {
+      "speaker": {
+        "en": "Lead A (31:55)",
+        "sv": "Lead A (31:55)"
+      },
+      "gender": "female",
+      "zh": "可是",
+      "pinyin": "kě shì",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 31:55",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 31:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1915.07,
+      "end_sec": 1916.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (31:57)",
+        "sv": "Lead B (31:57)"
+      },
+      "gender": "male",
+      "zh": "你不是瞎子吗",
+      "pinyin": "nǐ bú shì xiā zi ma",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 31:57",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 31:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1917.2,
+      "end_sec": 1919.03
+    },
+    {
+      "speaker": {
+        "en": "Lead A (32:02)",
+        "sv": "Lead A (32:02)"
+      },
+      "gender": "female",
+      "zh": "没有我就是随便问问",
+      "pinyin": "méi yǒu wǒ jiù shì suí biàn wèn wèn",
+      "en": "[Cultural Differences & East-West Nuances] Authentic line at 32:02",
+      "sv": "[Cultural Differences & East-West Nuances] Autentisk replik vid 32:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1922.23,
+      "end_sec": 1924.83
+    }
+  ],
+  "vocabulary": [],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=1909s",
+      "start_sec": 1909,
+      "end_sec": 1925
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 0
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Cultural Differences & East-West Nuances",
+        "sv": "🏮 Kulturanteckning · Cultural Differences & East-West Nuances"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (文化差异与中西碰撞): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (文化差异与中西碰撞): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Cultural Differences & East-West Nuances): You are chatting with a Chinese friend in a similar situation—adapt the key line from 31:49.",
+        "scenario_sv": "Situation 1 (Cultural Differences & East-West Nuances): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 31:49.",
+        "target_pattern": "你不会是在外面",
+        "sample_zh": "你不会是在外面",
+        "sample_pinyin": "nǐ bú huì shì zài wài miàn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Cultural Differences & East-West Nuances): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Cultural Differences & East-West Nuances): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "没有我就是随便问问",
+        "sample_zh": "没有我就是随便问问",
+        "sample_pinyin": "méi yǒu wǒ jiù shì suí biàn wèn wèn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Cultural Differences & East-West Nuances): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Cultural Differences & East-West Nuances): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “可是”",
+        "sv": "B. “可是”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “可是” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “可是” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "level3-t11-comforting-support-d13e00",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 11,
+  "topic_slug": "comforting-support",
+  "topic_title": {
+    "zh": "安慰他人与提供情绪价值",
+    "en": "Comforting Others & Emotional Support"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "37:12",
+    "end_timestamp": "37:28",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 2232,
+    "youtube_end_sec": 2248,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2232s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #11 Comforting Others & Emotional Support",
+    "sv": "HSK 4 · Ämne #11 Comforting Others & Emotional Support"
+  },
+  "title": {
+    "en": "Offering Emotional Reassurance: Acknowledging Meaningful Kindness",
+    "sv": "Att ge känslomässigt stöd: Att erkänna meningsfull välvilja"
+  },
+  "subtitle": {
+    "en": "How to console someone when their help couldn't reverse a tragedy",
+    "sv": "Hur man tröstar någon när deras hjälp inte kunde förhindra en tragedi"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "A woman looks back on a time of destitution when Madame offered them silver to save the ailing Lanxiang. While Lanxiang ultimately did not survive, the speaker uses gentle discourse framing to validate Madame's benevolence and offer closure.",
+    "sv": "En kvinna minns tillbaka på en svår tid i nöd när frun i huset erbjöd dem silver för att rädda den sjuka Lanxiang. Även om Lanxiang till slut inte överlevde, använder talaren ett varsamt språkbruk för att bekräfta välviljan och skänka tröst."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "The Art of Emotional Validation: '虽说...但是...'",
+      "sv": "Konsten att bekräfta känslor: '虽说...但是...'"
+    },
+    "body": {
+      "en": "In Chinese social interaction (人情世故), when someone's generous aid fails to change an unfortunate outcome, they often carry unspoken guilt or helplessness. Skilled communicators use the concessive structure '虽说……但是……' (although..., at least...) to validate the giver's heart. Rather than dwelling on the tragic failure, they emphasize the human dignity and emotional relief the effort created, providing immense emotional value (情绪价值) to the benefactor.",
+      "sv": "I kinesisk social samvaro (人情世故) bär en välgörare ofta på outtalad skuld eller maktlöshet om deras hjälp ändå inte räckte till för att avvärja en olycka. Skickliga talare använder den medgivande strukturen '虽说……但是……' (även om..., så gav det ändå...) för att bekräfta givarens goda avsikt. I stället för att fokusera på misslyckandet lyfter man fram den mänskliga värdighet och tröst handlingen skapade, vilket skänker ett djupt känslomässigt värde (情绪价值)."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Woman",
+        "sv": "Kvinna"
+      },
+      "gender": "female",
+      "zh": "我们正好寄居在教坊司帮工",
+      "pinyin": "wǒ men zhèng hǎo jì jū zài jiào fāng sī bāng gōng",
+      "en": "We just happened to be lodging at the imperial entertainment bureau as day laborers,",
+      "sv": "Vi råkade bo inhysta på underhållningsbyrån och tog påhugg,",
+      "acting_cue": "reminiscing softly with a touch of sorrow",
+      "start_sec": 2232.68,
+      "end_sec": 2236.44
+    },
+    {
+      "speaker": {
+        "en": "Woman",
+        "sv": "Kvinna"
+      },
+      "gender": "female",
+      "zh": "碰上了太太",
+      "pinyin": "pèng shàng le tài tài",
+      "en": "when we crossed paths with Madame.",
+      "sv": "när vi råkade möta frun i huset.",
+      "acting_cue": "respectful and subdued",
+      "start_sec": 2237.28,
+      "end_sec": 2238.6
+    },
+    {
+      "speaker": {
+        "en": "Woman",
+        "sv": "Kvinna"
+      },
+      "gender": "female",
+      "zh": "太太给的银子",
+      "pinyin": "tài tài gěi de yín zi",
+      "en": "The silver Madame gave us...",
+      "sv": "Silvret som frun gav oss...",
+      "acting_cue": "pausing with deep gratitude",
+      "start_sec": 2241.44,
+      "end_sec": 2242.88
+    },
+    {
+      "speaker": {
+        "en": "Woman",
+        "sv": "Kvinna"
+      },
+      "gender": "female",
+      "zh": "虽说没能救活兰香",
+      "pinyin": "suī shuō méi néng jiù huó lán xiāng",
+      "en": "even though it couldn't ultimately save Lanxiang's life,",
+      "sv": "även om det inte lyckades rädda livet på Lanxiang,",
+      "acting_cue": "gentle regret, avoiding any sense of blame",
+      "start_sec": 2243.56,
+      "end_sec": 2245.44
+    },
+    {
+      "speaker": {
+        "en": "Woman",
+        "sv": "Kvinna"
+      },
+      "gender": "female",
+      "zh": "但是让她过了几天",
+      "pinyin": "dàn shì ràng tā guò le jǐ tiān",
+      "en": "at least gave her a few comfortable days.",
+      "sv": "gav det henne åtminstone några drägliga dagar.",
+      "acting_cue": "comforting and sincerely reassuring",
+      "start_sec": 2246.32,
+      "end_sec": 2247.72
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "教坊司",
+      "pos": "noun",
+      "pinyin": "jiào fāng sī",
+      "en": "Imperial Music Bureau (Jiaofangsi)",
+      "sv": "Kejserliga musikbyrån (Jiaofangsi)",
+      "note": {
+        "en": "A historical administrative office in imperial China managing court musicians, dancers, and entertainers; often associated with disgraced female kin of fallen officials.",
+        "sv": "Ett historiskt kejserligt ämbete som förvaltade hovets musik och underhållning; ofta förknippat med kvinnor ur fallna adelsfamiljer som utförde tvångsarbete."
+      }
+    },
+    {
+      "word": "银子",
+      "pos": "noun",
+      "pinyin": "yín zi",
+      "en": "silver / money",
+      "sv": "silver / pengar",
+      "note": {
+        "en": "The historical everyday physical currency in pre-modern China, here symbolizing essential charitable aid.",
+        "sv": "Det historiska betalningsmedlet i äldre tiders Kina; symboliserar här livsavgörande ekonomisk hjälp och barmhärtighet."
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2232s",
+      "start_sec": 2232,
+      "end_sec": 2248
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "The Art of Emotional Validation: '虽说...但是...'",
+        "sv": "Konsten att bekräfta känslor: '虽说...但是...'"
+      },
+      "body": {
+        "en": "In Chinese social interaction (人情世故), when someone's generous aid fails to change an unfortunate outcome, they often carry unspoken guilt or helplessness. Skilled communicators use the concessive structure '虽说……但是……' (although..., at least...) to validate the giver's heart. Rather than dwelling on the tragic failure, they emphasize the human dignity and emotional relief the effort created, providing immense emotional value (情绪价值) to the benefactor.",
+        "sv": "I kinesisk social samvaro (人情世故) bär en välgörare ofta på outtalad skuld eller maktlöshet om deras hjälp ändå inte räckte till för att avvärja en olycka. Skickliga talare använder den medgivande strukturen '虽说……但是……' (även om..., så gav det ändå...) för att bekräfta givarens goda avsikt. I stället för att fokusera på misslyckandet lyfter man fram den mänskliga värdighet och tröst handlingen skapade, vilket skänker ett djupt känslomässigt värde (情绪价值)."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Reassuring a colleague whose hard-worked proposal did not win the client bid, but earned high praise from senior leadership.",
+        "scenario_sv": "Trösta en kollega vars projektförslag inte vann upphandlingen, men som fick stort beröm av ledningen för sitt gedigna arbete.",
+        "target_pattern": "虽说没能……，但是让……",
+        "sample_zh": "虽说没能拿下这个项目，但是让管理层看到了你们团队的实力。",
+        "sample_pinyin": "Suīshuō méinéng náxià zhège xiàngmù, dànshì ràng guǎnlǐcéng kàndàole nǐmen tuánduì de shílì."
+      },
+      {
+        "scenario_en": "Comforting a friend whose rescue pet passed away despite costly emergency medical treatments.",
+        "scenario_sv": "Trösta en vän vars räddade husdjur gick bort trots dyra veterinärbehandlingar.",
+        "target_pattern": "虽说没能……，但是……",
+        "sample_zh": "虽说没能治好它，但是你让它最后的日子过得很温暖、很有尊严。",
+        "sample_pinyin": "Suīshuō méinéng zhìhǎo tā, dànshì nǐ ràng tā zuìhòu de rìzi guò de hěn wēnnuǎn, hěn yǒu zūnyán."
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “我们正好寄居在教坊司帮工”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “我们正好寄居在教坊司帮工”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “碰上了太太”",
+        "sv": "A. “碰上了太太”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “我们正好寄居在教坊司帮工”, the reply is “碰上了太太”.",
+      "sv": "Precis! Direkt efter “我们正好寄居在教坊司帮工” kommer svaret “碰上了太太”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “我们正好寄居在教坊司帮工” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “我们正好寄居在教坊司帮工” i ljudklippet."
+    }
+  }
+}

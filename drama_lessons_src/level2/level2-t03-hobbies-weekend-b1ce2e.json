@@ -1,0 +1,285 @@
+{
+  "id": "level2-t03-hobbies-weekend-b1ce2e",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 3,
+  "topic_slug": "hobbies-weekend",
+  "topic_title": {
+    "zh": "兴趣爱好与周末计划",
+    "en": "Hobbies & Weekend Plans"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "59:44",
+    "end_timestamp": "60:02",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 3584,
+    "youtube_end_sec": 3602,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3584s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #03 Hobbies & Weekend Plans",
+    "sv": "HSK 2-3 · Ämne #03 Hobbies & Weekend Plans"
+  },
+  "title": {
+    "en": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《丨全能夫人甜又野》)",
+    "sv": "#03 兴趣爱好与周末计划 · Hobbies & Weekend Plans (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (59:44–60:02)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (59:44–60:02)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (59:44–60:02) to see how native speakers handle “Hobbies & Weekend Plans”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (59:44–60:02) för att höra autentisk kinesiska kring “Hobbies & Weekend Plans”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans",
+      "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (59:45)",
+        "sv": "Lead A (59:45)"
+      },
+      "gender": "female",
+      "zh": "放开我",
+      "pinyin": "fàng kāi wǒ",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:45",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3584.67,
+      "end_sec": 3585.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:46)",
+        "sv": "Lead B (59:46)"
+      },
+      "gender": "male",
+      "zh": "没有吗",
+      "pinyin": "méi yǒu ma",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:46",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3585.5,
+      "end_sec": 3586.57
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:48)",
+        "sv": "Lead A (59:48)"
+      },
+      "gender": "female",
+      "zh": "姐姐你以为你很了解我",
+      "pinyin": "jiě jiě nǐ yǐ wéi nǐ hěn liǎo jiě wǒ",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:48",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3587.7,
+      "end_sec": 3590.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:50)",
+        "sv": "Lead B (59:50)"
+      },
+      "gender": "male",
+      "zh": "你却不知道我更了解你",
+      "pinyin": "nǐ què bù zhī dào wǒ gèng liǎo jiě nǐ",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:50",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3590.33,
+      "end_sec": 3592.07
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:53)",
+        "sv": "Lead A (59:53)"
+      },
+      "gender": "female",
+      "zh": "你以为我喜欢抢东西吃",
+      "pinyin": "nǐ yǐ wéi wǒ xǐ huān qiǎng dōng xī chī",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:53",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3592.73,
+      "end_sec": 3594.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:55)",
+        "sv": "Lead B (59:55)"
+      },
+      "gender": "male",
+      "zh": "你越不给",
+      "pinyin": "nǐ yuè bù gěi",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:55",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3594.6,
+      "end_sec": 3595.6
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:55)",
+        "sv": "Lead A (59:55)"
+      },
+      "gender": "female",
+      "zh": "我就越想要",
+      "pinyin": "wǒ jiù yuè xiǎng yào",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:55",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3595.33,
+      "end_sec": 3596.63
+    },
+    {
+      "speaker": {
+        "en": "Lead B (59:57)",
+        "sv": "Lead B (59:57)"
+      },
+      "gender": "male",
+      "zh": "所以故意不第一时间给我",
+      "pinyin": "suǒ yǐ gù yì bù dì yī shí jiān gěi wǒ",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:57",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3596.87,
+      "end_sec": 3599.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (59:59)",
+        "sv": "Lead A (59:59)"
+      },
+      "gender": "female",
+      "zh": "刁难我让我学狗叫",
+      "pinyin": "diāo nàn wǒ ràng wǒ xué gǒu jiào",
+      "en": "[Hobbies & Weekend Plans] Authentic line at 59:59",
+      "sv": "[Hobbies & Weekend Plans] Autentisk replik vid 59:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3599.43,
+      "end_sec": 3601.63
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "刁难",
+      "pos": "expression",
+      "pinyin": "diāo nàn",
+      "en": "Expression (刁难)",
+      "sv": "Uttryck (刁难)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “刁难我让我学狗叫”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “刁难我让我学狗叫”"
+      }
+    },
+    {
+      "word": "学狗",
+      "pos": "expression",
+      "pinyin": "xué gǒu",
+      "en": "Expression (学狗)",
+      "sv": "Uttryck (学狗)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “刁难我让我学狗叫”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “刁难我让我学狗叫”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3584s",
+      "start_sec": 3584,
+      "end_sec": 3602
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Hobbies & Weekend Plans",
+        "sv": "🏮 Kulturanteckning · Hobbies & Weekend Plans"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (兴趣爱好与周末计划): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (兴趣爱好与周末计划): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Hobbies & Weekend Plans): You are chatting with a Chinese friend in a similar situation—adapt the key line from 59:44.",
+        "scenario_sv": "Situation 1 (Hobbies & Weekend Plans): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 59:44.",
+        "target_pattern": "刁难",
+        "sample_zh": "放开我",
+        "sample_pinyin": "fàng kāi wǒ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Hobbies & Weekend Plans): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Hobbies & Weekend Plans): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "学狗",
+        "sample_zh": "刁难我让我学狗叫",
+        "sample_pinyin": "diāo nàn wǒ ràng wǒ xué gǒu jiào"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “没有吗”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “没有吗”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “姐姐你以为你很了解我”",
+        "sv": "C. “姐姐你以为你很了解我”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “没有吗”, the reply is “姐姐你以为你很了解我”.",
+      "sv": "Precis! Direkt efter “没有吗” kommer svaret “姐姐你以为你很了解我”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “没有吗” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “没有吗” i ljudklippet."
+    }
+  }
+}

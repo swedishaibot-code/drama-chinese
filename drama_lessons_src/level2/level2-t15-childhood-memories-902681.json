@@ -1,0 +1,282 @@
+{
+  "id": "level2-t15-childhood-memories-902681",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 15,
+  "topic_slug": "childhood-memories",
+  "topic_title": {
+    "zh": "回忆过去与童年趣事",
+    "en": "Memories & Childhood Stories"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "44:25",
+    "end_timestamp": "44:41",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 2665,
+    "youtube_end_sec": 2681,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2665s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #15 Memories & Childhood Stories",
+    "sv": "HSK 2-3 · Ämne #15 Memories & Childhood Stories"
+  },
+  "title": {
+    "en": "Backstage Emergency: Stain on the Outfit",
+    "sv": "Nödsituation bakom scenen: Fläck på scenkläderna"
+  },
+  "subtitle": {
+    "en": "Managing campus mishaps and mild complaints with urban spoken phrasing",
+    "sv": "Hantera missöden och vardagliga klagomål i skolmiljö med ledigt talspråk"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "Right before going on stage for a school performance, a clumsy student brushes past and smudges dirt onto an outfit. Panic ensues backstage as the performers scramble to fix the disaster.",
+    "sv": "Precis innan de ska upp på scen för ett skolframträdande råkar en klumpig elev stöta till och smutsa ner en scenklädsel. Panik utbryter bakom scenen när eleverna febrilt försöker rädda situationen."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "Colloquial Reproaches and Softened Apologies",
+      "sv": "Vardagliga tillrättavisningar och mjukare ursäkter"
+    },
+    "body": {
+      "en": "In Chinese youth dramas, calling a peer '同学' (tóngxué) is the standard polite address when you don't know someone's name. When an accident occurs, adding '啊' to make '不好意思啊' (bù hǎoyìsi a) softens the apology, making it sound remorseful yet natural. Notice the everyday reproach pattern '你看你给我蹭的' (Nǐ kàn nǐ gěi wǒ cèng de)—the '你看你...' (look what you...) frame is universally used to express mild annoyance and urgency rather than deep hostility.",
+      "sv": "I kinesiska ungdomsserier är '同学' (tóngxué) det naturliga och artiga tilltalet för jämnåriga vars namn man inte vet. När en olycka sker mjukar partikeln '啊' upp ursäkten i '不好意思啊' (bù hǎoyìsi a), vilket låter genuint och avslappnat. Lägg även märke till strukturen '你看你给我蹭的' (Nǐ kàn nǐ gěi wǒ cèng de) – frasen '你看你...' (titta vad du...) används flitigt för att uttrycka lätt frustration och panik snarare än faktisk ilska."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Panicked Girl",
+        "sv": "Panikslagen tjej"
+      },
+      "gender": "female",
+      "zh": "完了完了怎么办",
+      "pinyin": "wán le wán le zěn me bàn",
+      "en": "I'm doomed, I'm doomed! What do I do?",
+      "sv": "Kört, det är kört! Vad ska jag göra?",
+      "acting_cue": "looking down at the smudge in horror, hands shaking",
+      "start_sec": 2665.57,
+      "end_sec": 2667.2
+    },
+    {
+      "speaker": {
+        "en": "Panicked Girl",
+        "sv": "Panikslagen tjej"
+      },
+      "gender": "female",
+      "zh": "我怎么办",
+      "pinyin": "wǒ zěn me bàn",
+      "en": "What am I supposed to do now?!",
+      "sv": "Vad ska jag ta mig till nu?!",
+      "acting_cue": "pacing frantically backstage",
+      "start_sec": 2667.33,
+      "end_sec": 2668.33
+    },
+    {
+      "speaker": {
+        "en": "Helpful Boy",
+        "sv": "Hjälpsam kille"
+      },
+      "gender": "female",
+      "zh": "我想个办法",
+      "pinyin": "wǒ xiǎng gè bàn fǎ",
+      "en": "Let me think of a way.",
+      "sv": "Låt mig komma på en lösning.",
+      "acting_cue": "stepping forward calmly to inspect the damage",
+      "start_sec": 2669.67,
+      "end_sec": 2670.8
+    },
+    {
+      "speaker": {
+        "en": "Passing Student",
+        "sv": "Förbipasserande elev"
+      },
+      "gender": "male",
+      "zh": "不好意思同学",
+      "pinyin": "bù hǎo yì sī tóng xué",
+      "en": "Excuse me, classmate...",
+      "sv": "Ursäkta mig, kompis...",
+      "acting_cue": "pausing nervously after bumping into them",
+      "start_sec": 2672.53,
+      "end_sec": 2674.17
+    },
+    {
+      "speaker": {
+        "en": "Passing Student",
+        "sv": "Förbipasserande elev"
+      },
+      "gender": "male",
+      "zh": "不好意思啊",
+      "pinyin": "bù hǎo yì sī a",
+      "en": "I'm really sorry!",
+      "sv": "Förlåt så hemskt mycket!",
+      "acting_cue": "bowing slightly with hands together",
+      "start_sec": 2674.17,
+      "end_sec": 2675.17
+    },
+    {
+      "speaker": {
+        "en": "Panicked Girl",
+        "sv": "Panikslagen tjej"
+      },
+      "gender": "female",
+      "zh": "你看你给我蹭的",
+      "pinyin": "nǐ kàn nǐ gěi wǒ cèng de",
+      "en": "Look at the mess you rubbed onto me!",
+      "sv": "Titta vilken fläck du skrapade av på mig!",
+      "acting_cue": "pointing at the streak on her stage costume in frustration",
+      "start_sec": 2675.57,
+      "end_sec": 2677.07
+    },
+    {
+      "speaker": {
+        "en": "Panicked Girl",
+        "sv": "Panikslagen tjej"
+      },
+      "gender": "female",
+      "zh": "我这一会就要上台了",
+      "pinyin": "wǒ zhè yī huì jiù yào shàng tái le",
+      "en": "I have to be on stage in just a minute!",
+      "sv": "Jag ska ju upp på scenen om bara en liten stund!",
+      "acting_cue": "waving her hands toward the curtain anxiously",
+      "start_sec": 2677.07,
+      "end_sec": 2678.77
+    },
+    {
+      "speaker": {
+        "en": "Helpful Boy",
+        "sv": "Hjälpsam kille"
+      },
+      "gender": "male",
+      "zh": "弄前面我整理后面",
+      "pinyin": "nòng qián miàn wǒ zhěng lǐ hòu miàn",
+      "en": "Clean the front, and I'll tidy up the back!",
+      "sv": "Fixa framsidan, så ordnar jag baksidan!",
+      "acting_cue": "grabbing wet wipes decisively and directing teamwork",
+      "start_sec": 2680.07,
+      "end_sec": 2681.27
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "同学",
+      "pos": "noun",
+      "pinyin": "tóng xué",
+      "en": "classmate; schoolmate",
+      "sv": "klasskamrat; studiekamrat",
+      "note": {
+        "en": "Used on campus both as a standard noun and as an everyday polite vocative when addressing any unfamiliar student.",
+        "sv": "Används på skolor och universitet både som substantiv och som ett artigt tilltalsord till elever man inte känner."
+      }
+    },
+    {
+      "word": "前面",
+      "pos": "noun",
+      "pinyin": "qián miàn",
+      "en": "front side; in front",
+      "sv": "framsida; framtill",
+      "note": {
+        "en": "A location noun indicating the front section; paired colloquially here with '后面' (the back) to split urgent tasks.",
+        "sv": "Ett platssubstantiv som anger framsidan; ställs här vardagligt mot '后面' (baksidan) för att fördela en akut uppgift."
+      }
+    },
+    {
+      "word": "整理",
+      "pos": "expression",
+      "pinyin": "zhěng lǐ",
+      "en": "Expression (整理)",
+      "sv": "Uttryck (整理)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “弄前面我整理后面”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “弄前面我整理后面”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2665s",
+      "start_sec": 2665,
+      "end_sec": 2681
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "Colloquial Reproaches and Softened Apologies",
+        "sv": "Vardagliga tillrättavisningar och mjukare ursäkter"
+      },
+      "body": {
+        "en": "In Chinese youth dramas, calling a peer '同学' (tóngxué) is the standard polite address when you don't know someone's name. When an accident occurs, adding '啊' to make '不好意思啊' (bù hǎoyìsi a) softens the apology, making it sound remorseful yet natural. Notice the everyday reproach pattern '你看你给我蹭的' (Nǐ kàn nǐ gěi wǒ cèng de)—the '你看你...' (look what you...) frame is universally used to express mild annoyance and urgency rather than deep hostility.",
+        "sv": "I kinesiska ungdomsserier är '同学' (tóngxué) det naturliga och artiga tilltalet för jämnåriga vars namn man inte vet. När en olycka sker mjukar partikeln '啊' upp ursäkten i '不好意思啊' (bù hǎoyìsi a), vilket låter genuint och avslappnat. Lägg även märke till strukturen '你看你给我蹭的' (Nǐ kàn nǐ gěi wǒ cèng de) – frasen '你看你...' (titta vad du...) används flitigt för att uttrycka lätt frustration och panik snarare än faktisk ilska."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "You accidentally knock over a pen that leaves an ink mark on a classmate's desk, and you immediately offer a warm apology.",
+        "scenario_sv": "Du råkar stöta till en penna så att den lämnar ett bläckstreck på en klasskamrats bänk, och du ber genast mjukt om ursäkt.",
+        "target_pattern": "不好意思啊，我想个办法弄干净。",
+        "sample_zh": "不好意思啊同学，我想个办法帮你弄干净！",
+        "sample_pinyin": "Bù hǎoyìsi a tóngxué, wǒ xiǎng gè bànfǎ bāng nǐ nòng gānjìng!"
+      },
+      {
+        "scenario_en": "You and a coworker are setting up a display board in a rush before a meeting, coordinating who handles which part.",
+        "scenario_sv": "Du och en kollega ställer i ordning en informationstavla i all hast inför ett möte och delar upp ytorna.",
+        "target_pattern": "弄前面 / 整理后面",
+        "sample_zh": "时间来不及了，你弄前面，我整理后面！",
+        "sample_pinyin": "Shíjiān láibùjí le, nǐ nòng qiánmiàn, wǒ zhěnglǐ hòumiàn!"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "In line 5, what nuance does the spoken pattern '你看你给我蹭的' convey in this school setting?",
+      "sv": "Vilken nyans förmedlar talspråksmönstret '你看你给我蹭的' i rad 5 i den här skolsituationen?"
+    },
+    "options": [
+      {
+        "en": "A severe, formal threat to report the student to the school principal.",
+        "sv": "Ett allvarligt och formellt hot om att anmäla eleven till rektorn."
+      },
+      {
+        "en": "An urgent, mild reproach venting immediate distress right before a performance.",
+        "sv": "En akut, vardaglig tillrättavisning som uttrycker stress och frustration precis före ett framträdande."
+      },
+      {
+        "en": "A lighthearted joke teasing the classmate about their bad painting skills.",
+        "sv": "Ett skämtsamt påhopp som retar klasskamraten för att vara dålig på att måla."
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "The colloquial structure '你看你给+person+verb+的' expresses immediate frustration and mild complaint about an outcome ('Look at what you smudged on me!'), perfectly capturing teenage panic backstage.",
+      "sv": "Den vardagliga strukturen '你看你给+person+verb+的' uttrycker direkt frustration och ett milt klagomål på resultatet ('Titta vad du har kladdat ner mig med!'), vilket fångar tonårspaniken bakom scenen perfekt."
+    },
+    "retry_hint": {
+      "en": "Notice the context: she is seconds away from stepping onto the stage and is pointing at an accidental smudge.",
+      "sv": "Tänk på sammanhanget: hon ska upp på scen om en minut och pekar upprört på en oavsiktlig fläck."
+    }
+  }
+}

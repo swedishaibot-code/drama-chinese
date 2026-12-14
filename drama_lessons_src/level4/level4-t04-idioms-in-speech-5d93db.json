@@ -1,0 +1,240 @@
+{
+  "id": "level4-t04-idioms-in-speech-5d93db",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 4,
+  "topic_slug": "idioms-in-speech",
+  "topic_title": {
+    "zh": "成语在口语中的自然表达",
+    "en": "Using Four-Character Idioms Naturally"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "05:26",
+    "end_timestamp": "05:42",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 326,
+    "youtube_end_sec": 342,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=326s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #04 Using Four-Character Idioms Naturally",
+    "sv": "HSK 5 · Ämne #04 Using Four-Character Idioms Naturally"
+  },
+  "title": {
+    "en": "#04 成语在口语中的自然表达 · Using Four-Character Idioms Naturally (《丨全能夫人甜又野》)",
+    "sv": "#04 成语在口语中的自然表达 · Using Four-Character Idioms Naturally (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (05:26–05:42)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (05:26–05:42)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (05:26–05:42) to see how native speakers handle “Using Four-Character Idioms Naturally”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (05:26–05:42) för att höra autentisk kinesiska kring “Using Four-Character Idioms Naturally”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Using Four-Character Idioms Naturally",
+      "sv": "🏮 Kulturanteckning · Using Four-Character Idioms Naturally"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (成语在口语中的自然表达): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (成语在口语中的自然表达): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (05:26)",
+        "sv": "Lead A (05:26)"
+      },
+      "gender": "female",
+      "zh": "盛翰钰",
+      "pinyin": "shèng hàn yù",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 05:26",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 05:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 326.47,
+      "end_sec": 327.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (05:30)",
+        "sv": "Lead B (05:30)"
+      },
+      "gender": "male",
+      "zh": "你这有一颗心型的痣",
+      "pinyin": "nǐ zhè yǒu yī kē xīn xíng de zhì",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 05:30",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 05:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 330.17,
+      "end_sec": 332.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (05:32)",
+        "sv": "Lead A (05:32)"
+      },
+      "gender": "female",
+      "zh": "好巧我这有颗一模一样的",
+      "pinyin": "hǎo qiǎo wǒ zhè yǒu kē yī mú yī yàng de",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 05:32",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 05:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 332.3,
+      "end_sec": 334.5
+    },
+    {
+      "speaker": {
+        "en": "Lead B (05:38)",
+        "sv": "Lead B (05:38)"
+      },
+      "gender": "male",
+      "zh": "她不是怡心",
+      "pinyin": "tā bú shì yí xīn",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 05:38",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 05:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 338.2,
+      "end_sec": 339.4
+    },
+    {
+      "speaker": {
+        "en": "Lead A (05:40)",
+        "sv": "Lead A (05:40)"
+      },
+      "gender": "female",
+      "zh": "可他为什么会和怡心长得这么像",
+      "pinyin": "kě tā wèi shén me huì hé yí xīn zhǎng dé zhè me xiàng",
+      "en": "[Using Four-Character Idioms Naturally] Authentic line at 05:40",
+      "sv": "[Using Four-Character Idioms Naturally] Autentisk replik vid 05:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 340.37,
+      "end_sec": 342.4
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "怡心长得",
+      "pos": "expression",
+      "pinyin": "yí xīn zhǎng dé",
+      "en": "Expression (怡心长得)",
+      "sv": "Uttryck (怡心长得)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “可他为什么会和怡心长得这么像”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “可他为什么会和怡心长得这么像”"
+      }
+    },
+    {
+      "word": "盛翰钰",
+      "pos": "expression",
+      "pinyin": "shèng hàn yù",
+      "en": "Expression (盛翰钰)",
+      "sv": "Uttryck (盛翰钰)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “盛翰钰”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “盛翰钰”"
+      }
+    },
+    {
+      "word": "颗心型",
+      "pos": "expression",
+      "pinyin": "kē xīn xíng",
+      "en": "Expression (颗心型)",
+      "sv": "Uttryck (颗心型)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你这有一颗心型的痣”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你这有一颗心型的痣”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=326s",
+      "start_sec": 326,
+      "end_sec": 342
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Using Four-Character Idioms Naturally",
+        "sv": "🏮 Kulturanteckning · Using Four-Character Idioms Naturally"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (成语在口语中的自然表达): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (成语在口语中的自然表达): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Using Four-Character Idioms Naturally): You are chatting with a Chinese friend in a similar situation—adapt the key line from 05:26.",
+        "scenario_sv": "Situation 1 (Using Four-Character Idioms Naturally): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 05:26.",
+        "target_pattern": "怡心长得",
+        "sample_zh": "盛翰钰",
+        "sample_pinyin": "shèng hàn yù"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Using Four-Character Idioms Naturally): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Using Four-Character Idioms Naturally): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "颗心型",
+        "sample_zh": "可他为什么会和怡心长得这么像",
+        "sample_pinyin": "kě tā wèi shén me huì hé yí xīn zhǎng dé zhè me xiàng"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Using Four-Character Idioms Naturally): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Using Four-Character Idioms Naturally): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “好巧我这有颗一模一样的”",
+        "sv": "C. “好巧我这有颗一模一样的”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “好巧我这有颗一模一样的” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “好巧我这有颗一模一样的” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

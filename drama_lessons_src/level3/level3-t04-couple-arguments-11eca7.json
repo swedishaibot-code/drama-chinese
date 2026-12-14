@@ -1,0 +1,282 @@
+{
+  "id": "level3-t04-couple-arguments-11eca7",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 4,
+  "topic_slug": "couple-arguments",
+  "topic_title": {
+    "zh": "情侣吵架与冷战和好",
+    "en": "Couple Arguments & Making Up"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "07:18",
+    "end_timestamp": "07:34",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 438,
+    "youtube_end_sec": 454,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=438s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #04 Couple Arguments & Making Up",
+    "sv": "HSK 4 · Ämne #04 Couple Arguments & Making Up"
+  },
+  "title": {
+    "en": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《River of No Return》)",
+    "sv": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (07:18–07:34)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (07:18–07:34)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (07:18–07:34) to see how native speakers handle “Couple Arguments & Making Up”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (07:18–07:34) för att höra autentisk kinesiska kring “Couple Arguments & Making Up”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+      "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (07:18)",
+        "sv": "Lead A (07:18)"
+      },
+      "gender": "female",
+      "zh": "蘇荊溪",
+      "pinyin": "sū jīng xī",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:18",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 438.48,
+      "end_sec": 439.48
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:21)",
+        "sv": "Lead B (07:21)"
+      },
+      "gender": "male",
+      "zh": "勸殿下不去救人的是你",
+      "pinyin": "quàn diàn xià bù qù jiù rén de shì nǐ",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:21",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 440.92,
+      "end_sec": 443.12
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:23)",
+        "sv": "Lead A (07:23)"
+      },
+      "gender": "female",
+      "zh": "現在勸殿下去濟南的人也是你",
+      "pinyin": "xiàn zài quàn diàn xià qù jì nán de rén yě shì nǐ",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:23",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 443.4,
+      "end_sec": 445.44
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:25)",
+        "sv": "Lead B (07:25)"
+      },
+      "gender": "male",
+      "zh": "你到底什麼立場",
+      "pinyin": "nǐ dào dǐ shén me lì chǎng",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:25",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 445.48,
+      "end_sec": 446.76
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:28)",
+        "sv": "Lead A (07:28)"
+      },
+      "gender": "female",
+      "zh": "於大人",
+      "pinyin": "yú dà rén",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:28",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:28",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 447.8,
+      "end_sec": 448.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:29)",
+        "sv": "Lead B (07:29)"
+      },
+      "gender": "male",
+      "zh": "我們行醫用藥",
+      "pinyin": "wǒ men xíng yī yòng yào",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:29",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 449.0,
+      "end_sec": 450.32
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:31)",
+        "sv": "Lead A (07:31)"
+      },
+      "gender": "female",
+      "zh": "講究隨機調",
+      "pinyin": "jiǎng jiū suí jī diào",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:31",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 450.56,
+      "end_sec": 452.52
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:33)",
+        "sv": "Lead B (07:33)"
+      },
+      "gender": "male",
+      "zh": "順症而變",
+      "pinyin": "shùn zhèng ér biàn",
+      "en": "[Couple Arguments & Making Up] Authentic line at 07:33",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 07:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 452.72,
+      "end_sec": 453.76
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "濟南",
+      "pos": "noun",
+      "pinyin": "jì nán",
+      "en": "Jinan",
+      "sv": "Jinan",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “現在勸殿下去濟南的人也是你”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “現在勸殿下去濟南的人也是你”"
+      }
+    },
+    {
+      "word": "什麼",
+      "pos": "noun",
+      "pinyin": "shén me",
+      "en": "what",
+      "sv": "vad",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “你到底什麼立場”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “你到底什麼立場”"
+      }
+    },
+    {
+      "word": "勸殿",
+      "pos": "expression",
+      "pinyin": "quàn diàn",
+      "en": "advise His Highness",
+      "sv": "råda Ers Höghet",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “勸殿下不去救人的是你”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “勸殿下不去救人的是你”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=438s",
+      "start_sec": 438,
+      "end_sec": 454
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+        "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Couple Arguments & Making Up): You are chatting with a Chinese friend in a similar situation—adapt the key line from 07:18.",
+        "scenario_sv": "Situation 1 (Couple Arguments & Making Up): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 07:18.",
+        "target_pattern": "濟南",
+        "sample_zh": "蘇荊溪",
+        "sample_pinyin": "sū jīng xī"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Couple Arguments & Making Up): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Couple Arguments & Making Up): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "勸殿",
+        "sample_zh": "順症而變",
+        "sample_pinyin": "shùn zhèng ér biàn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Couple Arguments & Making Up): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Couple Arguments & Making Up): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “於大人”",
+        "sv": "C. “於大人”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “於大人” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “於大人” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

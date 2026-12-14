@@ -1,0 +1,240 @@
+{
+  "id": "level4-t05-business-negotiation-f36a85",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 5,
+  "topic_slug": "business-negotiation",
+  "topic_title": {
+    "zh": "商业谈判与利益博弈",
+    "en": "Business Negotiations & Leverage"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "60:49",
+    "end_timestamp": "61:05",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 3649,
+    "youtube_end_sec": 3665,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3649s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #05 Business Negotiations & Leverage",
+    "sv": "HSK 5 · Ämne #05 Business Negotiations & Leverage"
+  },
+  "title": {
+    "en": "#05 商业谈判与利益博弈 · Business Negotiations & Leverage (《丨全能夫人甜又野》)",
+    "sv": "#05 商业谈判与利益博弈 · Business Negotiations & Leverage (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (60:49–61:05)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (60:49–61:05)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (60:49–61:05) to see how native speakers handle “Business Negotiations & Leverage”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (60:49–61:05) för att höra autentisk kinesiska kring “Business Negotiations & Leverage”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Business Negotiations & Leverage",
+      "sv": "🏮 Kulturanteckning · Business Negotiations & Leverage"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (商业谈判与利益博弈): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (商业谈判与利益博弈): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (60:50)",
+        "sv": "Lead A (60:50)"
+      },
+      "gender": "female",
+      "zh": "只配做给我替嫁的傻子",
+      "pinyin": "zhǐ pèi zuò gěi wǒ tì jià de shǎ zi",
+      "en": "[Business Negotiations & Leverage] Authentic line at 60:50",
+      "sv": "[Business Negotiations & Leverage] Autentisk replik vid 60:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3649.8,
+      "end_sec": 3651.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (60:53)",
+        "sv": "Lead B (60:53)"
+      },
+      "gender": "male",
+      "zh": "要不是你那短命鬼爹妈",
+      "pinyin": "yào bú shì nǐ nà duǎn mìng guǐ diē mā",
+      "en": "[Business Negotiations & Leverage] Authentic line at 60:53",
+      "sv": "[Business Negotiations & Leverage] Autentisk replik vid 60:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3653.23,
+      "end_sec": 3655.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (60:56)",
+        "sv": "Lead A (60:56)"
+      },
+      "gender": "female",
+      "zh": "留下那么一大笔财产",
+      "pinyin": "liú xià nà me yī dà bǐ cái chǎn",
+      "en": "[Business Negotiations & Leverage] Authentic line at 60:56",
+      "sv": "[Business Negotiations & Leverage] Autentisk replik vid 60:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3656.0,
+      "end_sec": 3657.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (60:58)",
+        "sv": "Lead B (60:58)"
+      },
+      "gender": "male",
+      "zh": "我们家才不会收留你",
+      "pinyin": "wǒ men jiā cái bú huì shōu liú nǐ",
+      "en": "[Business Negotiations & Leverage] Authentic line at 60:58",
+      "sv": "[Business Negotiations & Leverage] Autentisk replik vid 60:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3657.93,
+      "end_sec": 3659.83
+    },
+    {
+      "speaker": {
+        "en": "Lead A (61:04)",
+        "sv": "Lead A (61:04)"
+      },
+      "gender": "female",
+      "zh": "我才是时家大小姐",
+      "pinyin": "wǒ cái shì shí jiā dà xiǎo jiě",
+      "en": "[Business Negotiations & Leverage] Authentic line at 61:04",
+      "sv": "[Business Negotiations & Leverage] Autentisk replik vid 61:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3663.6,
+      "end_sec": 3665.47
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "大笔财产",
+      "pos": "expression",
+      "pinyin": "dà bǐ cái chǎn",
+      "en": "Expression (大笔财产)",
+      "sv": "Uttryck (大笔财产)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “留下那么一大笔财产”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “留下那么一大笔财产”"
+      }
+    },
+    {
+      "word": "替嫁",
+      "pos": "expression",
+      "pinyin": "tì jià",
+      "en": "Expression (替嫁)",
+      "sv": "Uttryck (替嫁)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “只配做给我替嫁的傻子”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “只配做给我替嫁的傻子”"
+      }
+    },
+    {
+      "word": "傻子",
+      "pos": "expression",
+      "pinyin": "shǎ zi",
+      "en": "Expression (傻子)",
+      "sv": "Uttryck (傻子)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “只配做给我替嫁的傻子”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “只配做给我替嫁的傻子”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=3649s",
+      "start_sec": 3649,
+      "end_sec": 3665
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Business Negotiations & Leverage",
+        "sv": "🏮 Kulturanteckning · Business Negotiations & Leverage"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (商业谈判与利益博弈): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (商业谈判与利益博弈): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Business Negotiations & Leverage): You are chatting with a Chinese friend in a similar situation—adapt the key line from 60:49.",
+        "scenario_sv": "Situation 1 (Business Negotiations & Leverage): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 60:49.",
+        "target_pattern": "大笔财产",
+        "sample_zh": "只配做给我替嫁的傻子",
+        "sample_pinyin": "zhǐ pèi zuò gěi wǒ tì jià de shǎ zi"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Business Negotiations & Leverage): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Business Negotiations & Leverage): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "傻子",
+        "sample_zh": "我才是时家大小姐",
+        "sample_pinyin": "wǒ cái shì shí jiā dà xiǎo jiě"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Business Negotiations & Leverage): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Business Negotiations & Leverage): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “留下那么一大笔财产”",
+        "sv": "A. “留下那么一大笔财产”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “留下那么一大笔财产” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “留下那么一大笔财产” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

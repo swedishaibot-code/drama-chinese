@@ -1,0 +1,268 @@
+{
+  "id": "level4-t01-costume-etiquette-7f0887",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 1,
+  "topic_slug": "costume-etiquette",
+  "topic_title": {
+    "zh": "古装称谓与礼仪入门",
+    "en": "Costume Drama Titles & Etiquette"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "18:47",
+    "end_timestamp": "19:03",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 1127,
+    "youtube_end_sec": 1143,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=1127s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #01 Costume Drama Titles & Etiquette",
+    "sv": "HSK 5 · Ämne #01 Costume Drama Titles & Etiquette"
+  },
+  "title": {
+    "en": "#01 古装称谓与礼仪入门 · Costume Drama Titles & Etiquette (《丨全能夫人甜又野》)",
+    "sv": "#01 古装称谓与礼仪入门 · Costume Drama Titles & Etiquette (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (18:47–19:03)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (18:47–19:03)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (18:47–19:03) to see how native speakers handle “Costume Drama Titles & Etiquette”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (18:47–19:03) för att höra autentisk kinesiska kring “Costume Drama Titles & Etiquette”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Costume Drama Titles & Etiquette",
+      "sv": "🏮 Kulturanteckning · Costume Drama Titles & Etiquette"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装称谓与礼仪入门): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装称谓与礼仪入门): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (18:47)",
+        "sv": "Lead A (18:47)"
+      },
+      "gender": "female",
+      "zh": "大少爷您这穿的是",
+      "pinyin": "dà shào yé nín zhè chuān de shì",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 18:47",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 18:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1127.33,
+      "end_sec": 1129.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:52)",
+        "sv": "Lead B (18:52)"
+      },
+      "gender": "male",
+      "zh": "你家少夫人选的",
+      "pinyin": "nǐ jiā shǎo fū rén xuǎn de",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 18:52",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 18:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1131.53,
+      "end_sec": 1133.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (18:54)",
+        "sv": "Lead A (18:54)"
+      },
+      "gender": "female",
+      "zh": "好看吗",
+      "pinyin": "hǎo kàn ma",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 18:54",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 18:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1134.33,
+      "end_sec": 1135.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (18:56)",
+        "sv": "Lead B (18:56)"
+      },
+      "gender": "male",
+      "zh": "好 好 好看",
+      "pinyin": "hǎo   hǎo   hǎo kàn",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 18:56",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 18:56",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1136.13,
+      "end_sec": 1137.9
+    },
+    {
+      "speaker": {
+        "en": "Lead A (18:58)",
+        "sv": "Lead A (18:58)"
+      },
+      "gender": "female",
+      "zh": "大少爷自从5年前那场事故之后",
+      "pinyin": "dà shào yé zì cóng 5 nián qián nà chǎng shì gù zhī hòu",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 18:58",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 18:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1137.9,
+      "end_sec": 1140.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (19:00)",
+        "sv": "Lead B (19:00)"
+      },
+      "gender": "male",
+      "zh": "您就退出盛世集团",
+      "pinyin": "nín jiù tuì chū shèng shì jí tuán",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 19:00",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 19:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1140.3,
+      "end_sec": 1141.57
+    },
+    {
+      "speaker": {
+        "en": "Lead A (19:02)",
+        "sv": "Lead A (19:02)"
+      },
+      "gender": "female",
+      "zh": "不再管理生意之事",
+      "pinyin": "bù zài guǎn lǐ shēng yì zhī shì",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 19:02",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 19:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1141.6,
+      "end_sec": 1142.87
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "少爷",
+      "pos": "noun",
+      "pinyin": "shào yé",
+      "en": "young master",
+      "sv": "ung herre",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “大少爷自从5年前那场事故之后”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “大少爷自从5年前那场事故之后”"
+      }
+    },
+    {
+      "word": "盛世集团",
+      "pos": "expression",
+      "pinyin": "shèng shì jí tuán",
+      "en": "Expression (盛世集团)",
+      "sv": "Uttryck (盛世集团)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “您就退出盛世集团”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “您就退出盛世集团”"
+      }
+    },
+    {
+      "word": "管理生意",
+      "pos": "expression",
+      "pinyin": "guǎn lǐ shēng yì",
+      "en": "Expression (管理生意)",
+      "sv": "Uttryck (管理生意)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “不再管理生意之事”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “不再管理生意之事”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=1127s",
+      "start_sec": 1127,
+      "end_sec": 1143
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Costume Drama Titles & Etiquette",
+        "sv": "🏮 Kulturanteckning · Costume Drama Titles & Etiquette"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (古装称谓与礼仪入门): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (古装称谓与礼仪入门): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Costume Drama Titles & Etiquette): You are chatting with a Chinese friend in a similar situation—adapt the key line from 18:47.",
+        "scenario_sv": "Situation 1 (Costume Drama Titles & Etiquette): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 18:47.",
+        "target_pattern": "少爷",
+        "sample_zh": "大少爷您这穿的是",
+        "sample_pinyin": "dà shào yé nín zhè chuān de shì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Costume Drama Titles & Etiquette): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Costume Drama Titles & Etiquette): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "管理生意",
+        "sample_zh": "不再管理生意之事",
+        "sample_pinyin": "bù zài guǎn lǐ shēng yì zhī shì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Costume Drama Titles & Etiquette): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Costume Drama Titles & Etiquette): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “好 好 好看”",
+        "sv": "C. “好 好 好看”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “好 好 好看” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “好 好 好看” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

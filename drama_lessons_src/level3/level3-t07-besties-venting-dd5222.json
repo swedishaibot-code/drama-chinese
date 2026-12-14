@@ -1,0 +1,268 @@
+{
+  "id": "level3-t07-besties-venting-dd5222",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 7,
+  "topic_slug": "besties-venting",
+  "topic_title": {
+    "zh": "闺蜜/兄弟夜话与吐槽",
+    "en": "Late-Night Venting with Besties"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "31:33",
+    "end_timestamp": "31:50",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1893,
+    "youtube_end_sec": 1910,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1893s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #07 Late-Night Venting with Besties",
+    "sv": "HSK 4 · Ämne #07 Late-Night Venting with Besties"
+  },
+  "title": {
+    "en": "#07 闺蜜/兄弟夜话与吐槽 · Late-Night Venting with Besties (《River of No Return》)",
+    "sv": "#07 闺蜜/兄弟夜话与吐槽 · Late-Night Venting with Besties (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (31:33–31:50)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (31:33–31:50)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (31:33–31:50) to see how native speakers handle “Late-Night Venting with Besties”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (31:33–31:50) för att höra autentisk kinesiska kring “Late-Night Venting with Besties”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Late-Night Venting with Besties",
+      "sv": "🏮 Kulturanteckning · Late-Night Venting with Besties"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (闺蜜/兄弟夜话与吐槽): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (闺蜜/兄弟夜话与吐槽): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (31:33)",
+        "sv": "Lead A (31:33)"
+      },
+      "gender": "female",
+      "zh": "十传百",
+      "pinyin": "shí chuán bǎi",
+      "en": "[Late-Night Venting with Besties] Authentic line at 31:33",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 31:33",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1893.42,
+      "end_sec": 1894.64
+    },
+    {
+      "speaker": {
+        "en": "Lead B (31:35)",
+        "sv": "Lead B (31:35)"
+      },
+      "gender": "male",
+      "zh": "谁知道",
+      "pinyin": "shuí zhī dào",
+      "en": "[Late-Night Venting with Besties] Authentic line at 31:35",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 31:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1895.12,
+      "end_sec": 1896.12
+    },
+    {
+      "speaker": {
+        "en": "Lead A (31:36)",
+        "sv": "Lead A (31:36)"
+      },
+      "gender": "female",
+      "zh": "真会有那么多铁铉旧部前来投靠",
+      "pinyin": "zhēn huì yǒu nà me duō tiě xuàn jiù bù qián lái tóu kào",
+      "en": "[Late-Night Venting with Besties] Authentic line at 31:36",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 31:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1896.16,
+      "end_sec": 1899.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (31:40)",
+        "sv": "Lead B (31:40)"
+      },
+      "gender": "male",
+      "zh": "我们都敬重铁公",
+      "pinyin": "wǒ men dōu jìng zhòng tiě gōng",
+      "en": "[Late-Night Venting with Besties] Authentic line at 31:40",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 31:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1899.7,
+      "end_sec": 1901.28
+    },
+    {
+      "speaker": {
+        "en": "Lead A (31:42)",
+        "sv": "Lead A (31:42)"
+      },
+      "gender": "female",
+      "zh": "便干脆立了铁盟 拜铁公",
+      "pinyin": "biàn gān cuì lì le tiě méng   bài tiě gōng",
+      "en": "[Late-Night Venting with Besties] Authentic line at 31:42",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 31:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1902.1,
+      "end_sec": 1905.24
+    },
+    {
+      "speaker": {
+        "en": "Lead B (31:46)",
+        "sv": "Lead B (31:46)"
+      },
+      "gender": "male",
+      "zh": "给兄弟们谋条活路",
+      "pinyin": "gěi xiōng dì men móu tiáo huó lù",
+      "en": "[Late-Night Venting with Besties] Authentic line at 31:46",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 31:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1905.66,
+      "end_sec": 1907.56
+    },
+    {
+      "speaker": {
+        "en": "Lead A (31:49)",
+        "sv": "Lead A (31:49)"
+      },
+      "gender": "female",
+      "zh": "所以",
+      "pinyin": "suǒ yǐ",
+      "en": "[Late-Night Venting with Besties] Authentic line at 31:49",
+      "sv": "[Late-Night Venting with Besties] Autentisk replik vid 31:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1909.1,
+      "end_sec": 1910.1
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "敬重铁公",
+      "pos": "expression",
+      "pinyin": "jìng zhòng tiě gōng",
+      "en": "revere Lord Tie",
+      "sv": "vörda herr Tie",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “我们都敬重铁公”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “我们都敬重铁公”"
+      }
+    },
+    {
+      "word": "兄弟们谋",
+      "pos": "expression",
+      "pinyin": "xiōng dì men móu",
+      "en": "seek a path for the brothers",
+      "sv": "ordna för bröderna",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “给兄弟们谋条活路”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “给兄弟们谋条活路”"
+      }
+    },
+    {
+      "word": "铁盟",
+      "pos": "noun",
+      "pinyin": "tiě méng",
+      "en": "Iron Alliance",
+      "sv": "Järnalliansen",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “便干脆立了铁盟 拜铁公”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “便干脆立了铁盟 拜铁公”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1893s",
+      "start_sec": 1893,
+      "end_sec": 1910
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Late-Night Venting with Besties",
+        "sv": "🏮 Kulturanteckning · Late-Night Venting with Besties"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (闺蜜/兄弟夜话与吐槽): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (闺蜜/兄弟夜话与吐槽): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Late-Night Venting with Besties): You are chatting with a Chinese friend in a similar situation—adapt the key line from 31:33.",
+        "scenario_sv": "Situation 1 (Late-Night Venting with Besties): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 31:33.",
+        "target_pattern": "敬重铁公",
+        "sample_zh": "十传百",
+        "sample_pinyin": "shí chuán bǎi"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Late-Night Venting with Besties): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Late-Night Venting with Besties): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "铁盟",
+        "sample_zh": "所以",
+        "sample_pinyin": "suǒ yǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “十传百”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “十传百”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “谁知道”",
+        "sv": "B. “谁知道”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “十传百”, the reply is “谁知道”.",
+      "sv": "Precis! Direkt efter “十传百” kommer svaret “谁知道”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “十传百” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “十传百” i ljudklippet."
+    }
+  }
+}

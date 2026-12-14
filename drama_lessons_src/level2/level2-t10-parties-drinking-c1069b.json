@@ -1,0 +1,268 @@
+{
+  "id": "level2-t10-parties-drinking-c1069b",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 10,
+  "topic_slug": "parties-drinking",
+  "topic_title": {
+    "zh": "朋友聚会与喝酒文化",
+    "en": "Parties & Drinking Culture"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "22:21",
+    "end_timestamp": "22:37",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 1341,
+    "youtube_end_sec": 1357,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1341s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #10 Parties & Drinking Culture",
+    "sv": "HSK 2-3 · Ämne #10 Parties & Drinking Culture"
+  },
+  "title": {
+    "en": "#10 朋友聚会与喝酒文化 · Parties & Drinking Culture (《雪中春信》)",
+    "sv": "#10 朋友聚会与喝酒文化 · Parties & Drinking Culture (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (22:21–22:37)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (22:21–22:37)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (22:21–22:37) to see how native speakers handle “Parties & Drinking Culture”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (22:21–22:37) för att höra autentisk kinesiska kring “Parties & Drinking Culture”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Parties & Drinking Culture",
+      "sv": "🏮 Kulturanteckning · Parties & Drinking Culture"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (朋友聚会与喝酒文化): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (朋友聚会与喝酒文化): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (22:21)",
+        "sv": "Lead A (22:21)"
+      },
+      "gender": "female",
+      "zh": "我没动手打你",
+      "pinyin": "wǒ méi dòng shǒu dǎ nǐ",
+      "en": "[Parties & Drinking Culture] Authentic line at 22:21",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 22:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1341.4,
+      "end_sec": 1342.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (22:23)",
+        "sv": "Lead B (22:23)"
+      },
+      "gender": "male",
+      "zh": "我不是看你是女孩子",
+      "pinyin": "wǒ bú shì kàn nǐ shì nǚ hái zi",
+      "en": "[Parties & Drinking Culture] Authentic line at 22:23",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 22:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1342.8,
+      "end_sec": 1344.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (22:24)",
+        "sv": "Lead A (22:24)"
+      },
+      "gender": "female",
+      "zh": "我敬你把球拦下来了",
+      "pinyin": "wǒ jìng nǐ bǎ qiú lán xià lái le",
+      "en": "[Parties & Drinking Culture] Authentic line at 22:24",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 22:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1344.33,
+      "end_sec": 1345.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (22:26)",
+        "sv": "Lead B (22:26)"
+      },
+      "gender": "male",
+      "zh": "算你是个好汉",
+      "pinyin": "suàn nǐ shì gè hǎo hàn",
+      "en": "[Parties & Drinking Culture] Authentic line at 22:26",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 22:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1345.8,
+      "end_sec": 1346.87
+    },
+    {
+      "speaker": {
+        "en": "Lead A (22:31)",
+        "sv": "Lead A (22:31)"
+      },
+      "gender": "female",
+      "zh": "那好那我们就来次好汉间的对话",
+      "pinyin": "nà hǎo nà wǒ men jiù lái cì hǎo hàn jiān de duì huà",
+      "en": "[Parties & Drinking Culture] Authentic line at 22:31",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 22:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1350.77,
+      "end_sec": 1353.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (22:34)",
+        "sv": "Lead B (22:34)"
+      },
+      "gender": "male",
+      "zh": "我算算啊",
+      "pinyin": "wǒ suàn suàn a",
+      "en": "[Parties & Drinking Culture] Authentic line at 22:34",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 22:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1354.33,
+      "end_sec": 1355.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (22:36)",
+        "sv": "Lead A (22:36)"
+      },
+      "gender": "female",
+      "zh": "两个礼拜轮一次值日",
+      "pinyin": "liǎng gè lǐ bài lún yī cì zhí rì",
+      "en": "[Parties & Drinking Culture] Authentic line at 22:36",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 22:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1355.7,
+      "end_sec": 1357.3
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "值日",
+      "pos": "noun",
+      "pinyin": "zhí rì",
+      "en": "cleaning duty",
+      "sv": "ordningspass",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “两个礼拜轮一次值日”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “两个礼拜轮一次值日”"
+      }
+    },
+    {
+      "word": "动手",
+      "pos": "expression",
+      "pinyin": "dòng shǒu",
+      "en": "get physical",
+      "sv": "bruka våld",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我没动手打你”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我没动手打你”"
+      }
+    },
+    {
+      "word": "球拦",
+      "pos": "noun",
+      "pinyin": "qiú lán",
+      "en": "ball block",
+      "sv": "bollblockering",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我敬你把球拦下来了”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我敬你把球拦下来了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1341s",
+      "start_sec": 1341,
+      "end_sec": 1357
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Parties & Drinking Culture",
+        "sv": "🏮 Kulturanteckning · Parties & Drinking Culture"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (朋友聚会与喝酒文化): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (朋友聚会与喝酒文化): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Parties & Drinking Culture): You are chatting with a Chinese friend in a similar situation—adapt the key line from 22:21.",
+        "scenario_sv": "Situation 1 (Parties & Drinking Culture): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 22:21.",
+        "target_pattern": "值日",
+        "sample_zh": "我没动手打你",
+        "sample_pinyin": "wǒ méi dòng shǒu dǎ nǐ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Parties & Drinking Culture): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Parties & Drinking Culture): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "球拦",
+        "sample_zh": "两个礼拜轮一次值日",
+        "sample_pinyin": "liǎng gè lǐ bài lún yī cì zhí rì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Parties & Drinking Culture): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Parties & Drinking Culture): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “算你是个好汉”",
+        "sv": "A. “算你是个好汉”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “算你是个好汉” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “算你是个好汉” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

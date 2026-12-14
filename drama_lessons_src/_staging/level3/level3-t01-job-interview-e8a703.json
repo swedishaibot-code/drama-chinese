@@ -1,0 +1,262 @@
+{
+  "id": "level3-t01-job-interview-e8a703",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 1,
+  "topic_slug": "job-interview",
+  "topic_title": {
+    "zh": "求职面试与自我推销",
+    "en": "Job Interviews & Self-Pitching"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "晴天遇暴雨",
+      "sv": "晴天遇暴雨"
+    },
+    "title_zh": "晴天遇暴雨",
+    "episode": 1,
+    "timestamp": "22:37",
+    "end_timestamp": "22:52",
+    "youtube_video_id": "o1hBPlxyCtE",
+    "youtube_start_sec": 1357,
+    "youtube_end_sec": 1372,
+    "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1357s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
+    "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #01 Job Interviews & Self-Pitching",
+    "sv": "HSK 4 · Ämne #01 Job Interviews & Self-Pitching"
+  },
+  "title": {
+    "en": "#01 求职面试与自我推销 · Job Interviews & Self-Pitching (《晴天遇暴雨》)",
+    "sv": "#01 求职面试与自我推销 · Job Interviews & Self-Pitching (《晴天遇暴雨》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (22:37–22:52)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (22:37–22:52)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《晴天遇暴雨》 EP01 (22:37–22:52) to see how native speakers handle “Job Interviews & Self-Pitching”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《晴天遇暴雨》 avsnitt 01 (22:37–22:52) för att höra autentisk kinesiska kring “Job Interviews & Self-Pitching”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Job Interviews & Self-Pitching",
+      "sv": "🏮 Kulturanteckning · Job Interviews & Self-Pitching"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (求职面试与自我推销): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (求职面试与自我推销): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (22:37)",
+        "sv": "Lead A (22:37)"
+      },
+      "gender": "female",
+      "zh": "行去吧",
+      "pinyin": "",
+      "en": "[Needs translation · Job Interviews & Self-Pitching] (22:37)",
+      "sv": "[Behöver översättning · Job Interviews & Self-Pitching] (22:37)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1357.23,
+      "end_sec": 1358.83
+    },
+    {
+      "speaker": {
+        "en": "Lead B (22:39)",
+        "sv": "Lead B (22:39)"
+      },
+      "gender": "male",
+      "zh": "給你一个星期趕緊去",
+      "pinyin": "",
+      "en": "[Needs translation · Job Interviews & Self-Pitching] (22:39)",
+      "sv": "[Behöver översättning · Job Interviews & Self-Pitching] (22:39)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1359.03,
+      "end_sec": 1362.07
+    },
+    {
+      "speaker": {
+        "en": "Lead A (22:42)",
+        "sv": "Lead A (22:42)"
+      },
+      "gender": "female",
+      "zh": "玩玩 夠了回公司来上班",
+      "pinyin": "",
+      "en": "[Draft gloss] company",
+      "sv": "[Utkast] företag",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1362.1,
+      "end_sec": 1363.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (22:45)",
+        "sv": "Lead B (22:45)"
+      },
+      "gender": "male",
+      "zh": "你也該熟悉熟悉业务了",
+      "pinyin": "",
+      "en": "[Needs translation · Job Interviews & Self-Pitching] (22:45)",
+      "sv": "[Behöver översättning · Job Interviews & Self-Pitching] (22:45)",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1364.87,
+      "end_sec": 1367.83
+    },
+    {
+      "speaker": {
+        "en": "Lead A (22:48)",
+        "sv": "Lead A (22:48)"
+      },
+      "gender": "female",
+      "zh": "你就好好替我接替我的公司吧",
+      "pinyin": "",
+      "en": "[Draft gloss] company",
+      "sv": "[Utkast] företag",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1368.5,
+      "end_sec": 1372.27
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "公司",
+      "pos": "noun",
+      "pinyin": "",
+      "en": "company / office",
+      "sv": "företag / kontor",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “玩玩 夠了回公司来上班”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “玩玩 夠了回公司来上班”"
+      }
+    },
+    {
+      "word": "星期趕緊",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (星期趕緊)",
+      "sv": "Uttryck (星期趕緊)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “給你一个星期趕緊去”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “給你一个星期趕緊去”"
+      }
+    },
+    {
+      "word": "該熟",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (該熟)",
+      "sv": "Uttryck (該熟)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “你也該熟悉熟悉业务了”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “你也該熟悉熟悉业务了”"
+      }
+    },
+    {
+      "word": "业务",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (业务)",
+      "sv": "Uttryck (业务)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “你也該熟悉熟悉业务了”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “你也該熟悉熟悉业务了”"
+      }
+    },
+    {
+      "word": "接替",
+      "pos": "expression",
+      "pinyin": "",
+      "en": "Expression (接替)",
+      "sv": "Uttryck (接替)",
+      "note": {
+        "en": "Key expression in《晴天遇暴雨》EP01: “你就好好替我接替我的公司吧”",
+        "sv": "Nyckeluttryck i《晴天遇暴雨》avs.01: “你就好好替我接替我的公司吧”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1357s",
+      "start_sec": 1357,
+      "end_sec": 1372
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 5
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Job Interviews & Self-Pitching",
+        "sv": "🏮 Kulturanteckning · Job Interviews & Self-Pitching"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (求职面试与自我推销): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (求职面试与自我推销): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Job Interviews & Self-Pitching): You are chatting with a Chinese friend in a similar situation—adapt the key line from 22:37.",
+        "scenario_sv": "Situation 1 (Job Interviews & Self-Pitching): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 22:37.",
+        "target_pattern": "公司",
+        "sample_zh": "行去吧",
+        "sample_pinyin": ""
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Job Interviews & Self-Pitching): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Job Interviews & Self-Pitching): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "接替",
+        "sample_zh": "你就好好替我接替我的公司吧",
+        "sample_pinyin": ""
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “行去吧”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “行去吧”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “你覺得有没有必要找輛拖車以防万一”",
+        "sv": "A. “你覺得有没有必要找輛拖車以防万一”"
+      },
+      {
+        "en": "B. “給你一个星期趕緊去”",
+        "sv": "B. “給你一个星期趕緊去”"
+      },
+      {
+        "en": "C. “我能不知道你对刑警队的特殊感情吗”",
+        "sv": "C. “我能不知道你对刑警队的特殊感情吗”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “行去吧”, the reply is “給你一个星期趕緊去”.",
+      "sv": "Precis! Direkt efter “行去吧” kommer svaret “給你一个星期趕緊去”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “行去吧” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “行去吧” i ljudklippet."
+    }
+  }
+}

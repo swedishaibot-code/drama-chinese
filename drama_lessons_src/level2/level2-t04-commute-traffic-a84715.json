@@ -1,0 +1,268 @@
+{
+  "id": "level2-t04-commute-traffic-a84715",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 4,
+  "topic_slug": "commute-traffic",
+  "topic_title": {
+    "zh": "交通出行与堵车吐槽",
+    "en": "Commuting & Traffic Complaints"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "41:30",
+    "end_timestamp": "41:46",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 2490,
+    "youtube_end_sec": 2506,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=2490s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #04 Commuting & Traffic Complaints",
+    "sv": "HSK 2-3 · Ämne #04 Commuting & Traffic Complaints"
+  },
+  "title": {
+    "en": "#04 交通出行与堵车吐槽 · Commuting & Traffic Complaints (《River of No Return》)",
+    "sv": "#04 交通出行与堵车吐槽 · Commuting & Traffic Complaints (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (41:30–41:46)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (41:30–41:46)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (41:30–41:46) to see how native speakers handle “Commuting & Traffic Complaints”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (41:30–41:46) för att höra autentisk kinesiska kring “Commuting & Traffic Complaints”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Commuting & Traffic Complaints",
+      "sv": "🏮 Kulturanteckning · Commuting & Traffic Complaints"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (交通出行与堵车吐槽): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (交通出行与堵车吐槽): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (41:31)",
+        "sv": "Lead A (41:31)"
+      },
+      "gender": "female",
+      "zh": "這些年",
+      "pinyin": "zhè xiē nián",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 41:31",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 41:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2490.64,
+      "end_sec": 2491.64
+    },
+    {
+      "speaker": {
+        "en": "Lead B (41:32)",
+        "sv": "Lead B (41:32)"
+      },
+      "gender": "male",
+      "zh": "本官對你們在山東地界的活動",
+      "pinyin": "běn guān duì nǐ men zài shān dōng dì jiè de huó dòng",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 41:32",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 41:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2492.16,
+      "end_sec": 2494.44
+    },
+    {
+      "speaker": {
+        "en": "Lead A (41:35)",
+        "sv": "Lead A (41:35)"
+      },
+      "gender": "female",
+      "zh": "一直留有餘地呀",
+      "pinyin": "yì zhí liú yǒu yú dì ya",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 41:35",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 41:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2495.06,
+      "end_sec": 2496.36
+    },
+    {
+      "speaker": {
+        "en": "Lead B (41:38)",
+        "sv": "Lead B (41:38)"
+      },
+      "gender": "male",
+      "zh": "你手下那些兵",
+      "pinyin": "nǐ shǒu xià nà xiē bīng",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 41:38",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 41:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2498.2,
+      "end_sec": 2499.32
+    },
+    {
+      "speaker": {
+        "en": "Lead A (41:40)",
+        "sv": "Lead A (41:40)"
+      },
+      "gender": "female",
+      "zh": "這麼多年",
+      "pinyin": "zhè me duō nián",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 41:40",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 41:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2499.66,
+      "end_sec": 2500.66
+    },
+    {
+      "speaker": {
+        "en": "Lead B (41:41)",
+        "sv": "Lead B (41:41)"
+      },
+      "gender": "male",
+      "zh": "手上沾的鐵盟兄弟的血還少嗎",
+      "pinyin": "shǒu shàng zhān de tiě méng xiōng dì de xuè hái shǎo ma",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 41:41",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 41:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2500.92,
+      "end_sec": 2504.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (41:45)",
+        "sv": "Lead A (41:45)"
+      },
+      "gender": "female",
+      "zh": "如果你們安分些",
+      "pinyin": "rú guǒ nǐ men ān fèn xiē",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 41:45",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 41:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2504.84,
+      "end_sec": 2505.94
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "山東地界",
+      "pos": "noun",
+      "pinyin": "shān dōng dì jiè",
+      "en": "Shandong territory",
+      "sv": "Shandongs territorium",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “本官對你們在山東地界的活動”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “本官對你們在山東地界的活動”"
+      }
+    },
+    {
+      "word": "這麼多年",
+      "pos": "expression",
+      "pinyin": "zhè me duō nián",
+      "en": "all these years",
+      "sv": "alla dessa år",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “這麼多年”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “這麼多年”"
+      }
+    },
+    {
+      "word": "鐵盟兄弟",
+      "pos": "noun",
+      "pinyin": "tiě méng xiōng dì",
+      "en": "Iron Alliance brothers",
+      "sv": "Järnalliansens bröder",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “手上沾的鐵盟兄弟的血還少嗎”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “手上沾的鐵盟兄弟的血還少嗎”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=2490s",
+      "start_sec": 2490,
+      "end_sec": 2506
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Commuting & Traffic Complaints",
+        "sv": "🏮 Kulturanteckning · Commuting & Traffic Complaints"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (交通出行与堵车吐槽): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (交通出行与堵车吐槽): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Commuting & Traffic Complaints): You are chatting with a Chinese friend in a similar situation—adapt the key line from 41:30.",
+        "scenario_sv": "Situation 1 (Commuting & Traffic Complaints): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 41:30.",
+        "target_pattern": "山東地界",
+        "sample_zh": "這些年",
+        "sample_pinyin": "zhè xiē nián"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Commuting & Traffic Complaints): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Commuting & Traffic Complaints): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "鐵盟兄弟",
+        "sample_zh": "如果你們安分些",
+        "sample_pinyin": "rú guǒ nǐ men ān fèn xiē"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “這些年”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “這些年”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “本官對你們在山東地界的活動”",
+        "sv": "C. “本官對你們在山東地界的活動”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “這些年”, the reply is “本官對你們在山東地界的活動”.",
+      "sv": "Precis! Direkt efter “這些年” kommer svaret “本官對你們在山東地界的活動”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “這些年” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “這些年” i ljudklippet."
+    }
+  }
+}

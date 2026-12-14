@@ -1,0 +1,218 @@
+{
+  "id": "level1-t02-greetings-10128e",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 2,
+  "topic_slug": "greetings",
+  "topic_title": {
+    "zh": "打招呼与日常寒暄",
+    "en": "Greetings & Daily Small Talk"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "04:18",
+    "end_timestamp": "04:36",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 258,
+    "youtube_end_sec": 276,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=258s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #02 Greetings & Daily Small Talk",
+    "sv": "HSK 1 · Ämne #02 Greetings & Daily Small Talk"
+  },
+  "title": {
+    "en": "#02 打招呼与日常寒暄 · Greetings & Daily Small Talk (《兰香如故》)",
+    "sv": "#02 打招呼与日常寒暄 · Greetings & Daily Small Talk (《兰香如故》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (04:18–04:36)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (04:18–04:36)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《兰香如故》 EP01 (04:18–04:36) to see how native speakers handle “Greetings & Daily Small Talk”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《兰香如故》 avsnitt 01 (04:18–04:36) för att höra autentisk kinesiska kring “Greetings & Daily Small Talk”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Greetings & Daily Small Talk",
+      "sv": "🏮 Kulturanteckning · Greetings & Daily Small Talk"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (打招呼与日常寒暄): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (打招呼与日常寒暄): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (04:19)",
+        "sv": "Lead A (04:19)"
+      },
+      "gender": "female",
+      "zh": "父母的掌上明珠",
+      "pinyin": "fù mǔ de zhǎng shàng míng zhū",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 04:19",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 04:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 258.92,
+      "end_sec": 260.68
+    },
+    {
+      "speaker": {
+        "en": "Lead B (04:23)",
+        "sv": "Lead B (04:23)"
+      },
+      "gender": "male",
+      "zh": "咱们沈家虽非累世簪缨",
+      "pinyin": "zán men shěn jiā suī fēi lèi shì zān yīng",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 04:23",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 04:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 262.96,
+      "end_sec": 266.08
+    },
+    {
+      "speaker": {
+        "en": "Lead A (04:27)",
+        "sv": "Lead A (04:27)"
+      },
+      "gender": "female",
+      "zh": "但是也是世代经学",
+      "pinyin": "dàn shì yě shì shì dài jīng xué",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 04:27",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 04:27",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 266.92,
+      "end_sec": 269.08
+    },
+    {
+      "speaker": {
+        "en": "Lead B (04:31)",
+        "sv": "Lead B (04:31)"
+      },
+      "gender": "male",
+      "zh": "不管你早嫁还是晚嫁",
+      "pinyin": "bù guǎn nǐ zǎo jià hái shì wǎn jià",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 04:31",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 04:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 270.8,
+      "end_sec": 272.96
+    },
+    {
+      "speaker": {
+        "en": "Lead A (04:34)",
+        "sv": "Lead A (04:34)"
+      },
+      "gender": "female",
+      "zh": "沈家永远是你的倚仗",
+      "pinyin": "shěn jiā yǒng yuǎn shì nǐ de yǐ zhàng",
+      "en": "[Greetings & Daily Small Talk] Authentic line at 04:34",
+      "sv": "[Greetings & Daily Small Talk] Autentisk replik vid 04:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 273.76,
+      "end_sec": 275.68
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "父母",
+      "pos": "noun",
+      "pinyin": "fù mǔ",
+      "en": "parents",
+      "sv": "föräldrar",
+      "note": {
+        "en": "Noun in《兰香如故》EP01: “父母的掌上明珠”",
+        "sv": "Substantiv i《兰香如故》avs.01: “父母的掌上明珠”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=258s",
+      "start_sec": 258,
+      "end_sec": 276
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 1
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Greetings & Daily Small Talk",
+        "sv": "🏮 Kulturanteckning · Greetings & Daily Small Talk"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (打招呼与日常寒暄): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (打招呼与日常寒暄): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Greetings & Daily Small Talk): You are chatting with a Chinese friend in a similar situation—adapt the key line from 04:18.",
+        "scenario_sv": "Situation 1 (Greetings & Daily Small Talk): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 04:18.",
+        "target_pattern": "父母",
+        "sample_zh": "父母的掌上明珠",
+        "sample_pinyin": "fù mǔ de zhǎng shàng míng zhū"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Greetings & Daily Small Talk): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Greetings & Daily Small Talk): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "父母",
+        "sample_zh": "沈家永远是你的倚仗",
+        "sample_pinyin": "shěn jiā yǒng yuǎn shì nǐ de yǐ zhàng"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “父母的掌上明珠”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “父母的掌上明珠”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “咱们沈家虽非累世簪缨”",
+        "sv": "B. “咱们沈家虽非累世簪缨”"
+      },
+      {
+        "en": "C. “我现在很忙，改天再说吧。”",
+        "sv": "C. “我现在很忙，改天再说吧。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “父母的掌上明珠”, the reply is “咱们沈家虽非累世簪缨”.",
+      "sv": "Precis! Direkt efter “父母的掌上明珠” kommer svaret “咱们沈家虽非累世簪缨”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “父母的掌上明珠” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “父母的掌上明珠” i ljudklippet."
+    }
+  }
+}

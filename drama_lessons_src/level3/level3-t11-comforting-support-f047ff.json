@@ -1,0 +1,243 @@
+{
+  "id": "level3-t11-comforting-support-f047ff",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 11,
+  "topic_slug": "comforting-support",
+  "topic_title": {
+    "zh": "安慰他人与提供情绪价值",
+    "en": "Comforting Others & Emotional Support"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "36:44",
+    "end_timestamp": "37:00",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 2204,
+    "youtube_end_sec": 2220,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=2204s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #11 Comforting Others & Emotional Support",
+    "sv": "HSK 4 · Ämne #11 Comforting Others & Emotional Support"
+  },
+  "title": {
+    "en": "#11 安慰他人与提供情绪价值 · Comforting Others & Emotional Support (《丨全能夫人甜又野》)",
+    "sv": "#11 安慰他人与提供情绪价值 · Comforting Others & Emotional Support (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (36:44–37:00)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (36:44–37:00)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (36:44–37:00) to see how native speakers handle “Comforting Others & Emotional Support”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (36:44–37:00) för att höra autentisk kinesiska kring “Comforting Others & Emotional Support”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Comforting Others & Emotional Support",
+      "sv": "🏮 Kulturanteckning · Comforting Others & Emotional Support"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (安慰他人与提供情绪价值): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (安慰他人与提供情绪价值): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (36:44)",
+        "sv": "Lead A (36:44)"
+      },
+      "gender": "female",
+      "zh": "我今天好好陪你生个宝宝",
+      "pinyin": "wǒ jīn tiān hǎo hǎo péi nǐ shēng gè bǎo bǎo",
+      "en": "[Comforting Others & Emotional Support] Authentic line at 36:44",
+      "sv": "[Comforting Others & Emotional Support] Autentisk replik vid 36:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2204.17,
+      "end_sec": 2207.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (36:49)",
+        "sv": "Lead B (36:49)"
+      },
+      "gender": "male",
+      "zh": "不是吧",
+      "pinyin": "bú shì ba",
+      "en": "[Comforting Others & Emotional Support] Authentic line at 36:49",
+      "sv": "[Comforting Others & Emotional Support] Autentisk replik vid 36:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2209.2,
+      "end_sec": 2210.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (36:50)",
+        "sv": "Lead A (36:50)"
+      },
+      "gender": "female",
+      "zh": "他真的连傻子都不放过",
+      "pinyin": "tā zhēn de lián shǎ zi dōu bù fàng guò",
+      "en": "[Comforting Others & Emotional Support] Authentic line at 36:50",
+      "sv": "[Comforting Others & Emotional Support] Autentisk replik vid 36:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2210.33,
+      "end_sec": 2212.03
+    },
+    {
+      "speaker": {
+        "en": "Lead B (36:54)",
+        "sv": "Lead B (36:54)"
+      },
+      "gender": "male",
+      "zh": "我不洗",
+      "pinyin": "wǒ bù xǐ",
+      "en": "[Comforting Others & Emotional Support] Authentic line at 36:54",
+      "sv": "[Comforting Others & Emotional Support] Autentisk replik vid 36:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2213.97,
+      "end_sec": 2214.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (36:55)",
+        "sv": "Lead A (36:55)"
+      },
+      "gender": "female",
+      "zh": "我再也不要生宝宝了",
+      "pinyin": "wǒ zài yě bú yào shēng bǎo bǎo le",
+      "en": "[Comforting Others & Emotional Support] Authentic line at 36:55",
+      "sv": "[Comforting Others & Emotional Support] Autentisk replik vid 36:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2215.13,
+      "end_sec": 2217.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (36:59)",
+        "sv": "Lead B (36:59)"
+      },
+      "gender": "male",
+      "zh": "现在不想了",
+      "pinyin": "xiàn zài bù xiǎng le",
+      "en": "[Comforting Others & Emotional Support] Authentic line at 36:59",
+      "sv": "[Comforting Others & Emotional Support] Autentisk replik vid 36:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2218.93,
+      "end_sec": 2219.93
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "连傻子",
+      "pos": "expression",
+      "pinyin": "lián shǎ zi",
+      "en": "Expression (连傻子)",
+      "sv": "Uttryck (连傻子)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “他真的连傻子都不放过”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “他真的连傻子都不放过”"
+      }
+    },
+    {
+      "word": "生宝宝",
+      "pos": "expression",
+      "pinyin": "shēng bǎo bǎo",
+      "en": "Expression (生宝宝)",
+      "sv": "Uttryck (生宝宝)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我再也不要生宝宝了”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我再也不要生宝宝了”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=2204s",
+      "start_sec": 2204,
+      "end_sec": 2220
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Comforting Others & Emotional Support",
+        "sv": "🏮 Kulturanteckning · Comforting Others & Emotional Support"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (安慰他人与提供情绪价值): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (安慰他人与提供情绪价值): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Comforting Others & Emotional Support): You are chatting with a Chinese friend in a similar situation—adapt the key line from 36:44.",
+        "scenario_sv": "Situation 1 (Comforting Others & Emotional Support): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 36:44.",
+        "target_pattern": "连傻子",
+        "sample_zh": "我今天好好陪你生个宝宝",
+        "sample_pinyin": "wǒ jīn tiān hǎo hǎo péi nǐ shēng gè bǎo bǎo"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Comforting Others & Emotional Support): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Comforting Others & Emotional Support): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "生宝宝",
+        "sample_zh": "现在不想了",
+        "sample_pinyin": "xiàn zài bù xiǎng le"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Comforting Others & Emotional Support): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Comforting Others & Emotional Support): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “我不洗”",
+        "sv": "C. “我不洗”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “我不洗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我不洗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

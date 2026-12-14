@@ -1,0 +1,254 @@
+{
+  "id": "level5-t02-palace-subtext-66808e",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 2,
+  "topic_slug": "palace-subtext",
+  "topic_title": {
+    "zh": "宫斗话术与绵里藏针",
+    "en": "Palace Politics & Veiled Barbs"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "02:02",
+    "end_timestamp": "02:19",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 122,
+    "youtube_end_sec": 139,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=122s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #02 Palace Politics & Veiled Barbs",
+    "sv": "HSK 6+ · Ämne #02 Palace Politics & Veiled Barbs"
+  },
+  "title": {
+    "en": "#02 宫斗话术与绵里藏针 · Palace Politics & Veiled Barbs (《丨全能夫人甜又野》)",
+    "sv": "#02 宫斗话术与绵里藏针 · Palace Politics & Veiled Barbs (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (02:02–02:19)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (02:02–02:19)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (02:02–02:19) to see how native speakers handle “Palace Politics & Veiled Barbs”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (02:02–02:19) för att höra autentisk kinesiska kring “Palace Politics & Veiled Barbs”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Palace Politics & Veiled Barbs",
+      "sv": "🏮 Kulturanteckning · Palace Politics & Veiled Barbs"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (宫斗话术与绵里藏针): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (宫斗话术与绵里藏针): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (02:03)",
+        "sv": "Lead A (02:03)"
+      },
+      "gender": "female",
+      "zh": "我的好女儿",
+      "pinyin": "wǒ de hǎo nǚ ér",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 02:03",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 02:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 122.73,
+      "end_sec": 124.03
+    },
+    {
+      "speaker": {
+        "en": "Lead B (02:04)",
+        "sv": "Lead B (02:04)"
+      },
+      "gender": "male",
+      "zh": "你才是我们时家唯一的千金",
+      "pinyin": "nǐ cái shì wǒ men shí jiā wéi yī de qiān jīn",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 02:04",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 02:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 124.13,
+      "end_sec": 127.43
+    },
+    {
+      "speaker": {
+        "en": "Lead A (02:08)",
+        "sv": "Lead A (02:08)"
+      },
+      "gender": "female",
+      "zh": "何必跟这个傻子比",
+      "pinyin": "hé bì gēn zhè ge shǎ zi bǐ",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 02:08",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 02:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 127.57,
+      "end_sec": 129.5
+    },
+    {
+      "speaker": {
+        "en": "Lead B (02:12)",
+        "sv": "Lead B (02:12)"
+      },
+      "gender": "male",
+      "zh": "也对",
+      "pinyin": "yě duì",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 02:12",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 02:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 131.73,
+      "end_sec": 132.73
+    },
+    {
+      "speaker": {
+        "en": "Lead A (02:14)",
+        "sv": "Lead A (02:14)"
+      },
+      "gender": "female",
+      "zh": "一个失去继承权的废物也妄想娶我",
+      "pinyin": "yí gè shī qù jì chéng quán de fèi wù yě wàng xiǎng qǔ wǒ",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 02:14",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 02:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 133.5,
+      "end_sec": 136.27
+    },
+    {
+      "speaker": {
+        "en": "Lead B (02:17)",
+        "sv": "Lead B (02:17)"
+      },
+      "gender": "male",
+      "zh": "他也就配娶这个傻子",
+      "pinyin": "tā yě jiù pèi qǔ zhè ge shǎ zi",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 02:17",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 02:17",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 136.8,
+      "end_sec": 138.73
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "女儿",
+      "pos": "noun",
+      "pinyin": "nǚ ér",
+      "en": "High-freq noun (女儿)",
+      "sv": "Högfrekvent substantiv (女儿)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我的好女儿”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我的好女儿”"
+      }
+    },
+    {
+      "word": "千金",
+      "pos": "expression",
+      "pinyin": "qiān jīn",
+      "en": "Expression (千金)",
+      "sv": "Uttryck (千金)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你才是我们时家唯一的千金”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你才是我们时家唯一的千金”"
+      }
+    },
+    {
+      "word": "废物",
+      "pos": "expression",
+      "pinyin": "fèi wù",
+      "en": "Expression (废物)",
+      "sv": "Uttryck (废物)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “一个失去继承权的废物也妄想娶我”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “一个失去继承权的废物也妄想娶我”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=122s",
+      "start_sec": 122,
+      "end_sec": 139
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Palace Politics & Veiled Barbs",
+        "sv": "🏮 Kulturanteckning · Palace Politics & Veiled Barbs"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (宫斗话术与绵里藏针): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (宫斗话术与绵里藏针): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Palace Politics & Veiled Barbs): You are chatting with a Chinese friend in a similar situation—adapt the key line from 02:02.",
+        "scenario_sv": "Situation 1 (Palace Politics & Veiled Barbs): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 02:02.",
+        "target_pattern": "女儿",
+        "sample_zh": "我的好女儿",
+        "sample_pinyin": "wǒ de hǎo nǚ ér"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Palace Politics & Veiled Barbs): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Palace Politics & Veiled Barbs): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "废物",
+        "sample_zh": "他也就配娶这个傻子",
+        "sample_pinyin": "tā yě jiù pèi qǔ zhè ge shǎ zi"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “我的好女儿”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “我的好女儿”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “你才是我们时家唯一的千金”",
+        "sv": "A. “你才是我们时家唯一的千金”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “这件事情跟我没有任何关系。”",
+        "sv": "C. “这件事情跟我没有任何关系。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Exactly! Right after “我的好女儿”, the reply is “你才是我们时家唯一的千金”.",
+      "sv": "Precis! Direkt efter “我的好女儿” kommer svaret “你才是我们时家唯一的千金”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “我的好女儿” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “我的好女儿” i ljudklippet."
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "id": "level1-t14-compliments-b0e2a8",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 14,
+  "topic_slug": "compliments",
+  "topic_title": {
+    "zh": "夸奖与赞美",
+    "en": "Giving Compliments"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "139:47",
+    "end_timestamp": "140:03",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 8387,
+    "youtube_end_sec": 8403,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8387s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #14 Giving Compliments",
+    "sv": "HSK 1 · Ämne #14 Giving Compliments"
+  },
+  "title": {
+    "en": "#14 夸奖与赞美 · Giving Compliments (《丨全能夫人甜又野》)",
+    "sv": "#14 夸奖与赞美 · Giving Compliments (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (139:47–140:03)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (139:47–140:03)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (139:47–140:03) to see how native speakers handle “Giving Compliments”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (139:47–140:03) för att höra autentisk kinesiska kring “Giving Compliments”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Giving Compliments",
+      "sv": "🏮 Kulturanteckning · Giving Compliments"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (夸奖与赞美): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (夸奖与赞美): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (139:47)",
+        "sv": "Lead A (139:47)"
+      },
+      "gender": "female",
+      "zh": "很厉害吗",
+      "pinyin": "hěn lì hài ma",
+      "en": "[Giving Compliments] Authentic line at 139:47",
+      "sv": "[Giving Compliments] Autentisk replik vid 139:47",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8387.03,
+      "end_sec": 8388.1
+    },
+    {
+      "speaker": {
+        "en": "Lead B (139:51)",
+        "sv": "Lead B (139:51)"
+      },
+      "gender": "male",
+      "zh": "你做得很好",
+      "pinyin": "nǐ zuò dé hěn hǎo",
+      "en": "[Giving Compliments] Authentic line at 139:51",
+      "sv": "[Giving Compliments] Autentisk replik vid 139:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8391.03,
+      "end_sec": 8392.1
+    },
+    {
+      "speaker": {
+        "en": "Lead A (139:53)",
+        "sv": "Lead A (139:53)"
+      },
+      "gender": "female",
+      "zh": "这个情报对我很重要",
+      "pinyin": "zhè ge qíng bào duì wǒ hěn zhòng yào",
+      "en": "[Giving Compliments] Authentic line at 139:53",
+      "sv": "[Giving Compliments] Autentisk replik vid 139:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8392.73,
+      "end_sec": 8394.27
+    },
+    {
+      "speaker": {
+        "en": "Lead B (139:58)",
+        "sv": "Lead B (139:58)"
+      },
+      "gender": "male",
+      "zh": "天马集团",
+      "pinyin": "tiān mǎ jí tuán",
+      "en": "[Giving Compliments] Authentic line at 139:58",
+      "sv": "[Giving Compliments] Autentisk replik vid 139:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8398.2,
+      "end_sec": 8399.63
+    },
+    {
+      "speaker": {
+        "en": "Lead A (140:01)",
+        "sv": "Lead A (140:01)"
+      },
+      "gender": "female",
+      "zh": "前几年迅速在米国上市",
+      "pinyin": "qián jǐ nián xùn sù zài mǐ guó shàng shì",
+      "en": "[Giving Compliments] Authentic line at 140:01",
+      "sv": "[Giving Compliments] Autentisk replik vid 140:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8400.97,
+      "end_sec": 8403.27
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "厉害",
+      "pos": "noun",
+      "pinyin": "lì hài",
+      "en": "awesome / impressive",
+      "sv": "grym / imponerande",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “很厉害吗”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “很厉害吗”"
+      }
+    },
+    {
+      "word": "天马集团",
+      "pos": "expression",
+      "pinyin": "tiān mǎ jí tuán",
+      "en": "Expression (天马集团)",
+      "sv": "Uttryck (天马集团)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “天马集团”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “天马集团”"
+      }
+    },
+    {
+      "word": "几年迅速",
+      "pos": "expression",
+      "pinyin": "jǐ nián xùn sù",
+      "en": "Expression (几年迅速)",
+      "sv": "Uttryck (几年迅速)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “前几年迅速在米国上市”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “前几年迅速在米国上市”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8387s",
+      "start_sec": 8387,
+      "end_sec": 8403
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Giving Compliments",
+        "sv": "🏮 Kulturanteckning · Giving Compliments"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (夸奖与赞美): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (夸奖与赞美): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Giving Compliments): You are chatting with a Chinese friend in a similar situation—adapt the key line from 139:47.",
+        "scenario_sv": "Situation 1 (Giving Compliments): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 139:47.",
+        "target_pattern": "厉害",
+        "sample_zh": "很厉害吗",
+        "sample_pinyin": "hěn lì hài ma"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Giving Compliments): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Giving Compliments): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "几年迅速",
+        "sample_zh": "前几年迅速在米国上市",
+        "sample_pinyin": "qián jǐ nián xùn sù zài mǐ guó shàng shì"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “很厉害吗”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “很厉害吗”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “你做得很好”",
+        "sv": "B. “你做得很好”"
+      },
+      {
+        "en": "C. “我现在很忙，改天再说吧。”",
+        "sv": "C. “我现在很忙，改天再说吧。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “很厉害吗”, the reply is “你做得很好”.",
+      "sv": "Precis! Direkt efter “很厉害吗” kommer svaret “你做得很好”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “很厉害吗” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “很厉害吗” i ljudklippet."
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "id": "level2-t10-parties-drinking-19d122",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 10,
+  "topic_slug": "parties-drinking",
+  "topic_title": {
+    "zh": "朋友聚会与喝酒文化",
+    "en": "Parties & Drinking Culture"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "82:43",
+    "end_timestamp": "82:59",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 4963,
+    "youtube_end_sec": 4979,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=4963s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #10 Parties & Drinking Culture",
+    "sv": "HSK 2-3 · Ämne #10 Parties & Drinking Culture"
+  },
+  "title": {
+    "en": "#10 朋友聚会与喝酒文化 · Parties & Drinking Culture (《丨全能夫人甜又野》)",
+    "sv": "#10 朋友聚会与喝酒文化 · Parties & Drinking Culture (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (82:43–82:59)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (82:43–82:59)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (82:43–82:59) to see how native speakers handle “Parties & Drinking Culture”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (82:43–82:59) för att höra autentisk kinesiska kring “Parties & Drinking Culture”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Parties & Drinking Culture",
+      "sv": "🏮 Kulturanteckning · Parties & Drinking Culture"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (朋友聚会与喝酒文化): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (朋友聚会与喝酒文化): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (82:43)",
+        "sv": "Lead A (82:43)"
+      },
+      "gender": "female",
+      "zh": "害得我在众目睽睽之下",
+      "pinyin": "hài dé wǒ zài zhòng mù kuí kuí zhī xià",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:43",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4963.23,
+      "end_sec": 4964.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (82:45)",
+        "sv": "Lead B (82:45)"
+      },
+      "gender": "male",
+      "zh": "出大丑",
+      "pinyin": "chū dà chǒu",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:45",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4964.7,
+      "end_sec": 4965.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (82:46)",
+        "sv": "Lead A (82:46)"
+      },
+      "gender": "female",
+      "zh": "还差点让我面临牢狱之灾",
+      "pinyin": "hái chà diǎn ràng wǒ miàn lín láo yù zhī zāi",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:46",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4965.8,
+      "end_sec": 4967.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (82:48)",
+        "sv": "Lead B (82:48)"
+      },
+      "gender": "male",
+      "zh": "你说这么多",
+      "pinyin": "nǐ shuō zhè me duō",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:48",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4967.63,
+      "end_sec": 4968.63
+    },
+    {
+      "speaker": {
+        "en": "Lead A (82:51)",
+        "sv": "Lead A (82:51)"
+      },
+      "gender": "female",
+      "zh": "我该怎么回敬你呢",
+      "pinyin": "wǒ gāi zěn me huí jìng nǐ ne",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:51",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4970.63,
+      "end_sec": 4972.33
+    },
+    {
+      "speaker": {
+        "en": "Lead B (82:53)",
+        "sv": "Lead B (82:53)"
+      },
+      "gender": "male",
+      "zh": "你想干什么",
+      "pinyin": "nǐ xiǎng gàn shén me",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:53",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:53",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4973.3,
+      "end_sec": 4974.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (82:55)",
+        "sv": "Lead A (82:55)"
+      },
+      "gender": "female",
+      "zh": "我想干什么",
+      "pinyin": "wǒ xiǎng gàn shén me",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:55",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4975.1,
+      "end_sec": 4976.63
+    },
+    {
+      "speaker": {
+        "en": "Lead B (82:58)",
+        "sv": "Lead B (82:58)"
+      },
+      "gender": "male",
+      "zh": "你马上就知道",
+      "pinyin": "nǐ mǎ shàng jiù zhī dào",
+      "en": "[Parties & Drinking Culture] Authentic line at 82:58",
+      "sv": "[Parties & Drinking Culture] Autentisk replik vid 82:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 4978.1,
+      "end_sec": 4979.2
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "众目睽睽",
+      "pos": "expression",
+      "pinyin": "zhòng mù kuí kuí",
+      "en": "Expression (众目睽睽)",
+      "sv": "Uttryck (众目睽睽)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “害得我在众目睽睽之下”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “害得我在众目睽睽之下”"
+      }
+    },
+    {
+      "word": "面临牢狱",
+      "pos": "expression",
+      "pinyin": "miàn lín láo yù",
+      "en": "Expression (面临牢狱)",
+      "sv": "Uttryck (面临牢狱)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “还差点让我面临牢狱之灾”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “还差点让我面临牢狱之灾”"
+      }
+    },
+    {
+      "word": "害得",
+      "pos": "expression",
+      "pinyin": "hài dé",
+      "en": "Expression (害得)",
+      "sv": "Uttryck (害得)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “害得我在众目睽睽之下”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “害得我在众目睽睽之下”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=4963s",
+      "start_sec": 4963,
+      "end_sec": 4979
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Parties & Drinking Culture",
+        "sv": "🏮 Kulturanteckning · Parties & Drinking Culture"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (朋友聚会与喝酒文化): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (朋友聚会与喝酒文化): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Parties & Drinking Culture): You are chatting with a Chinese friend in a similar situation—adapt the key line from 82:43.",
+        "scenario_sv": "Situation 1 (Parties & Drinking Culture): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 82:43.",
+        "target_pattern": "众目睽睽",
+        "sample_zh": "害得我在众目睽睽之下",
+        "sample_pinyin": "hài dé wǒ zài zhòng mù kuí kuí zhī xià"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Parties & Drinking Culture): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Parties & Drinking Culture): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "害得",
+        "sample_zh": "你马上就知道",
+        "sample_pinyin": "nǐ mǎ shàng jiù zhī dào"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “害得我在众目睽睽之下”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “害得我在众目睽睽之下”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “出大丑”",
+        "sv": "C. “出大丑”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “害得我在众目睽睽之下”, the reply is “出大丑”.",
+      "sv": "Precis! Direkt efter “害得我在众目睽睽之下” kommer svaret “出大丑”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “害得我在众目睽睽之下” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “害得我在众目睽睽之下” i ljudklippet."
+    }
+  }
+}

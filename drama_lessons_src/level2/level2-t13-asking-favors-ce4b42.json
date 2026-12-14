@@ -1,0 +1,282 @@
+{
+  "id": "level2-t13-asking-favors-ce4b42",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 13,
+  "topic_slug": "asking-favors",
+  "topic_title": {
+    "zh": "表达请求与寻求帮助",
+    "en": "Making Requests & Asking for Help"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "07:14",
+    "end_timestamp": "07:31",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 434,
+    "youtube_end_sec": 451,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=434s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #13 Making Requests & Asking for Help",
+    "sv": "HSK 2-3 · Ämne #13 Making Requests & Asking for Help"
+  },
+  "title": {
+    "en": "#13 表达请求与寻求帮助 · Making Requests & Asking for Help (《蓝色风车》)",
+    "sv": "#13 表达请求与寻求帮助 · Making Requests & Asking for Help (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (07:14–07:31)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (07:14–07:31)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (07:14–07:31) to see how native speakers handle “Making Requests & Asking for Help”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (07:14–07:31) för att höra autentisk kinesiska kring “Making Requests & Asking for Help”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Making Requests & Asking for Help",
+      "sv": "🏮 Kulturanteckning · Making Requests & Asking for Help"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表达请求与寻求帮助): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表达请求与寻求帮助): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (07:15)",
+        "sv": "Lead A (07:15)"
+      },
+      "gender": "female",
+      "zh": "你也喜欢画画",
+      "pinyin": "nǐ yě xǐ huān huà huà",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:15",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 434.77,
+      "end_sec": 435.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:18)",
+        "sv": "Lead B (07:18)"
+      },
+      "gender": "male",
+      "zh": "我叫夏雅",
+      "pinyin": "wǒ jiào xià yǎ",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:18",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 438.5,
+      "end_sec": 439.5
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:20)",
+        "sv": "Lead A (07:20)"
+      },
+      "gender": "female",
+      "zh": "我叫江木凡",
+      "pinyin": "wǒ jiào jiāng mù fán",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:20",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 439.6,
+      "end_sec": 440.67
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:21)",
+        "sv": "Lead B (07:21)"
+      },
+      "gender": "male",
+      "zh": "你在画什么",
+      "pinyin": "nǐ zài huà shén me",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:21",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 440.73,
+      "end_sec": 441.73
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:22)",
+        "sv": "Lead A (07:22)"
+      },
+      "gender": "female",
+      "zh": "我能看看吗",
+      "pinyin": "wǒ néng kàn kàn ma",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:22",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 441.6,
+      "end_sec": 442.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:24)",
+        "sv": "Lead B (07:24)"
+      },
+      "gender": "male",
+      "zh": "你藏什么",
+      "pinyin": "nǐ cáng shén me",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:24",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 444.17,
+      "end_sec": 445.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:26)",
+        "sv": "Lead A (07:26)"
+      },
+      "gender": "female",
+      "zh": "难不成你画了什么不可示人的秘密",
+      "pinyin": "nán bù chéng nǐ huà le shén me bù kě shì rén de mì mì",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:26",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 445.93,
+      "end_sec": 448.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:30)",
+        "sv": "Lead B (07:30)"
+      },
+      "gender": "male",
+      "zh": "没什么我就随便画画",
+      "pinyin": "méi shén me wǒ jiù suí biàn huà huà",
+      "en": "[Making Requests & Asking for Help] Authentic line at 07:30",
+      "sv": "[Making Requests & Asking for Help] Autentisk replik vid 07:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 449.67,
+      "end_sec": 451.33
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "秘密",
+      "pos": "noun",
+      "pinyin": "mì mì",
+      "en": "secret",
+      "sv": "hemlighet",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “难不成你画了什么不可示人的秘密”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “难不成你画了什么不可示人的秘密”"
+      }
+    },
+    {
+      "word": "夏雅",
+      "pos": "expression",
+      "pinyin": "xià yǎ",
+      "en": "Expression (夏雅)",
+      "sv": "Uttryck (夏雅)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “我叫夏雅”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “我叫夏雅”"
+      }
+    },
+    {
+      "word": "江木凡",
+      "pos": "expression",
+      "pinyin": "jiāng mù fán",
+      "en": "Expression (江木凡)",
+      "sv": "Uttryck (江木凡)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “我叫江木凡”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “我叫江木凡”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=434s",
+      "start_sec": 434,
+      "end_sec": 451
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Making Requests & Asking for Help",
+        "sv": "🏮 Kulturanteckning · Making Requests & Asking for Help"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表达请求与寻求帮助): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表达请求与寻求帮助): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Making Requests & Asking for Help): You are chatting with a Chinese friend in a similar situation—adapt the key line from 07:14.",
+        "scenario_sv": "Situation 1 (Making Requests & Asking for Help): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 07:14.",
+        "target_pattern": "秘密",
+        "sample_zh": "你也喜欢画画",
+        "sample_pinyin": "nǐ yě xǐ huān huà huà"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Making Requests & Asking for Help): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Making Requests & Asking for Help): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "江木凡",
+        "sample_zh": "没什么我就随便画画",
+        "sample_pinyin": "méi shén me wǒ jiù suí biàn huà huà"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Making Requests & Asking for Help): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Making Requests & Asking for Help): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “我能看看吗”",
+        "sv": "A. “我能看看吗”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “我能看看吗” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我能看看吗” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

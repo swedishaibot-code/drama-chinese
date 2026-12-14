@@ -1,0 +1,3008 @@
+{
+  "一面": {
+    "en": "a brief meeting / one glance",
+    "sv": "ett kort möte / en snabb träff",
+    "pinyin": "yí miàn",
+    "category": "drama:雪中春信"
+  },
+  "七龙珠": {
+    "en": "Dragon Ball",
+    "sv": "Dragon Ball",
+    "pinyin": "qī lóng zhū",
+    "category": "drama:雪中春信"
+  },
+  "万国": {
+    "en": "Totto Land",
+    "sv": "Totto Land",
+    "pinyin": "wàn guó",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "三姨父": {
+    "en": "Third Uncle",
+    "sv": "Tredje farbror",
+    "pinyin": "sān yí fù",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "三振": {
+    "en": "Strikeout",
+    "sv": "Stryk över",
+    "pinyin": "sān zhèn",
+    "category": "drama:盛夏予你"
+  },
+  "丑八怪": {
+    "en": "ugly freak",
+    "sv": "fuling",
+    "pinyin": "chǒu bā guài",
+    "category": "drama:雪中春信"
+  },
+  "世仇": {
+    "en": "arch-rival",
+    "sv": "arvfiende",
+    "pinyin": "shì chóu",
+    "category": "drama:雪中春信"
+  },
+  "世子": {
+    "en": "heir apparent to a princedom",
+    "sv": "tronföljare / arvsprins",
+    "pinyin": "shì zi",
+    "category": "古装宗族"
+  },
+  "世界杯": {
+    "en": "World Cup",
+    "sv": "VM",
+    "pinyin": "shì jiè bēi",
+    "category": "drama:雪中春信"
+  },
+  "业付": {
+    "en": "give for a career",
+    "sv": "ge för karriären",
+    "pinyin": "yè fù",
+    "category": "drama:雪中春信"
+  },
+  "严格": {
+    "en": "strict",
+    "sv": "sträng",
+    "pinyin": "yán gé",
+    "category": "drama:雪中春信"
+  },
+  "丹炉": {
+    "en": "alchemy furnace",
+    "sv": "alkemiugn",
+    "pinyin": "dān lú",
+    "category": "仙侠修真"
+  },
+  "义气": {
+    "en": "personal loyalty / brotherhood",
+    "sv": "lojalitet",
+    "pinyin": "yì qì",
+    "category": "drama:雪中春信"
+  },
+  "书院": {
+    "en": "academy / classical school",
+    "sv": "akademi / skola",
+    "pinyin": "shū yuàn",
+    "category": "古装文化"
+  },
+  "云彩": {
+    "en": "Cloud",
+    "sv": "Cloud",
+    "pinyin": "yún cǎi",
+    "category": "drama:蓝色风车"
+  },
+  "互助": {
+    "en": "mutual help",
+    "sv": "ömsesidig hjälp",
+    "pinyin": "hù zhù",
+    "category": "drama:雪中春信"
+  },
+  "互助小组": {
+    "en": "peer study group",
+    "sv": "studiegrupp",
+    "pinyin": "hù zhù xiǎo zǔ",
+    "category": "drama:雪中春信"
+  },
+  "交流": {
+    "en": "Exchange",
+    "sv": "Byt ut",
+    "pinyin": "jiāo liú",
+    "category": "drama:最好的我们"
+  },
+  "人情世故": {
+    "en": "social etiquette and worldly wisdom",
+    "sv": "socialt samspel och livserfarenhet",
+    "pinyin": "rén qíng shì gù",
+    "category": "现代处世"
+  },
+  "什麼": {
+    "en": "what",
+    "sv": "vad",
+    "pinyin": "shén me",
+    "category": "drama:River of No Return"
+  },
+  "什麼耽擱": {
+    "en": "any delay",
+    "sv": "någon försening",
+    "pinyin": "shén me dān gē",
+    "category": "drama:River of No Return"
+  },
+  "什麼變故": {
+    "en": "some unforeseen turn of events",
+    "sv": "en oförutsedd händelse",
+    "pinyin": "shén me biàn gù",
+    "category": "drama:River of No Return"
+  },
+  "仙丹": {
+    "en": "elixir of immortality",
+    "sv": "odödlighetselixir",
+    "pinyin": "xiān dān",
+    "category": "武侠仙侠"
+  },
+  "代沟": {
+    "en": "generation gap",
+    "sv": "generationsklyfta",
+    "pinyin": "dài gōu",
+    "category": "现代家庭"
+  },
+  "代表": {
+    "en": "Agency",
+    "sv": "Byrå",
+    "pinyin": "dài biǎo",
+    "category": "drama:最好的我们"
+  },
+  "优惠券": {
+    "en": "coupon / voucher",
+    "sv": "kupong / rabattkod",
+    "pinyin": "yōu huì quàn",
+    "category": "现代消费"
+  },
+  "会议室": {
+    "en": "meeting room",
+    "sv": "mötesrum",
+    "pinyin": "huì yì shì",
+    "category": "现代职场"
+  },
+  "伟大": {
+    "en": "great",
+    "sv": "storartad",
+    "pinyin": "wěi dà",
+    "category": "drama:雪中春信"
+  },
+  "低头": {
+    "en": "lower one's head",
+    "sv": "böja på huvudet",
+    "pinyin": "dī tóu",
+    "category": "drama:雪中春信"
+  },
+  "体检": {
+    "en": "health checkup",
+    "sv": "hälsokontroll",
+    "pinyin": "tǐ jiǎn",
+    "category": "现代健康"
+  },
+  "体面": {
+    "en": "dignity / decency",
+    "sv": "värdighet / anständighet",
+    "pinyin": "tǐ miàn",
+    "category": "现代处世"
+  },
+  "作业": {
+    "en": "homework",
+    "sv": "läxa",
+    "pinyin": "zuò yè",
+    "category": "drama:雪中春信"
+  },
+  "來歷": {
+    "en": "background",
+    "sv": "bakgrund",
+    "pinyin": "lái lì",
+    "category": "drama:River of No Return"
+  },
+  "侠义": {
+    "en": "chivalry / sense of justice",
+    "sv": "ridderlighet / rättvisa",
+    "pinyin": "xiá yì",
+    "category": "武侠精神"
+  },
+  "侠客": {
+    "en": "chivalrous knight-errant",
+    "sv": "ridderlig vandringsman",
+    "pinyin": "xiá kè",
+    "category": "古装江湖"
+  },
+  "便宜": {
+    "en": "cheap / inexpensive",
+    "sv": "billig",
+    "pinyin": "pián yi",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "便精彩": {
+    "en": "It's wonderful.",
+    "sv": "Den är underbar.",
+    "pinyin": "biàn jīng cǎi",
+    "category": "drama:最好的我们"
+  },
+  "信鐵公嗎": {
+    "en": "believe in Lord Tie?",
+    "sv": "tror på herr Tie?",
+    "pinyin": "xìn tiě gōng ma",
+    "category": "drama:River of No Return"
+  },
+  "俸禄": {
+    "en": "official salary / stipend",
+    "sv": "ämbetslön",
+    "pinyin": "fèng lù",
+    "category": "古装官场"
+  },
+  "個老妖婆": {
+    "en": "old hag",
+    "sv": "gammal häxa",
+    "pinyin": "gè lǎo yāo pó",
+    "category": "drama:River of No Return"
+  },
+  "們罪": {
+    "en": "crimes",
+    "sv": "brott",
+    "pinyin": "men zuì",
+    "category": "drama:River of No Return"
+  },
+  "們過": {
+    "en": "we live",
+    "sv": "vi lever",
+    "pinyin": "men guò",
+    "category": "drama:River of No Return"
+  },
+  "倒车": {
+    "en": "reversing (a vehicle)",
+    "sv": "backning",
+    "pinyin": "dào chē",
+    "category": "drama:雪中春信"
+  },
+  "值得": {
+    "en": "worth it",
+    "sv": "värt det",
+    "pinyin": "zhí de",
+    "category": "drama:雪中春信"
+  },
+  "值日": {
+    "en": "cleaning duty",
+    "sv": "ordningspass",
+    "pinyin": "zhí rì",
+    "category": "drama:雪中春信"
+  },
+  "停车": {
+    "en": "Parking",
+    "sv": "Parkering",
+    "pinyin": "tíng chē",
+    "category": "drama:盛夏予你"
+  },
+  "健身房": {
+    "en": "gym / fitness center",
+    "sv": "gym",
+    "pinyin": "jiàn shēn fáng",
+    "category": "现代健康"
+  },
+  "偶像": {
+    "en": "idol",
+    "sv": "idol",
+    "pinyin": "ǒu xiàng",
+    "category": "drama:雪中春信"
+  },
+  "催婚": {
+    "en": "pushing to get marriage",
+    "sv": "press om giftermål",
+    "pinyin": "cuī hūn",
+    "category": "现代家庭"
+  },
+  "像话": {
+    "en": "acceptable / reasonable",
+    "sv": "rimlig / acceptabel",
+    "pinyin": "xiàng huà",
+    "category": "drama:雪中春信"
+  },
+  "元神": {
+    "en": "primordial spirit / soul",
+    "sv": "ursprungsande / själ",
+    "pinyin": "yuán shén",
+    "category": "仙侠修真"
+  },
+  "兄弟": {
+    "en": "brother / close male friend",
+    "sv": "bror / nära vän",
+    "pinyin": "xiōng dì",
+    "category": "现代社交"
+  },
+  "兄弟们谋": {
+    "en": "seek a path for the brothers",
+    "sv": "ordna för bröderna",
+    "pinyin": "xiōng dì men móu",
+    "category": "drama:River of No Return"
+  },
+  "充电宝": {
+    "en": "power bank",
+    "sv": "powerbank",
+    "pinyin": "chōng diàn bǎo",
+    "category": "现代生活"
+  },
+  "兇險": {
+    "en": "peril",
+    "sv": "fara",
+    "pinyin": "xiōng xiǎn",
+    "category": "drama:River of No Return"
+  },
+  "先惹": {
+    "en": "start it first",
+    "sv": "börja först",
+    "pinyin": "xiān rě",
+    "category": "drama:雪中春信"
+  },
+  "先生": {
+    "en": "Mister",
+    "sv": "Herr",
+    "pinyin": "xiān shēng",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "八道": {
+    "en": "Eighth Dao",
+    "sv": "Åttonde Dao",
+    "pinyin": "bā dào",
+    "category": "drama:盛夏予你"
+  },
+  "公司": {
+    "en": "company / office",
+    "sv": "företag / kontor",
+    "pinyin": "gōng sī",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "兵符": {
+    "en": "military tally",
+    "sv": "militärt sigill / fälttecken",
+    "pinyin": "bīng fú",
+    "category": "古装军事"
+  },
+  "典故": {
+    "en": "literary allusion / classical reference",
+    "sv": "litterär anspelning",
+    "pinyin": "diǎn gù",
+    "category": "文言文化"
+  },
+  "内力": {
+    "en": "internal energy / martial power",
+    "sv": "inre energi",
+    "pinyin": "nèi lì",
+    "category": "武侠仙侠"
+  },
+  "冒牌货": {
+    "en": "fake",
+    "sv": "fejk",
+    "pinyin": "mào pái huò",
+    "category": "drama:雪中春信"
+  },
+  "军担任": {
+    "en": "Military Duties",
+    "sv": "Militära skyldigheter",
+    "pinyin": "jūn dān rèn",
+    "category": "drama:蓝色风车"
+  },
+  "军饷": {
+    "en": "military pay / provisions",
+    "sv": "militär sold och proviant",
+    "pinyin": "jūn xiǎng",
+    "category": "古装军事"
+  },
+  "冲动": {
+    "en": "impulsiveness",
+    "sv": "impulsivitet",
+    "pinyin": "chōng dòng",
+    "category": "drama:雪中春信"
+  },
+  "决赛": {
+    "en": "final",
+    "sv": "final",
+    "pinyin": "jué sài",
+    "category": "drama:雪中春信"
+  },
+  "冷宫": {
+    "en": "cold palace",
+    "sv": "det kalla palatset",
+    "pinyin": "lěng gōng",
+    "category": "古装宫廷"
+  },
+  "冷战": {
+    "en": "silent treatment / cold war",
+    "sv": "tystnad / kallt krig",
+    "pinyin": "lěng zhàn",
+    "category": "现代情感"
+  },
+  "几年": {
+    "en": "several years",
+    "sv": "på flera år.",
+    "pinyin": "jǐ nián",
+    "category": "drama:温情大院"
+  },
+  "凤冠": {
+    "en": "phoenix coronet",
+    "sv": "fenixkrona",
+    "pinyin": "fèng guān",
+    "category": "古装服饰"
+  },
+  "凤印": {
+    "en": "empress's seal",
+    "sv": "kejsarinnans sigill",
+    "pinyin": "fèng yìn",
+    "category": "古装宫廷"
+  },
+  "刀布石头": {
+    "en": "Rock-Paper-Scissors",
+    "sv": "Sten, sax, påse.",
+    "pinyin": "dāo bù shí tou",
+    "category": "drama:蓝色风车"
+  },
+  "分寸": {
+    "en": "sense of propriety / discretion",
+    "sv": "omdöme / fingertoppskänsla",
+    "pinyin": "fēn cùn",
+    "category": "现代处世"
+  },
+  "刚正不阿": {
+    "en": "upright and incorruptible",
+    "sv": "rättrådig och omutlig",
+    "pinyin": "gāng zhèng bù ē",
+    "category": "文言成语"
+  },
+  "利用": {
+    "en": "take advantage of",
+    "sv": "utnyttja",
+    "pinyin": "lì yòng",
+    "category": "drama:雪中春信"
+  },
+  "刺客": {
+    "en": "assassin",
+    "sv": "lönnmördare",
+    "pinyin": "cì kè",
+    "category": "古装权谋"
+  },
+  "前任": {
+    "en": "ex-partner",
+    "sv": "expartner",
+    "pinyin": "qián rèn",
+    "category": "现代情感"
+  },
+  "前尘": {
+    "en": "past events / former life",
+    "sv": "det förflutna / tidigare liv",
+    "pinyin": "qián chén",
+    "category": "文言意象"
+  },
+  "前面": {
+    "en": "front side; in front",
+    "sv": "framsida; framtill",
+    "pinyin": "qián miàn",
+    "category": "drama:蓝色风车"
+  },
+  "剑谱": {
+    "en": "sword manual",
+    "sv": "svärdsmanual",
+    "pinyin": "jiàn pǔ",
+    "category": "武侠仙侠"
+  },
+  "办公室": {
+    "en": "office",
+    "sv": "kontor",
+    "pinyin": "bàn gōng shì",
+    "category": "drama:雪中春信"
+  },
+  "加班": {
+    "en": "overtime work",
+    "sv": "övertid",
+    "pinyin": "jiā bān",
+    "category": "现代职场"
+  },
+  "动手": {
+    "en": "get physical",
+    "sv": "bruka våld",
+    "pinyin": "dòng shǒu",
+    "category": "drama:雪中春信"
+  },
+  "劳动": {
+    "en": "manual labor",
+    "sv": "kroppsarbete",
+    "pinyin": "láo dòng",
+    "category": "drama:雪中春信"
+  },
+  "勇于创新": {
+    "en": "Be A Cereal Entrepreneur",
+    "sv": "Bli en flingentreprenör",
+    "pinyin": "yǒng yú chuàng xīn",
+    "category": "drama:蓝色风车"
+  },
+  "勇气": {
+    "en": "courage",
+    "sv": "mod",
+    "pinyin": "yǒng qì",
+    "category": "现代成长"
+  },
+  "勸殿": {
+    "en": "advise His Highness",
+    "sv": "råda Ers Höghet",
+    "pinyin": "quàn diàn",
+    "category": "drama:River of No Return"
+  },
+  "化妆师": {
+    "en": "makeup artist",
+    "sv": "makeupartist",
+    "pinyin": "huà zhuāng shī",
+    "category": "drama:雪中春信"
+  },
+  "北京": {
+    "en": "Beijing",
+    "sv": "Peking",
+    "pinyin": "běi jīng",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "医生": {
+    "en": "doctor",
+    "sv": "läkare",
+    "pinyin": "yī shēng",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "医院": {
+    "en": "hospital",
+    "sv": "sjukhus",
+    "pinyin": "yī yuàn",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "半天": {
+    "en": "Half Day",
+    "sv": "Halvdag",
+    "pinyin": "bàn tiān",
+    "category": "drama:With You"
+  },
+  "博士": {
+    "en": "Doctor",
+    "sv": "Läkare",
+    "pinyin": "bó shì",
+    "category": "drama:With You"
+  },
+  "卡头": {
+    "en": "Header card",
+    "sv": "startkort",
+    "pinyin": "kǎ tóu",
+    "category": "drama:With You"
+  },
+  "卫生": {
+    "en": "sanitation",
+    "sv": "renlighet",
+    "pinyin": "wèi shēng",
+    "category": "drama:雪中春信"
+  },
+  "卷宗": {
+    "en": "case file / dossier",
+    "sv": "ärendeakt / dokumentation",
+    "pinyin": "juàn zōng",
+    "category": "古装探案"
+  },
+  "历史": {
+    "en": "HISTORY",
+    "sv": "HISTORIK",
+    "pinyin": "lì shǐ",
+    "category": "drama:盛夏予你"
+  },
+  "厉害": {
+    "en": "awesome / impressive",
+    "sv": "grym / imponerande",
+    "pinyin": "lì hài",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "压力": {
+    "en": "pressure / stress",
+    "sv": "press / stress",
+    "pinyin": "yā lì",
+    "category": "drama:雪中春信"
+  },
+  "原地": {
+    "en": "the same place",
+    "sv": "samma plats",
+    "pinyin": "yuán dì",
+    "category": "drama:雪中春信"
+  },
+  "原生家庭": {
+    "en": "family of origin",
+    "sv": "ursprungsfamilj",
+    "pinyin": "yuán shēng jiā tíng",
+    "category": "现代家庭"
+  },
+  "发烧": {
+    "en": "have a fever",
+    "sv": "ha feber",
+    "pinyin": "fā shāo",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "发簪": {
+    "en": "hairpin",
+    "sv": "hårnål",
+    "pinyin": "fā zān",
+    "category": "古装器物"
+  },
+  "口碑": {
+    "en": "reputation / word of mouth",
+    "sv": "rykte / mun-till-mun",
+    "pinyin": "kǒu bēi",
+    "category": "现代商业"
+  },
+  "句成语": {
+    "en": "an idiom",
+    "sv": "ett idiom",
+    "pinyin": "jù chéng yǔ",
+    "category": "drama:雪中春信"
+  },
+  "句裴": {
+    "en": "mention of Pei",
+    "sv": "nämna Pei",
+    "pinyin": "jù péi",
+    "category": "drama:雪中春信"
+  },
+  "句话": {
+    "en": "sentence",
+    "sv": "mening",
+    "pinyin": "jù huà",
+    "category": "drama:雪中春信"
+  },
+  "合作": {
+    "en": "cooperation / collaboration",
+    "sv": "samarbete",
+    "pinyin": "hé zuò",
+    "category": "现代职场"
+  },
+  "合卺酒": {
+    "en": "nuptial wine cup",
+    "sv": "bröllopsvin",
+    "pinyin": "hé jǐn jiǔ",
+    "category": "古装婚嫁"
+  },
+  "合同": {
+    "en": "contract",
+    "sv": "kontrakt",
+    "pinyin": "hé tóng",
+    "category": "现代职场"
+  },
+  "合租": {
+    "en": "shared apartment / flatshare",
+    "sv": "delad lägenhet",
+    "pinyin": "hé zū",
+    "category": "现代居住"
+  },
+  "同学": {
+    "en": "classmate / schoolmate",
+    "sv": "klasskamrat",
+    "pinyin": "tóng xué",
+    "category": "drama:蓝色风车"
+  },
+  "含糊": {
+    "en": "slack off",
+    "sv": "slarva",
+    "pinyin": "hán hú",
+    "category": "drama:雪中春信"
+  },
+  "告白": {
+    "en": "confession of love",
+    "sv": "kärleksförklaring",
+    "pinyin": "gào bái",
+    "category": "现代情感"
+  },
+  "周末": {
+    "en": "weekend",
+    "sv": "helg",
+    "pinyin": "zhōu mò",
+    "category": "drama:最好的我们"
+  },
+  "品牌": {
+    "en": "brand",
+    "sv": "varumärke",
+    "pinyin": "pǐn pái",
+    "category": "现代商业"
+  },
+  "品颜料": {
+    "en": "Pigment",
+    "sv": "Pigment",
+    "pinyin": "pǐn yán liào",
+    "category": "drama:蓝色风车"
+  },
+  "哨响时": {
+    "en": "when the whistle blows",
+    "sv": "när visselpipan ljuder",
+    "pinyin": "shào xiǎng shí",
+    "category": "drama:雪中春信"
+  },
+  "噩梦": {
+    "en": "nightmare",
+    "sv": "mardröm",
+    "pinyin": "è mèng",
+    "category": "drama:雪中春信"
+  },
+  "回忆": {
+    "en": "memory / recollection",
+    "sv": "minne",
+    "pinyin": "huí yì",
+    "category": "现代情感"
+  },
+  "因果": {
+    "en": "karma / cause and effect",
+    "sv": "karma / orsak och verkan",
+    "pinyin": "yīn guǒ",
+    "category": "文言哲学"
+  },
+  "困扰": {
+    "en": "trouble",
+    "sv": "bekymmer",
+    "pinyin": "kùn rǎo",
+    "category": "drama:雪中春信"
+  },
+  "圣旨": {
+    "en": "imperial edict",
+    "sv": "kejsarpåbud",
+    "pinyin": "shèng zhǐ",
+    "category": "古装宫廷"
+  },
+  "地儿": {
+    "en": "Place",
+    "sv": "Lägg",
+    "pinyin": "dì ér",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "地铁站": {
+    "en": "subway station",
+    "sv": "tunnelbanestation",
+    "pinyin": "dì tiě zhàn",
+    "category": "现代通勤"
+  },
+  "城市氛围": {
+    "en": "Urban ambience",
+    "sv": "Urban atmosfär",
+    "pinyin": "chéng shì fēn wéi",
+    "category": "drama:最好的我们"
+  },
+  "城楼": {
+    "en": "gate tower of a city wall",
+    "sv": "stadsmurstornet",
+    "pinyin": "chéng lóu",
+    "category": "古装建筑"
+  },
+  "墨宝": {
+    "en": "calligraphy or painting by a master",
+    "sv": "mästerlig kalligrafi",
+    "pinyin": "mò bǎo",
+    "category": "文言文化"
+  },
+  "处方": {
+    "en": "medical prescription",
+    "sv": "recept",
+    "pinyin": "chǔ fāng",
+    "category": "现代健康"
+  },
+  "外卖员": {
+    "en": "delivery rider / courier",
+    "sv": "budförare",
+    "pinyin": "wài mài yuán",
+    "category": "现代生活"
+  },
+  "多大": {
+    "en": "how much",
+    "sv": "hur mycket",
+    "pinyin": "duō dà",
+    "category": "drama:雪中春信"
+  },
+  "多远": {
+    "en": "how far",
+    "sv": "hur långt",
+    "pinyin": "duō yuǎn",
+    "category": "drama:雪中春信"
+  },
+  "够义气": {
+    "en": "a true friend",
+    "sv": "lojal",
+    "pinyin": "gòu yì qì",
+    "category": "drama:雪中春信"
+  },
+  "大哥": {
+    "en": "Big Brother",
+    "sv": "Storebrorssamhälle",
+    "pinyin": "dà gē",
+    "category": "drama:盛夏予你"
+  },
+  "大夫": {
+    "en": "doctor / physician",
+    "sv": "läkare",
+    "pinyin": "dà fū",
+    "category": "drama:River of No Return"
+  },
+  "大帅哥": {
+    "en": "Mr. Handsome",
+    "sv": "snygging",
+    "pinyin": "dà shuài gē",
+    "category": "drama:雪中春信"
+  },
+  "大牢": {
+    "en": "imperial prison / dungeon",
+    "sv": "fängelsehåla",
+    "pinyin": "dà láo",
+    "category": "古装探案"
+  },
+  "大礙": {
+    "en": "serious problem",
+    "sv": "allvarlig fara",
+    "pinyin": "dà ài",
+    "category": "drama:River of No Return"
+  },
+  "天命": {
+    "en": "destiny / Mandate of Heaven",
+    "sv": "öde / himlens mandat",
+    "pinyin": "tiān mìng",
+    "category": "文言哲学"
+  },
+  "天特別冷": {
+    "en": "it was freezing cold",
+    "sv": "det var iskallt",
+    "pinyin": "tiān tè bié lěng",
+    "category": "drama:River of No Return"
+  },
+  "太医": {
+    "en": "imperial physician",
+    "sv": "hovläkare",
+    "pinyin": "tài yī",
+    "category": "古装医术"
+  },
+  "太监": {
+    "en": "eunuch",
+    "sv": "eunuck",
+    "pinyin": "tài jiàn",
+    "category": "古装宫廷"
+  },
+  "失眠": {
+    "en": "insomnia",
+    "sv": "sömnlöshet",
+    "pinyin": "shī mián",
+    "category": "现代健康"
+  },
+  "失误": {
+    "en": "Lapses",
+    "sv": "Förfall",
+    "pinyin": "shī wù",
+    "category": "drama:盛夏予你"
+  },
+  "奏折": {
+    "en": "memorial to the throne",
+    "sv": "inlagor till tronen",
+    "pinyin": "zòu zhé",
+    "category": "古装官场"
+  },
+  "女儿": {
+    "en": "High-freq noun (女儿)",
+    "sv": "Högfrekvent substantiv (女儿)",
+    "pinyin": "nǚ ér",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "女生": {
+    "en": "girls / female students",
+    "sv": "tjejer / skolflickor",
+    "pinyin": "nǚ shēng",
+    "category": "drama:雪中春信"
+  },
+  "奶茶": {
+    "en": "milk tea / bubble tea",
+    "sv": "mjölkte",
+    "pinyin": "nǎi chá",
+    "category": "drama:雪中春信"
+  },
+  "妈妈": {
+    "en": "mom",
+    "sv": "mamma",
+    "pinyin": "mā mā",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "姑娘": {
+    "en": "young lady / miss",
+    "sv": "unga dam",
+    "pinyin": "gū niáng",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "婚礼": {
+    "en": "wedding ceremony",
+    "sv": "bröllop",
+    "pinyin": "hūn lǐ",
+    "category": "现代婚恋"
+  },
+  "媳妇": {
+    "en": "daughter-in-law",
+    "sv": "svärdotter",
+    "pinyin": "xí fù",
+    "category": "drama:温情大院"
+  },
+  "嫁妆": {
+    "en": "dowry",
+    "sv": "hemgift",
+    "pinyin": "jià zhuāng",
+    "category": "古装婚嫁"
+  },
+  "嫡女": {
+    "en": "legitimate daughter of primary wife",
+    "sv": "huvudhustruns dotter",
+    "pinyin": "dí nǚ",
+    "category": "古装宗族"
+  },
+  "子交": {
+    "en": "turn in all at once",
+    "sv": "lämna in på en gång",
+    "pinyin": "zi jiāo",
+    "category": "drama:雪中春信"
+  },
+  "子還": {
+    "en": "the son returns",
+    "sv": "sonen återvänder",
+    "pinyin": "zi hái",
+    "category": "drama:River of No Return"
+  },
+  "存款": {
+    "en": "savings / bank deposit",
+    "sv": "sparande / insättning",
+    "pinyin": "cún kuǎn",
+    "category": "现代理财"
+  },
+  "孙瑜": {
+    "en": "Sun Yu",
+    "sv": "Sun Yu",
+    "pinyin": "sūn yú",
+    "category": "drama:雪中春信"
+  },
+  "学习": {
+    "en": "academics",
+    "sv": "studier",
+    "pinyin": "xué xí",
+    "category": "drama:雪中春信"
+  },
+  "学习学疯": {
+    "en": "Study maniac",
+    "sv": "Studiemaniak",
+    "pinyin": "xué xí xué fēng",
+    "category": "drama:蓝色风车"
+  },
+  "学们": {
+    "en": "classmates",
+    "sv": "klasskamrater",
+    "pinyin": "xué men",
+    "category": "drama:雪中春信"
+  },
+  "学校": {
+    "en": "school",
+    "sv": "skola",
+    "pinyin": "xué xiào",
+    "category": "drama:雪中春信"
+  },
+  "学生": {
+    "en": "Student",
+    "sv": "Student",
+    "pinyin": "xué shēng",
+    "category": "drama:蓝色风车"
+  },
+  "孩子": {
+    "en": "High-freq noun (孩子)",
+    "sv": "Högfrekvent substantiv (孩子)",
+    "pinyin": "hái zi",
+    "category": "drama:雪中春信"
+  },
+  "安全感": {
+    "en": "sense of security",
+    "sv": "trygghetskänsla",
+    "pinyin": "ān quán gǎn",
+    "category": "现代情感"
+  },
+  "宗门": {
+    "en": "sect / martial or cultivation clan",
+    "sv": "klan / skola",
+    "pinyin": "zōng mén",
+    "category": "武侠仙侠"
+  },
+  "官府围剿": {
+    "en": "government encirclement",
+    "sv": "myndigheternas inringning",
+    "pinyin": "guān fǔ wéi jiǎo",
+    "category": "drama:River of No Return"
+  },
+  "官府裡面": {
+    "en": "within government offices",
+    "sv": "inom myndigheterna",
+    "pinyin": "guān fǔ lǐ miàn",
+    "category": "drama:River of No Return"
+  },
+  "官银": {
+    "en": "official silver ingot",
+    "sv": "statligt silver",
+    "pinyin": "guān yín",
+    "category": "古装官场"
+  },
+  "实话": {
+    "en": "the truth",
+    "sv": "sanningen",
+    "pinyin": "shí huà",
+    "category": "drama:雪中春信"
+  },
+  "客栈": {
+    "en": "inn / tavern",
+    "sv": "värdshus",
+    "pinyin": "kè zhàn",
+    "category": "古装出行"
+  },
+  "客气": {
+    "en": "polite",
+    "sv": "artigt",
+    "pinyin": "kè qì",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "室友": {
+    "en": "roommate / flatmate",
+    "sv": "rumskamrat",
+    "pinyin": "shì yǒu",
+    "category": "现代居住"
+  },
+  "宿命": {
+    "en": "predestined fate",
+    "sv": "förutbestämt öde",
+    "pinyin": "sù mìng",
+    "category": "文言哲学"
+  },
+  "宿敌": {
+    "en": "arch-enemy / sworn rival",
+    "sv": "ärkefiende",
+    "pinyin": "sù dí",
+    "category": "武侠仙侠"
+  },
+  "寂寞": {
+    "en": "lonely",
+    "sv": "ensam",
+    "pinyin": "jì mò",
+    "category": "drama:蓝色风车"
+  },
+  "密函": {
+    "en": "secret letter",
+    "sv": "hemligt brev",
+    "pinyin": "mì hán",
+    "category": "古装权谋"
+  },
+  "密室": {
+    "en": "secret chamber",
+    "sv": "hemligt rum",
+    "pinyin": "mì shì",
+    "category": "古装悬疑"
+  },
+  "密码": {
+    "en": "password / code",
+    "sv": "lösenord / kod",
+    "pinyin": "mì mǎ",
+    "category": "现代生活"
+  },
+  "导航": {
+    "en": "navigation / GPS route",
+    "sv": "navigation / gps",
+    "pinyin": "dǎo háng",
+    "category": "现代出行"
+  },
+  "封面女郎": {
+    "en": "Cover girl",
+    "sv": "Omslagsflicka",
+    "pinyin": "fēng miàn nǚ láng",
+    "category": "drama:蓝色风车"
+  },
+  "小学霸": {
+    "en": "little straight-A student",
+    "sv": "liten stjärnelev",
+    "pinyin": "xiǎo xué bà",
+    "category": "drama:雪中春信"
+  },
+  "小捕": {
+    "en": "lowly constable",
+    "sv": "enkel konstapel",
+    "pinyin": "xiǎo bǔ",
+    "category": "drama:River of No Return"
+  },
+  "小煅": {
+    "en": "Light calcination",
+    "sv": "Lätt kalcinering",
+    "pinyin": "xiǎo duàn",
+    "category": "drama:盛夏予你"
+  },
+  "小煤屑路": {
+    "en": "Small Coal Dust Road",
+    "sv": "Liten väg med kolstoft",
+    "pinyin": "xiǎo méi xiè lù",
+    "category": "drama:蓝色风车"
+  },
+  "小芳": {
+    "en": "Xiaofang",
+    "sv": "Xiaofang",
+    "pinyin": "xiǎo fāng",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "小菊": {
+    "en": "Xiaoju",
+    "sv": "Xiaoju",
+    "pinyin": "xiǎo jú",
+    "category": "drama:雪中春信"
+  },
+  "少爷": {
+    "en": "young master",
+    "sv": "ung herre",
+    "pinyin": "shào yé",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "尘缘": {
+    "en": "worldly ties / mortal attachment",
+    "sv": "världsliga band",
+    "pinyin": "chén yuán",
+    "category": "文言意象"
+  },
+  "屈服": {
+    "en": "give in",
+    "sv": "ge efter",
+    "pinyin": "qū fú",
+    "category": "drama:雪中春信"
+  },
+  "山东": {
+    "en": "Shandong",
+    "sv": "Shandong",
+    "pinyin": "shān dōng",
+    "category": "drama:River of No Return"
+  },
+  "山東地界": {
+    "en": "Shandong territory",
+    "sv": "Shandongs territorium",
+    "pinyin": "shān dōng dì jiè",
+    "category": "drama:River of No Return"
+  },
+  "山河": {
+    "en": "mountains and rivers / land",
+    "sv": "berg och floder / rike",
+    "pinyin": "shān hé",
+    "category": "文言意象"
+  },
+  "工位": {
+    "en": "workstation / desk",
+    "sv": "arbetsplats",
+    "pinyin": "gōng wèi",
+    "category": "现代职场"
+  },
+  "师傅": {
+    "en": "driver / master",
+    "sv": "chaufför / mästare",
+    "pinyin": "shī fù",
+    "category": "drama:雪中春信"
+  },
+  "师兄": {
+    "en": "senior male fellow disciple",
+    "sv": "äldre manlig kurskamrat",
+    "pinyin": "shī xiōng",
+    "category": "武侠仙侠"
+  },
+  "师姐": {
+    "en": "senior female fellow disciple",
+    "sv": "äldre kvinnlig kurskamrat",
+    "pinyin": "shī jiě",
+    "category": "武侠仙侠"
+  },
+  "师父": {
+    "en": "master / mentor",
+    "sv": "mästare / läromästare",
+    "pinyin": "shī fù",
+    "category": "武侠仙侠"
+  },
+  "帝王": {
+    "en": "emperor / monarch",
+    "sv": "kejsare / monark",
+    "pinyin": "dì wáng",
+    "category": "古装宫廷"
+  },
+  "平行": {
+    "en": "Flat",
+    "sv": "Plan",
+    "pinyin": "píng xíng",
+    "category": "drama:盛夏予你"
+  },
+  "幽僻": {
+    "en": "Secluded",
+    "sv": "Avskilt",
+    "pinyin": "yōu pì",
+    "category": "drama:蓝色风车"
+  },
+  "应天府衙": {
+    "en": "Yingtian Prefectural Yamen",
+    "sv": "Yingtian-prefekturens ämbete",
+    "pinyin": "yīng tiān fǔ yá",
+    "category": "drama:River of No Return"
+  },
+  "底线": {
+    "en": "bottom line / non-negotiable limit",
+    "sv": "smärtgräns",
+    "pinyin": "dǐ xiàn",
+    "category": "现代处世"
+  },
+  "府邸": {
+    "en": "residence / mansion",
+    "sv": "herrgård / residens",
+    "pinyin": "fǔ dǐ",
+    "category": "古装建筑"
+  },
+  "庶女": {
+    "en": "daughter of concubine",
+    "sv": "bihustruns dotter",
+    "pinyin": "shù nǚ",
+    "category": "古装宗族"
+  },
+  "建议": {
+    "en": "suggestion / advice",
+    "sv": "förslag / råd",
+    "pinyin": "jiàn yì",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "弄清楚": {
+    "en": "figure out",
+    "sv": "ta reda på",
+    "pinyin": "nòng qīng chǔ",
+    "category": "drama:雪中春信"
+  },
+  "强词": {
+    "en": "sophistry / quibble",
+    "sv": "sofism / ordklyveri",
+    "pinyin": "qiǎng cí",
+    "category": "drama:雪中春信"
+  },
+  "当姥姥": {
+    "en": "Becoming a Grandmother",
+    "sv": "Att bli mormor/farmor",
+    "pinyin": "dāng lǎo lao",
+    "category": "drama:温情大院"
+  },
+  "当然": {
+    "en": "of course",
+    "sv": "självklart",
+    "pinyin": "dāng rán",
+    "category": "drama:雪中春信"
+  },
+  "当领操员": {
+    "en": "Be the leader of the exercise",
+    "sv": "Var ledare för övningen",
+    "pinyin": "dāng lǐng cāo yuán",
+    "category": "drama:蓝色风车"
+  },
+  "形象": {
+    "en": "image",
+    "sv": "framtoning",
+    "pinyin": "xíng xiàng",
+    "category": "drama:雪中春信"
+  },
+  "彩排": {
+    "en": "rehearsal",
+    "sv": "repetition",
+    "pinyin": "cǎi pái",
+    "category": "drama:雪中春信"
+  },
+  "彩礼": {
+    "en": "bride price / betrothal gift",
+    "sv": "brudpris / gåva",
+    "pinyin": "cǎi lǐ",
+    "category": "现代婚恋"
+  },
+  "徒弟": {
+    "en": "disciple / apprentice",
+    "sv": "lärling",
+    "pinyin": "tú dì",
+    "category": "武侠仙侠"
+  },
+  "得老天爷": {
+    "en": "God / Heaven",
+    "sv": "Gud / himlen",
+    "pinyin": "dé lǎo tiān yé",
+    "category": "drama:雪中春信"
+  },
+  "御书房": {
+    "en": "imperial study",
+    "sv": "kejsarens studerkammare",
+    "pinyin": "yù shū fáng",
+    "category": "古装宫廷"
+  },
+  "志士": {
+    "en": "person of high ideals / patriot",
+    "sv": "idealist / patriot",
+    "pinyin": "zhì shì",
+    "category": "文言人物"
+  },
+  "快递柜": {
+    "en": "parcel locker",
+    "sv": "paketbox",
+    "pinyin": "kuài dì guì",
+    "category": "现代生活"
+  },
+  "性价比": {
+    "en": "cost-performance ratio / value for money",
+    "sv": "prisvärde",
+    "pinyin": "xìng jià bǐ",
+    "category": "现代消费"
+  },
+  "恩怨": {
+    "en": "grudges and debts / love and hate",
+    "sv": "gammalt agg och skulder",
+    "pinyin": "ēn yuàn",
+    "category": "武侠江湖"
+  },
+  "恬恬生命": {
+    "en": "Tiantian Life",
+    "sv": "Tiantian Life",
+    "pinyin": "tián tián shēng mìng",
+    "category": "drama:盛夏予你"
+  },
+  "您大": {
+    "en": "great/magnanimous person (honorific)",
+    "sv": "ädle/store person (hövlig)",
+    "pinyin": "nín dà",
+    "category": "drama:雪中春信"
+  },
+  "悬案": {
+    "en": "unsolved case / mystery",
+    "sv": "olöst fall",
+    "pinyin": "xuán àn",
+    "category": "古装悬疑"
+  },
+  "情怀": {
+    "en": "Sentiment",
+    "sv": "Åsikt",
+    "pinyin": "qíng huái",
+    "category": "drama:蓝色风车"
+  },
+  "應當": {
+    "en": "should",
+    "sv": "borde",
+    "pinyin": "yīng dāng",
+    "category": "drama:River of No Return"
+  },
+  "應該": {
+    "en": "should",
+    "sv": "borde",
+    "pinyin": "yīng gāi",
+    "category": "drama:River of No Return"
+  },
+  "戏台": {
+    "en": "opera stage",
+    "sv": "teaterscen",
+    "pinyin": "xì tái",
+    "category": "古装文化"
+  },
+  "成功失败": {
+    "en": "success and failure",
+    "sv": "framgång och motgång",
+    "pinyin": "chéng gōng shī bài",
+    "category": "drama:雪中春信"
+  },
+  "成长": {
+    "en": "growth",
+    "sv": "utveckling",
+    "pinyin": "chéng zhǎng",
+    "category": "drama:雪中春信"
+  },
+  "房子": {
+    "en": "house / apartment",
+    "sv": "hus / lägenhet",
+    "pinyin": "fáng zi",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "房租": {
+    "en": "rent",
+    "sv": "hyra",
+    "pinyin": "fáng zū",
+    "category": "现代居住"
+  },
+  "房贷": {
+    "en": "mortgage loan",
+    "sv": "bolån",
+    "pinyin": "fáng dài",
+    "category": "现代生活"
+  },
+  "手艺": {
+    "en": "craftsmanship",
+    "sv": "Hantverkare",
+    "pinyin": "shǒu yì",
+    "category": "drama:最好的我们"
+  },
+  "打车": {
+    "en": "taking a taxi / ride-hailing",
+    "sv": "åka taxi",
+    "pinyin": "dǎ chē",
+    "category": "现代出行"
+  },
+  "执念": {
+    "en": "obsession / lingering attachment",
+    "sv": "fixering / starkt begär",
+    "pinyin": "zhí niàn",
+    "category": "文言哲学"
+  },
+  "投桃报李": {
+    "en": "reciprocate",
+    "sv": "återgälda en tjänst",
+    "pinyin": "tóu táo bào lǐ",
+    "category": "drama:雪中春信"
+  },
+  "折扇": {
+    "en": "folding fan",
+    "sv": "solfjäder",
+    "pinyin": "zhé shàn",
+    "category": "古装器物"
+  },
+  "报销": {
+    "en": "expense reimbursement",
+    "sv": "utläggsersättning",
+    "pinyin": "bào xiāo",
+    "category": "现代职场"
+  },
+  "抱歉": {
+    "en": "apologies / sorry",
+    "sv": "beklagar / ursäkta",
+    "pinyin": "bào qiàn",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "押金": {
+    "en": "security deposit",
+    "sv": "deposition",
+    "pinyin": "yā jīn",
+    "category": "现代居住"
+  },
+  "担当母校": {
+    "en": "serve one's alma mater",
+    "sv": "representera sin alma mater",
+    "pinyin": "dān dāng mǔ xiào",
+    "category": "drama:雪中春信"
+  },
+  "招手": {
+    "en": "Waving hands",
+    "sv": "Vinkande händer",
+    "pinyin": "zhāo shǒu",
+    "category": "drama:蓝色风车"
+  },
+  "挂号": {
+    "en": "hospital registration / appointment",
+    "sv": "sjukhusregistrering",
+    "pinyin": "guà hào",
+    "category": "现代健康"
+  },
+  "振华": {
+    "en": "Zhenhua",
+    "sv": "Zhenhua",
+    "pinyin": "zhèn huá",
+    "category": "drama:最好的我们"
+  },
+  "掌门": {
+    "en": "sect leader / head of school",
+    "sv": "klanledare / mästare",
+    "pinyin": "zhǎng mén",
+    "category": "武侠仙侠"
+  },
+  "探花": {
+    "en": "third-place imperial exam scholar",
+    "sv": "tredjeplats i kejsarexamen",
+    "pinyin": "tàn huā",
+    "category": "古装科举"
+  },
+  "接手": {
+    "en": "take over",
+    "sv": "ta över",
+    "pinyin": "jiē shǒu",
+    "category": "drama:雪中春信"
+  },
+  "提示": {
+    "en": "Tip",
+    "sv": "Topp",
+    "pinyin": "tí shì",
+    "category": "drama:盛夏予你"
+  },
+  "撑船": {
+    "en": "to pole a boat",
+    "sv": "att staka en båt",
+    "pinyin": "chēng chuán",
+    "category": "drama:雪中春信"
+  },
+  "擂台": {
+    "en": "fighting arena / ring",
+    "sv": "kamparena",
+    "pinyin": "lèi tái",
+    "category": "古装江湖"
+  },
+  "支持": {
+    "en": "support",
+    "sv": "stötta",
+    "pinyin": "zhī chí",
+    "category": "drama:雪中春信"
+  },
+  "收起": {
+    "en": "wipe off",
+    "sv": "torka bort",
+    "pinyin": "shōu qǐ",
+    "category": "drama:雪中春信"
+  },
+  "攻略": {
+    "en": "Panduan",
+    "sv": "Panduan",
+    "pinyin": "gōng lüè",
+    "category": "drama:盛夏予你"
+  },
+  "敬重铁公": {
+    "en": "revere Lord Tie",
+    "sv": "vörda herr Tie",
+    "pinyin": "jìng zhòng tiě gōng",
+    "category": "drama:River of No Return"
+  },
+  "数学考卷": {
+    "en": "math exam paper",
+    "sv": "matematikprov",
+    "pinyin": "shù xué kǎo juàn",
+    "category": "drama:雪中春信"
+  },
+  "整天忙": {
+    "en": "Busy all day",
+    "sv": "Upptagen hela dagen",
+    "pinyin": "zhěng tiān máng",
+    "category": "drama:最好的我们"
+  },
+  "新郎": {
+    "en": "groom",
+    "sv": "brudgum",
+    "pinyin": "xīn láng",
+    "category": "drama:雪中春信"
+  },
+  "新郎官": {
+    "en": "groom",
+    "sv": "brudgum",
+    "pinyin": "xīn láng guān",
+    "category": "drama:雪中春信"
+  },
+  "方案": {
+    "en": "proposal / plan",
+    "sv": "förslag / plan",
+    "pinyin": "fāng àn",
+    "category": "现代职场"
+  },
+  "日子": {
+    "en": "day",
+    "sv": "dag",
+    "pinyin": "rì zi",
+    "category": "drama:River of No Return"
+  },
+  "旦夕": {
+    "en": "a matter of moments",
+    "sv": "vilket ögonblick som helst",
+    "pinyin": "dàn xī",
+    "category": "drama:River of No Return"
+  },
+  "早高峰": {
+    "en": "morning rush hour",
+    "sv": "morgonrusning",
+    "pinyin": "zǎo gāo fēng",
+    "category": "现代通勤"
+  },
+  "时光": {
+    "en": "time",
+    "sv": "tid",
+    "pinyin": "shí guāng",
+    "category": "drama:雪中春信"
+  },
+  "时空": {
+    "en": "Time Space",
+    "sv": "Tidsutrymme",
+    "pinyin": "shí kōng",
+    "category": "drama:盛夏予你"
+  },
+  "春秋": {
+    "en": "years / springs and autumns (literary)",
+    "sv": "år / vår och höst (litterärt)",
+    "pinyin": "chūn qiū",
+    "category": "文言时间"
+  },
+  "時候": {
+    "en": "time",
+    "sv": "tid",
+    "pinyin": "shí hòu",
+    "category": "drama:River of No Return"
+  },
+  "晚高峰": {
+    "en": "evening rush hour",
+    "sv": "eftermiddagsrusning",
+    "pinyin": "wǎn gāo fēng",
+    "category": "现代通勤"
+  },
+  "暗卫": {
+    "en": "secret shadow guard",
+    "sv": "hemlig livvakt",
+    "pinyin": "àn wèi",
+    "category": "古装权谋"
+  },
+  "暗器": {
+    "en": "hidden weapon",
+    "sv": "kastvapen / dolt vapen",
+    "pinyin": "àn qì",
+    "category": "武侠仙侠"
+  },
+  "暧昧": {
+    "en": "Ambiguous",
+    "sv": "Tvetydigt",
+    "pinyin": "ài mèi",
+    "category": "drama:蓝色风车"
+  },
+  "曲折": {
+    "en": "Reflector",
+    "sv": "Reflektor",
+    "pinyin": "qū zhé",
+    "category": "drama:蓝色风车"
+  },
+  "替皇": {
+    "en": "for the Empress",
+    "sv": "för kejsarinnan",
+    "pinyin": "tì huáng",
+    "category": "drama:River of No Return"
+  },
+  "會後悔": {
+    "en": "will regret",
+    "sv": "kommer att ångra",
+    "pinyin": "huì hòu huǐ",
+    "category": "drama:River of No Return"
+  },
+  "朋友": {
+    "en": "friend",
+    "sv": "vän",
+    "pinyin": "péng yǒu",
+    "category": "drama:River of No Return"
+  },
+  "朋友圈": {
+    "en": "WeChat Moments",
+    "sv": "WeChat-flöde",
+    "pinyin": "péng yǒu quān",
+    "category": "现代社交"
+  },
+  "朝廷": {
+    "en": "imperial court",
+    "sv": "kejsarhovet",
+    "pinyin": "cháo tíng",
+    "category": "古装官场"
+  },
+  "机票": {
+    "en": "flight ticket",
+    "sv": "flygbiljett",
+    "pinyin": "jī piào",
+    "category": "现代出行"
+  },
+  "李军": {
+    "en": "Li Jun",
+    "sv": "Li Jun",
+    "pinyin": "lǐ jūn",
+    "category": "drama:雪中春信"
+  },
+  "李迪": {
+    "en": "Li Di",
+    "sv": "Li Di",
+    "pinyin": "lǐ dí",
+    "category": "drama:雪中春信"
+  },
+  "林梦妍": {
+    "en": "Lin Mengyan",
+    "sv": "Lin Mengyan",
+    "pinyin": "lín mèng yán",
+    "category": "drama:蓝色风车"
+  },
+  "枯藤": {
+    "en": "withered vine",
+    "sv": "vissnad vinstock",
+    "pinyin": "kū téng",
+    "category": "drama:蓝色风车"
+  },
+  "柳先生吵": {
+    "en": "Mr. Liu is making a scene",
+    "sv": "herr Liu bråkar",
+    "pinyin": "liǔ xiān shēng chǎo",
+    "category": "drama:雪中春信"
+  },
+  "柳千仁": {
+    "en": "Liu Qianren",
+    "sv": "Liu Qianren",
+    "pinyin": "liǔ qiān rén",
+    "category": "drama:雪中春信"
+  },
+  "校鸡鸣狗": {
+    "en": "schoolwide chaos",
+    "sv": "kaos på hela skolan",
+    "pinyin": "xiào jī míng gǒu",
+    "category": "drama:雪中春信"
+  },
+  "梦境": {
+    "en": "dreamscape / dream",
+    "sv": "drömvärld / dröm",
+    "pinyin": "mèng jìng",
+    "category": "文言意象"
+  },
+  "棄截殺": {
+    "en": "abandon the interception",
+    "sv": "avbryta bakhållet",
+    "pinyin": "qì jié shā",
+    "category": "drama:River of No Return"
+  },
+  "植入": {
+    "en": "implantation",
+    "sv": "implantation",
+    "pinyin": "zhí rù",
+    "category": "drama:雪中春信"
+  },
+  "榜眼": {
+    "en": "second-place imperial exam scholar",
+    "sv": "andraplats i kejsarexamen",
+    "pinyin": "bǎng yǎn",
+    "category": "古装科举"
+  },
+  "模樣": {
+    "en": "appearance",
+    "sv": "utseende",
+    "pinyin": "mó yàng",
+    "category": "drama:River of No Return"
+  },
+  "横幅": {
+    "en": "banner",
+    "sv": "banderoll",
+    "pinyin": "héng fú",
+    "category": "drama:雪中春信"
+  },
+  "横幅饮料": {
+    "en": "banners and drinks",
+    "sv": "banderoller och drycker",
+    "pinyin": "héng fú yǐn liào",
+    "category": "drama:雪中春信"
+  },
+  "欺负女生": {
+    "en": "bullying girls",
+    "sv": "att ge sig på tjejer",
+    "pinyin": "qī fù nǚ shēng",
+    "category": "drama:雪中春信"
+  },
+  "歌善舞": {
+    "en": "Singing and Dancing",
+    "sv": "Sjunga och dansa",
+    "pinyin": "gē shàn wǔ",
+    "category": "drama:蓝色风车"
+  },
+  "武馆": {
+    "en": "martial arts school",
+    "sv": "kampsportsskola",
+    "pinyin": "wǔ guǎn",
+    "category": "古装江湖"
+  },
+  "歸京": {
+    "en": "return to the capital",
+    "sv": "återvända till huvudstaden",
+    "pinyin": "guī jīng",
+    "category": "drama:River of No Return"
+  },
+  "殿试": {
+    "en": "palace examination",
+    "sv": "palatsexamen",
+    "pinyin": "diàn shì",
+    "category": "古装科举"
+  },
+  "比武": {
+    "en": "martial arts contest",
+    "sv": "kampsportsturnering",
+    "pinyin": "bǐ wǔ",
+    "category": "古装江湖"
+  },
+  "比赛": {
+    "en": "competition",
+    "sv": "tävling",
+    "pinyin": "bǐ sài",
+    "category": "drama:蓝色风车"
+  },
+  "比较重视": {
+    "en": "take quite seriously",
+    "sv": "lägger stor vikt vid",
+    "pinyin": "bǐ jiào zhòng shì",
+    "category": "drama:雪中春信"
+  },
+  "气运": {
+    "en": "fortune / aura of luck",
+    "sv": "lycka / ödeskraft",
+    "pinyin": "qì yùn",
+    "category": "文言哲学"
+  },
+  "汉堡": {
+    "en": "Hamburg",
+    "sv": "Hamburg",
+    "pinyin": "hàn bǎo",
+    "category": "drama:盛夏予你"
+  },
+  "汉王交易": {
+    "en": "deal with the Prince of Han",
+    "sv": "uppgörelse med prinsen av Han",
+    "pinyin": "hàn wáng jiāo yì",
+    "category": "drama:River of No Return"
+  },
+  "法器": {
+    "en": "magical artifact / ritual tool",
+    "sv": "magiskt föremål",
+    "pinyin": "fǎ qì",
+    "category": "武侠仙侠"
+  },
+  "淮安": {
+    "en": "Huai'an",
+    "sv": "Huai'an",
+    "pinyin": "huái ān",
+    "category": "drama:River of No Return"
+  },
+  "深秋": {
+    "en": "late autumn",
+    "sv": "senhöst",
+    "pinyin": "shēn qiū",
+    "category": "drama:蓝色风车"
+  },
+  "清剿完畢": {
+    "en": "fully cleared out",
+    "sv": "helt utrensat",
+    "pinyin": "qīng jiǎo wán bì",
+    "category": "drama:River of No Return"
+  },
+  "清名": {
+    "en": "clean reputation / good name",
+    "sv": "gott rykte",
+    "pinyin": "qīng míng",
+    "category": "文言品德"
+  },
+  "清楚": {
+    "en": "Clear",
+    "sv": "Rensa",
+    "pinyin": "qīng chǔ",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "渡劫": {
+    "en": "tribulation ascending to immortality",
+    "sv": "prövning vid uppstigning",
+    "pinyin": "dù jié",
+    "category": "仙侠修真"
+  },
+  "温柔": {
+    "en": "Tender",
+    "sv": "Anbud",
+    "pinyin": "wēn róu",
+    "category": "drama:最好的我们"
+  },
+  "满意": {
+    "en": "satisfied",
+    "sv": "nöjd",
+    "pinyin": "mǎn yì",
+    "category": "drama:雪中春信"
+  },
+  "满月": {
+    "en": "Full moon",
+    "sv": "Fullmåne",
+    "pinyin": "mǎn yuè",
+    "category": "drama:温情大院"
+  },
+  "濟南": {
+    "en": "Jinan",
+    "sv": "Jinan",
+    "pinyin": "jì nán",
+    "category": "drama:River of No Return"
+  },
+  "灌迷魂汤": {
+    "en": "butter someone up",
+    "sv": "smickra någon",
+    "pinyin": "guàn mí hún tāng",
+    "category": "drama:雪中春信"
+  },
+  "灯笼": {
+    "en": "lantern",
+    "sv": "lykta",
+    "pinyin": "dēng lóng",
+    "category": "古装器物"
+  },
+  "灵兽": {
+    "en": "spirit beast",
+    "sv": "andedjur",
+    "pinyin": "líng shòu",
+    "category": "仙侠修真"
+  },
+  "灵力": {
+    "en": "spiritual power",
+    "sv": "andlig kraft",
+    "pinyin": "líng lì",
+    "category": "武侠仙侠"
+  },
+  "灵根": {
+    "en": "spiritual root / talent",
+    "sv": "andlig rot / talang",
+    "pinyin": "líng gēn",
+    "category": "仙侠修真"
+  },
+  "炷香": {
+    "en": "stick of incense",
+    "sv": "rökelsesticka",
+    "pinyin": "zhù xiāng",
+    "category": "drama:River of No Return"
+  },
+  "為什麼嗎": {
+    "en": "why?",
+    "sv": "varför?",
+    "pinyin": "wèi shén me ma",
+    "category": "drama:River of No Return"
+  },
+  "為鐵公子": {
+    "en": "is Master Tie",
+    "sv": "är mäster Tie",
+    "pinyin": "wèi tiě gōng zi",
+    "category": "drama:River of No Return"
+  },
+  "热情欺负": {
+    "en": "exploit passion to bully",
+    "sv": "utnyttja entusiasm för att mobba",
+    "pinyin": "rè qíng qī fù",
+    "category": "drama:雪中春信"
+  },
+  "热闹": {
+    "en": "bustling with noise and excitement",
+    "sv": "fullt av liv och rörelse",
+    "pinyin": "rè nào",
+    "category": "drama:最好的我们"
+  },
+  "烽火台": {
+    "en": "beacon tower",
+    "sv": "vårdkase / signaltorn",
+    "pinyin": "fēng huǒ tái",
+    "category": "古装军事"
+  },
+  "然固执": {
+    "en": "Stubborn",
+    "sv": "Envis",
+    "pinyin": "rán gù zhí",
+    "category": "drama:蓝色风车"
+  },
+  "熬夜": {
+    "en": "staying up late",
+    "sv": "vara uppe sent",
+    "pinyin": "áo yè",
+    "category": "现代生活"
+  },
+  "爵位": {
+    "en": "noble title / peerage",
+    "sv": "adlig titel",
+    "pinyin": "jué wèi",
+    "category": "古装官场"
+  },
+  "父母": {
+    "en": "parents",
+    "sv": "föräldrar",
+    "pinyin": "fù mǔ",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "爸爸": {
+    "en": "dad",
+    "sv": "pappa",
+    "pinyin": "bà bà",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "物业费": {
+    "en": "property management fee",
+    "sv": "fastighetsavgift",
+    "pinyin": "wù yè fèi",
+    "category": "现代居住"
+  },
+  "犯错": {
+    "en": "making mistakes",
+    "sv": "begå misstag",
+    "pinyin": "fàn cuò",
+    "category": "drama:雪中春信"
+  },
+  "状元": {
+    "en": "top scholar in imperial exam",
+    "sv": "högsta examensvinnare",
+    "pinyin": "zhuàng yuán",
+    "category": "古装科举"
+  },
+  "獨木難支": {
+    "en": "unable to manage alone",
+    "sv": "svårt att klara sig ensam",
+    "pinyin": "dú mù nán zhī",
+    "category": "drama:River of No Return"
+  },
+  "玉佩": {
+    "en": "jade pendant",
+    "sv": "jadehänge",
+    "pinyin": "yù pèi",
+    "category": "古装器物"
+  },
+  "玉玺": {
+    "en": "imperial jade seal",
+    "sv": "kejserligt jadesigill",
+    "pinyin": "yù xǐ",
+    "category": "古装宫廷"
+  },
+  "玻璃": {
+    "en": "windowpane",
+    "sv": "fönsterruta",
+    "pinyin": "bō lí",
+    "category": "drama:雪中春信"
+  },
+  "班林文嫣": {
+    "en": "Ban Linwenyan",
+    "sv": "Ban Linwenyan",
+    "pinyin": "bān lín wén yān",
+    "category": "drama:蓝色风车"
+  },
+  "球拦": {
+    "en": "ball block",
+    "sv": "bollblockering",
+    "pinyin": "qiú lán",
+    "category": "drama:雪中春信"
+  },
+  "理性": {
+    "en": "rationality",
+    "sv": "förnuft",
+    "pinyin": "lǐ xìng",
+    "category": "drama:雪中春信"
+  },
+  "理财": {
+    "en": "wealth management / investing",
+    "sv": "kapitalförvaltning / sparande",
+    "pinyin": "lǐ cái",
+    "category": "现代理财"
+  },
+  "琴音": {
+    "en": "sound of the guqin zither",
+    "sv": "klangen från guqin-cittra",
+    "pinyin": "qín yīn",
+    "category": "文言文化"
+  },
+  "生活": {
+    "en": "life",
+    "sv": "livet",
+    "pinyin": "shēng huó",
+    "category": "drama:雪中春信"
+  },
+  "用凝霜": {
+    "en": "Use a cream",
+    "sv": "Använd en kräm",
+    "pinyin": "yòng níng shuāng",
+    "category": "drama:蓝色风车"
+  },
+  "电话": {
+    "en": "phone / phone call",
+    "sv": "telefon / telefonsamtal",
+    "pinyin": "diàn huà",
+    "category": "drama:雪中春信"
+  },
+  "男孩": {
+    "en": "Boy",
+    "sv": "Pojke",
+    "pinyin": "nán hái",
+    "category": "drama:蓝色风车"
+  },
+  "画舫": {
+    "en": "painted pleasure boat",
+    "sv": "utsmyckad nöjesbåt",
+    "pinyin": "huà fǎng",
+    "category": "古装文化"
+  },
+  "當初": {
+    "en": "back then",
+    "sv": "på den tiden",
+    "pinyin": "dāng chū",
+    "category": "drama:River of No Return"
+  },
+  "白天": {
+    "en": "Daytime",
+    "sv": "Dagtid",
+    "pinyin": "bái tiān",
+    "category": "drama:蓝色风车"
+  },
+  "百姓": {
+    "en": "common people",
+    "sv": "folket",
+    "pinyin": "bǎi xìng",
+    "category": "drama:River of No Return"
+  },
+  "皇嫂": {
+    "en": "imperial sister-in-law",
+    "sv": "kejserlig svägerska",
+    "pinyin": "huáng sǎo",
+    "category": "drama:River of No Return"
+  },
+  "皇室": {
+    "en": "imperial family / royalty",
+    "sv": "kejserliga familjen",
+    "pinyin": "huáng shì",
+    "category": "古装宫廷"
+  },
+  "盔甲": {
+    "en": "armor",
+    "sv": "rustning",
+    "pinyin": "kuī jiǎ",
+    "category": "古装军事"
+  },
+  "盟主": {
+    "en": "alliance leader / chief",
+    "sv": "alliansledare / förbundschef",
+    "pinyin": "méng zhǔ",
+    "category": "drama:River of No Return"
+  },
+  "相告訴": {
+    "en": "tell (the truth)",
+    "sv": "berätta (sanningen)",
+    "pinyin": "xiāng gào sù",
+    "category": "drama:River of No Return"
+  },
+  "睜眼": {
+    "en": "open one's eyes",
+    "sv": "öppna ögonen",
+    "pinyin": "zhēng yǎn",
+    "category": "drama:River of No Return"
+  },
+  "知己": {
+    "en": "bosom friend / soulmate",
+    "sv": "själsvän / förtrogen",
+    "pinyin": "zhī jǐ",
+    "category": "文言意象"
+  },
+  "知错": {
+    "en": "Acknowledge mistakes",
+    "sv": "Erkänn misstag",
+    "pinyin": "zhī cuò",
+    "category": "drama:With You"
+  },
+  "确定": {
+    "en": "sure",
+    "sv": "säker",
+    "pinyin": "què dìng",
+    "category": "drama:雪中春信"
+  },
+  "礼物": {
+    "en": "gift / present",
+    "sv": "present",
+    "pinyin": "lǐ wù",
+    "category": "drama:雪中春信"
+  },
+  "社稷": {
+    "en": "the state / altars of soil and grain",
+    "sv": "riket / staten",
+    "pinyin": "shè jì",
+    "category": "文言政治"
+  },
+  "神剑": {
+    "en": "divine sword",
+    "sv": "gudomligt svärd",
+    "pinyin": "shén jiàn",
+    "category": "武侠仙侠"
+  },
+  "禁赛": {
+    "en": "suspended from competing",
+    "sv": "avstängd från tävling",
+    "pinyin": "jìn sài",
+    "category": "drama:雪中春信"
+  },
+  "离职": {
+    "en": "resignation / leaving a job",
+    "sv": "uppsägning / sluta jobba",
+    "pinyin": "lí zhí",
+    "category": "现代职场"
+  },
+  "科举": {
+    "en": "imperial civil service exam",
+    "sv": "kejserligt ämbetsprov",
+    "pinyin": "kē jǔ",
+    "category": "古装科举"
+  },
+  "秘密": {
+    "en": "secret",
+    "sv": "hemlighet",
+    "pinyin": "mì mì",
+    "category": "drama:蓝色风车"
+  },
+  "秘密武器": {
+    "en": "secret weapon",
+    "sv": "hemligt vapen",
+    "pinyin": "mì mì wǔ qì",
+    "category": "drama:雪中春信"
+  },
+  "秘籍": {
+    "en": "secret martial manual",
+    "sv": "hemlig handbok",
+    "pinyin": "mì jí",
+    "category": "武侠仙侠"
+  },
+  "穆凡": {
+    "en": "Mu Fan",
+    "sv": "Mu Fan",
+    "pinyin": "mù fán",
+    "category": "drama:蓝色风车"
+  },
+  "竞争": {
+    "en": "competition",
+    "sv": "konkurrens",
+    "pinyin": "jìng zhēng",
+    "category": "现代职场"
+  },
+  "童年": {
+    "en": "childhood",
+    "sv": "barndom",
+    "pinyin": "tóng nián",
+    "category": "现代生活"
+  },
+  "筆撫卹錢": {
+    "en": "sum of condolence money / compensation grant",
+    "sv": "skadeståndssumma / efterlevandebidrag",
+    "pinyin": "bǐ fǔ xù qián",
+    "category": "drama:River of No Return"
+  },
+  "简单": {
+    "en": "Easy",
+    "sv": "Lätt",
+    "pinyin": "jiǎn dān",
+    "category": "drama:最好的我们"
+  },
+  "简历": {
+    "en": "resume / CV",
+    "sv": "CV",
+    "pinyin": "jiǎn lì",
+    "category": "现代职场"
+  },
+  "篮球": {
+    "en": "Basket",
+    "sv": "Varukorg",
+    "pinyin": "lán qiú",
+    "category": "drama:最好的我们"
+  },
+  "粮草": {
+    "en": "army provisions / fodder",
+    "sv": "militär proviant",
+    "pinyin": "liáng cǎo",
+    "category": "古装军事"
+  },
+  "精通": {
+    "en": "proficient in",
+    "sv": "vara skicklig i",
+    "pinyin": "jīng tōng",
+    "category": "drama:River of No Return"
+  },
+  "紅姨": {
+    "en": "Aunt Hong",
+    "sv": "Tant Hong",
+    "pinyin": "hóng yí",
+    "category": "drama:River of No Return"
+  },
+  "紫葡萄化": {
+    "en": "Purple grape colouration",
+    "sv": "Lila druvfärgning",
+    "pinyin": "zǐ pú táo huà",
+    "category": "drama:蓝色风车"
+  },
+  "結果": {
+    "en": "as a result",
+    "sv": "till slut",
+    "pinyin": "jié guǒ",
+    "category": "drama:River of No Return"
+  },
+  "红尘": {
+    "en": "mortal world / bustling society",
+    "sv": "världslivet / jordelivet",
+    "pinyin": "hóng chén",
+    "category": "文言意象"
+  },
+  "红颜": {
+    "en": "beauty / beloved woman",
+    "sv": "skönhet / älskad kvinna",
+    "pinyin": "hóng yán",
+    "category": "文言意象"
+  },
+  "经脉": {
+    "en": "meridians / energy channels",
+    "sv": "energibanor / meridianer",
+    "pinyin": "jīng mài",
+    "category": "武侠仙侠"
+  },
+  "结婚": {
+    "en": "to get married",
+    "sv": "att gifta sig",
+    "pinyin": "jié hūn",
+    "category": "drama:雪中春信"
+  },
+  "绣帕": {
+    "en": "embroidered handkerchief",
+    "sv": "broderad näsduk",
+    "pinyin": "xiù pà",
+    "category": "古装器物"
+  },
+  "绩效": {
+    "en": "performance / KPI",
+    "sv": "prestation / resultat",
+    "pinyin": "jì xiào",
+    "category": "现代职场"
+  },
+  "绫罗绸缎": {
+    "en": "fine silks and satins",
+    "sv": "fina siden och satiner",
+    "pinyin": "líng luó chóu duàn",
+    "category": "古装服饰"
+  },
+  "罗虎": {
+    "en": "Luo Hu",
+    "sv": "Luo Hu",
+    "pinyin": "luó hǔ",
+    "category": "drama:盛夏予你"
+  },
+  "美国": {
+    "en": "U.S.A.",
+    "sv": "U.S.A.",
+    "pinyin": "měi guó",
+    "category": "drama:盛夏予你"
+  },
+  "老公": {
+    "en": "husband",
+    "sv": "make",
+    "pinyin": "lǎo gōng",
+    "category": "drama:雪中春信"
+  },
+  "老太爷": {
+    "en": "old master / patriarch",
+    "sv": "gamle husbonden / patriark",
+    "pinyin": "lǎo tài yé",
+    "category": "古装宗族"
+  },
+  "老师": {
+    "en": "High-freq noun (老师)",
+    "sv": "Högfrekvent substantiv (老师)",
+    "pinyin": "lǎo shī",
+    "category": "drama:雪中春信"
+  },
+  "老板": {
+    "en": "boss",
+    "sv": "chef",
+    "pinyin": "lǎo bǎn",
+    "category": "drama:盛夏予你"
+  },
+  "考体校": {
+    "en": "Take the sports school entrance exam",
+    "sv": "Gör inträdesprovet till idrottsskolan",
+    "pinyin": "kǎo tǐ xiào",
+    "category": "drama:最好的我们"
+  },
+  "耳机": {
+    "en": "earphones / headphones",
+    "sv": "hörlurar",
+    "pinyin": "ěr jī",
+    "category": "现代生活"
+  },
+  "聊天记录": {
+    "en": "chat history",
+    "sv": "chatthistorik",
+    "pinyin": "liáo tiān jì lù",
+    "category": "现代社交"
+  },
+  "聘礼": {
+    "en": "betrothal gifts",
+    "sv": "förlovningsgåvor",
+    "pinyin": "pìn lǐ",
+    "category": "古装婚嫁"
+  },
+  "聪明": {
+    "en": "smart",
+    "sv": "klok",
+    "pinyin": "cōng míng",
+    "category": "drama:雪中春信"
+  },
+  "臣子": {
+    "en": "court minister / subject",
+    "sv": "hovminister / undersåte",
+    "pinyin": "chén zi",
+    "category": "古装官场"
+  },
+  "自律": {
+    "en": "self-discipline",
+    "sv": "självdisciplin",
+    "pinyin": "zì lǜ",
+    "category": "现代成长"
+  },
+  "花轿": {
+    "en": "bridal sedan chair",
+    "sv": "brudbärstol",
+    "pinyin": "huā jiào",
+    "category": "古装婚嫁"
+  },
+  "苍生": {
+    "en": "common people / all living beings",
+    "sv": "folket / alla levande varelser",
+    "pinyin": "cāng shēng",
+    "category": "文言哲学"
+  },
+  "茶馆": {
+    "en": "teahouse",
+    "sv": "tehus",
+    "pinyin": "chá guǎn",
+    "category": "古装生活"
+  },
+  "药材": {
+    "en": "medicinal herbs / ingredients",
+    "sv": "medicinalörter",
+    "pinyin": "yào cái",
+    "category": "古装医术"
+  },
+  "药铺": {
+    "en": "apothecary / herbal shop",
+    "sv": "örtapotek",
+    "pinyin": "yào pù",
+    "category": "古装医术"
+  },
+  "荷塘": {
+    "en": "Lotus Pond",
+    "sv": "Lotusdamm",
+    "pinyin": "hé táng",
+    "category": "drama:蓝色风车"
+  },
+  "著老百姓": {
+    "en": "about the common people",
+    "sv": "om vanligt folk",
+    "pinyin": "zhù lǎo bǎi xìng",
+    "category": "drama:River of No Return"
+  },
+  "董秘": {
+    "en": "Secretary of the Board",
+    "sv": "Styrelsens sekreterare",
+    "pinyin": "dǒng mì",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "藩王": {
+    "en": "feudal prince / regional vassal king",
+    "sv": "vasallfurste",
+    "pinyin": "fān wáng",
+    "category": "古装权谋"
+  },
+  "虎符": {
+    "en": "tiger-shaped military tally",
+    "sv": "tigersigill",
+    "pinyin": "hǔ fú",
+    "category": "古装军事"
+  },
+  "行李箱": {
+    "en": "suitcase",
+    "sv": "resväska",
+    "pinyin": "xíng lǐ xiāng",
+    "category": "现代出行"
+  },
+  "衙門": {
+    "en": "yamen (government office)",
+    "sv": "yamen (förvaltningskontor)",
+    "pinyin": "yá mén",
+    "category": "drama:River of No Return"
+  },
+  "衣服": {
+    "en": "Armor",
+    "sv": "Rustning",
+    "pinyin": "yī fú",
+    "category": "drama:温情大院"
+  },
+  "表白": {
+    "en": "confess",
+    "sv": "Botens sakrament",
+    "pinyin": "biǎo bái",
+    "category": "drama:盛夏予你"
+  },
+  "袭击": {
+    "en": "surprise attack",
+    "sv": "överraskningsattack",
+    "pinyin": "xí jī",
+    "category": "drama:雪中春信"
+  },
+  "装修": {
+    "en": "home renovation / interior design",
+    "sv": "renovering / inredning",
+    "pinyin": "zhuāng xiū",
+    "category": "现代居住"
+  },
+  "裴少春": {
+    "en": "Pei Shaochun",
+    "sv": "Pei Shaochun",
+    "pinyin": "péi shǎo chūn",
+    "category": "drama:雪中春信"
+  },
+  "西天": {
+    "en": "Western Heaven",
+    "sv": "Västra himlen",
+    "pinyin": "xī tiān",
+    "category": "drama:蓝色风车"
+  },
+  "親爹": {
+    "en": "biological father",
+    "sv": "biologisk far",
+    "pinyin": "qīn diē",
+    "category": "drama:River of No Return"
+  },
+  "覺得": {
+    "en": "to think / to feel",
+    "sv": "att tycka / att anse",
+    "pinyin": "jué dé",
+    "category": "drama:River of No Return"
+  },
+  "规定男生": {
+    "en": "For boys",
+    "sv": "För pojkar",
+    "pinyin": "guī dìng nán shēng",
+    "category": "drama:蓝色风车"
+  },
+  "解决": {
+    "en": "resolve",
+    "sv": "lösa",
+    "pinyin": "jiě jué",
+    "category": "drama:雪中春信"
+  },
+  "記得": {
+    "en": "remember",
+    "sv": "minnas",
+    "pinyin": "jì dé",
+    "category": "drama:River of No Return"
+  },
+  "說來話長": {
+    "en": "it's a long story",
+    "sv": "det är en lång historia",
+    "pinyin": "shuō lái huà zhǎng",
+    "category": "drama:River of No Return"
+  },
+  "警告": {
+    "en": "warn",
+    "sv": "varna",
+    "pinyin": "jǐng gào",
+    "category": "drama:丨全能夫人甜又野"
+  },
+  "诗礼传家": {
+    "en": "family tradition of poetry and etiquette",
+    "sv": "familjetradition av poesi och etikett",
+    "pinyin": "shī lǐ chuán jiā",
+    "category": "文言成语"
+  },
+  "诗集": {
+    "en": "collection of poems",
+    "sv": "diktsamling",
+    "pinyin": "shī jí",
+    "category": "文言文化"
+  },
+  "误会": {
+    "en": "misunderstanding",
+    "sv": "missförstånd",
+    "pinyin": "wù huì",
+    "category": "现代情感"
+  },
+  "请假": {
+    "en": "taking leave",
+    "sv": "ledighet / sjukskrivning",
+    "pinyin": "qǐng jià",
+    "category": "现代职场"
+  },
+  "课程": {
+    "en": "<g id=\"Bold\">Course Title</g>",
+    "sv": "KURSENS RUBRIK",
+    "pinyin": "kè chéng",
+    "category": "drama:蓝色风车"
+  },
+  "谈判": {
+    "en": "negotiation",
+    "sv": "förhandling",
+    "pinyin": "tán pàn",
+    "category": "现代职场"
+  },
+  "賦稅": {
+    "en": "taxes",
+    "sv": "skatter",
+    "pinyin": "fù shuì",
+    "category": "drama:River of No Return"
+  },
+  "贝塔": {
+    "en": "Beta",
+    "sv": "Beta",
+    "pinyin": "bèi tǎ",
+    "category": "drama:最好的我们"
+  },
+  "负责任": {
+    "en": "responsible",
+    "sv": "ansvarsfull",
+    "pinyin": "fù zé rèn",
+    "category": "drama:雪中春信"
+  },
+  "责任": {
+    "en": "responsibility",
+    "sv": "ansvar",
+    "pinyin": "zé rèn",
+    "category": "drama:雪中春信"
+  },
+  "账单": {
+    "en": "bill / invoice",
+    "sv": "räkning / faktura",
+    "pinyin": "zhàng dān",
+    "category": "现代生活"
+  },
+  "贪玩": {
+    "en": "fooling around",
+    "sv": "bara vilja leka",
+    "pinyin": "tān wán",
+    "category": "drama:雪中春信"
+  },
+  "起床": {
+    "en": "Rise and shine",
+    "sv": "Dags att vakna",
+    "pinyin": "qǐ chuáng",
+    "category": "drama:温情大院"
+  },
+  "起码": {
+    "en": "at least",
+    "sv": "åtminstone",
+    "pinyin": "qǐ mǎ",
+    "category": "drama:雪中春信"
+  },
+  "超级粉丝": {
+    "en": "superfan",
+    "sv": "superfan",
+    "pinyin": "chāo jí fěn sī",
+    "category": "drama:雪中春信"
+  },
+  "足球": {
+    "en": "soccer",
+    "sv": "fotboll",
+    "pinyin": "zú qiú",
+    "category": "drama:雪中春信"
+  },
+  "足球联赛": {
+    "en": "football league",
+    "sv": "fotbollsliga",
+    "pinyin": "zú qiú lián sài",
+    "category": "drama:雪中春信"
+  },
+  "足球队付": {
+    "en": "giving to the football team",
+    "sv": "insatser för fotbollslaget",
+    "pinyin": "zú qiú duì fù",
+    "category": "drama:雪中春信"
+  },
+  "身材": {
+    "en": "Their figures",
+    "sv": "Deras siffror",
+    "pinyin": "shēn cái",
+    "category": "drama:蓝色风车"
+  },
+  "輩子": {
+    "en": "lifetime",
+    "sv": "livstid",
+    "pinyin": "bèi zi",
+    "category": "drama:River of No Return"
+  },
+  "轉頭": {
+    "en": "turn around and head",
+    "sv": "vända om och gå",
+    "pinyin": "zhuǎn tóu",
+    "category": "drama:River of No Return"
+  },
+  "轩江湖": {
+    "en": "Xuan in the Jianghu (fragment)",
+    "sv": "Xuan i Jianghu (fragment)",
+    "pinyin": "xuān jiāng hú",
+    "category": "drama:雪中春信"
+  },
+  "轮回": {
+    "en": "reincarnation / cycle of rebirth",
+    "sv": "återfödelse / kretslopp",
+    "pinyin": "lún huí",
+    "category": "文言哲学"
+  },
+  "轻功": {
+    "en": "lightness kung fu / leaping skill",
+    "sv": "lätthetsfärdighet",
+    "pinyin": "qīng gōng",
+    "category": "武侠仙侠"
+  },
+  "辛黄": {
+    "en": "Curcuma longa",
+    "sv": "Gurkmeja",
+    "pinyin": "xīn huáng",
+    "category": "drama:盛夏予你"
+  },
+  "農民": {
+    "en": "peasant",
+    "sv": "bonde",
+    "pinyin": "nóng mín",
+    "category": "drama:River of No Return"
+  },
+  "边界感": {
+    "en": "sense of boundaries",
+    "sv": "känsla för gränser",
+    "pinyin": "biān jiè gǎn",
+    "category": "现代情感"
+  },
+  "进度": {
+    "en": "progress / schedule",
+    "sv": "framsteg / tidsplan",
+    "pinyin": "jìn dù",
+    "category": "现代职场"
+  },
+  "连袭": {
+    "en": "successive attacks",
+    "sv": "upprepade attacker",
+    "pinyin": "lián xí",
+    "category": "drama:River of No Return"
+  },
+  "退货": {
+    "en": "returning a purchase",
+    "sv": "retur av vara",
+    "pinyin": "tuì huò",
+    "category": "现代消费"
+  },
+  "选择": {
+    "en": "choice",
+    "sv": "val",
+    "pinyin": "xuǎn zé",
+    "category": "drama:雪中春信"
+  },
+  "选择接": {
+    "en": "choose to continue",
+    "sv": "välja att fortsätta",
+    "pinyin": "xuǎn zé jiē",
+    "category": "drama:雪中春信"
+  },
+  "這個行程": {
+    "en": "this itinerary",
+    "sv": "denna resplan",
+    "pinyin": "zhè gè xíng chéng",
+    "category": "drama:River of No Return"
+  },
+  "這裡頭": {
+    "en": "in this",
+    "sv": "i det här",
+    "pinyin": "zhè lǐ tóu",
+    "category": "drama:River of No Return"
+  },
+  "這麼多年": {
+    "en": "all these years",
+    "sv": "alla dessa år",
+    "pinyin": "zhè me duō nián",
+    "category": "drama:River of No Return"
+  },
+  "通勤": {
+    "en": "commuting",
+    "sv": "pendling",
+    "pinyin": "tōng qín",
+    "category": "现代职场"
+  },
+  "道心": {
+    "en": "dao heart / spiritual resolve",
+    "sv": "andlig övertygelse",
+    "pinyin": "dào xīn",
+    "category": "仙侠修真"
+  },
+  "道理": {
+    "en": "principle",
+    "sv": "princip",
+    "pinyin": "dào lǐ",
+    "category": "drama:雪中春信"
+  },
+  "遗憾": {
+    "en": "regret",
+    "sv": "ånger / saknad",
+    "pinyin": "yí hàn",
+    "category": "现代情感"
+  },
+  "遭报应": {
+    "en": "Reap what you sow",
+    "sv": "Skörda vad du sår",
+    "pinyin": "zāo bào yìng",
+    "category": "drama:温情大院"
+  },
+  "酒店": {
+    "en": "hotel",
+    "sv": "hotell",
+    "pinyin": "jiǔ diàn",
+    "category": "现代出行"
+  },
+  "酒楼": {
+    "en": "restaurant / tavern",
+    "sv": "restaurang / värdshus",
+    "pinyin": "jiǔ lóu",
+    "category": "古装生活"
+  },
+  "醫館療傷": {
+    "en": "get treated at the clinic",
+    "sv": "behandla skador på kliniken",
+    "pinyin": "yī guǎn liáo shāng",
+    "category": "drama:River of No Return"
+  },
+  "金陵城": {
+    "en": "Jinling City",
+    "sv": "staden Jinling",
+    "pinyin": "jīn líng chéng",
+    "category": "drama:River of No Return"
+  },
+  "鐵盟": {
+    "en": "Iron Alliance",
+    "sv": "Järnalliansen",
+    "pinyin": "tiě méng",
+    "category": "drama:River of No Return"
+  },
+  "鐵盟兄弟": {
+    "en": "Iron Alliance brothers",
+    "sv": "Järnalliansens bröder",
+    "pinyin": "tiě méng xiōng dì",
+    "category": "drama:River of No Return"
+  },
+  "钥匙": {
+    "en": "key",
+    "sv": "nyckel",
+    "pinyin": "yào shi",
+    "category": "现代生活"
+  },
+  "钦差": {
+    "en": "imperial envoy",
+    "sv": "kejserligt sändebud",
+    "pinyin": "qīn chāi",
+    "category": "古装官场"
+  },
+  "铁盟": {
+    "en": "Iron Alliance",
+    "sv": "Järnalliansen",
+    "pinyin": "tiě méng",
+    "category": "drama:River of No Return"
+  },
+  "锦衣": {
+    "en": "brocade robe",
+    "sv": "brokadmantel",
+    "pinyin": "jǐn yī",
+    "category": "古装服饰"
+  },
+  "镖局": {
+    "en": "escort agency",
+    "sv": "eskortbyrå",
+    "pinyin": "biāo jú",
+    "category": "古装江湖"
+  },
+  "镖师": {
+    "en": "armed escort / bodyguard",
+    "sv": "eskortvakt",
+    "pinyin": "biāo shī",
+    "category": "古装江湖"
+  },
+  "长袍": {
+    "en": "long gown / robe",
+    "sv": "lång rock / dräkt",
+    "pinyin": "cháng páo",
+    "category": "古装服饰"
+  },
+  "闺蜜": {
+    "en": "close female confidante / bestie",
+    "sv": "nära väninna",
+    "pinyin": "guī mì",
+    "category": "现代社交"
+  },
+  "阴阳怪气": {
+    "en": "passive-aggressive",
+    "sv": "passivt aggressiv",
+    "pinyin": "yīn yáng guài qì",
+    "category": "drama:雪中春信"
+  },
+  "阻挡": {
+    "en": "block",
+    "sv": "hindra",
+    "pinyin": "zǔ dǎng",
+    "category": "drama:雪中春信"
+  },
+  "阿根廷队": {
+    "en": "Argentine team",
+    "sv": "Argentinas landslag",
+    "pinyin": "ā gēn tíng duì",
+    "category": "drama:雪中春信"
+  },
+  "陈默": {
+    "en": "Chen Mo",
+    "sv": "Chen Mo",
+    "pinyin": "chén mò",
+    "category": "drama:海王许子诠飞机搭讪漂亮白领唐"
+  },
+  "难道": {
+    "en": "could it be that",
+    "sv": "Hur skulle de kunna vara det?",
+    "pinyin": "nán dào",
+    "category": "drama:蓝色风车"
+  },
+  "青学": {
+    "en": "Seigaku",
+    "sv": "Seigaku",
+    "pinyin": "qīng xué",
+    "category": "drama:蓝色风车"
+  },
+  "青春": {
+    "en": "Young",
+    "sv": "Ung­domligt",
+    "pinyin": "qīng chūn",
+    "category": "drama:最好的我们"
+  },
+  "青铜器": {
+    "en": "bronze vessel",
+    "sv": "bronskärl",
+    "pinyin": "qīng tóng qì",
+    "category": "古装器物"
+  },
+  "面试": {
+    "en": "job interview",
+    "sv": "anställningsintervju",
+    "pinyin": "miàn shì",
+    "category": "现代职场"
+  },
+  "靳四": {
+    "en": "Jin Si",
+    "sv": "Jin Si",
+    "pinyin": "jìn sì",
+    "category": "drama:River of No Return"
+  },
+  "预算": {
+    "en": "budget",
+    "sv": "budget",
+    "pinyin": "yù suàn",
+    "category": "现代职场"
+  },
+  "首歌": {
+    "en": "Song",
+    "sv": "Låt",
+    "pinyin": "shǒu gē",
+    "category": "drama:最好的我们"
+  },
+  "香炉": {
+    "en": "incense burner",
+    "sv": "rökelsekar",
+    "pinyin": "xiāng lú",
+    "category": "古装器物"
+  },
+  "驿站": {
+    "en": "post station / courier relay",
+    "sv": "poststation",
+    "pinyin": "yì zhàn",
+    "category": "古装出行"
+  },
+  "高老师": {
+    "en": "Teacher Gao",
+    "sv": "lärare Gao",
+    "pinyin": "gāo lǎo shī",
+    "category": "drama:雪中春信"
+  },
+  "高老师提": {
+    "en": "mention to Teacher Gao",
+    "sv": "ta upp med lärare Gao",
+    "pinyin": "gāo lǎo shī tí",
+    "category": "drama:雪中春信"
+  },
+  "麻烦": {
+    "en": "mess",
+    "sv": "trubbel",
+    "pinyin": "má fán",
+    "category": "drama:雪中春信"
+  },
+  "黎黎失踪": {
+    "en": "Lili is missing",
+    "sv": "Lili är försvunnen",
+    "pinyin": "lí lí shī zōng",
+    "category": "drama:雪中春信"
+  },
+  "默契": {
+    "en": "tacit understanding",
+    "sv": "outtalad samförståelse",
+    "pinyin": "mò qì",
+    "category": "现代情感"
+  },
+  "點餘裕沒": {
+    "en": "no leeway at all",
+    "sv": "inget spelrum alls",
+    "pinyin": "diǎn yú yù méi",
+    "category": "drama:River of No Return"
+  },
+  "龙袍": {
+    "en": "imperial dragon robe",
+    "sv": "kejsarens drakdräkt",
+    "pinyin": "lóng páo",
+    "category": "古装服饰"
+  }
+}

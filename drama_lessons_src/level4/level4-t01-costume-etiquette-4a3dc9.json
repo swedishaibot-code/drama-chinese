@@ -1,0 +1,324 @@
+{
+  "id": "level4-t01-costume-etiquette-4a3dc9",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 1,
+  "topic_slug": "costume-etiquette",
+  "topic_title": {
+    "zh": "古装称谓与礼仪入门",
+    "en": "Costume Drama Titles & Etiquette"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "40:50",
+    "end_timestamp": "41:06",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 2450,
+    "youtube_end_sec": 2466,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=2450s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #01 Costume Drama Titles & Etiquette",
+    "sv": "HSK 5 · Ämne #01 Costume Drama Titles & Etiquette"
+  },
+  "title": {
+    "en": "#01 古装称谓与礼仪入门 · Costume Drama Titles & Etiquette (《River of No Return》)",
+    "sv": "#01 古装称谓与礼仪入门 · Costume Drama Titles & Etiquette (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (40:50–41:06)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (40:50–41:06)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (40:50–41:06) to see how native speakers handle “Costume Drama Titles & Etiquette”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (40:50–41:06) för att höra autentisk kinesiska kring “Costume Drama Titles & Etiquette”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 Historical Forms of Address (古装称谓)",
+      "sv": "🏮 Historical Forms of Address (古装称谓)"
+    },
+    "body": {
+      "en": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette.",
+      "sv": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (40:50)",
+        "sv": "Lead A (40:50)"
+      },
+      "gender": "female",
+      "zh": "山上已清剿完畢",
+      "pinyin": "shān shàng yǐ qīng jiǎo wán bì",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 40:50",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 40:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2450.16,
+      "end_sec": 2451.36
+    },
+    {
+      "speaker": {
+        "en": "Lead B (40:52)",
+        "sv": "Lead B (40:52)"
+      },
+      "gender": "male",
+      "zh": "殺的多跑的也不少",
+      "pinyin": "shā de duō pǎo de yě bù shǎo",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 40:52",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 40:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2451.56,
+      "end_sec": 2453.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (40:54)",
+        "sv": "Lead A (40:54)"
+      },
+      "gender": "female",
+      "zh": "只是為首的",
+      "pinyin": "zhǐ shì wèi shǒu de",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 40:54",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 40:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2453.56,
+      "end_sec": 2454.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (40:55)",
+        "sv": "Lead B (40:55)"
+      },
+      "gender": "male",
+      "zh": "並不是唐採兒那個老妖婆",
+      "pinyin": "bìng bú shì táng cǎi ér nà gè lǎo yāo pó",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 40:55",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 40:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2454.9,
+      "end_sec": 2456.6
+    },
+    {
+      "speaker": {
+        "en": "Lead A (40:57)",
+        "sv": "Lead A (40:57)"
+      },
+      "gender": "female",
+      "zh": "那是何人呢",
+      "pinyin": "nà shì hé rén ne",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 40:57",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 40:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2456.98,
+      "end_sec": 2457.98
+    },
+    {
+      "speaker": {
+        "en": "Lead B (40:58)",
+        "sv": "Lead B (40:58)"
+      },
+      "gender": "male",
+      "zh": "是男的",
+      "pinyin": "shì nán de",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 40:58",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 40:58",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2458.28,
+      "end_sec": 2459.28
+    },
+    {
+      "speaker": {
+        "en": "Lead A (40:59)",
+        "sv": "Lead A (40:59)"
+      },
+      "gender": "female",
+      "zh": "年紀不大",
+      "pinyin": "nián jì bù dà",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 40:59",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 40:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2459.12,
+      "end_sec": 2460.12
+    },
+    {
+      "speaker": {
+        "en": "Lead B (41:00)",
+        "sv": "Lead B (41:00)"
+      },
+      "gender": "male",
+      "zh": "聽賊人稱他為鐵公子",
+      "pinyin": "tīng zéi rén chēng tā wèi tiě gōng zi",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 41:00",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 41:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2460.08,
+      "end_sec": 2462.26
+    },
+    {
+      "speaker": {
+        "en": "Lead A (41:03)",
+        "sv": "Lead A (41:03)"
+      },
+      "gender": "female",
+      "zh": "那留下活口了嗎",
+      "pinyin": "nà liú xià huó kǒu le ma",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 41:03",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 41:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2462.68,
+      "end_sec": 2463.88
+    },
+    {
+      "speaker": {
+        "en": "Lead B (41:04)",
+        "sv": "Lead B (41:04)"
+      },
+      "gender": "male",
+      "zh": "有",
+      "pinyin": "yǒu",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 41:04",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 41:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2464.18,
+      "end_sec": 2465.18
+    },
+    {
+      "speaker": {
+        "en": "Lead A (41:05)",
+        "sv": "Lead A (41:05)"
+      },
+      "gender": "female",
+      "zh": "抓到兩個鐵盟眾徒",
+      "pinyin": "zhuā dào liǎng gè tiě méng zhòng tú",
+      "en": "[Costume Drama Titles & Etiquette] Authentic line at 41:05",
+      "sv": "[Costume Drama Titles & Etiquette] Autentisk replik vid 41:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2464.9,
+      "end_sec": 2466.12
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "清剿完畢",
+      "pos": "expression",
+      "pinyin": "qīng jiǎo wán bì",
+      "en": "fully cleared out",
+      "sv": "helt utrensat",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “山上已清剿完畢”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “山上已清剿完畢”"
+      }
+    },
+    {
+      "word": "個老妖婆",
+      "pos": "noun",
+      "pinyin": "gè lǎo yāo pó",
+      "en": "old hag",
+      "sv": "gammal häxa",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “並不是唐採兒那個老妖婆”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “並不是唐採兒那個老妖婆”"
+      }
+    },
+    {
+      "word": "為鐵公子",
+      "pos": "expression",
+      "pinyin": "wèi tiě gōng zi",
+      "en": "is Master Tie",
+      "sv": "är mäster Tie",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “聽賊人稱他為鐵公子”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “聽賊人稱他為鐵公子”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=2450s",
+      "start_sec": 2450,
+      "end_sec": 2466
+    },
+    "step2_script_breakdown": {
+      "line_count": 11,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 Historical Forms of Address (古装称谓)",
+        "sv": "🏮 Historical Forms of Address (古装称谓)"
+      },
+      "body": {
+        "en": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette.",
+        "sv": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Costume Drama Titles & Etiquette): You are chatting with a Chinese friend in a similar situation—adapt the key line from 40:50.",
+        "scenario_sv": "Situation 1 (Costume Drama Titles & Etiquette): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 40:50.",
+        "target_pattern": "清剿完畢",
+        "sample_zh": "山上已清剿完畢",
+        "sample_pinyin": "shān shàng yǐ qīng jiǎo wán bì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Costume Drama Titles & Etiquette): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Costume Drama Titles & Etiquette): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "為鐵公子",
+        "sample_zh": "抓到兩個鐵盟眾徒",
+        "sample_pinyin": "zhuā dào liǎng gè tiě méng zhòng tú"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Costume Drama Titles & Etiquette): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Costume Drama Titles & Etiquette): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “是男的”",
+        "sv": "B. “是男的”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “是男的” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “是男的” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

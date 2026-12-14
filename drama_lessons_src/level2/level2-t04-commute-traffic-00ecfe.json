@@ -1,0 +1,268 @@
+{
+  "id": "level2-t04-commute-traffic-00ecfe",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 4,
+  "topic_slug": "commute-traffic",
+  "topic_title": {
+    "zh": "交通出行与堵车吐槽",
+    "en": "Commuting & Traffic Complaints"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "13:36",
+    "end_timestamp": "13:52",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 816,
+    "youtube_end_sec": 832,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=816s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #04 Commuting & Traffic Complaints",
+    "sv": "HSK 2-3 · Ämne #04 Commuting & Traffic Complaints"
+  },
+  "title": {
+    "en": "#04 交通出行与堵车吐槽 · Commuting & Traffic Complaints (《蓝色风车》)",
+    "sv": "#04 交通出行与堵车吐槽 · Commuting & Traffic Complaints (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (13:36–13:52)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (13:36–13:52)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (13:36–13:52) to see how native speakers handle “Commuting & Traffic Complaints”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (13:36–13:52) för att höra autentisk kinesiska kring “Commuting & Traffic Complaints”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Commuting & Traffic Complaints",
+      "sv": "🏮 Kulturanteckning · Commuting & Traffic Complaints"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (交通出行与堵车吐槽): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (交通出行与堵车吐槽): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (13:36)",
+        "sv": "Lead A (13:36)"
+      },
+      "gender": "female",
+      "zh": "邵天阳",
+      "pinyin": "shào tiān yáng",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 13:36",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 13:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 816.0,
+      "end_sec": 817.13
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:38)",
+        "sv": "Lead B (13:38)"
+      },
+      "gender": "male",
+      "zh": "你怎么才来",
+      "pinyin": "nǐ zěn me cái lái",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 13:38",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 13:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 818.07,
+      "end_sec": 819.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:40)",
+        "sv": "Lead A (13:40)"
+      },
+      "gender": "female",
+      "zh": "第一天开学就迟到了",
+      "pinyin": "dì yī tiān kāi xué jiù chí dào le",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 13:40",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 13:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 820.33,
+      "end_sec": 822.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:42)",
+        "sv": "Lead B (13:42)"
+      },
+      "gender": "male",
+      "zh": "而且进到学校里面还骑着这玩意",
+      "pinyin": "ér qiě jìn dào xué xiào lǐ miàn hái qí zhe zhè wán yì",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 13:42",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 13:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 822.3,
+      "end_sec": 824.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:48)",
+        "sv": "Lead A (13:48)"
+      },
+      "gender": "female",
+      "zh": "把他交给你了",
+      "pinyin": "bǎ tā jiāo gěi nǐ le",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 13:48",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 13:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 827.93,
+      "end_sec": 828.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (13:49)",
+        "sv": "Lead B (13:49)"
+      },
+      "gender": "male",
+      "zh": "你得费心啊",
+      "pinyin": "nǐ dé fèi xīn a",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 13:49",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 13:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 828.93,
+      "end_sec": 830.0
+    },
+    {
+      "speaker": {
+        "en": "Lead A (13:50)",
+        "sv": "Lead A (13:50)"
+      },
+      "gender": "female",
+      "zh": "行知道了包主任",
+      "pinyin": "xíng zhī dào le bāo zhǔ rèn",
+      "en": "[Commuting & Traffic Complaints] Authentic line at 13:50",
+      "sv": "[Commuting & Traffic Complaints] Autentisk replik vid 13:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 830.17,
+      "end_sec": 831.53
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "学校",
+      "pos": "noun",
+      "pinyin": "xué xiào",
+      "en": "school",
+      "sv": "skola",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “而且进到学校里面还骑着这玩意”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “而且进到学校里面还骑着这玩意”"
+      }
+    },
+    {
+      "word": "玩意",
+      "pos": "expression",
+      "pinyin": "wán yì",
+      "en": "Expression (玩意)",
+      "sv": "Uttryck (玩意)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “而且进到学校里面还骑着这玩意”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “而且进到学校里面还骑着这玩意”"
+      }
+    },
+    {
+      "word": "邵天阳",
+      "pos": "expression",
+      "pinyin": "shào tiān yáng",
+      "en": "Expression (邵天阳)",
+      "sv": "Uttryck (邵天阳)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “邵天阳”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “邵天阳”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=816s",
+      "start_sec": 816,
+      "end_sec": 832
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Commuting & Traffic Complaints",
+        "sv": "🏮 Kulturanteckning · Commuting & Traffic Complaints"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (交通出行与堵车吐槽): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (交通出行与堵车吐槽): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Commuting & Traffic Complaints): You are chatting with a Chinese friend in a similar situation—adapt the key line from 13:36.",
+        "scenario_sv": "Situation 1 (Commuting & Traffic Complaints): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 13:36.",
+        "target_pattern": "学校",
+        "sample_zh": "邵天阳",
+        "sample_pinyin": "shào tiān yáng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Commuting & Traffic Complaints): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Commuting & Traffic Complaints): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "邵天阳",
+        "sample_zh": "行知道了包主任",
+        "sample_pinyin": "xíng zhī dào le bāo zhǔ rèn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Commuting & Traffic Complaints): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Commuting & Traffic Complaints): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “而且进到学校里面还骑着这玩意”",
+        "sv": "C. “而且进到学校里面还骑着这玩意”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “而且进到学校里面还骑着这玩意” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “而且进到学校里面还骑着这玩意” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

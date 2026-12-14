@@ -1,0 +1,14 @@
+{
+  "youtube:uUTyf_95alk": {
+    "ts": 1797194428.049053,
+    "reason": "\u001b[0;31mERROR:\u001b[0m Unable to download video subtitles for 'zh': HTTP Error 429: Too Many Requests"
+  },
+  "youtube:B00HPwjo6oA": {
+    "ts": 1797194436.057379,
+    "reason": "\u001b[0;31mERROR:\u001b[0m Unable to download video subtitles for 'zh': HTTP Error 429: Too Many Requests"
+  },
+  "youtube:WHeCJ2UlgjM": {
+    "ts": 1797194479.409544,
+    "reason": "permanent_blacklist: no chinese subtitle track found"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "id": "level2-t13-asking-favors-8fbc86",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 13,
+  "topic_slug": "asking-favors",
+  "topic_title": {
+    "zh": "表达请求与寻求帮助",
+    "en": "Making Requests & Asking for Help"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "12:42",
+    "end_timestamp": "13:00",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 762,
+    "youtube_end_sec": 780,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=762s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #13 Making Requests & Asking for Help",
+    "sv": "HSK 2-3 · Ämne #13 Making Requests & Asking for Help"
+  },
+  "title": {
+    "en": "Asking for Favors & Mediating Crises: 'He Should Be Able to Help'",
+    "sv": "Att be om tjänster och medla i kriser: 'Han borde kunna hjälpa till'"
+  },
+  "subtitle": {
+    "en": "Conditional help and uncertain promises in high-stakes situations",
+    "sv": "Villkorlig hjälp och osäkra löften i pressade lägen"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "Facing looming political danger, a desperate father tries to comfort his family with a plan to flee and seek help from an influential official, though his voice betrays his lingering uncertainty.",
+    "sv": "Inför en hotande politisk fara försöker en desperat far trösta sin familj med en plan att fly och söka hjälp hos en inflytelserik ämbetsman, men hans röst avslöjar en gnagande osäkerhet."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "The Art of '周旋' (Mediation) and the Tentative '应该'",
+      "sv": "Konsten att medla ('周旋') och det osäkra '应该'"
+    },
+    "body": {
+      "en": "In Chinese social dynamics, asking for help often relies on intermediaries who can '周旋' (zhōuxuán)—tactfully maneuvering between opposing sides to resolve friction. When negotiating high-stakes favors through personal networks (人情), outcomes are rarely guaranteed. Notice how the speaker concludes with a solitary '应该' (yīnggāi, 'should / probably'). Even when introducing a hopeful condition with '只要...就...' (as long as... then...), attaching '应该' at the end pragmatically tempers certainty, expressing lingering vulnerability and apprehension.",
+      "sv": "I kinesisk social dynamik handlar förfrågningar om hjälp ofta om att hitta en mellanhand som kan '周旋' (zhōuxuán) – diplomatiskt manövrera mellan parter för att lösa en kris. Eftersom tjänster via personliga nätverk (人情) sällan är garanterade avslutar talaren med ett ensamt '应该' (yīnggāi, 'borde / antagligen'). Trots att han ställer upp formeln '只要...就...' (så länge... så...) dämpar '应该' tvärsäkerheten och avslöjar hans underliggande oro."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Father",
+        "sv": "Fadern"
+      },
+      "gender": "male",
+      "zh": "回金陵避祸",
+      "pinyin": "huí jīn líng bì huò",
+      "en": "[We'll] return to Jinling to escape the disaster.",
+      "sv": "[Vi] återvänder till Jinling för att undkomma katastrofen.",
+      "acting_cue": "Nervous, speaking quickly to convince himself as much as the listener",
+      "start_sec": 762.52,
+      "end_sec": 764.28
+    },
+    {
+      "speaker": {
+        "en": "Father",
+        "sv": "Fadern"
+      },
+      "gender": "male",
+      "zh": "我已求 今上心腹赵阁老",
+      "pinyin": "wǒ yǐ qiú   jīn shàng xīn fù zhào gé lǎo",
+      "en": "I have already pleaded with Grand Secretary Zhao, the Emperor's trusted confidant.",
+      "sv": "Jag har redan bönfallit kejsarens förtrogne, storsekreterare Zhao.",
+      "acting_cue": "Lowering voice, solemn and earnest",
+      "start_sec": 765.04,
+      "end_sec": 768.6
+    },
+    {
+      "speaker": {
+        "en": "Father",
+        "sv": "Fadern"
+      },
+      "gender": "male",
+      "zh": "只要我能写一份",
+      "pinyin": "zhǐ yào wǒ néng xiě yī fèn",
+      "en": "As long as I can draft a copy of...",
+      "sv": "Bara jag kan författa ett exemplar av...",
+      "acting_cue": "Pausing slightly, showing internal conflict",
+      "start_sec": 769.52,
+      "end_sec": 771.28
+    },
+    {
+      "speaker": {
+        "en": "Father",
+        "sv": "Fadern"
+      },
+      "gender": "male",
+      "zh": "《论废帝失德表》",
+      "pinyin": "《 lùn fèi dì shī dé biǎo 》",
+      "en": "the 'Memorial on the Deposed Emperor's Lack of Virtue'...",
+      "sv": "'Minnesskrift om den avsatta kejsarens brist på dygd'...",
+      "acting_cue": "Heavy tone, pronouncing the title with moral anguish",
+      "start_sec": 771.76,
+      "end_sec": 773.76
+    },
+    {
+      "speaker": {
+        "en": "Father",
+        "sv": "Fadern"
+      },
+      "gender": "male",
+      "zh": "赵阁老就能帮忙周旋",
+      "pinyin": "zhào gé lǎo jiù néng bāng máng zhōu xuán",
+      "en": "...Grand Secretary Zhao will be able to step in and mediate.",
+      "sv": "...så kan storsekreterare Zhao hjälpa till att medla.",
+      "acting_cue": "Trying to sound reassuring, grasping at straws",
+      "start_sec": 774.2,
+      "end_sec": 777.96
+    },
+    {
+      "speaker": {
+        "en": "Father",
+        "sv": "Fadern"
+      },
+      "gender": "male",
+      "zh": "应该",
+      "pinyin": "yīng gāi",
+      "en": "...He should be able to.",
+      "sv": "...Det borde han.",
+      "acting_cue": "Quiet, trailing off with noticeable self-doubt",
+      "start_sec": 778.64,
+      "end_sec": 779.64
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "金陵",
+      "pos": "noun",
+      "pinyin": "jīn líng",
+      "en": "Jinling (ancient name for Nanjing)",
+      "sv": "Jinling (forntida namn för Nanjing)",
+      "note": {
+        "en": "A classical proper noun referring to modern-day Nanjing, frequently appearing in historical and romance dramas as a cultural and ancestral refuge.",
+        "sv": "Ett klassiskt egennamn för dagens Nanjing, ofta förekommande i historiska dramer som en kulturell tillflyktsort."
+      }
+    },
+    {
+      "word": "心腹",
+      "pos": "noun",
+      "pinyin": "xīn fù",
+      "en": "trusted confidant / right-hand person",
+      "sv": "förtrogen / högra hand",
+      "note": {
+        "en": "Literally 'heart and belly'. In modern workplace and historical contexts alike, it designates an indispensable insider or trusted ally of a leader.",
+        "sv": "Betyder bokstavligen 'hjärta och buk'. Används både i historiska och moderna sammanhang för att beteckna en ledares mest betrodda person."
+      }
+    },
+    {
+      "word": "废帝",
+      "pos": "noun",
+      "pinyin": "fèi dì",
+      "en": "deposed emperor",
+      "sv": "avsatt kejsare",
+      "note": {
+        "en": "A compound noun formed by 废 (deposed/abandoned) and 帝 (emperor), denoting a ruler who has been forcibly stripped of power.",
+        "sv": "Ett sammansatt substantiv av 废 (avsatt) och 帝 (kejsare), som syftar på en härskare som berövats tronen."
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=762s",
+      "start_sec": 762,
+      "end_sec": 780
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "The Art of '周旋' (Mediation) and the Tentative '应该'",
+        "sv": "Konsten att medla ('周旋') och det osäkra '应该'"
+      },
+      "body": {
+        "en": "In Chinese social dynamics, asking for help often relies on intermediaries who can '周旋' (zhōuxuán)—tactfully maneuvering between opposing sides to resolve friction. When negotiating high-stakes favors through personal networks (人情), outcomes are rarely guaranteed. Notice how the speaker concludes with a solitary '应该' (yīnggāi, 'should / probably'). Even when introducing a hopeful condition with '只要...就...' (as long as... then...), attaching '应该' at the end pragmatically tempers certainty, expressing lingering vulnerability and apprehension.",
+        "sv": "I kinesisk social dynamik handlar förfrågningar om hjälp ofta om att hitta en mellanhand som kan '周旋' (zhōuxuán) – diplomatiskt manövrera mellan parter för att lösa en kris. Eftersom tjänster via personliga nätverk (人情) sällan är garanterade avslutar talaren med ett ensamt '应该' (yīnggāi, 'borde / antagligen'). Trots att han ställer upp formeln '只要...就...' (så länge... så...) dämpar '应该' tvärsäkerheten och avslöjar hans underliggande oro."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "You ask a trusted senior coworker to step in and smooth things over with a strict manager regarding a missed project deadline.",
+        "scenario_sv": "Du ber en betrodd seniorkollega att medla hos en strikt chef angående en missad deadline.",
+        "target_pattern": "只要...就...帮忙周旋 (As long as..., [someone] can help smooth things over)",
+        "sample_zh": "只要我们今晚能把方案改好，李哥就能帮忙周旋。",
+        "sample_pinyin": "Zhǐyào wǒmen jīnwǎn néng bǎ fāng'àn gǎi hǎo, Lǐ gē jiù néng bāngmáng zhōuxuán."
+      },
+      {
+        "scenario_en": "Reassuring a friend that a landlord might lower the deposit if you sign a longer lease, though you aren't completely sure.",
+        "scenario_sv": "Du lugnar en vän med att hyresvärden kanske sänker depositionen om ni skriver längre kontrakt, fast du inte är helt säker.",
+        "target_pattern": "只要...就能帮忙...应该 (As long as..., [they] can help... should beable to)",
+        "sample_zh": "只要我们签两年合同，中介就能帮忙讲讲价……应该。",
+        "sample_pinyin": "Zhǐyào wǒmen qiān liǎng nián hétong, zhōngjiè jiù néng bāngmáng jiǎng jiǎng jià... yīnggāi."
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Why does the father add a hesitant '应该' (should / probably) at the very end of his plan?",
+      "sv": "Varför lägger fadern till ett tvekande '应该' (borde / antagligen) i slutet av sin plan?"
+    },
+    "options": [
+      {
+        "en": "He suddenly remembered that he already sent the official the completed letter yesterday.",
+        "sv": "Han kom plötsligt på att han redan skickade det färdiga brevet igår."
+      },
+      {
+        "en": "He realizes that Grand Secretary Zhao has refused to meet with him entirely.",
+        "sv": "Han inser att storsekreterare Zhao har vägrat träffa honom helt och hållet."
+      },
+      {
+        "en": "Despite outlining the conditional deal, he knows political favors are volatile and cannot guarantee safety.",
+        "sv": "Trots att han lagt fram bytesaffären vet han att politiska tjänster är osäkra och inte kan garantera trygghet."
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Ending an assertion with '应该' functions pragmatically as a hedge. The speaker tries to convince his listener (and himself) of the plan's viability, but trailing off reveals that Grand Secretary Zhao's intervention is far from certain.",
+      "sv": "Att avsluta ett påstående med '应该' fungerar pragmatiskt som en gardering. Talaren försöker övertyga sin lyssnare (och sig själv), men ordet avslöjar att storsekreterarens hjälp är långt ifrån säker."
+    },
+    "retry_hint": {
+      "en": "Consider what tone the speaker uses when trailing off with a single modal adverb after an optimistic promise.",
+      "sv": "Tänk på vilket tonfall talaren använder när han avslutar med ett ensamt modalt verb efter ett hoppfullt löfte."
+    }
+  }
+}

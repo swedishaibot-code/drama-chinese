@@ -1,0 +1,282 @@
+{
+  "id": "level3-t05-breakup-healing-8ffd83",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 5,
+  "topic_slug": "breakup-healing",
+  "topic_title": {
+    "zh": "分手、失恋与自我治愈",
+    "en": "Breakups, Heartbreak & Healing"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "97:06",
+    "end_timestamp": "97:22",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 5826,
+    "youtube_end_sec": 5842,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=5826s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #05 Breakups, Heartbreak & Healing",
+    "sv": "HSK 4 · Ämne #05 Breakups, Heartbreak & Healing"
+  },
+  "title": {
+    "en": "#05 分手、失恋与自我治愈 · Breakups, Heartbreak & Healing (《丨全能夫人甜又野》)",
+    "sv": "#05 分手、失恋与自我治愈 · Breakups, Heartbreak & Healing (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (97:06–97:22)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (97:06–97:22)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (97:06–97:22) to see how native speakers handle “Breakups, Heartbreak & Healing”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (97:06–97:22) för att höra autentisk kinesiska kring “Breakups, Heartbreak & Healing”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Breakups, Heartbreak & Healing",
+      "sv": "🏮 Kulturanteckning · Breakups, Heartbreak & Healing"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (分手、失恋与自我治愈): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (分手、失恋与自我治愈): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (97:07)",
+        "sv": "Lead A (97:07)"
+      },
+      "gender": "female",
+      "zh": "卖给老男人换钱",
+      "pinyin": "mài gěi lǎo nán rén huàn qián",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:07",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5826.73,
+      "end_sec": 5828.07
+    },
+    {
+      "speaker": {
+        "en": "Lead B (97:08)",
+        "sv": "Lead B (97:08)"
+      },
+      "gender": "male",
+      "zh": "傻子",
+      "pinyin": "shǎ zi",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:08",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5828.47,
+      "end_sec": 5829.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (97:09)",
+        "sv": "Lead A (97:09)"
+      },
+      "gender": "female",
+      "zh": "你这么傻",
+      "pinyin": "nǐ zhè me shǎ",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:09",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5829.23,
+      "end_sec": 5830.23
+    },
+    {
+      "speaker": {
+        "en": "Lead B (97:10)",
+        "sv": "Lead B (97:10)"
+      },
+      "gender": "male",
+      "zh": "要不是你这张脸蛋值点钱",
+      "pinyin": "yào bú shì nǐ zhè zhāng liǎn dàn zhí diǎn qián",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:10",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:10",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5830.17,
+      "end_sec": 5831.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (97:12)",
+        "sv": "Lead A (97:12)"
+      },
+      "gender": "female",
+      "zh": "早就把你扔出去自生自灭了",
+      "pinyin": "zǎo jiù bǎ nǐ rēng chū qù zì shēng zì miè le",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:12",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5831.7,
+      "end_sec": 5833.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (97:15)",
+        "sv": "Lead B (97:15)"
+      },
+      "gender": "male",
+      "zh": "但我遇见你",
+      "pinyin": "dàn wǒ yù jiàn nǐ",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:15",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5834.83,
+      "end_sec": 5835.87
+    },
+    {
+      "speaker": {
+        "en": "Lead A (97:18)",
+        "sv": "Lead A (97:18)"
+      },
+      "gender": "female",
+      "zh": "虽然只是惊鸿的一面",
+      "pinyin": "suī rán zhǐ shì jīng hóng de yí miàn",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:18",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5837.77,
+      "end_sec": 5839.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (97:21)",
+        "sv": "Lead B (97:21)"
+      },
+      "gender": "male",
+      "zh": "你递给了我一把伞",
+      "pinyin": "nǐ dì gěi le wǒ yī bǎ sǎn",
+      "en": "[Breakups, Heartbreak & Healing] Authentic line at 97:21",
+      "sv": "[Breakups, Heartbreak & Healing] Autentisk replik vid 97:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 5840.7,
+      "end_sec": 5842.33
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "老男",
+      "pos": "expression",
+      "pinyin": "lǎo nán",
+      "en": "Expression (老男)",
+      "sv": "Uttryck (老男)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “卖给老男人换钱”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “卖给老男人换钱”"
+      }
+    },
+    {
+      "word": "傻子",
+      "pos": "expression",
+      "pinyin": "shǎ zi",
+      "en": "Expression (傻子)",
+      "sv": "Uttryck (傻子)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “傻子”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “傻子”"
+      }
+    },
+    {
+      "word": "惊鸿",
+      "pos": "expression",
+      "pinyin": "jīng hóng",
+      "en": "Expression (惊鸿)",
+      "sv": "Uttryck (惊鸿)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “虽然只是惊鸿的一面”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “虽然只是惊鸿的一面”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=5826s",
+      "start_sec": 5826,
+      "end_sec": 5842
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Breakups, Heartbreak & Healing",
+        "sv": "🏮 Kulturanteckning · Breakups, Heartbreak & Healing"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (分手、失恋与自我治愈): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (分手、失恋与自我治愈): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Breakups, Heartbreak & Healing): You are chatting with a Chinese friend in a similar situation—adapt the key line from 97:06.",
+        "scenario_sv": "Situation 1 (Breakups, Heartbreak & Healing): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 97:06.",
+        "target_pattern": "老男",
+        "sample_zh": "卖给老男人换钱",
+        "sample_pinyin": "mài gěi lǎo nán rén huàn qián"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Breakups, Heartbreak & Healing): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Breakups, Heartbreak & Healing): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "惊鸿",
+        "sample_zh": "你递给了我一把伞",
+        "sample_pinyin": "nǐ dì gěi le wǒ yī bǎ sǎn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Breakups, Heartbreak & Healing): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Breakups, Heartbreak & Healing): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “早就把你扔出去自生自灭了”",
+        "sv": "B. “早就把你扔出去自生自灭了”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “早就把你扔出去自生自灭了” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “早就把你扔出去自生自灭了” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

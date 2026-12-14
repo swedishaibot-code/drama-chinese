@@ -1,0 +1,240 @@
+{
+  "id": "level5-t14-law-morality-5a5d5a",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 14,
+  "topic_slug": "law-morality",
+  "topic_title": {
+    "zh": "法律伦理与人性灰度",
+    "en": "Law, Ethics & Moral Gray Zones"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "42:06",
+    "end_timestamp": "42:27",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 2526,
+    "youtube_end_sec": 2547,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=2526s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #14 Law, Ethics & Moral Gray Zones",
+    "sv": "HSK 6+ · Ämne #14 Law, Ethics & Moral Gray Zones"
+  },
+  "title": {
+    "en": "#14 法律伦理与人性灰度 · Law, Ethics & Moral Gray Zones (《River of No Return》)",
+    "sv": "#14 法律伦理与人性灰度 · Law, Ethics & Moral Gray Zones (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (42:06–42:27)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (42:06–42:27)"
+  },
+  "duration": {
+    "en": "21 sec clip",
+    "sv": "21 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (42:06–42:27) to see how native speakers handle “Law, Ethics & Moral Gray Zones”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (42:06–42:27) för att höra autentisk kinesiska kring “Law, Ethics & Moral Gray Zones”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Law, Ethics & Moral Gray Zones",
+      "sv": "🏮 Kulturanteckning · Law, Ethics & Moral Gray Zones"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (法律伦理与人性灰度): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (法律伦理与人性灰度): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (42:07)",
+        "sv": "Lead A (42:07)"
+      },
+      "gender": "female",
+      "zh": "靳四",
+      "pinyin": "jìn sì",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 42:07",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 42:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2526.66,
+      "end_sec": 2536.32
+    },
+    {
+      "speaker": {
+        "en": "Lead B (42:17)",
+        "sv": "Lead B (42:17)"
+      },
+      "gender": "male",
+      "zh": "就算他們罪不可恕",
+      "pinyin": "jiù suàn tā men zuì bù kě shù",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 42:17",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 42:17",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2537.12,
+      "end_sec": 2538.88
+    },
+    {
+      "speaker": {
+        "en": "Lead A (42:20)",
+        "sv": "Lead A (42:20)"
+      },
+      "gender": "female",
+      "zh": "也不應該一概誅殺呀",
+      "pinyin": "yě bù yīng gāi yī gài zhū shā ya",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 42:20",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 42:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2539.6,
+      "end_sec": 2541.52
+    },
+    {
+      "speaker": {
+        "en": "Lead B (42:24)",
+        "sv": "Lead B (42:24)"
+      },
+      "gender": "male",
+      "zh": "這可都是",
+      "pinyin": "zhè kě dōu shì",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 42:24",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 42:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2543.78,
+      "end_sec": 2544.88
+    },
+    {
+      "speaker": {
+        "en": "Lead A (42:25)",
+        "sv": "Lead A (42:25)"
+      },
+      "gender": "female",
+      "zh": "活生生的人命",
+      "pinyin": "huó shēng shēng de rén mìng",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 42:25",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 42:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2545.4,
+      "end_sec": 2546.96
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "靳四",
+      "pos": "noun",
+      "pinyin": "jìn sì",
+      "en": "Jin Si",
+      "sv": "Jin Si",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “靳四”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “靳四”"
+      }
+    },
+    {
+      "word": "們罪",
+      "pos": "noun",
+      "pinyin": "men zuì",
+      "en": "crimes",
+      "sv": "brott",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “就算他們罪不可恕”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “就算他們罪不可恕”"
+      }
+    },
+    {
+      "word": "應該",
+      "pos": "expression",
+      "pinyin": "yīng gāi",
+      "en": "should",
+      "sv": "borde",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “也不應該一概誅殺呀”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “也不應該一概誅殺呀”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=2526s",
+      "start_sec": 2526,
+      "end_sec": 2547
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Law, Ethics & Moral Gray Zones",
+        "sv": "🏮 Kulturanteckning · Law, Ethics & Moral Gray Zones"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (法律伦理与人性灰度): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (法律伦理与人性灰度): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Law, Ethics & Moral Gray Zones): You are chatting with a Chinese friend in a similar situation—adapt the key line from 42:06.",
+        "scenario_sv": "Situation 1 (Law, Ethics & Moral Gray Zones): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 42:06.",
+        "target_pattern": "靳四",
+        "sample_zh": "靳四",
+        "sample_pinyin": "jìn sì"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Law, Ethics & Moral Gray Zones): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Law, Ethics & Moral Gray Zones): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "應該",
+        "sample_zh": "活生生的人命",
+        "sample_pinyin": "huó shēng shēng de rén mìng"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Law, Ethics & Moral Gray Zones): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Law, Ethics & Moral Gray Zones): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “也不應該一概誅殺呀”",
+        "sv": "A. “也不應該一概誅殺呀”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “也不應該一概誅殺呀” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “也不應該一概誅殺呀” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

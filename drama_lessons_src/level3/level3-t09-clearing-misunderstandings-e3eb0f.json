@@ -1,0 +1,268 @@
+{
+  "id": "level3-t09-clearing-misunderstandings-e3eb0f",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 9,
+  "topic_slug": "clearing-misunderstandings",
+  "topic_title": {
+    "zh": "误会澄清与当面对质",
+    "en": "Clearing Misunderstandings & Confrontation"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "19:59",
+    "end_timestamp": "20:14",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1199,
+    "youtube_end_sec": 1214,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1199s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #09 Clearing Misunderstandings & Confrontation",
+    "sv": "HSK 4 · Ämne #09 Clearing Misunderstandings & Confrontation"
+  },
+  "title": {
+    "en": "#09 误会澄清与当面对质 · Clearing Misunderstandings & Confrontation (《River of No Return》)",
+    "sv": "#09 误会澄清与当面对质 · Clearing Misunderstandings & Confrontation (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (19:59–20:14)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (19:59–20:14)"
+  },
+  "duration": {
+    "en": "15 sec clip",
+    "sv": "15 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (19:59–20:14) to see how native speakers handle “Clearing Misunderstandings & Confrontation”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (19:59–20:14) för att höra autentisk kinesiska kring “Clearing Misunderstandings & Confrontation”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Clearing Misunderstandings & Confrontation",
+      "sv": "🏮 Kulturanteckning · Clearing Misunderstandings & Confrontation"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (误会澄清与当面对质): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (误会澄清与当面对质): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (19:59)",
+        "sv": "Lead A (19:59)"
+      },
+      "gender": "female",
+      "zh": "我就一直在想",
+      "pinyin": "wǒ jiù yì zhí zài xiǎng",
+      "en": "[Clearing Misunderstandings & Confrontation] Authentic line at 19:59",
+      "sv": "[Clearing Misunderstandings & Confrontation] Autentisk replik vid 19:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1199.28,
+      "end_sec": 1200.48
+    },
+    {
+      "speaker": {
+        "en": "Lead B (20:01)",
+        "sv": "Lead B (20:01)"
+      },
+      "gender": "male",
+      "zh": "如果再也見不到你了",
+      "pinyin": "rú guǒ zài yě jiàn bú dào nǐ le",
+      "en": "[Clearing Misunderstandings & Confrontation] Authentic line at 20:01",
+      "sv": "[Clearing Misunderstandings & Confrontation] Autentisk replik vid 20:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1200.76,
+      "end_sec": 1202.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (20:04)",
+        "sv": "Lead A (20:04)"
+      },
+      "gender": "female",
+      "zh": "我一定會後悔",
+      "pinyin": "wǒ yí dìng huì hòu huǐ",
+      "en": "[Clearing Misunderstandings & Confrontation] Authentic line at 20:04",
+      "sv": "[Clearing Misunderstandings & Confrontation] Autentisk replik vid 20:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1203.52,
+      "end_sec": 1204.72
+    },
+    {
+      "speaker": {
+        "en": "Lead B (20:05)",
+        "sv": "Lead B (20:05)"
+      },
+      "gender": "male",
+      "zh": "沒有把真相告訴你",
+      "pinyin": "méi yǒu bǎ zhēn xiàng gào sù nǐ",
+      "en": "[Clearing Misunderstandings & Confrontation] Authentic line at 20:05",
+      "sv": "[Clearing Misunderstandings & Confrontation] Autentisk replik vid 20:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1205.14,
+      "end_sec": 1206.48
+    },
+    {
+      "speaker": {
+        "en": "Lead A (20:09)",
+        "sv": "Lead A (20:09)"
+      },
+      "gender": "female",
+      "zh": "如果我不說出真相",
+      "pinyin": "rú guǒ wǒ bù shuō chū zhēn xiàng",
+      "en": "[Clearing Misunderstandings & Confrontation] Authentic line at 20:09",
+      "sv": "[Clearing Misunderstandings & Confrontation] Autentisk replik vid 20:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1209.22,
+      "end_sec": 1210.84
+    },
+    {
+      "speaker": {
+        "en": "Lead B (20:12)",
+        "sv": "Lead B (20:12)"
+      },
+      "gender": "male",
+      "zh": "就真的對你親爹",
+      "pinyin": "jiù zhēn de duì nǐ qīn diē",
+      "en": "[Clearing Misunderstandings & Confrontation] Authentic line at 20:12",
+      "sv": "[Clearing Misunderstandings & Confrontation] Autentisk replik vid 20:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1211.72,
+      "end_sec": 1213.12
+    },
+    {
+      "speaker": {
+        "en": "Lead A (20:13)",
+        "sv": "Lead A (20:13)"
+      },
+      "gender": "female",
+      "zh": "不仁不義了",
+      "pinyin": "bù rén bù yì le",
+      "en": "[Clearing Misunderstandings & Confrontation] Authentic line at 20:13",
+      "sv": "[Clearing Misunderstandings & Confrontation] Autentisk replik vid 20:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1213.44,
+      "end_sec": 1214.44
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "親爹",
+      "pos": "noun",
+      "pinyin": "qīn diē",
+      "en": "biological father",
+      "sv": "biologisk far",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “就真的對你親爹”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “就真的對你親爹”"
+      }
+    },
+    {
+      "word": "會後悔",
+      "pos": "expression",
+      "pinyin": "huì hòu huǐ",
+      "en": "will regret",
+      "sv": "kommer att ångra",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “我一定會後悔”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “我一定會後悔”"
+      }
+    },
+    {
+      "word": "相告訴",
+      "pos": "expression",
+      "pinyin": "xiāng gào sù",
+      "en": "tell (the truth)",
+      "sv": "berätta (sanningen)",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “沒有把真相告訴你”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “沒有把真相告訴你”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1199s",
+      "start_sec": 1199,
+      "end_sec": 1214
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Clearing Misunderstandings & Confrontation",
+        "sv": "🏮 Kulturanteckning · Clearing Misunderstandings & Confrontation"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (误会澄清与当面对质): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (误会澄清与当面对质): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Clearing Misunderstandings & Confrontation): You are chatting with a Chinese friend in a similar situation—adapt the key line from 19:59.",
+        "scenario_sv": "Situation 1 (Clearing Misunderstandings & Confrontation): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 19:59.",
+        "target_pattern": "親爹",
+        "sample_zh": "我就一直在想",
+        "sample_pinyin": "wǒ jiù yì zhí zài xiǎng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Clearing Misunderstandings & Confrontation): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Clearing Misunderstandings & Confrontation): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "相告訴",
+        "sample_zh": "不仁不義了",
+        "sample_pinyin": "bù rén bù yì le"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Clearing Misunderstandings & Confrontation): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Clearing Misunderstandings & Confrontation): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “沒有把真相告訴你”",
+        "sv": "A. “沒有把真相告訴你”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “沒有把真相告訴你” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “沒有把真相告訴你” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": "level1-t15-goodbye-wishes-33a64a",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 15,
+  "topic_slug": "goodbye-wishes",
+  "topic_title": {
+    "zh": "告别与祝福",
+    "en": "Goodbyes & Good Wishes"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "盛夏予你",
+      "sv": "盛夏予你"
+    },
+    "title_zh": "盛夏予你",
+    "episode": 1,
+    "timestamp": "56:51",
+    "end_timestamp": "57:08",
+    "youtube_video_id": "uUTyf_95alk",
+    "youtube_start_sec": 3411,
+    "youtube_end_sec": 3428,
+    "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3411s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
+    "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #15 Goodbyes & Good Wishes",
+    "sv": "HSK 1 · Ämne #15 Goodbyes & Good Wishes"
+  },
+  "title": {
+    "en": "#15 告别与祝福 · Goodbyes & Good Wishes (《盛夏予你》)",
+    "sv": "#15 告别与祝福 · Goodbyes & Good Wishes (《盛夏予你》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (56:51–57:08)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (56:51–57:08)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《盛夏予你》 EP01 (56:51–57:08) to see how native speakers handle “Goodbyes & Good Wishes”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《盛夏予你》 avsnitt 01 (56:51–57:08) för att höra autentisk kinesiska kring “Goodbyes & Good Wishes”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 Historical Forms of Address (古装称谓)",
+      "sv": "🏮 Historical Forms of Address (古装称谓)"
+    },
+    "body": {
+      "en": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette.",
+      "sv": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (56:52)",
+        "sv": "Lead A (56:52)"
+      },
+      "gender": "female",
+      "zh": "今天一大早就拼命跑",
+      "pinyin": "jīn tiān yī dà zǎo jiù pīn mìng pǎo",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 56:52",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 56:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3411.68,
+      "end_sec": 3413.36
+    },
+    {
+      "speaker": {
+        "en": "Lead B (56:54)",
+        "sv": "Lead B (56:54)"
+      },
+      "gender": "male",
+      "zh": "的确六年前",
+      "pinyin": "dí què liù nián qián",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 56:54",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 56:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3414.2,
+      "end_sec": 3415.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (56:55)",
+        "sv": "Lead A (56:55)"
+      },
+      "gender": "female",
+      "zh": "我也打出了三垒安打",
+      "pinyin": "wǒ yě dǎ chū le sān lěi ān dǎ",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 56:55",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 56:55",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3415.16,
+      "end_sec": 3416.68
+    },
+    {
+      "speaker": {
+        "en": "Lead B (56:57)",
+        "sv": "Lead B (56:57)"
+      },
+      "gender": "male",
+      "zh": "但最后为什么还是会输呢",
+      "pinyin": "dàn zuì hòu wèi shén me hái shì huì shū ne",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 56:57",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 56:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3417.48,
+      "end_sec": 3418.92
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:01)",
+        "sv": "Lead A (57:01)"
+      },
+      "gender": "female",
+      "zh": "加油",
+      "pinyin": "jiā yóu",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 57:01",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 57:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3420.8,
+      "end_sec": 3421.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:04)",
+        "sv": "Lead B (57:04)"
+      },
+      "gender": "male",
+      "zh": "我想起来了",
+      "pinyin": "wǒ xiǎng qǐ lái le",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 57:04",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 57:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3423.68,
+      "end_sec": 3424.68
+    },
+    {
+      "speaker": {
+        "en": "Lead A (57:05)",
+        "sv": "Lead A (57:05)"
+      },
+      "gender": "female",
+      "zh": "这场比赛",
+      "pinyin": "zhè chǎng bǐ sài",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 57:05",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 57:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3424.8,
+      "end_sec": 3425.8
+    },
+    {
+      "speaker": {
+        "en": "Lead B (57:06)",
+        "sv": "Lead B (57:06)"
+      },
+      "gender": "male",
+      "zh": "就输在下一棒的小煅被三振出局",
+      "pinyin": "jiù shū zài xià yī bàng de xiǎo duàn bèi sān zhèn chū jú",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 57:06",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 57:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 3425.84,
+      "end_sec": 3427.72
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "加油",
+      "pos": "noun",
+      "pinyin": "jiā yóu",
+      "en": "keep it up / you got this",
+      "sv": "kämpa på",
+      "note": {
+        "en": "Used in《盛夏予你》EP01: “加油”",
+        "sv": "Används i《盛夏予你》avs.01: “加油”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3411s",
+      "start_sec": 3411,
+      "end_sec": 3428
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 1
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 Historical Forms of Address (古装称谓)",
+        "sv": "🏮 Historical Forms of Address (古装称谓)"
+      },
+      "body": {
+        "en": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette.",
+        "sv": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Goodbyes & Good Wishes): You are chatting with a Chinese friend in a similar situation—adapt the key line from 56:51.",
+        "scenario_sv": "Situation 1 (Goodbyes & Good Wishes): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 56:51.",
+        "target_pattern": "加油",
+        "sample_zh": "今天一大早就拼命跑",
+        "sample_pinyin": "jīn tiān yī dà zǎo jiù pīn mìng pǎo"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Goodbyes & Good Wishes): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Goodbyes & Good Wishes): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "加油",
+        "sample_zh": "就输在下一棒的小煅被三振出局",
+        "sample_pinyin": "jiù shū zài xià yī bàng de xiǎo duàn bèi sān zhèn chū jú"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “今天一大早就拼命跑”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “今天一大早就拼命跑”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “的确六年前”",
+        "sv": "C. “的确六年前”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “今天一大早就拼命跑”, the reply is “的确六年前”.",
+      "sv": "Precis! Direkt efter “今天一大早就拼命跑” kommer svaret “的确六年前”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “今天一大早就拼命跑” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “今天一大早就拼命跑” i ljudklippet."
+    }
+  }
+}

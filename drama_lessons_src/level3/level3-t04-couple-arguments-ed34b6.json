@@ -1,0 +1,310 @@
+{
+  "id": "level3-t04-couple-arguments-ed34b6",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 4,
+  "topic_slug": "couple-arguments",
+  "topic_title": {
+    "zh": "情侣吵架与冷战和好",
+    "en": "Couple Arguments & Making Up"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "03:15",
+    "end_timestamp": "03:32",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 195,
+    "youtube_end_sec": 212,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=195s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #04 Couple Arguments & Making Up",
+    "sv": "HSK 4 · Ämne #04 Couple Arguments & Making Up"
+  },
+  "title": {
+    "en": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《蓝色风车》)",
+    "sv": "#04 情侣吵架与冷战和好 · Couple Arguments & Making Up (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (03:15–03:32)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (03:15–03:32)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (03:15–03:32) to see how native speakers handle “Couple Arguments & Making Up”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (03:15–03:32) för att höra autentisk kinesiska kring “Couple Arguments & Making Up”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+      "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (03:15)",
+        "sv": "Lead A (03:15)"
+      },
+      "gender": "female",
+      "zh": "老师好",
+      "pinyin": "lǎo shī hǎo",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:15",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 195.3,
+      "end_sec": 196.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:16)",
+        "sv": "Lead B (03:16)"
+      },
+      "gender": "male",
+      "zh": "同学好",
+      "pinyin": "tóng xué hǎo",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:16",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 195.77,
+      "end_sec": 196.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (03:18)",
+        "sv": "Lead A (03:18)"
+      },
+      "gender": "female",
+      "zh": "老师好",
+      "pinyin": "lǎo shī hǎo",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:18",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 198.47,
+      "end_sec": 199.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:20)",
+        "sv": "Lead B (03:20)"
+      },
+      "gender": "male",
+      "zh": "你好",
+      "pinyin": "nǐ hǎo",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:20",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 199.57,
+      "end_sec": 201.47
+    },
+    {
+      "speaker": {
+        "en": "Lead A (03:23)",
+        "sv": "Lead A (03:23)"
+      },
+      "gender": "female",
+      "zh": "你得有两米吧",
+      "pinyin": "nǐ dé yǒu liǎng mǐ ba",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:23",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:23",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 202.9,
+      "end_sec": 204.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:24)",
+        "sv": "Lead B (03:24)"
+      },
+      "gender": "male",
+      "zh": "一米八八",
+      "pinyin": "yī mǐ bā bā",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:24",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 204.5,
+      "end_sec": 206.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (03:26)",
+        "sv": "Lead A (03:26)"
+      },
+      "gender": "female",
+      "zh": "你是高一的新生啊",
+      "pinyin": "nǐ shì gāo yī de xīn shēng a",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:26",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 206.37,
+      "end_sec": 207.87
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:28)",
+        "sv": "Lead B (03:28)"
+      },
+      "gender": "male",
+      "zh": "对",
+      "pinyin": "duì",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:28",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:28",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 207.9,
+      "end_sec": 208.9
+    },
+    {
+      "speaker": {
+        "en": "Lead A (03:28)",
+        "sv": "Lead A (03:28)"
+      },
+      "gender": "female",
+      "zh": "好样的",
+      "pinyin": "hǎo yàng de",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:28",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:28",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 208.5,
+      "end_sec": 209.97
+    },
+    {
+      "speaker": {
+        "en": "Lead B (03:30)",
+        "sv": "Lead B (03:30)"
+      },
+      "gender": "male",
+      "zh": "好好学习啊",
+      "pinyin": "hǎo hǎo xué xí a",
+      "en": "[Couple Arguments & Making Up] Authentic line at 03:30",
+      "sv": "[Couple Arguments & Making Up] Autentisk replik vid 03:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 210.33,
+      "end_sec": 211.73
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "老师",
+      "pos": "noun",
+      "pinyin": "lǎo shī",
+      "en": "High-freq noun (老师)",
+      "sv": "Högfrekvent substantiv (老师)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “老师好”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “老师好”"
+      }
+    },
+    {
+      "word": "学习",
+      "pos": "noun",
+      "pinyin": "xué xí",
+      "en": "academics",
+      "sv": "studier",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “好好学习啊”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “好好学习啊”"
+      }
+    },
+    {
+      "word": "两米",
+      "pos": "expression",
+      "pinyin": "liǎng mǐ",
+      "en": "Expression (两米)",
+      "sv": "Uttryck (两米)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “你得有两米吧”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “你得有两米吧”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=195s",
+      "start_sec": 195,
+      "end_sec": 212
+    },
+    "step2_script_breakdown": {
+      "line_count": 10,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Couple Arguments & Making Up",
+        "sv": "🏮 Kulturanteckning · Couple Arguments & Making Up"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (情侣吵架与冷战和好): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (情侣吵架与冷战和好): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Couple Arguments & Making Up): You are chatting with a Chinese friend in a similar situation—adapt the key line from 03:15.",
+        "scenario_sv": "Situation 1 (Couple Arguments & Making Up): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 03:15.",
+        "target_pattern": "老师",
+        "sample_zh": "老师好",
+        "sample_pinyin": "lǎo shī hǎo"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Couple Arguments & Making Up): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Couple Arguments & Making Up): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "两米",
+        "sample_zh": "好好学习啊",
+        "sample_pinyin": "hǎo hǎo xué xí a"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Couple Arguments & Making Up): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Couple Arguments & Making Up): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “一米八八”",
+        "sv": "B. “一米八八”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “一米八八” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “一米八八” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

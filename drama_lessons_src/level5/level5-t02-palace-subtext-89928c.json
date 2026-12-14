@@ -1,0 +1,240 @@
+{
+  "id": "level5-t02-palace-subtext-89928c",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 2,
+  "topic_slug": "palace-subtext",
+  "topic_title": {
+    "zh": "宫斗话术与绵里藏针",
+    "en": "Palace Politics & Veiled Barbs"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "04:19",
+    "end_timestamp": "04:35",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 259,
+    "youtube_end_sec": 275,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=259s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #02 Palace Politics & Veiled Barbs",
+    "sv": "HSK 6+ · Ämne #02 Palace Politics & Veiled Barbs"
+  },
+  "title": {
+    "en": "#02 宫斗话术与绵里藏针 · Palace Politics & Veiled Barbs (《River of No Return》)",
+    "sv": "#02 宫斗话术与绵里藏针 · Palace Politics & Veiled Barbs (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (04:19–04:35)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (04:19–04:35)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (04:19–04:35) to see how native speakers handle “Palace Politics & Veiled Barbs”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (04:19–04:35) för att höra autentisk kinesiska kring “Palace Politics & Veiled Barbs”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Palace Politics & Veiled Barbs",
+      "sv": "🏮 Kulturanteckning · Palace Politics & Veiled Barbs"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (宫斗话术与绵里藏针): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (宫斗话术与绵里藏针): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (04:19)",
+        "sv": "Lead A (04:19)"
+      },
+      "gender": "female",
+      "zh": "吳定緣是你我的朋友",
+      "pinyin": "wú dìng yuán shì nǐ wǒ de péng yǒu",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 04:19",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 04:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 259.22,
+      "end_sec": 261.64
+    },
+    {
+      "speaker": {
+        "en": "Lead B (04:25)",
+        "sv": "Lead B (04:25)"
+      },
+      "gender": "male",
+      "zh": "臣知道殿下想說什麼",
+      "pinyin": "chén zhī dào diàn xià xiǎng shuō shén me",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 04:25",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 04:25",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 264.88,
+      "end_sec": 266.6
+    },
+    {
+      "speaker": {
+        "en": "Lead A (04:29)",
+        "sv": "Lead A (04:29)"
+      },
+      "gender": "female",
+      "zh": "臣也知道殿下",
+      "pinyin": "chén yě zhī dào diàn xià",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 04:29",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 04:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 269.06,
+      "end_sec": 270.06
+    },
+    {
+      "speaker": {
+        "en": "Lead B (04:30)",
+        "sv": "Lead B (04:30)"
+      },
+      "gender": "male",
+      "zh": "一直放心的是什麼",
+      "pinyin": "yì zhí fàng xīn de shì shén me",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 04:30",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 04:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 269.92,
+      "end_sec": 271.72
+    },
+    {
+      "speaker": {
+        "en": "Lead A (04:32)",
+        "sv": "Lead A (04:32)"
+      },
+      "gender": "female",
+      "zh": "可當日吳定緣被鐵盟的人帶走",
+      "pinyin": "kě dāng rì wú dìng yuán bèi tiě méng de rén dài zǒu",
+      "en": "[Palace Politics & Veiled Barbs] Authentic line at 04:32",
+      "sv": "[Palace Politics & Veiled Barbs] Autentisk replik vid 04:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 272.1,
+      "end_sec": 274.64
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "朋友",
+      "pos": "noun",
+      "pinyin": "péng yǒu",
+      "en": "friend",
+      "sv": "vän",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “吳定緣是你我的朋友”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “吳定緣是你我的朋友”"
+      }
+    },
+    {
+      "word": "什麼",
+      "pos": "expression",
+      "pinyin": "shén me",
+      "en": "what",
+      "sv": "vad",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “一直放心的是什麼”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “一直放心的是什麼”"
+      }
+    },
+    {
+      "word": "鐵盟",
+      "pos": "noun",
+      "pinyin": "tiě méng",
+      "en": "Iron Alliance",
+      "sv": "Järnalliansen",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “可當日吳定緣被鐵盟的人帶走”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “可當日吳定緣被鐵盟的人帶走”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=259s",
+      "start_sec": 259,
+      "end_sec": 275
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Palace Politics & Veiled Barbs",
+        "sv": "🏮 Kulturanteckning · Palace Politics & Veiled Barbs"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (宫斗话术与绵里藏针): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (宫斗话术与绵里藏针): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Palace Politics & Veiled Barbs): You are chatting with a Chinese friend in a similar situation—adapt the key line from 04:19.",
+        "scenario_sv": "Situation 1 (Palace Politics & Veiled Barbs): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 04:19.",
+        "target_pattern": "朋友",
+        "sample_zh": "吳定緣是你我的朋友",
+        "sample_pinyin": "wú dìng yuán shì nǐ wǒ de péng yǒu"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Palace Politics & Veiled Barbs): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Palace Politics & Veiled Barbs): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "鐵盟",
+        "sample_zh": "可當日吳定緣被鐵盟的人帶走",
+        "sample_pinyin": "kě dāng rì wú dìng yuán bèi tiě méng de rén dài zǒu"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “吳定緣是你我的朋友”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “吳定緣是你我的朋友”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “我现在很忙，改天再说吧。”",
+        "sv": "A. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "B. “这件事情跟我没有任何关系。”",
+        "sv": "B. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "C. “臣知道殿下想說什麼”",
+        "sv": "C. “臣知道殿下想說什麼”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “吳定緣是你我的朋友”, the reply is “臣知道殿下想說什麼”.",
+      "sv": "Precis! Direkt efter “吳定緣是你我的朋友” kommer svaret “臣知道殿下想說什麼”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “吳定緣是你我的朋友” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “吳定緣是你我的朋友” i ljudklippet."
+    }
+  }
+}

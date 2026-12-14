@@ -1,0 +1,218 @@
+{
+  "id": "level1-t15-goodbye-wishes-67e86d",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 15,
+  "topic_slug": "goodbye-wishes",
+  "topic_title": {
+    "zh": "告别与祝福",
+    "en": "Goodbyes & Good Wishes"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "136:29",
+    "end_timestamp": "136:45",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 8189,
+    "youtube_end_sec": 8205,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8189s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #15 Goodbyes & Good Wishes",
+    "sv": "HSK 1 · Ämne #15 Goodbyes & Good Wishes"
+  },
+  "title": {
+    "en": "#15 告别与祝福 · Goodbyes & Good Wishes (《丨全能夫人甜又野》)",
+    "sv": "#15 告别与祝福 · Goodbyes & Good Wishes (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (136:29–136:45)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (136:29–136:45)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (136:29–136:45) to see how native speakers handle “Goodbyes & Good Wishes”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (136:29–136:45) för att höra autentisk kinesiska kring “Goodbyes & Good Wishes”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Goodbyes & Good Wishes",
+      "sv": "🏮 Kulturanteckning · Goodbyes & Good Wishes"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (告别与祝福): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (告别与祝福): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (136:29)",
+        "sv": "Lead A (136:29)"
+      },
+      "gender": "female",
+      "zh": "我以后再也不要喜欢你了",
+      "pinyin": "wǒ yǐ hòu zài yě bú yào xǐ huān nǐ le",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 136:29",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 136:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8189.23,
+      "end_sec": 8191.23
+    },
+    {
+      "speaker": {
+        "en": "Lead B (136:34)",
+        "sv": "Lead B (136:34)"
+      },
+      "gender": "male",
+      "zh": "时莜萱",
+      "pinyin": "shí yóu xuān",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 136:34",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 136:34",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8194.37,
+      "end_sec": 8195.37
+    },
+    {
+      "speaker": {
+        "en": "Lead A (136:36)",
+        "sv": "Lead A (136:36)"
+      },
+      "gender": "female",
+      "zh": "你刚才说什么",
+      "pinyin": "nǐ gāng cái shuō shén me",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 136:36",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 136:36",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8196.43,
+      "end_sec": 8197.63
+    },
+    {
+      "speaker": {
+        "en": "Lead B (136:39)",
+        "sv": "Lead B (136:39)"
+      },
+      "gender": "male",
+      "zh": "你是不是说你喜欢我啊",
+      "pinyin": "nǐ shì bú shì shuō nǐ xǐ huān wǒ a",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 136:39",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 136:39",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8198.97,
+      "end_sec": 8202.2
+    },
+    {
+      "speaker": {
+        "en": "Lead A (136:44)",
+        "sv": "Lead A (136:44)"
+      },
+      "gender": "female",
+      "zh": "再说一遍",
+      "pinyin": "zài shuō yī biàn",
+      "en": "[Goodbyes & Good Wishes] Authentic line at 136:44",
+      "sv": "[Goodbyes & Good Wishes] Autentisk replik vid 136:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 8203.7,
+      "end_sec": 8204.7
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "时莜萱",
+      "pos": "expression",
+      "pinyin": "shí yóu xuān",
+      "en": "Expression (时莜萱)",
+      "sv": "Uttryck (时莜萱)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “时莜萱”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “时莜萱”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=8189s",
+      "start_sec": 8189,
+      "end_sec": 8205
+    },
+    "step2_script_breakdown": {
+      "line_count": 5,
+      "key_vocab_count": 1
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Goodbyes & Good Wishes",
+        "sv": "🏮 Kulturanteckning · Goodbyes & Good Wishes"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (告别与祝福): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (告别与祝福): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Goodbyes & Good Wishes): You are chatting with a Chinese friend in a similar situation—adapt the key line from 136:29.",
+        "scenario_sv": "Situation 1 (Goodbyes & Good Wishes): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 136:29.",
+        "target_pattern": "时莜萱",
+        "sample_zh": "我以后再也不要喜欢你了",
+        "sample_pinyin": "wǒ yǐ hòu zài yě bú yào xǐ huān nǐ le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Goodbyes & Good Wishes): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Goodbyes & Good Wishes): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "时莜萱",
+        "sample_zh": "再说一遍",
+        "sample_pinyin": "zài shuō yī biàn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Goodbyes & Good Wishes): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Goodbyes & Good Wishes): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “你刚才说什么”",
+        "sv": "C. “你刚才说什么”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “你刚才说什么” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你刚才说什么” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

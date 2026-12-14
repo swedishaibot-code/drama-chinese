@@ -1,0 +1,285 @@
+{
+  "id": "level2-t14-comparing-choices-9508ec",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 14,
+  "topic_slug": "comparing-choices",
+  "topic_title": {
+    "zh": "比较与做选择",
+    "en": "Comparing & Making Choices"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "蓝色风车",
+      "sv": "蓝色风车"
+    },
+    "title_zh": "蓝色风车",
+    "episode": 1,
+    "timestamp": "04:45",
+    "end_timestamp": "05:03",
+    "youtube_video_id": "B00HPwjo6oA",
+    "youtube_start_sec": 285,
+    "youtube_end_sec": 303,
+    "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=285s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+    "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #14 Comparing & Making Choices",
+    "sv": "HSK 2-3 · Ämne #14 Comparing & Making Choices"
+  },
+  "title": {
+    "en": "#14 比较与做选择 · Comparing & Making Choices (《蓝色风车》)",
+    "sv": "#14 比较与做选择 · Comparing & Making Choices (《蓝色风车》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (04:45–05:03)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (04:45–05:03)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《蓝色风车》 EP01 (04:45–05:03) to see how native speakers handle “Comparing & Making Choices”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《蓝色风车》 avsnitt 01 (04:45–05:03) för att höra autentisk kinesiska kring “Comparing & Making Choices”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Comparing & Making Choices",
+      "sv": "🏮 Kulturanteckning · Comparing & Making Choices"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (比较与做选择): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (比较与做选择): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (04:45)",
+        "sv": "Lead A (04:45)"
+      },
+      "gender": "female",
+      "zh": "还有更巧的呢看",
+      "pinyin": "hái yǒu gèng qiǎo de ne kàn",
+      "en": "[Comparing & Making Choices] Authentic line at 04:45",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 04:45",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 285.47,
+      "end_sec": 287.27
+    },
+    {
+      "speaker": {
+        "en": "Lead B (04:48)",
+        "sv": "Lead B (04:48)"
+      },
+      "gender": "male",
+      "zh": "咱俩一个班",
+      "pinyin": "zán liǎ yí gè bān",
+      "en": "[Comparing & Making Choices] Authentic line at 04:48",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 04:48",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 287.8,
+      "end_sec": 288.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (04:50)",
+        "sv": "Lead A (04:50)"
+      },
+      "gender": "female",
+      "zh": "15班这么好",
+      "pinyin": "15 bān zhè me hǎo",
+      "en": "[Comparing & Making Choices] Authentic line at 04:50",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 04:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 289.73,
+      "end_sec": 290.77
+    },
+    {
+      "speaker": {
+        "en": "Lead B (04:51)",
+        "sv": "Lead B (04:51)"
+      },
+      "gender": "male",
+      "zh": "咱俩以后又可以一起了",
+      "pinyin": "zán liǎ yǐ hòu yòu kě yǐ yì qǐ le",
+      "en": "[Comparing & Making Choices] Authentic line at 04:51",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 04:51",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 290.8,
+      "end_sec": 292.07
+    },
+    {
+      "speaker": {
+        "en": "Lead A (04:52)",
+        "sv": "Lead A (04:52)"
+      },
+      "gender": "female",
+      "zh": "是啊",
+      "pinyin": "shì a",
+      "en": "[Comparing & Making Choices] Authentic line at 04:52",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 04:52",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 292.07,
+      "end_sec": 293.27
+    },
+    {
+      "speaker": {
+        "en": "Lead B (04:54)",
+        "sv": "Lead B (04:54)"
+      },
+      "gender": "male",
+      "zh": "太爽了这样我就可以不必",
+      "pinyin": "tài shuǎng le zhè yàng wǒ jiù kě yǐ bù bì",
+      "en": "[Comparing & Making Choices] Authentic line at 04:54",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 04:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 294.4,
+      "end_sec": 296.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (04:57)",
+        "sv": "Lead A (04:57)"
+      },
+      "gender": "female",
+      "zh": "担心自己独孤求败了",
+      "pinyin": "dān xīn zì jǐ dú gū qiú bài le",
+      "en": "[Comparing & Making Choices] Authentic line at 04:57",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 04:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 296.7,
+      "end_sec": 299.5
+    },
+    {
+      "speaker": {
+        "en": "Lead B (05:00)",
+        "sv": "Lead B (05:00)"
+      },
+      "gender": "male",
+      "zh": "我看你是东方不败吧",
+      "pinyin": "wǒ kàn nǐ shì dōng fāng bù bài ba",
+      "en": "[Comparing & Making Choices] Authentic line at 05:00",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 05:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 299.5,
+      "end_sec": 300.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (05:01)",
+        "sv": "Lead A (05:01)"
+      },
+      "gender": "female",
+      "zh": "你说什么",
+      "pinyin": "nǐ shuō shén me",
+      "en": "[Comparing & Making Choices] Authentic line at 05:01",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 05:01",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 300.93,
+      "end_sec": 302.73
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "求败",
+      "pos": "expression",
+      "pinyin": "qiú bài",
+      "en": "Expression (求败)",
+      "sv": "Uttryck (求败)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “担心自己独孤求败了”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “担心自己独孤求败了”"
+      }
+    },
+    {
+      "word": "东方",
+      "pos": "expression",
+      "pinyin": "dōng fāng",
+      "en": "Expression (东方)",
+      "sv": "Uttryck (东方)",
+      "note": {
+        "en": "Key expression in《蓝色风车》EP01: “我看你是东方不败吧”",
+        "sv": "Nyckeluttryck i《蓝色风车》avs.01: “我看你是东方不败吧”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=285s",
+      "start_sec": 285,
+      "end_sec": 303
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Comparing & Making Choices",
+        "sv": "🏮 Kulturanteckning · Comparing & Making Choices"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (比较与做选择): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (比较与做选择): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Comparing & Making Choices): You are chatting with a Chinese friend in a similar situation—adapt the key line from 04:45.",
+        "scenario_sv": "Situation 1 (Comparing & Making Choices): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 04:45.",
+        "target_pattern": "求败",
+        "sample_zh": "还有更巧的呢看",
+        "sample_pinyin": "hái yǒu gèng qiǎo de ne kàn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Comparing & Making Choices): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Comparing & Making Choices): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "东方",
+        "sample_zh": "你说什么",
+        "sample_pinyin": "nǐ shuō shén me"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Comparing & Making Choices): Which line from《蓝色风车》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Comparing & Making Choices): Vilken replik ur《蓝色风车》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “是啊”",
+        "sv": "A. “是啊”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 0,
+    "explanation": {
+      "en": "Well done! “是啊” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “是啊” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

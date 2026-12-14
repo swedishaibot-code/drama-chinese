@@ -1,0 +1,254 @@
+{
+  "id": "level2-t07-looks-makeup-dd8967",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 7,
+  "topic_slug": "looks-makeup",
+  "topic_title": {
+    "zh": "颜值评价与外貌描写",
+    "en": "Appearance, Makeup & Fitness"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "172:54",
+    "end_timestamp": "173:11",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 10374,
+    "youtube_end_sec": 10391,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10374s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #07 Appearance, Makeup & Fitness",
+    "sv": "HSK 2-3 · Ämne #07 Appearance, Makeup & Fitness"
+  },
+  "title": {
+    "en": "#07 颜值评价与外貌描写 · Appearance, Makeup & Fitness (《丨全能夫人甜又野》)",
+    "sv": "#07 颜值评价与外貌描写 · Appearance, Makeup & Fitness (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (172:54–173:11)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (172:54–173:11)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (172:54–173:11) to see how native speakers handle “Appearance, Makeup & Fitness”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (172:54–173:11) för att höra autentisk kinesiska kring “Appearance, Makeup & Fitness”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Appearance, Makeup & Fitness",
+      "sv": "🏮 Kulturanteckning · Appearance, Makeup & Fitness"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (颜值评价与外貌描写): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (颜值评价与外貌描写): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (172:54)",
+        "sv": "Lead A (172:54)"
+      },
+      "gender": "female",
+      "zh": "她被好心人救了",
+      "pinyin": "tā bèi hǎo xīn rén jiù le",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 172:54",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 172:54",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10374.0,
+      "end_sec": 10375.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (172:57)",
+        "sv": "Lead B (172:57)"
+      },
+      "gender": "male",
+      "zh": "这几年一直在接受治疗",
+      "pinyin": "zhè jǐ nián yì zhí zài jiē shòu zhì liáo",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 172:57",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 172:57",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10376.53,
+      "end_sec": 10378.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (172:59)",
+        "sv": "Lead A (172:59)"
+      },
+      "gender": "female",
+      "zh": "所以才没能和我们相认",
+      "pinyin": "suǒ yǐ cái méi néng hé wǒ men xiāng rèn",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 172:59",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 172:59",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10379.1,
+      "end_sec": 10381.63
+    },
+    {
+      "speaker": {
+        "en": "Lead B (173:02)",
+        "sv": "Lead B (173:02)"
+      },
+      "gender": "male",
+      "zh": "不过现在她已经回来了",
+      "pinyin": "bù guò xiàn zài tā yǐ jīng huí lái le",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 173:02",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 173:02",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10382.33,
+      "end_sec": 10385.33
+    },
+    {
+      "speaker": {
+        "en": "Lead A (173:06)",
+        "sv": "Lead A (173:06)"
+      },
+      "gender": "female",
+      "zh": "下面向大家隆重介绍",
+      "pinyin": "xià miàn xiàng dà jiā lóng zhòng jiè shào",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 173:06",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 173:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10386.17,
+      "end_sec": 10388.7
+    },
+    {
+      "speaker": {
+        "en": "Lead B (173:09)",
+        "sv": "Lead B (173:09)"
+      },
+      "gender": "male",
+      "zh": "我们的女儿",
+      "pinyin": "wǒ men de nǚ ér",
+      "en": "[Appearance, Makeup & Fitness] Authentic line at 173:09",
+      "sv": "[Appearance, Makeup & Fitness] Autentisk replik vid 173:09",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10388.73,
+      "end_sec": 10390.57
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "女儿",
+      "pos": "noun",
+      "pinyin": "nǚ ér",
+      "en": "High-freq noun (女儿)",
+      "sv": "Högfrekvent substantiv (女儿)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “我们的女儿”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “我们的女儿”"
+      }
+    },
+    {
+      "word": "接受治疗",
+      "pos": "expression",
+      "pinyin": "jiē shòu zhì liáo",
+      "en": "Expression (接受治疗)",
+      "sv": "Uttryck (接受治疗)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “这几年一直在接受治疗”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “这几年一直在接受治疗”"
+      }
+    },
+    {
+      "word": "隆重介绍",
+      "pos": "expression",
+      "pinyin": "lóng zhòng jiè shào",
+      "en": "Expression (隆重介绍)",
+      "sv": "Uttryck (隆重介绍)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “下面向大家隆重介绍”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “下面向大家隆重介绍”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10374s",
+      "start_sec": 10374,
+      "end_sec": 10391
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Appearance, Makeup & Fitness",
+        "sv": "🏮 Kulturanteckning · Appearance, Makeup & Fitness"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (颜值评价与外貌描写): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (颜值评价与外貌描写): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Appearance, Makeup & Fitness): You are chatting with a Chinese friend in a similar situation—adapt the key line from 172:54.",
+        "scenario_sv": "Situation 1 (Appearance, Makeup & Fitness): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 172:54.",
+        "target_pattern": "女儿",
+        "sample_zh": "她被好心人救了",
+        "sample_pinyin": "tā bèi hǎo xīn rén jiù le"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Appearance, Makeup & Fitness): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Appearance, Makeup & Fitness): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "隆重介绍",
+        "sample_zh": "我们的女儿",
+        "sample_pinyin": "wǒ men de nǚ ér"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “她被好心人救了”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “她被好心人救了”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “这几年一直在接受治疗”",
+        "sv": "B. “这几年一直在接受治疗”"
+      },
+      {
+        "en": "C. “我现在很忙，改天再说吧。”",
+        "sv": "C. “我现在很忙，改天再说吧。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Exactly! Right after “她被好心人救了”, the reply is “这几年一直在接受治疗”.",
+      "sv": "Precis! Direkt efter “她被好心人救了” kommer svaret “这几年一直在接受治疗”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “她被好心人救了” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “她被好心人救了” i ljudklippet."
+    }
+  }
+}

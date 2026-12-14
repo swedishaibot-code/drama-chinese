@@ -1,0 +1,243 @@
+{
+  "id": "level2-t09-confession-dating-5dd844",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 9,
+  "topic_slug": "confession-dating",
+  "topic_title": {
+    "zh": "表白与确立关系",
+    "en": "Confessing Feelings & Becoming Official"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "兰香如故",
+      "sv": "兰香如故"
+    },
+    "title_zh": "兰香如故",
+    "episode": 1,
+    "timestamp": "39:37",
+    "end_timestamp": "39:54",
+    "youtube_video_id": "38lrqfiVulg",
+    "youtube_start_sec": 2377,
+    "youtube_end_sec": 2394,
+    "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2377s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+    "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #09 Confessing Feelings & Becoming Official",
+    "sv": "HSK 2-3 · Ämne #09 Confessing Feelings & Becoming Official"
+  },
+  "title": {
+    "en": "Shouldering Shared Sorrow: Bonds Forged in Adversity",
+    "sv": "Att bära delad sorg: Band som smids i motgång"
+  },
+  "subtitle": {
+    "en": "Deepening emotional commitment through shared responsibility and loyalty",
+    "sv": "Att fördjupa ett emotionellt band genom delat ansvar och lojalitet"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "In a moment of acute despair, one partner confronts the other who is on the verge of losing the will to live. Instead of sugarcoating reality, they invoke deep emotional debts and family bonds to compel them to stay strong.",
+    "sv": "I ett ögonblick av djup förtvivlan konfronterar den ena parten den andra som håller på att ge upp livsgnistan. Istället för att försköna verkligheten åberopar de starka familjeband och känslomässiga förpliktelser för att få dem att kämpa vidare."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "The Power of '辜负' (Gūfù): Loyalty as the Core of Commitment",
+      "sv": "Kraften i '辜负' (Gūfù): Lojalitet som kärnan i engagemang"
+    },
+    "body": {
+      "en": "In Chinese relationships and C-Drama romances, deep affection is often expressed through accountability rather than mere romantic declarations. The verb '辜负' (gūfù, to let down or fail someone's devotion) carries enormous cultural weight. Reminding someone of who they owe their survival to is an act of fierce love—it links your destinies together permanently by acknowledging mutual sacrifice.",
+      "sv": "I kinesiska relationer och C-dramer uttrycks djup kärlek ofta genom delat ansvar snarare än enbart gulliga kärleksförklaringar. Verbet '辜负' (gūfù, att svika någons förtroende eller uppoffring) bär en enorm kulturell tyngd. Att påminna någon om vem de kämpar för är en handling av stark kärlek som knyter personernas öden samman genom gemensamma uppoffringar."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Man",
+        "sv": "Man"
+      },
+      "gender": "male",
+      "zh": "如今我们的女儿",
+      "pinyin": "rú jīn wǒ men de nǚ ér",
+      "en": "Right now, our daughter...",
+      "sv": "Just nu ligger vår dotter...",
+      "acting_cue": "Choked with emotion, voice intense and urgent",
+      "start_sec": 2377.12,
+      "end_sec": 2379.44
+    },
+    {
+      "speaker": {
+        "en": "Man",
+        "sv": "Man"
+      },
+      "gender": "male",
+      "zh": "跟你妈在一起",
+      "pinyin": "gēn nǐ mā zài yì qǐ",
+      "en": "...is with your mother,",
+      "sv": "...tillsammans med din mor,",
+      "acting_cue": "Direct, confronting the harsh reality head-on",
+      "start_sec": 2379.44,
+      "end_sec": 2381.04
+    },
+    {
+      "speaker": {
+        "en": "Man",
+        "sv": "Man"
+      },
+      "gender": "male",
+      "zh": "无人收尸",
+      "pinyin": "wú rén shōu shī",
+      "en": "...with no one to even bury them.",
+      "sv": "...utan att någon ens begraver dem.",
+      "acting_cue": "Trembling with grief yet sharp and grounding",
+      "start_sec": 2381.8,
+      "end_sec": 2383.24
+    },
+    {
+      "speaker": {
+        "en": "Man",
+        "sv": "Man"
+      },
+      "gender": "male",
+      "zh": "你若是不活了",
+      "pinyin": "nǐ ruò shì bù huó le",
+      "en": "If you throw your life away now,",
+      "sv": "Om du ger upp livet nu,",
+      "acting_cue": "Stepping closer, pleading with desperate earnestness",
+      "start_sec": 2384.76,
+      "end_sec": 2386.28
+    },
+    {
+      "speaker": {
+        "en": "Man",
+        "sv": "Man"
+      },
+      "gender": "male",
+      "zh": "你不但辜负了你母亲",
+      "pinyin": "nǐ bù dàn gū fù le nǐ mǔ qīn",
+      "en": "you won't just be letting your mother down,",
+      "sv": "så sviker du inte bara din mor,",
+      "acting_cue": "Firm, driving the point home",
+      "start_sec": 2388.28,
+      "end_sec": 2390.44
+    },
+    {
+      "speaker": {
+        "en": "Man",
+        "sv": "Man"
+      },
+      "gender": "male",
+      "zh": "还辜负了兰香",
+      "pinyin": "hái gū fù le lán xiāng",
+      "en": "you'll be letting Lanxiang down as well.",
+      "sv": "utan du sviker även Lanxiang.",
+      "acting_cue": "Voice breaking slightly, invoking ultimate loyalty",
+      "start_sec": 2391.84,
+      "end_sec": 2393.68
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "女儿",
+      "pos": "noun",
+      "pinyin": "nǚ ér",
+      "en": "daughter",
+      "sv": "dotter",
+      "note": {
+        "en": "A standard noun for daughter, representing emotional vulnerability and familial duty in high-stakes dramatic dialogues.",
+        "sv": "Ett standardsubstantiv för dotter som i dramatiska sammanhang bär en stark laddning av plikt och kärlek."
+      }
+    },
+    {
+      "word": "母亲",
+      "pos": "noun",
+      "pinyin": "mǔ qīn",
+      "en": "mother (formal/solemn)",
+      "sv": "moder / mor (formellt/högtidligt)",
+      "note": {
+        "en": "A more formal and reverent noun than '妈' (mā). Using it underscores moral gravitas and filial duty.",
+        "sv": "Ett mer formellt och vördnadsfullt substantiv än '妈' (mā). Det används här för att betona moralisk tyngd och plikt."
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=2377s",
+      "start_sec": 2377,
+      "end_sec": 2394
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "The Power of '辜负' (Gūfù): Loyalty as the Core of Commitment",
+        "sv": "Kraften i '辜负' (Gūfù): Lojalitet som kärnan i engagemang"
+      },
+      "body": {
+        "en": "In Chinese relationships and C-Drama romances, deep affection is often expressed through accountability rather than mere romantic declarations. The verb '辜负' (gūfù, to let down or fail someone's devotion) carries enormous cultural weight. Reminding someone of who they owe their survival to is an act of fierce love—it links your destinies together permanently by acknowledging mutual sacrifice.",
+        "sv": "I kinesiska relationer och C-dramer uttrycks djup kärlek ofta genom delat ansvar snarare än enbart gulliga kärleksförklaringar. Verbet '辜负' (gūfù, att svika någons förtroende eller uppoffring) bär en enorm kulturell tyngd. Att påminna någon om vem de kämpar för är en handling av stark kärlek som knyter personernas öden samman genom gemensamma uppoffringar."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Encouraging a close partner who wants to give up on their dream during a tough phase.",
+        "scenario_sv": "Att peppa sin partner som vill ge upp sin dröm under en tuff period.",
+        "target_pattern": "不但...还...",
+        "sample_zh": "你现在放弃，不但辜负了大家的努力，还辜负了你自己。",
+        "sample_pinyin": "Nǐ xiànzài fàngqì, búdàn gūfù le dàjiā de nǔlì, hái gūfù le nǐ zìjǐ."
+      },
+      {
+        "scenario_en": "Expressing reassurance to a partner that you will stand by them and not break their trust.",
+        "scenario_sv": "Att försäkra sin partner om att man kommer att stå vid deras sida och inte svika deras tillit.",
+        "target_pattern": "绝不辜负...",
+        "sample_zh": "放心吧，我绝不会辜负你对我的信任。",
+        "sample_pinyin": "Fàngxīn ba, wǒ jué bú huì gūfù nǐ duì wǒ de xìnrèn."
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Why does the speaker use the structure '不但辜负了你母亲，还辜负了兰香' in this tense confrontation?",
+      "sv": "Varför använder talaren strukturen '不但辜负了你母亲，还辜负了兰香' i denna spända situation?"
+    },
+    "options": [
+      {
+        "en": "To shift the blame entirely onto her and demand an immediate apology.",
+        "sv": "För att lägga all skuld på henne och kräva en omedelbar ursäkt."
+      },
+      {
+        "en": "To shake her out of fatalistic despair by appealing to duty, affection, and the living people who rely on her.",
+        "sv": "För att skaka om henne och bryta hennes uppgivenhet genom att vädja till plikt, kärlek och de som förlitar sig på henne."
+      },
+      {
+        "en": "To announce that he is breaking off their relationship and leaving town.",
+        "sv": "För att meddela att han avslutar relationen och lämnar staden."
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "In Chinese emotional discourse, invoking '辜负' (letting down those who care about you) is the strongest rhetorical anchor to keep someone grounded in reality and fight for life alongside their partner.",
+      "sv": "I kinesisk kultur är hänvisningen till '辜负' (att svika dem som bryr sig om en) det starkaste retoriska greppet för att få någon att återfå livsgnistan och kämpa vidare tillsammans."
+    },
+    "retry_hint": {
+      "en": "Consider how C-Drama characters use emotional weight and family responsibility to motivate each other rather than to reject each other.",
+      "sv": "Fundera på hur karaktärer i C-dramer använder emotionell tyngd och pliktkänsla för att motivera varandra snarare än att stöta bort varandra."
+    }
+  }
+}

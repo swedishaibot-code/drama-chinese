@@ -1,0 +1,257 @@
+{
+  "id": "level4-t09-gender-equality-0adce8",
+  "level": "level4",
+  "hsk_level": "HSK 5",
+  "topic_no": 9,
+  "topic_slug": "gender-equality",
+  "topic_title": {
+    "zh": "性别平等与女性独立",
+    "en": "Gender Equality & Women's Independence"
+  },
+  "level_label": {
+    "zh": "Level 4：古装入门与社会议题 (HSK 5)",
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "46:00",
+    "end_timestamp": "46:17",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 2760,
+    "youtube_end_sec": 2777,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=2760s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 5 · Topic #09 Gender Equality & Women's Independence",
+    "sv": "HSK 5 · Ämne #09 Gender Equality & Women's Independence"
+  },
+  "title": {
+    "en": "#09 性别平等与女性独立 · Gender Equality & Women's Independence (《丨全能夫人甜又野》)",
+    "sv": "#09 性别平等与女性独立 · Gender Equality & Women's Independence (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 4: Costume Drama Basics & Social Issues (HSK 5) · Real C-drama clip (46:00–46:17)",
+    "sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) · Riktigt dramaklipp (46:00–46:17)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (46:00–46:17) to see how native speakers handle “Gender Equality & Women's Independence”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (46:00–46:17) för att höra autentisk kinesiska kring “Gender Equality & Women's Independence”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Gender Equality & Women's Independence",
+      "sv": "🏮 Kulturanteckning · Gender Equality & Women's Independence"
+    },
+    "body": {
+      "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (性别平等与女性独立): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (性别平等与女性独立): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (46:00)",
+        "sv": "Lead A (46:00)"
+      },
+      "gender": "female",
+      "zh": "我可是你姐姐",
+      "pinyin": "wǒ kě shì nǐ jiě jiě",
+      "en": "[Gender Equality & Women's Independence] Authentic line at 46:00",
+      "sv": "[Gender Equality & Women's Independence] Autentisk replik vid 46:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2760.5,
+      "end_sec": 2762.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (46:03)",
+        "sv": "Lead B (46:03)"
+      },
+      "gender": "male",
+      "zh": "他们不尊重我",
+      "pinyin": "tā men bù zūn zhòng wǒ",
+      "en": "[Gender Equality & Women's Independence] Authentic line at 46:03",
+      "sv": "[Gender Equality & Women's Independence] Autentisk replik vid 46:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2762.73,
+      "end_sec": 2763.97
+    },
+    {
+      "speaker": {
+        "en": "Lead A (46:04)",
+        "sv": "Lead A (46:04)"
+      },
+      "gender": "female",
+      "zh": "不就等于不尊重你吗",
+      "pinyin": "bù jiù děng yú bù zūn zhòng nǐ ma",
+      "en": "[Gender Equality & Women's Independence] Authentic line at 46:04",
+      "sv": "[Gender Equality & Women's Independence] Autentisk replik vid 46:04",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2763.97,
+      "end_sec": 2765.37
+    },
+    {
+      "speaker": {
+        "en": "Lead B (46:06)",
+        "sv": "Lead B (46:06)"
+      },
+      "gender": "male",
+      "zh": "哈哈哈",
+      "pinyin": "hā hā hā",
+      "en": "[Gender Equality & Women's Independence] Authentic line at 46:06",
+      "sv": "[Gender Equality & Women's Independence] Autentisk replik vid 46:06",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2765.63,
+      "end_sec": 2767.67
+    },
+    {
+      "speaker": {
+        "en": "Lead A (46:08)",
+        "sv": "Lead A (46:08)"
+      },
+      "gender": "female",
+      "zh": "姐姐你来找我有什么事吗",
+      "pinyin": "jiě jiě nǐ lái zhǎo wǒ yǒu shén me shì ma",
+      "en": "[Gender Equality & Women's Independence] Authentic line at 46:08",
+      "sv": "[Gender Equality & Women's Independence] Autentisk replik vid 46:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2767.7,
+      "end_sec": 2770.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (46:14)",
+        "sv": "Lead B (46:14)"
+      },
+      "gender": "male",
+      "zh": "爸爸让我拿给你的",
+      "pinyin": "bà bà ràng wǒ ná gěi nǐ de",
+      "en": "[Gender Equality & Women's Independence] Authentic line at 46:14",
+      "sv": "[Gender Equality & Women's Independence] Autentisk replik vid 46:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2774.33,
+      "end_sec": 2775.53
+    },
+    {
+      "speaker": {
+        "en": "Lead A (46:16)",
+        "sv": "Lead A (46:16)"
+      },
+      "gender": "female",
+      "zh": "你签个字吧",
+      "pinyin": "nǐ qiān gè zì ba",
+      "en": "[Gender Equality & Women's Independence] Authentic line at 46:16",
+      "sv": "[Gender Equality & Women's Independence] Autentisk replik vid 46:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2775.77,
+      "end_sec": 2776.77
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "尊重",
+      "pos": "expression",
+      "pinyin": "zūn zhòng",
+      "en": "Expression (尊重)",
+      "sv": "Uttryck (尊重)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “他们不尊重我”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “他们不尊重我”"
+      }
+    },
+    {
+      "word": "爸爸",
+      "pos": "noun",
+      "pinyin": "bà bà",
+      "en": "dad",
+      "sv": "pappa",
+      "note": {
+        "en": "Used in《丨全能夫人甜又野》EP01: “爸爸让我拿给你的”",
+        "sv": "Används i《丨全能夫人甜又野》avs.01: “爸爸让我拿给你的”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=2760s",
+      "start_sec": 2760,
+      "end_sec": 2777
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 2
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Gender Equality & Women's Independence",
+        "sv": "🏮 Kulturanteckning · Gender Equality & Women's Independence"
+      },
+      "body": {
+        "en": "In Level 4: Costume Drama Basics & Social Issues (HSK 5) (性别平等与女性独立): Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+        "sv": "I Nivå 4: Historiska dramer & samhällsfrågor (HSK 5) (性别平等与女性独立): Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Gender Equality & Women's Independence): You are chatting with a Chinese friend in a similar situation—adapt the key line from 46:00.",
+        "scenario_sv": "Situation 1 (Gender Equality & Women's Independence): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 46:00.",
+        "target_pattern": "尊重",
+        "sample_zh": "我可是你姐姐",
+        "sample_pinyin": "wǒ kě shì nǐ jiě jiě"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Gender Equality & Women's Independence): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Gender Equality & Women's Independence): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "爸爸",
+        "sample_zh": "你签个字吧",
+        "sample_pinyin": "nǐ qiān gè zì ba"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Gender Equality & Women's Independence): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Gender Equality & Women's Independence): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “哈哈哈”",
+        "sv": "C. “哈哈哈”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “哈哈哈” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “哈哈哈” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

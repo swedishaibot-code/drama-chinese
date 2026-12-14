@@ -1,0 +1,296 @@
+{
+  "id": "level1-t04-basic-emotions-20e529",
+  "level": "level1",
+  "hsk_level": "HSK 1",
+  "topic_no": 4,
+  "topic_slug": "basic-emotions",
+  "topic_title": {
+    "zh": "基础情绪表达",
+    "en": "Expressing Basic Emotions"
+  },
+  "level_label": {
+    "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "海王许子诠飞机搭讪漂亮白领唐",
+      "sv": "海王许子诠飞机搭讪漂亮白领唐"
+    },
+    "title_zh": "海王许子诠飞机搭讪漂亮白领唐",
+    "episode": 1,
+    "timestamp": "27:37",
+    "end_timestamp": "27:53",
+    "youtube_video_id": "9UlOeShMxv4",
+    "youtube_start_sec": 1657,
+    "youtube_end_sec": 1673,
+    "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=1657s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20EP01",
+    "source_video_title": "【MULTI SUB】EP1 ✈️海王许子诠飞机搭讪漂亮白领唐影😎｜#装腔启示录 Fake It Till You Make It｜#蔡文静 #韩东君 极限互撩 ｜MangoTV Monsoon"
+  },
+  "badge": {
+    "en": "HSK 1 · Topic #04 Expressing Basic Emotions",
+    "sv": "HSK 1 · Ämne #04 Expressing Basic Emotions"
+  },
+  "title": {
+    "en": "#04 基础情绪表达 · Expressing Basic Emotions (《海王许子诠飞机搭讪漂亮白领唐》)",
+    "sv": "#04 基础情绪表达 · Expressing Basic Emotions (《海王许子诠飞机搭讪漂亮白领唐》)"
+  },
+  "subtitle": {
+    "en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1) · Real C-drama clip (27:37–27:53)",
+    "sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1) · Riktigt dramaklipp (27:37–27:53)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《海王许子诠飞机搭讪漂亮白领唐》 EP01 (27:37–27:53) to see how native speakers handle “Expressing Basic Emotions”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《海王许子诠飞机搭讪漂亮白领唐》 avsnitt 01 (27:37–27:53) för att höra autentisk kinesiska kring “Expressing Basic Emotions”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Expressing Basic Emotions",
+      "sv": "🏮 Kulturanteckning · Expressing Basic Emotions"
+    },
+    "body": {
+      "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (基础情绪表达): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (基础情绪表达): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (27:38)",
+        "sv": "Lead A (27:38)"
+      },
+      "gender": "female",
+      "zh": "你知不知道就算你要来",
+      "pinyin": "nǐ zhī bù zhī dào jiù suàn nǐ yào lái",
+      "en": "You didn't change your password either Do you know that even if you want to come You can give it to me in advance",
+      "sv": "Du har inte heller ändrat ditt lösenord. Vet du att även om du vill komma kan du ge det till mig i förväg?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1657.9,
+      "end_sec": 1659.82
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:40)",
+        "sv": "Lead B (27:40)"
+      },
+      "gender": "male",
+      "zh": "你可以提前给我",
+      "pinyin": "nǐ kě yǐ tí qián gěi wǒ",
+      "en": "Do you know that even if you want to come You can give it to me in advance Make a phone call Don't scold me, sister",
+      "sv": "Vet du att även om du vill komma kan du meddela mig i förväg? Ring ett telefonsamtal. Skäll inte på mig, syster.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1660.02,
+      "end_sec": 1661.02
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:41)",
+        "sv": "Lead A (27:41)"
+      },
+      "gender": "female",
+      "zh": "打个电话",
+      "pinyin": "dǎ gè diàn huà",
+      "en": "You can give it to me in advance Make a phone call Don't scold me, sister",
+      "sv": "Du kan ge mig det i förskott. Ring ett telefonsamtal. Skäll inte på mig, syster.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1660.78,
+      "end_sec": 1661.78
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:41)",
+        "sv": "Lead B (27:41)"
+      },
+      "gender": "male",
+      "zh": "姐 你这 别骂我了",
+      "pinyin": "jiě   nǐ zhè   bié mà wǒ le",
+      "en": "You can give it to me in advance Make a phone call Don't scold me, sister I want to really have a place to go",
+      "sv": "Du kan ge mig det i förskott. Ring ett telefonsamtal. Skäll inte på mig, syster. Jag vill verkligen ha någonstans att ta vägen.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1661.26,
+      "end_sec": 1663.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:44)",
+        "sv": "Lead A (27:44)"
+      },
+      "gender": "female",
+      "zh": "我要真有地儿去",
+      "pinyin": "wǒ yào zhēn yǒu dì ér qù",
+      "en": "Don't scold me, sister I want to really have a place to go I won't bother you either",
+      "sv": "Skäll inte på mig, syster. Jag vill verkligen ha någonstans att ta vägen. Jag kommer inte att störa dig heller.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1663.7,
+      "end_sec": 1664.98
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:45)",
+        "sv": "Lead B (27:45)"
+      },
+      "gender": "male",
+      "zh": "我也不来烦你了",
+      "pinyin": "wǒ yě bù lái fán nǐ le",
+      "en": "I want to really have a place to go I won't bother you either",
+      "sv": "Jag vill verkligen ha någonstans att ta vägen. Jag kommer inte att störa dig heller.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1664.98,
+      "end_sec": 1666.66
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:47)",
+        "sv": "Lead A (27:47)"
+      },
+      "gender": "female",
+      "zh": "怎么又没地儿去了",
+      "pinyin": "zěn me yòu méi dì ér qù le",
+      "en": "I won't bother you either Why is there no place to go again What about Chen Mo",
+      "sv": "Jag kommer inte att störa dig heller. Varför finns det ingenstans att åka igen? Vad händer med Chen Mo?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1667.34,
+      "end_sec": 1668.62
+    },
+    {
+      "speaker": {
+        "en": "Lead B (27:49)",
+        "sv": "Lead B (27:49)"
+      },
+      "gender": "male",
+      "zh": "陈默呢",
+      "pinyin": "chén mò ne",
+      "en": "Why is there no place to go again What about Chen Mo",
+      "sv": "Varför finns det ingenstans att åka igen? Vad händer med Chen Mo?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1668.62,
+      "end_sec": 1669.62
+    },
+    {
+      "speaker": {
+        "en": "Lead A (27:52)",
+        "sv": "Lead A (27:52)"
+      },
+      "gender": "female",
+      "zh": "别提这个狗东西",
+      "pinyin": "bié tí zhè ge gǒu dōng xī",
+      "en": "Don't mention this dog",
+      "sv": "Nämna inte den här hunden",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1671.54,
+      "end_sec": 1673.1
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "电话",
+      "pos": "noun",
+      "pinyin": "diàn huà",
+      "en": "phone / phone call",
+      "sv": "telefon / telefonsamtal",
+      "note": {
+        "en": "Key expression in《海王许子诠飞机搭讪漂亮白领唐》EP01: “打个电话”",
+        "sv": "Nyckeluttryck i《海王许子诠飞机搭讪漂亮白领唐》avs.01: “打个电话”"
+      }
+    },
+    {
+      "word": "地儿",
+      "pos": "noun",
+      "pinyin": "dì ér",
+      "en": "Place",
+      "sv": "Lägg",
+      "note": {
+        "en": "Key expression in《海王许子诠飞机搭讪漂亮白领唐》EP01: “我要真有地儿去”",
+        "sv": "Nyckeluttryck i《海王许子诠飞机搭讪漂亮白领唐》avs.01: “我要真有地儿去”"
+      }
+    },
+    {
+      "word": "陈默",
+      "pos": "noun",
+      "pinyin": "chén mò",
+      "en": "Chen Mo",
+      "sv": "Chen Mo",
+      "note": {
+        "en": "Key expression in《海王许子诠飞机搭讪漂亮白领唐》EP01: “陈默呢”",
+        "sv": "Nyckeluttryck i《海王许子诠飞机搭讪漂亮白领唐》avs.01: “陈默呢”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=1657s",
+      "start_sec": 1657,
+      "end_sec": 1673
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Expressing Basic Emotions",
+        "sv": "🏮 Kulturanteckning · Expressing Basic Emotions"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (基础情绪表达): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (基础情绪表达): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Expressing Basic Emotions): You are chatting with a Chinese friend in a similar situation—adapt the key line from 27:37.",
+        "scenario_sv": "Situation 1 (Expressing Basic Emotions): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 27:37.",
+        "target_pattern": "电话",
+        "sample_zh": "你知不知道就算你要来",
+        "sample_pinyin": "nǐ zhī bù zhī dào jiù suàn nǐ yào lái"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Expressing Basic Emotions): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Expressing Basic Emotions): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "陈默",
+        "sample_zh": "别提这个狗东西",
+        "sample_pinyin": "bié tí zhè ge gǒu dōng xī"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Expressing Basic Emotions): Which line from《海王许子诠飞机搭讪漂亮白领唐》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Expressing Basic Emotions): Vilken replik ur《海王许子诠飞机搭讪漂亮白领唐》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “我俩是初中同学”",
+        "sv": "A. “我俩是初中同学”"
+      },
+      {
+        "en": "B. “我要真有地儿去”",
+        "sv": "B. “我要真有地儿去”"
+      },
+      {
+        "en": "C. “OLLO 我是东海美院附中的尤莉”",
+        "sv": "C. “OLLO 我是东海美院附中的尤莉”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “我要真有地儿去” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “我要真有地儿去” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "id": "level2-t14-comparing-choices-05bc7a",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 14,
+  "topic_slug": "comparing-choices",
+  "topic_title": {
+    "zh": "比较与做选择",
+    "en": "Comparing & Making Choices"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "25:16",
+    "end_timestamp": "25:33",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 1516,
+    "youtube_end_sec": 1533,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1516s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #14 Comparing & Making Choices",
+    "sv": "HSK 2-3 · Ämne #14 Comparing & Making Choices"
+  },
+  "title": {
+    "en": "#14 比较与做选择 · Comparing & Making Choices (《雪中春信》)",
+    "sv": "#14 比较与做选择 · Comparing & Making Choices (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (25:16–25:33)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (25:16–25:33)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (25:16–25:33) to see how native speakers handle “Comparing & Making Choices”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (25:16–25:33) för att höra autentisk kinesiska kring “Comparing & Making Choices”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Comparing & Making Choices",
+      "sv": "🏮 Kulturanteckning · Comparing & Making Choices"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (比较与做选择): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (比较与做选择): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (25:16)",
+        "sv": "Lead A (25:16)"
+      },
+      "gender": "female",
+      "zh": "就你有追求啊",
+      "pinyin": "jiù nǐ yǒu zhuī qiú a",
+      "en": "[Comparing & Making Choices] Authentic line at 25:16",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1516.37,
+      "end_sec": 1517.6
+    },
+    {
+      "speaker": {
+        "en": "Lead B (25:18)",
+        "sv": "Lead B (25:18)"
+      },
+      "gender": "male",
+      "zh": "你说你天天除了贪玩偷懒逃避责任",
+      "pinyin": "nǐ shuō nǐ tiān tiān chú le tān wán tōu lǎn táo bì zé rèn",
+      "en": "[Comparing & Making Choices] Authentic line at 25:18",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1517.93,
+      "end_sec": 1520.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (25:20)",
+        "sv": "Lead A (25:20)"
+      },
+      "gender": "female",
+      "zh": "你还会干什么",
+      "pinyin": "nǐ hái huì gàn shén me",
+      "en": "[Comparing & Making Choices] Authentic line at 25:20",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:20",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1520.17,
+      "end_sec": 1521.17
+    },
+    {
+      "speaker": {
+        "en": "Lead B (25:22)",
+        "sv": "Lead B (25:22)"
+      },
+      "gender": "male",
+      "zh": "擦个玻璃你都擦不明白",
+      "pinyin": "cā gè bō lí nǐ dōu cā bù míng bái",
+      "en": "[Comparing & Making Choices] Authentic line at 25:22",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:22",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1521.5,
+      "end_sec": 1523.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (25:24)",
+        "sv": "Lead A (25:24)"
+      },
+      "gender": "female",
+      "zh": "就你还为德国队报仇呢",
+      "pinyin": "jiù nǐ hái wèi dé guó duì bào chóu ne",
+      "en": "[Comparing & Making Choices] Authentic line at 25:24",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:24",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1523.7,
+      "end_sec": 1525.47
+    },
+    {
+      "speaker": {
+        "en": "Lead B (25:26)",
+        "sv": "Lead B (25:26)"
+      },
+      "gender": "male",
+      "zh": "还没上场就跑了吧",
+      "pinyin": "hái méi shàng chǎng jiù pǎo le ba",
+      "en": "[Comparing & Making Choices] Authentic line at 25:26",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:26",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1525.77,
+      "end_sec": 1527.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (25:29)",
+        "sv": "Lead A (25:29)"
+      },
+      "gender": "female",
+      "zh": "你说我什么都行",
+      "pinyin": "nǐ shuō wǒ shén me dōu xíng",
+      "en": "[Comparing & Making Choices] Authentic line at 25:29",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1529.4,
+      "end_sec": 1530.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (25:31)",
+        "sv": "Lead B (25:31)"
+      },
+      "gender": "male",
+      "zh": "你不能侮辱我作为一个球员的尊严",
+      "pinyin": "nǐ bù néng wǔ rǔ wǒ zuò wéi yí gè qiú yuán de zūn yán",
+      "en": "[Comparing & Making Choices] Authentic line at 25:31",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 25:31",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1530.53,
+      "end_sec": 1532.6
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "责任",
+      "pos": "noun",
+      "pinyin": "zé rèn",
+      "en": "responsibility",
+      "sv": "ansvar",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你说你天天除了贪玩偷懒逃避责任”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你说你天天除了贪玩偷懒逃避责任”"
+      }
+    },
+    {
+      "word": "贪玩",
+      "pos": "expression",
+      "pinyin": "tān wán",
+      "en": "fooling around",
+      "sv": "bara vilja leka",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “你说你天天除了贪玩偷懒逃避责任”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “你说你天天除了贪玩偷懒逃避责任”"
+      }
+    },
+    {
+      "word": "玻璃",
+      "pos": "noun",
+      "pinyin": "bō lí",
+      "en": "windowpane",
+      "sv": "fönsterruta",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “擦个玻璃你都擦不明白”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “擦个玻璃你都擦不明白”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=1516s",
+      "start_sec": 1516,
+      "end_sec": 1533
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Comparing & Making Choices",
+        "sv": "🏮 Kulturanteckning · Comparing & Making Choices"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (比较与做选择): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (比较与做选择): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Comparing & Making Choices): You are chatting with a Chinese friend in a similar situation—adapt the key line from 25:16.",
+        "scenario_sv": "Situation 1 (Comparing & Making Choices): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 25:16.",
+        "target_pattern": "责任",
+        "sample_zh": "就你有追求啊",
+        "sample_pinyin": "jiù nǐ yǒu zhuī qiú a"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Comparing & Making Choices): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Comparing & Making Choices): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "玻璃",
+        "sample_zh": "你不能侮辱我作为一个球员的尊严",
+        "sample_pinyin": "nǐ bù néng wǔ rǔ wǒ zuò wéi yí gè qiú yuán de zūn yán"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Comparing & Making Choices): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Comparing & Making Choices): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “请问附近的地铁站怎么走？”",
+        "sv": "B. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "C. “就你还为德国队报仇呢”",
+        "sv": "C. “就你还为德国队报仇呢”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “就你还为德国队报仇呢” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “就你还为德国队报仇呢” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

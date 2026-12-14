@@ -1,0 +1,268 @@
+{
+  "id": "level5-t14-law-morality-0f95e6",
+  "level": "level5",
+  "hsk_level": "HSK 6+",
+  "topic_no": 14,
+  "topic_slug": "law-morality",
+  "topic_title": {
+    "zh": "法律伦理与人性灰度",
+    "en": "Law, Ethics & Moral Gray Zones"
+  },
+  "level_label": {
+    "zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "Full Version",
+      "sv": "Full Version"
+    },
+    "title_zh": "丨全能夫人甜又野",
+    "episode": 1,
+    "timestamp": "181:00",
+    "end_timestamp": "181:17",
+    "youtube_video_id": "xp2iBsO53wU",
+    "youtube_start_sec": 10860,
+    "youtube_end_sec": 10877,
+    "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10860s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A8%E5%85%A8%E8%83%BD%E5%A4%AB%E4%BA%BA%E7%94%9C%E5%8F%88%E9%87%8E%20Full%20Version%20EP01",
+    "source_video_title": "【Full Version】Charming Lady丨全能夫人甜又野 #一口气 #霸道总裁 #ceo #romance #multisub #MTDJ"
+  },
+  "badge": {
+    "en": "HSK 6+ · Topic #14 Law, Ethics & Moral Gray Zones",
+    "sv": "HSK 6+ · Ämne #14 Law, Ethics & Moral Gray Zones"
+  },
+  "title": {
+    "en": "#14 法律伦理与人性灰度 · Law, Ethics & Moral Gray Zones (《丨全能夫人甜又野》)",
+    "sv": "#14 法律伦理与人性灰度 · Law, Ethics & Moral Gray Zones (《丨全能夫人甜又野》)"
+  },
+  "subtitle": {
+    "en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) · Real C-drama clip (181:00–181:17)",
+    "sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+) · Riktigt dramaklipp (181:00–181:17)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《丨全能夫人甜又野》 EP01 (181:00–181:17) to see how native speakers handle “Law, Ethics & Moral Gray Zones”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《丨全能夫人甜又野》 avsnitt 01 (181:00–181:17) för att höra autentisk kinesiska kring “Law, Ethics & Moral Gray Zones”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Law, Ethics & Moral Gray Zones",
+      "sv": "🏮 Kulturanteckning · Law, Ethics & Moral Gray Zones"
+    },
+    "body": {
+      "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (法律伦理与人性灰度): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (法律伦理与人性灰度): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (181:00)",
+        "sv": "Lead A (181:00)"
+      },
+      "gender": "female",
+      "zh": "盛誉凯",
+      "pinyin": "shèng yù kǎi",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 181:00",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 181:00",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10860.43,
+      "end_sec": 10861.43
+    },
+    {
+      "speaker": {
+        "en": "Lead B (181:03)",
+        "sv": "Lead B (181:03)"
+      },
+      "gender": "male",
+      "zh": "你涉嫌诈骗罪故意杀人罪",
+      "pinyin": "nǐ shè xián zhà piàn zuì gù yì shā rén zuì",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 181:03",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 181:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10862.73,
+      "end_sec": 10865.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (181:05)",
+        "sv": "Lead A (181:05)"
+      },
+      "gender": "female",
+      "zh": "等多项罪名",
+      "pinyin": "děng duō xiàng zuì míng",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 181:05",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 181:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10865.2,
+      "end_sec": 10866.2
+    },
+    {
+      "speaker": {
+        "en": "Lead B (181:07)",
+        "sv": "Lead B (181:07)"
+      },
+      "gender": "male",
+      "zh": "你的余生就在牢里",
+      "pinyin": "nǐ de yú shēng jiù zài láo lǐ",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 181:07",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 181:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10866.67,
+      "end_sec": 10868.17
+    },
+    {
+      "speaker": {
+        "en": "Lead A (181:08)",
+        "sv": "Lead A (181:08)"
+      },
+      "gender": "female",
+      "zh": "跟时雨珂做邻居吧",
+      "pinyin": "gēn shí yǔ kē zuò lín jū ba",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 181:08",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 181:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10868.2,
+      "end_sec": 10869.53
+    },
+    {
+      "speaker": {
+        "en": "Lead B (181:13)",
+        "sv": "Lead B (181:13)"
+      },
+      "gender": "male",
+      "zh": "我明白了",
+      "pinyin": "wǒ míng bái le",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 181:13",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 181:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10873.27,
+      "end_sec": 10874.7
+    },
+    {
+      "speaker": {
+        "en": "Lead A (181:15)",
+        "sv": "Lead A (181:15)"
+      },
+      "gender": "female",
+      "zh": "是你",
+      "pinyin": "shì nǐ",
+      "en": "[Law, Ethics & Moral Gray Zones] Authentic line at 181:15",
+      "sv": "[Law, Ethics & Moral Gray Zones] Autentisk replik vid 181:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 10875.4,
+      "end_sec": 10876.83
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "余生",
+      "pos": "expression",
+      "pinyin": "yú shēng",
+      "en": "Expression (余生)",
+      "sv": "Uttryck (余生)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “你的余生就在牢里”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “你的余生就在牢里”"
+      }
+    },
+    {
+      "word": "邻居",
+      "pos": "expression",
+      "pinyin": "lín jū",
+      "en": "Expression (邻居)",
+      "sv": "Uttryck (邻居)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “跟时雨珂做邻居吧”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “跟时雨珂做邻居吧”"
+      }
+    },
+    {
+      "word": "盛誉凯",
+      "pos": "expression",
+      "pinyin": "shèng yù kǎi",
+      "en": "Expression (盛誉凯)",
+      "sv": "Uttryck (盛誉凯)",
+      "note": {
+        "en": "Key expression in《丨全能夫人甜又野》EP01: “盛誉凯”",
+        "sv": "Nyckeluttryck i《丨全能夫人甜又野》avs.01: “盛誉凯”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=xp2iBsO53wU&t=10860s",
+      "start_sec": 10860,
+      "end_sec": 10877
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Law, Ethics & Moral Gray Zones",
+        "sv": "🏮 Kulturanteckning · Law, Ethics & Moral Gray Zones"
+      },
+      "body": {
+        "en": "In Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+) (法律伦理与人性灰度): Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+        "sv": "I Nivå 5: Hovintriger & österländsk estetik (HSK 6+) (法律伦理与人性灰度): Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Law, Ethics & Moral Gray Zones): You are chatting with a Chinese friend in a similar situation—adapt the key line from 181:00.",
+        "scenario_sv": "Situation 1 (Law, Ethics & Moral Gray Zones): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 181:00.",
+        "target_pattern": "余生",
+        "sample_zh": "盛誉凯",
+        "sample_pinyin": "shèng yù kǎi"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Law, Ethics & Moral Gray Zones): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Law, Ethics & Moral Gray Zones): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "盛誉凯",
+        "sample_zh": "是你",
+        "sample_pinyin": "shì nǐ"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Law, Ethics & Moral Gray Zones): Which line from《丨全能夫人甜又野》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Law, Ethics & Moral Gray Zones): Vilken replik ur《丨全能夫人甜又野》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “你的余生就在牢里”",
+        "sv": "B. “你的余生就在牢里”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “你的余生就在牢里” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “你的余生就在牢里” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

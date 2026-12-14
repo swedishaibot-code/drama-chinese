@@ -1,0 +1,296 @@
+{
+  "id": "level2-t09-confession-dating-0e0ab9",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 9,
+  "topic_slug": "confession-dating",
+  "topic_title": {
+    "zh": "表白与确立关系",
+    "en": "Confessing Feelings & Becoming Official"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "30:28",
+    "end_timestamp": "30:46",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1828,
+    "youtube_end_sec": 1846,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1828s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #09 Confessing Feelings & Becoming Official",
+    "sv": "HSK 2-3 · Ämne #09 Confessing Feelings & Becoming Official"
+  },
+  "title": {
+    "en": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《River of No Return》)",
+    "sv": "#09 表白与确立关系 · Confessing Feelings & Becoming Official (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (30:28–30:46)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (30:28–30:46)"
+  },
+  "duration": {
+    "en": "18 sec clip",
+    "sv": "18 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (30:28–30:46) to see how native speakers handle “Confessing Feelings & Becoming Official”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (30:28–30:46) för att höra autentisk kinesiska kring “Confessing Feelings & Becoming Official”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+      "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (30:29)",
+        "sv": "Lead A (30:29)"
+      },
+      "gender": "female",
+      "zh": "盟主",
+      "pinyin": "méng zhǔ",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:29",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:29",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1828.72,
+      "end_sec": 1829.72
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:30)",
+        "sv": "Lead B (30:30)"
+      },
+      "gender": "male",
+      "zh": "您跟我說這些做什麼呀",
+      "pinyin": "nín gēn wǒ shuō zhè xiē zuò shén me ya",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:30",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:30",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1829.68,
+      "end_sec": 1831.72
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:32)",
+        "sv": "Lead A (30:32)"
+      },
+      "gender": "female",
+      "zh": "跟我有什麼關係",
+      "pinyin": "gēn wǒ yǒu shén me guān xì",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:32",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:32",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1832.02,
+      "end_sec": 1833.04
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:35)",
+        "sv": "Lead B (30:35)"
+      },
+      "gender": "male",
+      "zh": "那些死去的民夫",
+      "pinyin": "nà xiē sǐ qù de mín fū",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:35",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:35",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1835.24,
+      "end_sec": 1836.88
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:37)",
+        "sv": "Lead A (30:37)"
+      },
+      "gender": "female",
+      "zh": "理應該要發一筆撫卹錢",
+      "pinyin": "lǐ yīng gāi yào fā yī bǐ fǔ xù qián",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:37",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:37",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1837.18,
+      "end_sec": 1839.12
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:40)",
+        "sv": "Lead B (30:40)"
+      },
+      "gender": "male",
+      "zh": "可這筆錢到了縣裡",
+      "pinyin": "kě zhè bǐ qián dào le xiàn lǐ",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:40",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:40",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1839.52,
+      "end_sec": 1840.8
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:41)",
+        "sv": "Lead A (30:41)"
+      },
+      "gender": "female",
+      "zh": "有人想吞沒",
+      "pinyin": "yǒu rén xiǎng tūn méi",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:41",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1840.8,
+      "end_sec": 1841.92
+    },
+    {
+      "speaker": {
+        "en": "Lead B (30:42)",
+        "sv": "Lead B (30:42)"
+      },
+      "gender": "male",
+      "zh": "便誣陷我們",
+      "pinyin": "biàn wū xiàn wǒ men",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:42",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:42",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1842.14,
+      "end_sec": 1843.28
+    },
+    {
+      "speaker": {
+        "en": "Lead A (30:44)",
+        "sv": "Lead A (30:44)"
+      },
+      "gender": "female",
+      "zh": "說是鐵鉉舊部意圖造反",
+      "pinyin": "shuō shì tiě xuàn jiù bù yì tú zào fǎn",
+      "en": "[Confessing Feelings & Becoming Official] Authentic line at 30:44",
+      "sv": "[Confessing Feelings & Becoming Official] Autentisk replik vid 30:44",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1843.82,
+      "end_sec": 1846.36
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "什麼",
+      "pos": "noun",
+      "pinyin": "shén me",
+      "en": "what",
+      "sv": "vad",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “您跟我說這些做什麼呀”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “您跟我說這些做什麼呀”"
+      }
+    },
+    {
+      "word": "筆撫卹錢",
+      "pos": "noun",
+      "pinyin": "bǐ fǔ xù qián",
+      "en": "sum of condolence money / compensation grant",
+      "sv": "skadeståndssumma / efterlevandebidrag",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “理應該要發一筆撫卹錢”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “理應該要發一筆撫卹錢”"
+      }
+    },
+    {
+      "word": "盟主",
+      "pos": "noun",
+      "pinyin": "méng zhǔ",
+      "en": "alliance leader / chief",
+      "sv": "alliansledare / förbundschef",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “盟主”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “盟主”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1828s",
+      "start_sec": 1828,
+      "end_sec": 1846
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Confessing Feelings & Becoming Official",
+        "sv": "🏮 Kulturanteckning · Confessing Feelings & Becoming Official"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (表白与确立关系): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (表白与确立关系): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Confessing Feelings & Becoming Official): You are chatting with a Chinese friend in a similar situation—adapt the key line from 30:28.",
+        "scenario_sv": "Situation 1 (Confessing Feelings & Becoming Official): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 30:28.",
+        "target_pattern": "什麼",
+        "sample_zh": "盟主",
+        "sample_pinyin": "méng zhǔ"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Confessing Feelings & Becoming Official): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Confessing Feelings & Becoming Official): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "盟主",
+        "sample_zh": "說是鐵鉉舊部意圖造反",
+        "sample_pinyin": "shuō shì tiě xuàn jiù bù yì tú zào fǎn"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Confessing Feelings & Becoming Official): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Confessing Feelings & Becoming Official): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "A. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "B. “理應該要發一筆撫卹錢”",
+        "sv": "B. “理應該要發一筆撫卹錢”"
+      },
+      {
+        "en": "C. “请问附近的地铁站怎么走？”",
+        "sv": "C. “请问附近的地铁站怎么走？”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “理應該要發一筆撫卹錢” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “理應該要發一筆撫卹錢” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

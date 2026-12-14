@@ -1,0 +1,282 @@
+{
+  "id": "level2-t14-comparing-choices-8912ff",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 14,
+  "topic_slug": "comparing-choices",
+  "topic_title": {
+    "zh": "比较与做选择",
+    "en": "Comparing & Making Choices"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "River of No Return",
+      "sv": "River of No Return"
+    },
+    "title_zh": "River of No Return",
+    "episode": 1,
+    "timestamp": "24:07",
+    "end_timestamp": "24:23",
+    "youtube_video_id": "I9RxMZqxcKY",
+    "youtube_start_sec": 1447,
+    "youtube_end_sec": 1463,
+    "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1447s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=River%20of%20No%20Return%20River%20of%20No%20Return%20EP01",
+    "source_video_title": "River of No Return 18 | 15 Days to the Throne! A Prince Faces Explosions and Assassins!"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #14 Comparing & Making Choices",
+    "sv": "HSK 2-3 · Ämne #14 Comparing & Making Choices"
+  },
+  "title": {
+    "en": "#14 比较与做选择 · Comparing & Making Choices (《River of No Return》)",
+    "sv": "#14 比较与做选择 · Comparing & Making Choices (《River of No Return》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (24:07–24:23)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (24:07–24:23)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《River of No Return》 EP01 (24:07–24:23) to see how native speakers handle “Comparing & Making Choices”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《River of No Return》 avsnitt 01 (24:07–24:23) för att höra autentisk kinesiska kring “Comparing & Making Choices”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Comparing & Making Choices",
+      "sv": "🏮 Kulturanteckning · Comparing & Making Choices"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (比较与做选择): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (比较与做选择): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (24:08)",
+        "sv": "Lead A (24:08)"
+      },
+      "gender": "female",
+      "zh": "可到了淮安之後",
+      "pinyin": "kě dào le huái ān zhī hòu",
+      "en": "[Comparing & Making Choices] Authentic line at 24:08",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:08",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1447.64,
+      "end_sec": 1448.92
+    },
+    {
+      "speaker": {
+        "en": "Lead B (24:10)",
+        "sv": "Lead B (24:10)"
+      },
+      "gender": "male",
+      "zh": "他們又幫篾篙子解了圍",
+      "pinyin": "tā men yòu bāng miè gāo zi jiě le wéi",
+      "en": "[Comparing & Making Choices] Authentic line at 24:10",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:10",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1449.78,
+      "end_sec": 1451.52
+    },
+    {
+      "speaker": {
+        "en": "Lead A (24:12)",
+        "sv": "Lead A (24:12)"
+      },
+      "gender": "female",
+      "zh": "這裡頭一定有什麼變故",
+      "pinyin": "zhè lǐ tóu yí dìng yǒu shén me biàn gù",
+      "en": "[Comparing & Making Choices] Authentic line at 24:12",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:12",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1452.18,
+      "end_sec": 1453.72
+    },
+    {
+      "speaker": {
+        "en": "Lead B (24:14)",
+        "sv": "Lead B (24:14)"
+      },
+      "gender": "male",
+      "zh": "所以我想",
+      "pinyin": "suǒ yǐ wǒ xiǎng",
+      "en": "[Comparing & Making Choices] Authentic line at 24:14",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1453.82,
+      "end_sec": 1454.82
+    },
+    {
+      "speaker": {
+        "en": "Lead A (24:15)",
+        "sv": "Lead A (24:15)"
+      },
+      "gender": "female",
+      "zh": "他們未必是敵人",
+      "pinyin": "tā men wèi bì shì dí rén",
+      "en": "[Comparing & Making Choices] Authentic line at 24:15",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1454.84,
+      "end_sec": 1456.0
+    },
+    {
+      "speaker": {
+        "en": "Lead B (24:18)",
+        "sv": "Lead B (24:18)"
+      },
+      "gender": "male",
+      "zh": "以此推測",
+      "pinyin": "yǐ cǐ tuī cè",
+      "en": "[Comparing & Making Choices] Authentic line at 24:18",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:18",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1457.78,
+      "end_sec": 1458.78
+    },
+    {
+      "speaker": {
+        "en": "Lead A (24:19)",
+        "sv": "Lead A (24:19)"
+      },
+      "gender": "female",
+      "zh": "我們應該不會落空",
+      "pinyin": "wǒ men yīng gāi bù huì luò kōng",
+      "en": "[Comparing & Making Choices] Authentic line at 24:19",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:19",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1459.08,
+      "end_sec": 1460.32
+    },
+    {
+      "speaker": {
+        "en": "Lead B (24:21)",
+        "sv": "Lead B (24:21)"
+      },
+      "gender": "male",
+      "zh": "那若是上去之後找不到呢",
+      "pinyin": "nà ruò shì shàng qù zhī hòu zhǎo bú dào ne",
+      "en": "[Comparing & Making Choices] Authentic line at 24:21",
+      "sv": "[Comparing & Making Choices] Autentisk replik vid 24:21",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 1461.04,
+      "end_sec": 1462.76
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "什麼變故",
+      "pos": "noun",
+      "pinyin": "shén me biàn gù",
+      "en": "some unforeseen turn of events",
+      "sv": "en oförutsedd händelse",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “這裡頭一定有什麼變故”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “這裡頭一定有什麼變故”"
+      }
+    },
+    {
+      "word": "淮安",
+      "pos": "noun",
+      "pinyin": "huái ān",
+      "en": "Huai'an",
+      "sv": "Huai'an",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “可到了淮安之後”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “可到了淮安之後”"
+      }
+    },
+    {
+      "word": "這裡頭",
+      "pos": "expression",
+      "pinyin": "zhè lǐ tóu",
+      "en": "in this",
+      "sv": "i det här",
+      "note": {
+        "en": "Key expression in《River of No Return》EP01: “這裡頭一定有什麼變故”",
+        "sv": "Nyckeluttryck i《River of No Return》avs.01: “這裡頭一定有什麼變故”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=I9RxMZqxcKY&t=1447s",
+      "start_sec": 1447,
+      "end_sec": 1463
+    },
+    "step2_script_breakdown": {
+      "line_count": 8,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Comparing & Making Choices",
+        "sv": "🏮 Kulturanteckning · Comparing & Making Choices"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (比较与做选择): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (比较与做选择): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Comparing & Making Choices): You are chatting with a Chinese friend in a similar situation—adapt the key line from 24:07.",
+        "scenario_sv": "Situation 1 (Comparing & Making Choices): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 24:07.",
+        "target_pattern": "什麼變故",
+        "sample_zh": "可到了淮安之後",
+        "sample_pinyin": "kě dào le huái ān zhī hòu"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Comparing & Making Choices): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Comparing & Making Choices): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "這裡頭",
+        "sample_zh": "那若是上去之後找不到呢",
+        "sample_pinyin": "nà ruò shì shàng qù zhī hòu zhǎo bú dào ne"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Comparing & Making Choices): Which line from《River of No Return》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Comparing & Making Choices): Vilken replik ur《River of No Return》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "B. “麻烦给我来两杯冰美式，少冰。”"
+      },
+      {
+        "en": "C. “他們未必是敵人”",
+        "sv": "C. “他們未必是敵人”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Well done! “他們未必是敵人” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “他們未必是敵人” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

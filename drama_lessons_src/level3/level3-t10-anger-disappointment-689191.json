@@ -1,0 +1,268 @@
+{
+  "id": "level3-t10-anger-disappointment-689191",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 10,
+  "topic_slug": "anger-disappointment",
+  "topic_title": {
+    "zh": "表达愤怒、失望与绝望",
+    "en": "Expressing Anger & Disappointment"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "38:36",
+    "end_timestamp": "38:52",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 2316,
+    "youtube_end_sec": 2332,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2316s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #10 Expressing Anger & Disappointment",
+    "sv": "HSK 4 · Ämne #10 Expressing Anger & Disappointment"
+  },
+  "title": {
+    "en": "#10 表达愤怒、失望与绝望 · Expressing Anger & Disappointment (《雪中春信》)",
+    "sv": "#10 表达愤怒、失望与绝望 · Expressing Anger & Disappointment (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (38:36–38:52)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (38:36–38:52)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (38:36–38:52) to see how native speakers handle “Expressing Anger & Disappointment”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (38:36–38:52) för att höra autentisk kinesiska kring “Expressing Anger & Disappointment”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Expressing Anger & Disappointment",
+      "sv": "🏮 Kulturanteckning · Expressing Anger & Disappointment"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (表达愤怒、失望与绝望): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (表达愤怒、失望与绝望): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (38:37)",
+        "sv": "Lead A (38:37)"
+      },
+      "gender": "female",
+      "zh": "我把这句话拿给高老师看看",
+      "pinyin": "wǒ bǎ zhè jù huà ná gěi gāo lǎo shī kàn kàn",
+      "en": "[Expressing Anger & Disappointment] Authentic line at 38:37",
+      "sv": "[Expressing Anger & Disappointment] Autentisk replik vid 38:37",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2316.73,
+      "end_sec": 2318.3
+    },
+    {
+      "speaker": {
+        "en": "Lead B (38:38)",
+        "sv": "Lead B (38:38)"
+      },
+      "gender": "male",
+      "zh": "让他解除我们的互助小组",
+      "pinyin": "ràng tā jiě chú wǒ men de hù zhù xiǎo zǔ",
+      "en": "[Expressing Anger & Disappointment] Authentic line at 38:38",
+      "sv": "[Expressing Anger & Disappointment] Autentisk replik vid 38:38",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2318.3,
+      "end_sec": 2319.77
+    },
+    {
+      "speaker": {
+        "en": "Lead A (38:41)",
+        "sv": "Lead A (38:41)"
+      },
+      "gender": "female",
+      "zh": "你这样太过分了吧",
+      "pinyin": "nǐ zhè yàng tài guò fèn le ba",
+      "en": "[Expressing Anger & Disappointment] Authentic line at 38:41",
+      "sv": "[Expressing Anger & Disappointment] Autentisk replik vid 38:41",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2321.1,
+      "end_sec": 2322.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (38:43)",
+        "sv": "Lead B (38:43)"
+      },
+      "gender": "male",
+      "zh": "怎么你怕高老师让足球队开除你啊",
+      "pinyin": "zěn me nǐ pà gāo lǎo shī ràng zú qiú duì kāi chú nǐ a",
+      "en": "[Expressing Anger & Disappointment] Authentic line at 38:43",
+      "sv": "[Expressing Anger & Disappointment] Autentisk replik vid 38:43",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2323.33,
+      "end_sec": 2326.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (38:46)",
+        "sv": "Lead A (38:46)"
+      },
+      "gender": "female",
+      "zh": "那就拜托你认真点学习",
+      "pinyin": "nà jiù bài tuō nǐ rèn zhēn diǎn xué xí",
+      "en": "[Expressing Anger & Disappointment] Authentic line at 38:46",
+      "sv": "[Expressing Anger & Disappointment] Autentisk replik vid 38:46",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2326.4,
+      "end_sec": 2328.57
+    },
+    {
+      "speaker": {
+        "en": "Lead B (38:49)",
+        "sv": "Lead B (38:49)"
+      },
+      "gender": "male",
+      "zh": "你只要不考最后一名",
+      "pinyin": "nǐ zhǐ yào bù kǎo zuì hòu yī míng",
+      "en": "[Expressing Anger & Disappointment] Authentic line at 38:49",
+      "sv": "[Expressing Anger & Disappointment] Autentisk replik vid 38:49",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2328.7,
+      "end_sec": 2330.3
+    },
+    {
+      "speaker": {
+        "en": "Lead A (38:50)",
+        "sv": "Lead A (38:50)"
+      },
+      "gender": "female",
+      "zh": "我们就都可以解放了",
+      "pinyin": "wǒ men jiù dōu kě yǐ jiě fàng le",
+      "en": "[Expressing Anger & Disappointment] Authentic line at 38:50",
+      "sv": "[Expressing Anger & Disappointment] Autentisk replik vid 38:50",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 2330.3,
+      "end_sec": 2331.8
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "互助小组",
+      "pos": "expression",
+      "pinyin": "hù zhù xiǎo zǔ",
+      "en": "peer study group",
+      "sv": "studiegrupp",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “让他解除我们的互助小组”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “让他解除我们的互助小组”"
+      }
+    },
+    {
+      "word": "学习",
+      "pos": "noun",
+      "pinyin": "xué xí",
+      "en": "academics",
+      "sv": "studier",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “那就拜托你认真点学习”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “那就拜托你认真点学习”"
+      }
+    },
+    {
+      "word": "高老师",
+      "pos": "noun",
+      "pinyin": "gāo lǎo shī",
+      "en": "Teacher Gao",
+      "sv": "lärare Gao",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我把这句话拿给高老师看看”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我把这句话拿给高老师看看”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=2316s",
+      "start_sec": 2316,
+      "end_sec": 2332
+    },
+    "step2_script_breakdown": {
+      "line_count": 7,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Expressing Anger & Disappointment",
+        "sv": "🏮 Kulturanteckning · Expressing Anger & Disappointment"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (表达愤怒、失望与绝望): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (表达愤怒、失望与绝望): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Expressing Anger & Disappointment): You are chatting with a Chinese friend in a similar situation—adapt the key line from 38:36.",
+        "scenario_sv": "Situation 1 (Expressing Anger & Disappointment): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 38:36.",
+        "target_pattern": "互助小组",
+        "sample_zh": "我把这句话拿给高老师看看",
+        "sample_pinyin": "wǒ bǎ zhè jù huà ná gěi gāo lǎo shī kàn kàn"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Expressing Anger & Disappointment): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Expressing Anger & Disappointment): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "高老师",
+        "sample_zh": "我们就都可以解放了",
+        "sample_pinyin": "wǒ men jiù dōu kě yǐ jiě fàng le"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Situational Fit (Expressing Anger & Disappointment): Which line from《雪中春信》fits this scene's emotional exchange?",
+      "sv": "Situationspassning (Expressing Anger & Disappointment): Vilken replik ur《雪中春信》passar in i scenens sammanhang?"
+    },
+    "options": [
+      {
+        "en": "A. “请问附近的地铁站怎么走？”",
+        "sv": "A. “请问附近的地铁站怎么走？”"
+      },
+      {
+        "en": "B. “怎么你怕高老师让足球队开除你啊”",
+        "sv": "B. “怎么你怕高老师让足球队开除你啊”"
+      },
+      {
+        "en": "C. “麻烦给我来两杯冰美式，少冰。”",
+        "sv": "C. “麻烦给我来两杯冰美式，少冰。”"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Well done! “怎么你怕高老师让足球队开除你啊” carries the core communicative intent of this scene.",
+      "sv": "Bra jobbat! “怎么你怕高老师让足球队开除你啊” bär scenens huvudsakliga budskap."
+    },
+    "retry_hint": {
+      "en": "Read the Scene Context and dialogue lines again to match the situation.",
+      "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    }
+  }
+}

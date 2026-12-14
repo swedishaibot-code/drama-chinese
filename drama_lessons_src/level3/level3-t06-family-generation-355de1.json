@@ -1,0 +1,296 @@
+{
+  "id": "level3-t06-family-generation-355de1",
+  "level": "level3",
+  "hsk_level": "HSK 4",
+  "topic_no": 6,
+  "topic_slug": "family-generation",
+  "topic_title": {
+    "zh": "婆媳关系与代际冲突",
+    "en": "In-Laws & Generational Conflicts"
+  },
+  "level_label": {
+    "zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "雪中春信",
+      "sv": "雪中春信"
+    },
+    "title_zh": "雪中春信",
+    "episode": 1,
+    "timestamp": "07:02",
+    "end_timestamp": "07:18",
+    "youtube_video_id": "s925Ppk41hM",
+    "youtube_start_sec": 422,
+    "youtube_end_sec": 438,
+    "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=422s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20%E9%9B%AA%E4%B8%AD%E6%98%A5%E4%BF%A1%20EP01",
+    "source_video_title": "2026青春爱情剧【雪中春信】01 | 自卑少女暗恋痞帅同桌数十年，以好友身份默默守候，好不容易等到他回头，她却在婚礼当天转身逃婚（张若昀、孙千）"
+  },
+  "badge": {
+    "en": "HSK 4 · Topic #06 In-Laws & Generational Conflicts",
+    "sv": "HSK 4 · Ämne #06 In-Laws & Generational Conflicts"
+  },
+  "title": {
+    "en": "#06 婆媳关系与代际冲突 · In-Laws & Generational Conflicts (《雪中春信》)",
+    "sv": "#06 婆媳关系与代际冲突 · In-Laws & Generational Conflicts (《雪中春信》)"
+  },
+  "subtitle": {
+    "en": "Level 3: Workplace Battles & Deep Socializing (HSK 4) · Real C-drama clip (07:02–07:18)",
+    "sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4) · Riktigt dramaklipp (07:02–07:18)"
+  },
+  "duration": {
+    "en": "16 sec clip",
+    "sv": "16 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《雪中春信》 EP01 (07:02–07:18) to see how native speakers handle “In-Laws & Generational Conflicts”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《雪中春信》 avsnitt 01 (07:02–07:18) för att höra autentisk kinesiska kring “In-Laws & Generational Conflicts”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · In-Laws & Generational Conflicts",
+      "sv": "🏮 Kulturanteckning · In-Laws & Generational Conflicts"
+    },
+    "body": {
+      "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (婆媳关系与代际冲突): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (婆媳关系与代际冲突): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (07:03)",
+        "sv": "Lead A (07:03)"
+      },
+      "gender": "female",
+      "zh": "找了个老公又高又帅的",
+      "pinyin": "zhǎo le gè lǎo gōng yòu gāo yòu shuài de",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:03",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:03",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 422.77,
+      "end_sec": 424.9
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:05)",
+        "sv": "Lead B (07:05)"
+      },
+      "gender": "male",
+      "zh": "近水楼台先得月",
+      "pinyin": "jìn shuǐ lóu tái xiān dé yuè",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:05",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:05",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 425.17,
+      "end_sec": 426.6
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:07)",
+        "sv": "Lead A (07:07)"
+      },
+      "gender": "female",
+      "zh": "怎么后悔了嫁早了",
+      "pinyin": "zěn me hòu huǐ le jià zǎo le",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:07",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:07",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 427.13,
+      "end_sec": 429.4
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:10)",
+        "sv": "Lead B (07:10)"
+      },
+      "gender": "male",
+      "zh": "没有但是我虽然结婚了呢",
+      "pinyin": "méi yǒu dàn shì wǒ suī rán jié hūn le ne",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:10",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:10",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 429.77,
+      "end_sec": 432.53
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:13)",
+        "sv": "Lead A (07:13)"
+      },
+      "gender": "female",
+      "zh": "可是还是有很多机会啊",
+      "pinyin": "kě shì hái shì yǒu hěn duō jī huì a",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:13",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:13",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 432.53,
+      "end_sec": 433.93
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:14)",
+        "sv": "Lead B (07:14)"
+      },
+      "gender": "male",
+      "zh": "我又没有孩子",
+      "pinyin": "wǒ yòu méi yǒu hái zi",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:14",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:14",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 433.93,
+      "end_sec": 434.93
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:15)",
+        "sv": "Lead A (07:15)"
+      },
+      "gender": "female",
+      "zh": "我还是自由身",
+      "pinyin": "wǒ hái shì zì yóu shēn",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:15",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:15",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 434.73,
+      "end_sec": 435.73
+    },
+    {
+      "speaker": {
+        "en": "Lead B (07:16)",
+        "sv": "Lead B (07:16)"
+      },
+      "gender": "male",
+      "zh": "瞧你",
+      "pinyin": "qiáo nǐ",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:16",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:16",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 435.8,
+      "end_sec": 437.13
+    },
+    {
+      "speaker": {
+        "en": "Lead A (07:17)",
+        "sv": "Lead A (07:17)"
+      },
+      "gender": "female",
+      "zh": "开玩笑的",
+      "pinyin": "kāi wán xiào de",
+      "en": "[In-Laws & Generational Conflicts] Authentic line at 07:17",
+      "sv": "[In-Laws & Generational Conflicts] Autentisk replik vid 07:17",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 437.13,
+      "end_sec": 438.13
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "结婚",
+      "pos": "noun",
+      "pinyin": "jié hūn",
+      "en": "to get married",
+      "sv": "att gifta sig",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “没有但是我虽然结婚了呢”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “没有但是我虽然结婚了呢”"
+      }
+    },
+    {
+      "word": "孩子",
+      "pos": "noun",
+      "pinyin": "hái zi",
+      "en": "High-freq noun (孩子)",
+      "sv": "Högfrekvent substantiv (孩子)",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “我又没有孩子”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “我又没有孩子”"
+      }
+    },
+    {
+      "word": "老公",
+      "pos": "noun",
+      "pinyin": "lǎo gōng",
+      "en": "husband",
+      "sv": "make",
+      "note": {
+        "en": "Key expression in《雪中春信》EP01: “找了个老公又高又帅的”",
+        "sv": "Nyckeluttryck i《雪中春信》avs.01: “找了个老公又高又帅的”"
+      }
+    }
+  ],
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=s925Ppk41hM&t=422s",
+      "start_sec": 422,
+      "end_sec": 438
+    },
+    "step2_script_breakdown": {
+      "line_count": 9,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · In-Laws & Generational Conflicts",
+        "sv": "🏮 Kulturanteckning · In-Laws & Generational Conflicts"
+      },
+      "body": {
+        "en": "In Level 3: Workplace Battles & Deep Socializing (HSK 4) (婆媳关系与代际冲突): Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+        "sv": "I Nivå 3: Arbetsliv & djupare relationer (HSK 4) (婆媳关系与代际冲突): Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (In-Laws & Generational Conflicts): You are chatting with a Chinese friend in a similar situation—adapt the key line from 07:02.",
+        "scenario_sv": "Situation 1 (In-Laws & Generational Conflicts): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 07:02.",
+        "target_pattern": "结婚",
+        "sample_zh": "找了个老公又高又帅的",
+        "sample_pinyin": "zhǎo le gè lǎo gōng yòu gāo yòu shuài de"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (In-Laws & Generational Conflicts): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (In-Laws & Generational Conflicts): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "老公",
+        "sample_zh": "开玩笑的",
+        "sample_pinyin": "kāi wán xiào de"
+      }
+    ]
+  },
+  "quiz": {
+    "question": {
+      "en": "Dialogue Turn Check: When the character says “找了个老公又高又帅的”, how does the other person respond in the scene?",
+      "sv": "Dialogkoll: När rollfiguren säger “找了个老公又高又帅的”, hur svarar motparten i scenen?"
+    },
+    "options": [
+      {
+        "en": "A. “这件事情跟我没有任何关系。”",
+        "sv": "A. “这件事情跟我没有任何关系。”"
+      },
+      {
+        "en": "B. “我现在很忙，改天再说吧。”",
+        "sv": "B. “我现在很忙，改天再说吧。”"
+      },
+      {
+        "en": "C. “近水楼台先得月”",
+        "sv": "C. “近水楼台先得月”"
+      }
+    ],
+    "correct_index": 2,
+    "explanation": {
+      "en": "Exactly! Right after “找了个老公又高又帅的”, the reply is “近水楼台先得月”.",
+      "sv": "Precis! Direkt efter “找了个老公又高又帅的” kommer svaret “近水楼台先得月”."
+    },
+    "retry_hint": {
+      "en": "Listen closely to the turn right after “找了个老公又高又帅的” in the audio.",
+      "sv": "Lyssna noga på repliken direkt efter “找了个老公又高又帅的” i ljudklippet."
+    }
+  }
+}
