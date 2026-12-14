@@ -8,23 +8,6 @@
   ],
   "items": [
     {
-      "id": "level1-t01-intro-1de2f6",
-      "level": "level1",
-      "hsk_level": "HSK 1",
-      "topic_no": 1,
-      "topic_zh": "初次见面与自我介绍",
-      "topic_en": "First Meetings & Self-Introduction",
-      "drama_zh": "温情大院",
-      "drama_en": "温情大院",
-      "episode": 1,
-      "timestamp": "33:57",
-      "end_timestamp": "34:14",
-      "platform": "youtube",
-      "youtube_video_id": "gGyWe1dY2bo",
-      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=2037s",
-      "output_path": "drama_fetched/level1/level1-t01-intro-1de2f6/lesson.json"
-    },
-    {
       "id": "level2-t03-hobbies-weekend-cc7bc4",
       "level": "level2",
       "hsk_level": "HSK 2-3",
