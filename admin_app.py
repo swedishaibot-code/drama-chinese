@@ -231,6 +231,59 @@ def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
     return logs
 
 
+def _count_drama_subtitles(drama_rec: Any) -> int:
+    """兼容多种常见字幕字段名与嵌套结构，准确统计已索引剧集的字幕条数。"""
+    if not isinstance(drama_rec, dict):
+        return 0
+
+    direct_keys = (
+        "zh_segments",
+        "segments",
+        "subtitles",
+        "zh_subtitles",
+        "zh_subs",
+        "transcript",
+        "captions",
+        "lines",
+        "dialogue",
+    )
+    for k in direct_keys:
+        val = drama_rec.get(k)
+        if isinstance(val, list) and len(val) > 0:
+            return len(val)
+        if isinstance(val, dict):
+            # 兼容 {"zh": [...], "zh-Hans": [...]} 这类语言映射
+            for lang_k in ("zh", "zh-Hans", "zh-Hant", "cn", "chs", "cht"):
+                lv = val.get(lang_k)
+                if isinstance(lv, list) and len(lv) > 0:
+                    return len(lv)
+            for lv in val.values():
+                if isinstance(lv, list) and len(lv) > 0:
+                    return len(lv)
+
+    # 兼容嵌套在 episodes / items / data 下的第一集字幕列表
+    for nested_k in ("episodes", "items", "data"):
+        nv = drama_rec.get(nested_k)
+        if isinstance(nv, list) and nv and isinstance(nv[0], dict):
+            cnt = _count_drama_subtitles(nv[0])
+            if cnt > 0:
+                return cnt
+        elif isinstance(nv, dict):
+            for ev in nv.values():
+                if isinstance(ev, dict):
+                    cnt = _count_drama_subtitles(ev)
+                    if cnt > 0:
+                        return cnt
+
+    # 若顶层有显式数量字段也可兜底读取
+    for cnt_k in ("subtitle_count", "zh_segment_count", "segments_count"):
+        cv = drama_rec.get(cnt_k)
+        if isinstance(cv, int) and cv > 0:
+            return cv
+
+    return 0
+
+
 def _index_related_cache_paths() -> list[Path]:
     """仅返回与剧集索引直接相关的核心缓存文件路径（绝不扫全目录，避免触发大量无关 commit）。"""
     cache_root = Path(getattr(lg, "CACHE_ROOT", "drama_cache"))
@@ -1710,7 +1763,7 @@ elif page == "🎥 剧集索引与生成":
             st.stop()
 
         drama_opts = [
-            f"《{d.get('drama_zh')}》EP{int(d.get('episode') or 1):02d} ({d.get('video_id')}) — 字幕 {len(d.get('zh_segments') or [])} 条"
+            f"《{d.get('drama_zh')}》EP{int(d.get('episode') or 1):02d} ({d.get('video_id')}) — 字幕 {_count_drama_subtitles(d)} 条"
             for d in dramas
         ]
         d_idx = st.selectbox("选择已索引剧集", range(len(dramas)), format_func=lambda i: drama_opts[i])
