@@ -3,10 +3,11 @@
 Streamlit 后台管理系统入口 (`admin_app.py`)
 ===========================================
 集成：
-1. 密钥与 GitHub 持久化同步（每次保存/审核/删除自动提交变更回 GitHub 仓库，防止 Streamlit Cloud 重启丢失数据）
-2. 剧集索引与课程生成（调用 `lesson_generator` 搜索/添加 YouTube 剧集并按级别/话题切片生成草稿）
-3. 课程审核、精细编辑、删除与发布（调用 `lesson_reviewer` 审核 `drama_staging/` 并批准发布至 `drama_fetched/`）
-4. 词库与缓存检查（查看 `drama_cache/` 状态与在线词条管理）
+1. 密钥与 GitHub 持久化同步（每次保存/审核/删除/发布自动提交变更回 GitHub 仓库，防止 Streamlit Cloud 重启丢失数据）
+2. 自动构建静态站点（批准发布或手动点击「构建并发布静态页面」时，自动调用 `build_page.py` 生成静态网页产物并推送到 GitHub，供 Cloudflare Pages 自动部署）
+3. 剧集索引与课程生成（调用 `lesson_generator` 搜索/添加 YouTube 剧集并按级别/话题切片生成草稿）
+4. 课程审核、精细编辑、删除与发布（调用 `lesson_reviewer` 审核 `drama_staging/` 并批准发布至 `drama_fetched/`）
+5. 词库与缓存检查（查看 `drama_cache/` 状态与在线词条管理）
 """
 
 from __future__ import annotations
@@ -14,6 +15,8 @@ from __future__ import annotations
 import base64
 import json
 import os
+import subprocess
+import sys
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -42,7 +45,7 @@ st.set_page_config(
 
 
 # ==============================================================================
-# 1. GitHub 仓库持久化同步工具（解决 Streamlit Cloud 临时文件系统重启重置问题）
+# 1. GitHub 仓库持久化同步与静态站点构建工具
 # ==============================================================================
 def _github_config() -> tuple[str, str, str]:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -172,6 +175,70 @@ def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
     return logs
 
 
+def _detect_site_output_paths() -> list[Path]:
+    """
+    自动探测 build_page.py 生成的静态站点产物（优先匹配 site_dist / dist，兼容根目录 index.html）。
+    仅同步网页与静态资源文件，跳过体积较大的音频缓存（若需同步音频可自行扩展后缀）。
+    """
+    allowed_exts = {".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".ico", ".txt", ".xml"}
+    for candidate_dir in (Path("site_dist"), Path("dist")):
+        if candidate_dir.exists() and candidate_dir.is_dir():
+            files = [
+                f for f in sorted(candidate_dir.rglob("*"))
+                if f.is_file() and f.suffix.lower() in allowed_exts
+            ]
+            if files:
+                return files
+
+    root_files: list[Path] = []
+    for name in ("index.html", "lessons.json", "manifest.json"):
+        p = Path(name)
+        if p.exists() and p.is_file():
+            root_files.append(p)
+    return root_files
+
+
+def build_and_sync_site(action_label: str = "build static site") -> list[str]:
+    """运行 build_page.py 生成 index.html 等静态页面，并将产物同步至 GitHub 供 Cloudflare Pages 部署。"""
+    build_script = Path("build_page.py")
+    if not build_script.exists():
+        return ["⚠️ 未找到 build_page.py，跳过静态网页构建。"]
+
+    logs: list[str] = []
+    try:
+        proc = subprocess.run(
+            [sys.executable, str(build_script)],
+            capture_output=True,
+            text=True,
+            timeout=180,
+            check=True,
+        )
+        logs.append("✅ 已执行 build_page.py 重新生成静态网页")
+        stdout_lines = [ln.strip() for ln in proc.stdout.splitlines() if ln.strip()]
+        if stdout_lines:
+            logs.append(f"📄 构建日志: {stdout_lines[-1]}")
+    except subprocess.TimeoutExpired:
+        logs.append("⚠️ build_page.py 执行超时（超过 180 秒），请检查是否正在生成大量音频。")
+        return logs
+    except subprocess.CalledProcessError as e:
+        err_tail = (e.stderr or e.stdout or str(e)).strip().splitlines()
+        msg = err_tail[-1] if err_tail else str(e)
+        logs.append(f"⚠️ build_page.py 执行失败: {msg}")
+        return logs
+    except Exception as e:
+        logs.append(f"⚠️ 调用 build_page.py 异常: {e}")
+        return logs
+
+    site_files = _detect_site_output_paths()
+    if not site_files:
+        logs.append("⚠️ build_page.py 已运行，但未在 site_dist/、dist/ 或根目录检测到 index.html。")
+        return logs
+
+    logs.append(f"📦 检测到 {len(site_files)} 个静态页面产物，正在同步到 GitHub...")
+    logs.extend(sync_paths_to_github(site_files, action_label))
+    return logs
+
+
 # ==============================================================================
 # 2. 后台密码鉴权（可选，在 Streamlit Secrets 设置 ADMIN_PASSWORD 即自动启用）
 # ==============================================================================
@@ -218,8 +285,26 @@ with st.sidebar:
     )
 
     st.divider()
+    st.subheader("🌐 静态站点构建与发布")
+    auto_build_on_publish = st.checkbox(
+        "批准/删除已发布课程后自动构建 index.html 并同步 GitHub",
+        value=True,
+        help="开启后，每次批准发布课程或从正式库删除课程时，会自动运行 build_page.py 并把网页产物推至 GitHub 触发 Cloudflare Pages 更新。",
+    )
+    if st.button("🔨 立即构建静态网页并推送 GitHub", use_container_width=True):
+        with st.spinner("正在运行 build_page.py 并同步静态产物到 GitHub..."):
+            build_logs = build_and_sync_site("manual rebuild static site")
+        st.session_state["last_build_logs"] = build_logs
+
+    if st.session_state.get("last_build_logs"):
+        with st.expander("查看最近一次构建/推送日志", expanded=True):
+            for line in st.session_state["last_build_logs"]:
+                st.caption(line)
+
+    st.divider()
     st.subheader("⚙️ 环境与持久化状态")
     st.write("GitHub 同步:", "✅ 已启用" if github_sync_enabled() else "⚠️ 未配置（仅本地临时写入）")
+    st.write("build_page.py:", "✅ 已就绪" if Path("build_page.py").exists() else "⚠️ 未找到")
     st.write("Gemini API:", "✅ 已配置" if os.environ.get("GEMINI_API_KEY") else "⚪ 未配置")
     st.write("DeepL API:", "✅ 已配置" if os.environ.get("DEEPL_API_KEY") else "⚪ 未配置（使用免费回退）")
     st.write("OpenCC 繁转简:", "✅ 可用" if lg._opencc is not None else "⚠️ 未安装")
@@ -287,24 +372,26 @@ if page == "📋 课程审核与发布":
         with b_col1:
             if is_staging:
                 if st.button("✅ 批量批准并发布到 drama_fetched/", type="primary", disabled=not picked_paths):
-                    cnt = lr.approve_lesson_files(picked_paths, auto_yes=True)
-                    sync_targets = [
-                        lr.STAGING_MANIFEST_PATH,
-                        lr.OUT_ROOT / "manifest.json",
-                    ]
-                    for p in picked_paths:
-                        lvl_name = p.parent.parent.name
-                        lid_name = p.parent.name
-                        sync_targets.extend([
-                            p,
-                            lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
-                            lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                            lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                        ])
-                    logs = sync_paths_to_github(sync_targets, f"approve {cnt} lessons")
+                    with st.spinner("正在批准课程并同步到 GitHub..."):
+                        cnt = lr.approve_lesson_files(picked_paths, auto_yes=True)
+                        sync_targets = [
+                            lr.STAGING_MANIFEST_PATH,
+                            lr.OUT_ROOT / "manifest.json",
+                        ]
+                        for p in picked_paths:
+                            lvl_name = p.parent.parent.name
+                            lid_name = p.parent.name
+                            sync_targets.extend([
+                                p,
+                                lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
+                                lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                                lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                            ])
+                        logs = sync_paths_to_github(sync_targets, f"approve {cnt} lessons")
+                        if auto_build_on_publish and cnt > 0:
+                            logs.extend(build_and_sync_site(f"build site after approving {cnt} lessons"))
+                    st.session_state["last_build_logs"] = logs
                     st.success(f"已批准并发布 {cnt} 节课程！")
-                    for lg_line in logs:
-                        st.caption(lg_line)
                     st.rerun()
             else:
                 st.caption("已发布课程无需重复批准。")
@@ -312,20 +399,22 @@ if page == "📋 课程审核与发布":
         with b_col2:
             confirm_batch_del = st.checkbox("确认永久删除所选课程", key="confirm_batch_del")
             if st.button("🗑️ 批量永久删除", disabled=(not picked_paths or not confirm_batch_del)):
-                sync_targets = [lr.STAGING_MANIFEST_PATH, lr.OUT_ROOT / "manifest.json"]
-                for p in picked_paths:
-                    lvl_name = p.parent.parent.name
-                    lid_name = p.parent.name
-                    sync_targets.extend([
-                        p,
-                        lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                        lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                    ])
-                del_cnt = lr.delete_lesson_files(picked_paths, auto_yes=True)
-                logs = sync_paths_to_github(sync_targets, f"delete {del_cnt} lessons")
+                with st.spinner("正在删除课程并同步到 GitHub..."):
+                    sync_targets = [lr.STAGING_MANIFEST_PATH, lr.OUT_ROOT / "manifest.json"]
+                    for p in picked_paths:
+                        lvl_name = p.parent.parent.name
+                        lid_name = p.parent.name
+                        sync_targets.extend([
+                            p,
+                            lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                            lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                        ])
+                    del_cnt = lr.delete_lesson_files(picked_paths, auto_yes=True)
+                    logs = sync_paths_to_github(sync_targets, f"delete {del_cnt} lessons")
+                    if auto_build_on_publish and (not is_staging) and del_cnt > 0:
+                        logs.extend(build_and_sync_site(f"rebuild site after deleting {del_cnt} published lessons"))
+                st.session_state["last_build_logs"] = logs
                 st.warning(f"已删除 {del_cnt} 节课程。")
-                for lg_line in logs:
-                    st.caption(lg_line)
                 st.rerun()
 
     st.divider()
@@ -354,23 +443,25 @@ if page == "📋 课程审核与发布":
     top_c1, top_c2, top_c3 = st.columns([1.2, 1.2, 2])
     with top_c1:
         if is_staging and st.button("🚀 批准发布此课", type="primary", use_container_width=True):
-            lr.approve_lesson_files([cur_path], auto_yes=True)
-            lvl_name = cur_path.parent.parent.name
-            lid_name = cur_path.parent.name
-            logs = sync_paths_to_github(
-                [
-                    cur_path,
-                    lr.STAGING_MANIFEST_PATH,
-                    lr.OUT_ROOT / "manifest.json",
-                    lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
-                    lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                    lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                ],
-                f"approve {lid_name}",
-            )
+            with st.spinner("正在批准发布并同步网页产物..."):
+                lr.approve_lesson_files([cur_path], auto_yes=True)
+                lvl_name = cur_path.parent.parent.name
+                lid_name = cur_path.parent.name
+                logs = sync_paths_to_github(
+                    [
+                        cur_path,
+                        lr.STAGING_MANIFEST_PATH,
+                        lr.OUT_ROOT / "manifest.json",
+                        lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
+                        lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                        lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                    ],
+                    f"approve {lid_name}",
+                )
+                if auto_build_on_publish:
+                    logs.extend(build_and_sync_site(f"build site after approving {lid_name}"))
+            st.session_state["last_build_logs"] = logs
             st.success("已批准发布！")
-            for lg_line in logs:
-                st.caption(lg_line)
             st.rerun()
 
     with top_c2:
@@ -382,17 +473,21 @@ if page == "📋 课程审核与发布":
         with st.popover("🗑️ 删除此课程"):
             st.warning(f"确定从 `{cur_path.parent}/` 永久删除此课程？")
             if st.button("确认删除", type="primary", key=f"del_one_{lesson_data.get('id')}"):
-                lvl_name = cur_path.parent.parent.name
-                lid_name = cur_path.parent.name
-                sync_targets = [
-                    cur_path,
-                    lr.STAGING_MANIFEST_PATH,
-                    lr.OUT_ROOT / "manifest.json",
-                    lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
-                    lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
-                ]
-                lr.delete_lesson_files([cur_path], auto_yes=True)
-                sync_paths_to_github(sync_targets, f"delete {lid_name}")
+                with st.spinner("正在删除课程并同步..."):
+                    lvl_name = cur_path.parent.parent.name
+                    lid_name = cur_path.parent.name
+                    sync_targets = [
+                        cur_path,
+                        lr.STAGING_MANIFEST_PATH,
+                        lr.OUT_ROOT / "manifest.json",
+                        lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                        lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                    ]
+                    lr.delete_lesson_files([cur_path], auto_yes=True)
+                    logs = sync_paths_to_github(sync_targets, f"delete {lid_name}")
+                    if auto_build_on_publish and not is_staging:
+                        logs.extend(build_and_sync_site(f"rebuild site after deleting {lid_name}"))
+                st.session_state["last_build_logs"] = logs
                 st.rerun()
 
     # 编辑表单
@@ -501,6 +596,9 @@ if page == "📋 课程审核与发布":
                 ],
                 f"update {lid_name}",
             )
+            if auto_build_on_publish and not is_staging:
+                logs.extend(build_and_sync_site(f"rebuild site after editing {lid_name}"))
+            st.session_state["last_build_logs"] = logs
             st.success("保存成功！")
             for lg_line in logs:
                 st.caption(lg_line)
