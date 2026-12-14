@@ -3,16 +3,18 @@
 Streamlit 后台管理系统入口 (`admin_app.py`)
 ===========================================
 集成：
-1. 密钥与 GitHub 持久化同步（每次保存/审核/删除/发布/迁移大类小类自动提交变更回 GitHub 仓库，防止 Streamlit Cloud 重启丢失数据）
-2. 自动构建静态站点（批准发布或手动点击「构建并发布静态页面」时，自动调用 `build_page.py` 生成静态网页产物并推送到 GitHub，供 Cloudflare Pages 自动部署）
-3. 剧集索引与课程生成（调用 `lesson_generator` 搜索/添加 YouTube 剧集并按级别/话题切片生成草稿）
-4. 课程审核、精细编辑（含修改所属大类 Level 与小类 Topic 并自动迁移目录）、删除与发布（调用 `lesson_reviewer`）
-5. 词库与缓存检查（查看 `drama_cache/` 状态与在线词条管理）
+1. 密钥与 GitHub 持久化同步（每次保存/审核/删除/发布/撤回/迁移大类小类自动提交变更回 GitHub 仓库）
+2. 自动构建静态站点与未同步 HTML 差异检测（追踪 `drama_fetched/` 与 `site_sync_state.json` 的快照差异，提示有多少节课程新增/修改/撤回尚未构建进 HTML）
+3. 批准发布持久横幅与一键撤回（跨 `st.rerun()` 保留最近一次发布结果，支持原地一键撤回放回待审暂存区）
+4. 剧集索引与课程生成（调用 `lesson_generator` 搜索/添加 YouTube 剧集并按级别/话题切片生成草稿）
+5. 课程审核、精细编辑（含修改所属大类 Level 与小类 Topic 并自动迁移目录）、待审区安全删除（确认框自动消失）与发布
+6. 词库与缓存检查（查看 `drama_cache/` 状态与在线词条管理）
 """
 
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import os
 import re
@@ -22,6 +24,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Optional
 
@@ -80,10 +83,11 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
+SITE_SYNC_STATE_PATH = Path("drama_cache") / "site_sync_state.json"
 
 
 # ==============================================================================
-# 1. GitHub 仓库持久化同步与静态站点构建工具
+# 1. GitHub 仓库持久化同步与静态站点构建/差异检测工具
 # ==============================================================================
 def _github_config() -> tuple[str, str, str]:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
@@ -213,6 +217,106 @@ def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
     return logs
 
 
+def _compute_fetched_snapshot() -> dict[str, dict[str, str]]:
+    """扫描 drama_fetched/ 下所有已发布课程的哈希与简要标题，用于对比是否已构建进 HTML。"""
+    snapshot: dict[str, dict[str, str]] = {}
+    if not lr.OUT_ROOT.exists():
+        return snapshot
+    for lf in sorted(lr.OUT_ROOT.glob("*/*/lesson.json")):
+        try:
+            raw_bytes = lf.read_bytes()
+            digest = hashlib.sha256(raw_bytes).hexdigest()[:16]
+            data = json.loads(raw_bytes.decode("utf-8"))
+            lid = str(data.get("id") or lf.parent.name)
+            dr = data.get("drama") or {}
+            title_zh = str(dr.get("title_zh") or "")
+            ep = int(dr.get("episode") or 1)
+            snapshot[lid] = {
+                "hash": digest,
+                "label": f"{lid}《{title_zh}》EP{ep:02d}" if title_zh else lid,
+                "path": lf.as_posix(),
+            }
+        except Exception:
+            continue
+    return snapshot
+
+
+def record_site_sync_snapshot() -> None:
+    """在静态页面构建并同步完成后，保存当前 drama_fetched/ 快照至 drama_cache/site_sync_state.json。"""
+    snap = _compute_fetched_snapshot()
+    payload = {
+        "last_built_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
+        "count": len(snap),
+        "lessons": snap,
+    }
+    SITE_SYNC_STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+    SITE_SYNC_STATE_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def get_html_sync_status() -> dict[str, Any]:
+    """
+    对比当前 drama_fetched/ 与上次构建 HTML 时的快照，返回待同步差异统计：
+    - has_baseline: 是否存在快照基准（以及是否存在 index.html 产物）
+    - added: 已发布但尚未构建进 HTML 的新增课程列表
+    - modified: 已发布且内容被编辑过、尚未重新构建进 HTML 的课程列表
+    - removed: 已从正式库撤回/删除、但旧 HTML 尚未重新构建移除的课程列表
+    - total_pending: 待同步变更总数
+    - fetched_total: 当前正式库总课数
+    - last_built_at: 上次构建时间戳
+    """
+    cur_snap = _compute_fetched_snapshot()
+    site_outputs = _detect_site_output_paths()
+    has_html = bool(site_outputs)
+
+    if not SITE_SYNC_STATE_PATH.exists():
+        # 尚无快照文件时，若存在正式库课程则提示需要构建同步
+        pending_added = [v["label"] for v in cur_snap.values()]
+        return {
+            "has_baseline": False,
+            "has_html": has_html,
+            "added": pending_added,
+            "modified": [],
+            "removed": [],
+            "total_pending": len(pending_added) if cur_snap else (0 if has_html else 1),
+            "fetched_total": len(cur_snap),
+            "last_built_at": "尚未记录",
+        }
+
+    try:
+        state = json.loads(SITE_SYNC_STATE_PATH.read_text(encoding="utf-8"))
+    except Exception:
+        state = {}
+
+    prev_lessons: dict[str, dict[str, str]] = state.get("lessons") or {}
+    last_built_at = str(state.get("last_built_at") or "未知")
+
+    added: list[str] = []
+    modified: list[str] = []
+    removed: list[str] = []
+
+    for lid, info in cur_snap.items():
+        if lid not in prev_lessons:
+            added.append(info["label"])
+        elif prev_lessons[lid].get("hash") != info.get("hash"):
+            modified.append(info["label"])
+
+    for lid, prev_info in prev_lessons.items():
+        if lid not in cur_snap:
+            removed.append(prev_info.get("label") or lid)
+
+    total_pending = len(added) + len(modified) + len(removed)
+    return {
+        "has_baseline": True,
+        "has_html": has_html,
+        "added": added,
+        "modified": modified,
+        "removed": removed,
+        "total_pending": total_pending,
+        "fetched_total": len(cur_snap),
+        "last_built_at": last_built_at,
+    }
+
+
 def _detect_site_output_paths() -> list[Path]:
     """
     自动探测 build_page.py 生成的静态站点产物（优先匹配 site_dist / dist，兼容根目录 index.html）。
@@ -237,7 +341,7 @@ def _detect_site_output_paths() -> list[Path]:
 
 
 def build_and_sync_site(action_label: str = "build static site") -> list[str]:
-    """运行 build_page.py 生成 index.html 等静态页面，并将产物同步至 GitHub 供 Cloudflare Pages 部署。"""
+    """运行 build_page.py 生成 index.html 等静态页面，记录同步快照，并将产物同步至 GitHub 供 Cloudflare Pages 部署。"""
     build_script = Path("build_page.py")
     if not build_script.exists():
         return ["⚠️ 未找到 build_page.py，跳过静态网页构建。"]
@@ -272,13 +376,19 @@ def build_and_sync_site(action_label: str = "build static site") -> list[str]:
         logs.append("⚠️ build_page.py 已运行，但未在 site_dist/、dist/ 或根目录检测到 index.html。")
         return logs
 
+    # 记录已同步到 HTML 的正式库课程快照，并连同快照文件一起推至 GitHub
+    record_site_sync_snapshot()
+    sync_list = list(site_files)
+    if SITE_SYNC_STATE_PATH.exists():
+        sync_list.append(SITE_SYNC_STATE_PATH)
+
     logs.append(f"📦 检测到 {len(site_files)} 个静态页面产物，正在同步到 GitHub...")
-    logs.extend(sync_paths_to_github(site_files, action_label))
+    logs.extend(sync_paths_to_github(sync_list, action_label))
     return logs
 
 
 # ==============================================================================
-# 2. 大类 (Level) 与小类 (Topic) 目录迁移及 Manifest 刷新辅助函数
+# 2. 大类 (Level) 与小类 (Topic) 目录迁移、撤回发布及 Manifest 刷新辅助函数
 # ==============================================================================
 def _resolve_target_lesson_id(
     target_root: Path,
@@ -357,6 +467,7 @@ def _rebuild_manifests_safely() -> None:
         manifest_path.parent.mkdir(parents=True, exist_ok=True)
         manifest_path.write_text(json.dumps(manifest_obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
+
 def unpublish_lesson_files(fetched_paths: list[Path]) -> tuple[int, list[Path]]:
     """
     将已发布正式库 (drama_fetched/) 中的课程撤回放回待审暂存区 (drama_staging/)：
@@ -404,7 +515,6 @@ def unpublish_lesson_files(fetched_paths: list[Path]) -> tuple[int, list[Path]]:
     if moved_count > 0:
         _rebuild_manifests_safely()
     return moved_count, sync_targets
-
 
 
 def save_or_migrate_lesson(
@@ -530,7 +640,7 @@ lg._sync_lexicons_into_runtime(ensure_files=True)
 
 
 # ==============================================================================
-# 4. 侧边栏导航与环境状态面板
+# 4. 侧边栏导航、静态页面同步状态检测与环境状态面板
 # ==============================================================================
 with st.sidebar:
     st.header("🎬 C-Drama 后台管理")
@@ -547,17 +657,49 @@ with st.sidebar:
     st.divider()
     st.subheader("🌐 静态站点构建与发布")
     auto_build_on_publish = st.checkbox(
-        "批准/删除/修改已发布课程后自动构建 index.html 并同步 GitHub",
+        "批准/撤回/修改已发布课程后自动构建 index.html 并同步 GitHub",
         value=True,
-        help="开启后，每次批准发布、修改或删除正式库课程时，会自动运行 build_page.py 并把网页产物推至 GitHub 触发 Cloudflare Pages 更新。",
+        help="开启后，每次批准发布、撤回或修改正式库课程时，会自动运行 build_page.py 并把网页产物推至 GitHub 触发 Cloudflare Pages 更新。",
     )
-    if st.button("🔨 立即构建静态网页并推送 GitHub", use_container_width=True):
+
+    # 实时计算正式库与静态 HTML 的未同步差异
+    html_sync_info = get_html_sync_status()
+    pending_cnt = int(html_sync_info["total_pending"])
+    fetched_cnt = int(html_sync_info["fetched_total"])
+
+    if pending_cnt > 0:
+        st.warning(f"⚠️ 尚有 **{pending_cnt}** 项正式库变更未同步到 HTML（正式库共 {fetched_cnt} 节）")
+        with st.expander(f"查看待同步到 HTML 的明细（{pending_cnt} 项）", expanded=False):
+            if html_sync_info["added"]:
+                st.markdown("**➕ 新增已发布（未写入 HTML）：**")
+                for item in html_sync_info["added"]:
+                    st.caption(f"• {item}")
+            if html_sync_info["modified"]:
+                st.markdown("**✏️ 已修改（HTML 仍为旧版）：**")
+                for item in html_sync_info["modified"]:
+                    st.caption(f"• {item}")
+            if html_sync_info["removed"]:
+                st.markdown("**↩️ 已撤回/移除（HTML 仍残留）：**")
+                for item in html_sync_info["removed"]:
+                    st.caption(f"• {item}")
+            st.caption(f"上次构建时间：{html_sync_info['last_built_at']}")
+    else:
+        st.success(f"✅ 静态 HTML 已与正式库完全同步（共 {fetched_cnt} 节）")
+        st.caption(f"上次构建时间：{html_sync_info['last_built_at']}")
+
+    btn_label = (
+        f"🔨 立即同步 {pending_cnt} 项变更到静态网页"
+        if pending_cnt > 0
+        else "🔨 立即构建静态网页并推送 GitHub"
+    )
+    if st.button(btn_label, type="primary" if pending_cnt > 0 else "secondary", use_container_width=True):
         with st.spinner("正在运行 build_page.py 并同步静态产物到 GitHub..."):
-            build_logs = build_and_sync_site("manual rebuild static site")
+            build_logs = build_and_sync_site(f"sync {pending_cnt} changes to static site")
         st.session_state["last_build_logs"] = build_logs
+        st.rerun()
 
     if st.session_state.get("last_build_logs"):
-        with st.expander("查看最近一次构建/推送日志", expanded=True):
+        with st.expander("查看最近一次构建/推送日志", expanded=False):
             for line in st.session_state["last_build_logs"]:
                 st.caption(line)
 
@@ -582,12 +724,73 @@ with st.sidebar:
 if page == "📋 课程审核与发布":
     st.title("📋 课程审核、精细编辑与发布")
 
+    # --------------------------------------------------------------------------
+    # 跨 st.rerun() 的持久反馈横幅 + 「撤回刚才的发布」快捷操作栏
+    # --------------------------------------------------------------------------
+    recent_notice = st.session_state.get("recent_publish_notice")
+    if isinstance(recent_notice, dict) and recent_notice.get("message"):
+        with st.container(border=True):
+            n_col1, n_col2, n_col3 = st.columns([3.2, 1.3, 0.7])
+            with n_col1:
+                kind = recent_notice.get("kind", "success")
+                msg_txt = str(recent_notice.get("message") or "")
+                if kind == "warning":
+                    st.warning(msg_txt)
+                else:
+                    st.success(msg_txt)
+                sub_detail = str(recent_notice.get("detail") or "")
+                if sub_detail:
+                    st.caption(sub_detail)
+
+            with n_col2:
+                # 仅当最近一次动作是「批准发布」且目标文件仍在 drama_fetched/ 中时，提供原地一键撤回按钮
+                undo_paths_raw = recent_notice.get("undo_fetched_paths") or []
+                valid_undo_paths = [Path(p) for p in undo_paths_raw if Path(p).exists()]
+                if valid_undo_paths:
+                    if st.button(
+                        f"↩️ 撤回发布（{len(valid_undo_paths)} 节）",
+                        use_container_width=True,
+                        key="undo_recent_publish_btn",
+                        help="将刚刚批准发布的课程立即撤回并放回待审暂存区 (drama_staging/)",
+                    ):
+                        with st.spinner("正在撤回刚刚发布的课程并放回待审暂存区..."):
+                            moved_cnt, sync_targets = unpublish_lesson_files(valid_undo_paths)
+                            logs = sync_paths_to_github(sync_targets, f"undo publish {moved_cnt} lessons")
+                            if auto_build_on_publish and moved_cnt > 0:
+                                logs.extend(build_and_sync_site(f"rebuild site after undoing {moved_cnt} lessons"))
+                        st.session_state["last_build_logs"] = logs
+                        undone_labels = ", ".join(recent_notice.get("lesson_labels") or [])
+                        html_note = (
+                            "已同步重新构建静态网页。"
+                            if auto_build_on_publish
+                            else "⚠️ 自动构建已关闭，请记得点击左侧边栏同步 HTML。"
+                        )
+                        st.session_state["recent_publish_notice"] = {
+                            "kind": "warning",
+                            "message": f"↩️ 已撤回发布，{moved_cnt} 节课程已放回待审暂存区 (`drama_staging/`)：{undone_labels}",
+                            "detail": html_note,
+                            "undo_fetched_paths": [],
+                            "lesson_labels": [],
+                        }
+                        st.rerun()
+
+            with n_col3:
+                if st.button("关闭提示", use_container_width=True, key="dismiss_recent_notice_btn"):
+                    st.session_state["recent_publish_notice"] = None
+                    st.rerun()
+
+    # 目录单选框显示实时课程总数，发布/撤回后数字即时跳动
+    all_staging_count = len(lr.find_lesson_files(lr.STAGING_ROOT))
+    all_fetched_count = len(lr.find_lesson_files(lr.OUT_ROOT))
+    staging_radio_label = f"待审暂存区 (drama_staging/) · {all_staging_count} 节"
+    fetched_radio_label = f"已发布正式库 (drama_fetched/) · {all_fetched_count} 节"
+
     scope = st.radio(
         "选择课程目录",
-        ["待审暂存区 (drama_staging/)", "已发布正式库 (drama_fetched/)"],
+        [staging_radio_label, fetched_radio_label],
         horizontal=True,
     )
-    is_staging = scope.startswith("待审")
+    is_staging = scope.startswith("待审暂存区")
     target_root = lr.STAGING_ROOT if is_staging else lr.OUT_ROOT
 
     col_f1, col_f2, col_f3 = st.columns([1, 1.5, 1.5])
@@ -638,7 +841,8 @@ if page == "📋 课程审核与发布":
             with b_col1:
                 if st.button("✅ 批量批准并发布到 drama_fetched/", type="primary", disabled=not picked_paths):
                     with st.spinner("正在批准课程并同步到 GitHub..."):
-                        cnt = lr.approve_lesson_files(picked_paths, auto_yes=True)
+                        published_fetched_paths: list[str] = []
+                        published_short_labels: list[str] = []
                         sync_targets = [
                             lr.STAGING_MANIFEST_PATH,
                             lr.OUT_ROOT / "manifest.json",
@@ -646,17 +850,33 @@ if page == "📋 课程审核与发布":
                         for p in picked_paths:
                             lvl_name = p.parent.parent.name
                             lid_name = p.parent.name
+                            fetched_target = lr.OUT_ROOT / lvl_name / lid_name / "lesson.json"
+                            published_fetched_paths.append(fetched_target.as_posix())
+                            published_short_labels.append(lid_name)
                             sync_targets.extend([
                                 p,
-                                lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
+                                fetched_target,
                                 lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
                                 lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
                             ])
+                        cnt = lr.approve_lesson_files(picked_paths, auto_yes=True)
                         logs = sync_paths_to_github(sync_targets, f"approve {cnt} lessons")
                         if auto_build_on_publish and cnt > 0:
                             logs.extend(build_and_sync_site(f"build site after approving {cnt} lessons"))
+                    st.session_state["batch_picked_staging"] = []
                     st.session_state["last_build_logs"] = logs
-                    st.success(f"已批准并发布 {cnt} 节课程！")
+                    html_note = (
+                        "✅ 已自动运行 build_page.py 更新静态网页并同步到 GitHub。"
+                        if auto_build_on_publish
+                        else "⚠️ 自动构建已关闭：这批课程尚未写入静态 HTML，请点击左侧边栏按钮同步。"
+                    )
+                    st.session_state["recent_publish_notice"] = {
+                        "kind": "success",
+                        "message": f"🚀 已批准发布 {cnt} 节课程至正式库 (`drama_fetched/`)：{', '.join(published_short_labels)}",
+                        "detail": html_note,
+                        "undo_fetched_paths": published_fetched_paths,
+                        "lesson_labels": published_short_labels,
+                    }
                     st.rerun()
 
             with b_col2:
@@ -681,22 +901,39 @@ if page == "📋 课程审核与发布":
                             ])
                         del_cnt = lr.delete_lesson_files(picked_paths, auto_yes=True)
                         logs = sync_paths_to_github(sync_targets, f"delete {del_cnt} lessons")
-                    # 删除完成后主动清空二次确认勾选框与已选列表，防止误删下一批
                     st.session_state["confirm_batch_del"] = False
                     st.session_state["batch_picked_staging"] = []
                     st.session_state["last_build_logs"] = logs
-                    st.warning(f"已删除 {del_cnt} 节课程。")
+                    st.session_state["recent_publish_notice"] = {
+                        "kind": "warning",
+                        "message": f"🗑️ 已从待审区永久删除 {del_cnt} 节课程。",
+                        "detail": "",
+                        "undo_fetched_paths": [],
+                        "lesson_labels": [],
+                    }
                     st.rerun()
         else:
             if st.button("↩️ 批量放回待审暂存区 (drama_staging/)", type="primary", disabled=not picked_paths):
                 with st.spinner("正在将所选课程放回待审暂存区并同步到 GitHub..."):
+                    moved_labels = [p.parent.name for p in picked_paths]
                     moved_cnt, sync_targets = unpublish_lesson_files(picked_paths)
                     logs = sync_paths_to_github(sync_targets, f"unpublish {moved_cnt} lessons to staging")
                     if auto_build_on_publish and moved_cnt > 0:
                         logs.extend(build_and_sync_site(f"rebuild site after unpublishing {moved_cnt} lessons"))
                 st.session_state["batch_picked_fetched"] = []
                 st.session_state["last_build_logs"] = logs
-                st.success(f"已将 {moved_cnt} 节课程放回待审暂存区 `drama_staging/`！")
+                html_note = (
+                    "✅ 已自动重新构建静态网页并同步到 GitHub。"
+                    if auto_build_on_publish
+                    else "⚠️ 自动构建已关闭：静态 HTML 尚未更新，请点击左侧边栏按钮同步。"
+                )
+                st.session_state["recent_publish_notice"] = {
+                    "kind": "warning",
+                    "message": f"↩️ 已将 {moved_cnt} 节课程放回待审暂存区 (`drama_staging/`)：{', '.join(moved_labels)}",
+                    "detail": html_note,
+                    "undo_fetched_paths": [],
+                    "lesson_labels": [],
+                }
                 st.rerun()
 
     st.divider()
@@ -721,11 +958,11 @@ if page == "📋 课程审核与发布":
     lesson_data = json.loads(cur_path.read_text(encoding="utf-8"))
     drama_obj = lesson_data.setdefault("drama", {})
     lesson_scope_key = f"{cur_path.as_posix()}::{lesson_data.get('id', sel_idx)}"
+    cur_short_desc = f"{lesson_data.get('id')}《{drama_obj.get('title_zh', '')}》EP{int(drama_obj.get('episode') or 1):02d}"
 
     # 顶部快捷操作栏（待审区支持批准与二次确认删除；已发布正式库仅支持放回待审区，不显示删除按钮）
     del_confirm_state_key = "pending_delete_lesson_path"
     if st.session_state.get(del_confirm_state_key) and st.session_state.get(del_confirm_state_key) != cur_path.as_posix():
-        # 切换到其他课程时自动关闭之前未确认的删除框
         st.session_state[del_confirm_state_key] = None
 
     top_c1, top_c2, top_c3 = st.columns([1.3, 1.3, 1.8])
@@ -735,15 +972,16 @@ if page == "📋 课程审核与发布":
                 approve_clicked = st.button("🚀 批准发布此课", use_container_width=True, key=f"approve_one_{lesson_scope_key}")
             if approve_clicked:
                 with st.spinner("正在批准发布并同步网页产物..."):
-                    lr.approve_lesson_files([cur_path], auto_yes=True)
                     lvl_name = cur_path.parent.parent.name
                     lid_name = cur_path.parent.name
+                    fetched_target = lr.OUT_ROOT / lvl_name / lid_name / "lesson.json"
+                    lr.approve_lesson_files([cur_path], auto_yes=True)
                     logs = sync_paths_to_github(
                         [
                             cur_path,
                             lr.STAGING_MANIFEST_PATH,
                             lr.OUT_ROOT / "manifest.json",
-                            lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
+                            fetched_target,
                             lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
                             lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
                         ],
@@ -753,7 +991,18 @@ if page == "📋 课程审核与发布":
                         logs.extend(build_and_sync_site(f"build site after approving {lid_name}"))
                 st.session_state[del_confirm_state_key] = None
                 st.session_state["last_build_logs"] = logs
-                st.success("已批准发布！")
+                html_note = (
+                    "✅ 已自动运行 build_page.py 更新静态网页并同步到 GitHub。"
+                    if auto_build_on_publish
+                    else "⚠️ 自动构建已关闭：本课尚未写入静态 HTML，请点击左侧边栏按钮同步。"
+                )
+                st.session_state["recent_publish_notice"] = {
+                    "kind": "success",
+                    "message": f"🚀 已批准发布课程 **{cur_short_desc}** 至正式库 (`{fetched_target.parent}/`)！",
+                    "detail": html_note,
+                    "undo_fetched_paths": [fetched_target.as_posix()],
+                    "lesson_labels": [cur_short_desc],
+                }
                 st.rerun()
         else:
             if st.button("↩️ 放回待审区", type="primary", use_container_width=True, key=f"unpublish_one_{lesson_scope_key}"):
@@ -764,7 +1013,18 @@ if page == "📋 课程审核与发布":
                     if auto_build_on_publish:
                         logs.extend(build_and_sync_site(f"rebuild site after unpublishing {lid_name}"))
                 st.session_state["last_build_logs"] = logs
-                st.success("已放回待审暂存区 `drama_staging/`！")
+                html_note = (
+                    "✅ 已自动重新构建静态网页并同步到 GitHub。"
+                    if auto_build_on_publish
+                    else "⚠️ 自动构建已关闭：静态 HTML 尚未更新，请点击左侧边栏按钮同步。"
+                )
+                st.session_state["recent_publish_notice"] = {
+                    "kind": "warning",
+                    "message": f"↩️ 已将课程 **{cur_short_desc}** 放回待审暂存区 (`drama_staging/`)！",
+                    "detail": html_note,
+                    "undo_fetched_paths": [],
+                    "lesson_labels": [],
+                }
                 st.rerun()
 
     with top_c2:
@@ -804,9 +1064,15 @@ if page == "📋 课程审核与发布":
                         ]
                         lr.delete_lesson_files([cur_path], auto_yes=True)
                         logs = sync_paths_to_github(sync_targets, f"delete {lid_name}")
-                    # 立即清空二次确认状态，使确认框在 rerun 后完全消失，防止误删下一节课
                     st.session_state[del_confirm_state_key] = None
                     st.session_state["last_build_logs"] = logs
+                    st.session_state["recent_publish_notice"] = {
+                        "kind": "warning",
+                        "message": f"🗑️ 已永久删除待审课程 **{cur_short_desc}**。",
+                        "detail": "",
+                        "undo_fetched_paths": [],
+                        "lesson_labels": [],
+                    }
                     st.rerun()
             with dc2:
                 if st.button("取消", use_container_width=True, key=f"cancel_del_{lesson_scope_key}"):
@@ -847,7 +1113,6 @@ if page == "📋 课程审核与发布":
         if m_t:
             cur_topic_no = int(m_t.group(1))
 
-    # 若当前课程的小类编号不在大纲列表中，兜底加入选项
     known_topic_nos = {int(t.get("no") or 0) for t in topics_for_selected_lvl}
     if cur_topic_no > 0 and cur_topic_no not in known_topic_nos:
         cur_tt = lesson_data.get("topic_title") or {}
@@ -1074,10 +1339,23 @@ if page == "📋 课程审核与发布":
                     logs.extend(build_and_sync_site(f"rebuild site after editing {final_lid}"))
 
             st.session_state["last_build_logs"] = logs
+            if not is_staging:
+                html_note = (
+                    "✅ 已自动重新构建静态网页并同步到 GitHub。"
+                    if auto_build_on_publish
+                    else "⚠️ 自动构建已关闭：已发布课程修改尚未写入静态 HTML，请点击左侧边栏按钮同步。"
+                )
+                st.session_state["recent_publish_notice"] = {
+                    "kind": "success",
+                    "message": f"💾 已保存正式库课程 **{final_lid}** 的修改！",
+                    "detail": html_note,
+                    "undo_fetched_paths": [],
+                    "lesson_labels": [],
+                }
             st.success(f"保存成功！（当前课程 ID：`{final_lid}`）")
             for lg_line in logs:
                 st.caption(lg_line)
-            if migrated_path.resolve() != cur_path.resolve():
+            if migrated_path.resolve() != cur_path.resolve() or (not is_staging and not auto_build_on_publish):
                 st.rerun()
 
 
@@ -1233,6 +1511,7 @@ elif page == "📚 词库与缓存状态":
         lg.AUTO_TRANSLATED_CACHE_PATH,
         lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
         lg.CACHE_ROOT / "drama_index.json",
+        SITE_SYNC_STATE_PATH,
     ]
     rows = []
     for cf in cache_files:
