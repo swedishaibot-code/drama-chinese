@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797264697.2247415,
-  "total_staged": 37,
+  "updated_at": 1797264761.837902,
+  "total_staged": 38,
   "levels": [
     "level1",
     "level2",
@@ -10,6 +10,27 @@
     "_staging"
   ],
   "items": [
+    {
+      "id": "level1-t01-intro-782712",
+      "level": "level1",
+      "hsk_level": "HSK 1",
+      "topic_no": 1,
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "兰香如故",
+      "drama_en": "兰香如故",
+      "episode": 1,
+      "timestamp": "21:56",
+      "end_timestamp": "22:12",
+      "youtube_video_id": "38lrqfiVulg",
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1316s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-782712/lesson.json"
+    },
     {
       "id": "level1-t01-intro-7a69db",
       "level": "level1",
