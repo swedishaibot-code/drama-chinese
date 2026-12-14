@@ -2293,5 +2293,15 @@
     "en": "Lu Tianqi",
     "sv": "Lu Tianqi",
     "pos": "noun"
+  },
+  "青梅竹马": {
+    "en": "Childhood sweethearts",
+    "sv": "barndomsvänner",
+    "pos": "expression"
+  },
+  "小学": {
+    "en": "Elementary School",
+    "sv": "Grundskola",
+    "pos": "noun"
   }
 }
