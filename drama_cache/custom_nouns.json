@@ -455,6 +455,12 @@
     "pinyin": "",
     "category": "现代生活"
   },
+  "小学": {
+    "en": "Elementary School",
+    "sv": "Grundskola",
+    "pinyin": "xiǎo xué",
+    "category": "drama:盛夏予你"
+  },
   "尘缘": {
     "en": "worldly ties / mortal attachment",
     "sv": "världsliga band",
@@ -1138,6 +1144,12 @@
     "sv": "Lu Tianqi",
     "pinyin": "lù tiān qí",
     "category": "drama:四十而已"
+  },
+  "青梅竹马": {
+    "en": "Childhood sweethearts",
+    "sv": "barndomsvänner",
+    "pinyin": "qīng méi zhú mǎ",
+    "category": "drama:盛夏予你"
   },
   "青铜器": {
     "en": "bronze vessel",
