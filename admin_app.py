@@ -613,6 +613,7 @@ if page == "📋 课程审核与发布":
     cur_path = files[sel_idx]
     lesson_data = json.loads(cur_path.read_text(encoding="utf-8"))
     drama_obj = lesson_data.setdefault("drama", {})
+    lesson_scope_key = f"{cur_path.as_posix()}::{lesson_data.get('id', sel_idx)}"
 
     # 顶部快捷操作栏
     top_c1, top_c2, top_c3 = st.columns([1.2, 1.2, 2])
@@ -758,24 +759,24 @@ if page == "📋 课程审核与发布":
     with st.form("edit_lesson_form"):
         st.subheader("1️⃣ 剧集元数据与场景信息")
         m1, m2, m3, m4 = st.columns([2, 2, 1, 1.5])
-        new_drama_zh = m1.text_input("中文剧名", value=str(drama_obj.get("title_zh") or ""))
-        new_drama_en = m2.text_input("英文剧名", value=str((drama_obj.get("title") or {}).get("en") or ""))
-        new_episode = m3.number_input("集数", min_value=1, value=int(drama_obj.get("episode") or 1), step=1)
-        new_ts = m4.text_input("起始时间 (MM:SS)", value=str(drama_obj.get("timestamp") or "00:00"))
+        new_drama_zh = m1.text_input("中文剧名", value=str(drama_obj.get("title_zh") or ""), key=f"{lesson_scope_key}_drama_zh")
+        new_drama_en = m2.text_input("英文剧名", value=str((drama_obj.get("title") or {}).get("en") or ""), key=f"{lesson_scope_key}_drama_en")
+        new_episode = m3.number_input("集数", min_value=1, value=int(drama_obj.get("episode") or 1), step=1, key=f"{lesson_scope_key}_episode")
+        new_ts = m4.text_input("起始时间 (MM:SS)", value=str(drama_obj.get("timestamp") or "00:00"), key=f"{lesson_scope_key}_ts")
 
         ctx_obj = lesson_data.setdefault("context", {"en": "", "sv": ""})
         c1, c2 = st.columns(2)
-        new_ctx_en = c1.text_area("场景描述 (EN)", value=str(ctx_obj.get("en") or ""), height=80)
-        new_ctx_sv = c2.text_area("场景描述 (SV)", value=str(ctx_obj.get("sv") or ""), height=80)
+        new_ctx_en = c1.text_area("场景描述 (EN)", value=str(ctx_obj.get("en") or ""), height=80, key=f"{lesson_scope_key}_ctx_en")
+        new_ctx_sv = c2.text_area("场景描述 (SV)", value=str(ctx_obj.get("sv") or ""), height=80, key=f"{lesson_scope_key}_ctx_sv")
 
         st.subheader("2️⃣ 台词对话精校")
         edited_dialogue = []
         for idx, line in enumerate(lesson_data.get("dialogue") or []):
             st.markdown(f"**句 {idx + 1}** (`{line.get('start_sec', 0)}s` ~ `{line.get('end_sec', 0)}s`)")
             d1, d2, d3 = st.columns([1.3, 1.5, 1.5])
-            zh_val = d1.text_input(f"中文台词 #{idx + 1}", value=str(line.get("zh") or ""), key=f"dlg_zh_{idx}")
-            en_val = d2.text_input(f"英文译文 #{idx + 1}", value=str(line.get("en") or ""), key=f"dlg_en_{idx}")
-            sv_val = d3.text_input(f"瑞文译文 #{idx + 1}", value=str(line.get("sv") or ""), key=f"dlg_sv_{idx}")
+            zh_val = d1.text_input(f"中文台词 #{idx + 1}", value=str(line.get("zh") or ""), key=f"{lesson_scope_key}_dlg_zh_{idx}")
+            en_val = d2.text_input(f"英文译文 #{idx + 1}", value=str(line.get("en") or ""), key=f"{lesson_scope_key}_dlg_en_{idx}")
+            sv_val = d3.text_input(f"瑞文译文 #{idx + 1}", value=str(line.get("sv") or ""), key=f"{lesson_scope_key}_dlg_sv_{idx}")
             updated_line = dict(line)
             updated_line["zh"] = lr.to_simplified_chinese(zh_val.strip())
             updated_line["pinyin"] = lr.compute_pinyin(updated_line["zh"])
@@ -787,11 +788,11 @@ if page == "📋 课程审核与发布":
         edited_vocab = []
         for idx, v in enumerate(lesson_data.get("vocabulary") or []):
             v1, v2, v3, v4, v5 = st.columns([1.2, 0.9, 1.5, 1.5, 0.6])
-            w_val = v1.text_input(f"词条 #{idx + 1}", value=str(v.get("word") or ""), key=f"voc_w_{idx}")
-            pos_val = v2.text_input(f"词性 #{idx + 1}", value=str(v.get("pos") or "noun"), key=f"voc_pos_{idx}")
-            ven_val = v3.text_input(f"EN #{idx + 1}", value=str(v.get("en") or ""), key=f"voc_en_{idx}")
-            vsv_val = v4.text_input(f"SV #{idx + 1}", value=str(v.get("sv") or ""), key=f"voc_sv_{idx}")
-            keep_val = v5.checkbox("保留", value=True, key=f"voc_keep_{idx}")
+            w_val = v1.text_input(f"词条 #{idx + 1}", value=str(v.get("word") or ""), key=f"{lesson_scope_key}_voc_w_{idx}")
+            pos_val = v2.text_input(f"词性 #{idx + 1}", value=str(v.get("pos") or "noun"), key=f"{lesson_scope_key}_voc_pos_{idx}")
+            ven_val = v3.text_input(f"EN #{idx + 1}", value=str(v.get("en") or ""), key=f"{lesson_scope_key}_voc_en_{idx}")
+            vsv_val = v4.text_input(f"SV #{idx + 1}", value=str(v.get("sv") or ""), key=f"{lesson_scope_key}_voc_sv_{idx}")
+            keep_val = v5.checkbox("保留", value=True, key=f"{lesson_scope_key}_voc_keep_{idx}")
             if keep_val and w_val.strip():
                 w_clean = lr.to_simplified_chinese(w_val.strip())
                 v_item = dict(v)
@@ -803,10 +804,10 @@ if page == "📋 课程审核与发布":
                 edited_vocab.append(v_item)
 
         n1, n2, n3, n4 = st.columns([1.2, 0.9, 1.5, 1.5])
-        add_w = n1.text_input("➕ 新增词条", value="", placeholder="输入中文词条")
-        add_pos = n2.text_input("新增词性", value="expression")
-        add_en = n3.text_input("新增 EN 释义", value="")
-        add_sv = n4.text_input("新增 SV 释义", value="")
+        add_w = n1.text_input("➕ 新增词条", value="", placeholder="输入中文词条", key=f"{lesson_scope_key}_add_w")
+        add_pos = n2.text_input("新增词性", value="expression", key=f"{lesson_scope_key}_add_pos")
+        add_en = n3.text_input("新增 EN 释义", value="", key=f"{lesson_scope_key}_add_en")
+        add_sv = n4.text_input("新增 SV 释义", value="", key=f"{lesson_scope_key}_add_sv")
 
         st.subheader("4️⃣ 文化贴士与测验题")
         ct_obj = lesson_data.setdefault("culture_tip", {"title": {"en": "", "sv": ""}, "body": {"en": "", "sv": ""}})
@@ -814,16 +815,16 @@ if page == "📋 课程审核与发布":
         ct_body = ct_obj.setdefault("body", {"en": "", "sv": ""})
 
         ctt1, ctt2 = st.columns(2)
-        new_ct_title_en = ctt1.text_input("文化贴士标题 (EN)", value=str(ct_title.get("en") or ""))
-        new_ct_title_sv = ctt2.text_input("文化贴士标题 (SV)", value=str(ct_title.get("sv") or ""))
+        new_ct_title_en = ctt1.text_input("文化贴士标题 (EN)", value=str(ct_title.get("en") or ""), key=f"{lesson_scope_key}_ct_title_en")
+        new_ct_title_sv = ctt2.text_input("文化贴士标题 (SV)", value=str(ct_title.get("sv") or ""), key=f"{lesson_scope_key}_ct_title_sv")
 
         ct1, ct2 = st.columns(2)
-        new_ct_en = ct1.text_area("文化贴士正文 (EN)", value=str(ct_body.get("en") or ""), height=80)
-        new_ct_sv = ct2.text_area("文化贴士正文 (SV)", value=str(ct_body.get("sv") or ""), height=80)
+        new_ct_en = ct1.text_area("文化贴士正文 (EN)", value=str(ct_body.get("en") or ""), height=80, key=f"{lesson_scope_key}_ct_en")
+        new_ct_sv = ct2.text_area("文化贴士正文 (SV)", value=str(ct_body.get("sv") or ""), height=80, key=f"{lesson_scope_key}_ct_sv")
 
         quiz_obj = lesson_data.setdefault("quiz", {"question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
-        q_en = st.text_input("测验题干 (EN)", value=str((quiz_obj.get("question") or {}).get("en") or ""))
-        q_sv = st.text_input("测验题干 (SV)", value=str((quiz_obj.get("question") or {}).get("sv") or ""))
+        q_en = st.text_input("测验题干 (EN)", value=str((quiz_obj.get("question") or {}).get("en") or ""), key=f"{lesson_scope_key}_q_en")
+        q_sv = st.text_input("测验题干 (SV)", value=str((quiz_obj.get("question") or {}).get("sv") or ""), key=f"{lesson_scope_key}_q_sv")
 
         raw_options = list(quiz_obj.get("options") or [])
         num_opts = st.number_input(
@@ -832,6 +833,7 @@ if page == "📋 课程审核与发布":
             max_value=6,
             value=max(2, min(6, len(raw_options) if raw_options else 4)),
             step=1,
+            key=f"{lesson_scope_key}_num_opts",
         )
 
         edited_options: list[dict[str, Any]] = []
@@ -846,13 +848,13 @@ if page == "📋 课程审核与发布":
 
             st.markdown(f"**选项 {chr(65 + o_idx)}（第 {o_idx + 1} 项）**")
             oc1, oc2, oc3 = st.columns([1.2, 1.5, 1.5])
-            o_zh = oc1.text_input(f"选项 {chr(65 + o_idx)} 中文", value=opt_zh_init, key=f"quiz_opt_zh_{o_idx}")
-            o_en = oc2.text_input(f"选项 {chr(65 + o_idx)} 英文", value=opt_en_init, key=f"quiz_opt_en_{o_idx}")
-            o_sv = oc3.text_input(f"选项 {chr(65 + o_idx)} 瑞文", value=opt_sv_init, key=f"quiz_opt_sv_{o_idx}")
+            o_zh = oc1.text_input(f"选项 {chr(65 + o_idx)} 中文", value=opt_zh_init, key=f"{lesson_scope_key}_quiz_opt_zh_{o_idx}")
+            o_en = oc2.text_input(f"选项 {chr(65 + o_idx)} 英文", value=opt_en_init, key=f"{lesson_scope_key}_quiz_opt_en_{o_idx}")
+            o_sv = oc3.text_input(f"选项 {chr(65 + o_idx)} 瑞文", value=opt_sv_init, key=f"{lesson_scope_key}_quiz_opt_sv_{o_idx}")
 
             oe1, oe2 = st.columns(2)
-            o_exp_en = oe1.text_input(f"选项 {chr(65 + o_idx)} 解析 (EN)", value=opt_exp_en_init, key=f"quiz_exp_en_{o_idx}")
-            o_exp_sv = oe2.text_input(f"选项 {chr(65 + o_idx)} 解析 (SV)", value=opt_exp_sv_init, key=f"quiz_exp_sv_{o_idx}")
+            o_exp_en = oe1.text_input(f"选项 {chr(65 + o_idx)} 解析 (EN)", value=opt_exp_en_init, key=f"{lesson_scope_key}_quiz_exp_en_{o_idx}")
+            o_exp_sv = oe2.text_input(f"选项 {chr(65 + o_idx)} 解析 (SV)", value=opt_exp_sv_init, key=f"{lesson_scope_key}_quiz_exp_sv_{o_idx}")
 
             o_zh_clean = lr.to_simplified_chinese(o_zh.strip())
             opt_payload = dict(existing_opt)
@@ -874,6 +876,7 @@ if page == "📋 课程审核与发布":
             "✅ 正确答案",
             options=opt_choice_labels,
             index=cur_correct,
+            key=f"{lesson_scope_key}_correct_idx",
         )
         new_correct_index = opt_choice_labels.index(selected_correct_label)
 
