@@ -1,5 +1,5 @@
 {
-  "last_built_at": "2026-12-14 22:44:21 UTC",
+  "last_built_at": "2026-12-14 22:47:14 UTC",
   "count": 6,
   "lessons": {
     "level1-t01-intro-3c007d": {
@@ -18,7 +18,7 @@
       "path": "drama_fetched/level1/level1-t01-intro-800fdb/lesson.json"
     },
     "level1-t07-yes-no-64cd16": {
-      "hash": "755bf66ceb9f41ac",
+      "hash": "ce318f02e51c4468",
       "label": "level1-t07-yes-no-64cd16《云初令》EP01",
       "path": "drama_fetched/level1/level1-t07-yes-no-64cd16/lesson.json"
     },
