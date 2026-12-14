@@ -1,115 +1,28 @@
 {
-  "count": 4,
-  "lessons": [
+  "levels": [
+    "level1",
+    "level2",
+    "level3",
+    "level4",
+    "level5"
+  ],
+  "items": [
     {
-      "id": "level1-t01-intro-3c007d",
-      "level": "level1",
+      "id": "level4-t01",
+      "level": "level4",
+      "hsk_level": "HSK 1",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "en": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "赵鹏翔怂恿常征回刑侦",
-          "sv": "赵鹏翔怂恿常征回刑侦"
-        },
-        "title_zh": "赵鹏翔怂恿常征回刑侦",
-        "episode": 1,
-        "timestamp": "19:10",
-        "end_timestamp": "19:25",
-        "youtube_video_id": "mqEo-lS9J-8",
-        "youtube_start_sec": 1150,
-        "youtube_end_sec": 1165,
-        "youtube_url": "https://www.youtube.com/watch?v=mqEo-lS9J-8&t=1150s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%B5%B5%E9%B9%8F%E7%BF%94%E6%80%82%E6%81%BF%E5%B8%B8%E5%BE%81%E5%9B%9E%E5%88%91%E4%BE%A6%20%E8%B5%B5%E9%B9%8F%E7%BF%94%E6%80%82%E6%81%BF%E5%B8%B8%E5%BE%81%E5%9B%9E%E5%88%91%E4%BE%A6%20EP01",
-        "source_video_title": "【FULL】赵鹏翔怂恿常征回刑侦  | 罚罪 EP01 Chasing the Undercurrent | 黄景瑜 杨祐宁 李幼斌 | 悬疑罪案剧 | 爱奇艺华语剧场"
-      },
-      "path": "level1/level1-t01-intro-3c007d/lesson.json"
-    },
-    {
-      "id": "level1-t01-intro-642011",
-      "level": "level1",
-      "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "en": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "09:57",
-        "end_timestamp": "10:14",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 597,
-        "youtube_end_sec": 614,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=597s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t01-intro-642011/lesson.json"
-    },
-    {
-      "id": "level1-t01-intro-800fdb",
-      "level": "level1",
-      "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
-        "en": "First Meetings & Self-Introduction",
-        "sv": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "With You",
-          "sv": "With You"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "25:44",
-        "end_timestamp": "26:03",
-        "youtube_video_id": "2jHKkUmhaRo",
-        "youtube_start_sec": 1544,
-        "youtube_end_sec": 1563,
-        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1544s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
-        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
-      },
-      "path": "level1/level1-t01-intro-800fdb/lesson.json"
-    },
-    {
-      "id": "level2-t03-hobbies-weekend-cc7bc4",
-      "level": "level2",
-      "topic_no": 3,
-      "topic_title": {
-        "zh": "兴趣爱好与周末计划",
-        "en": "Hobbies & Weekend Plans"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "最好的我们",
-          "sv": "最好的我们"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "128:17",
-        "end_timestamp": "128:33",
-        "youtube_video_id": "3Xg3Q3ACGis",
-        "youtube_start_sec": 7697,
-        "youtube_end_sec": 7713,
-        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
-        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
-      },
-      "path": "level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
+      "topic_zh": "古装称谓与礼仪入门",
+      "topic_en": "Costume Drama Titles & Etiquette",
+      "drama_zh": "兰香如故",
+      "drama_en": "兰香如故",
+      "episode": 1,
+      "timestamp": "21:56",
+      "end_timestamp": "22:12",
+      "platform": "youtube",
+      "youtube_video_id": "38lrqfiVulg",
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1316s",
+      "output_path": "drama_fetched/level4/level4-t01/lesson.json"
     }
   ]
 }
