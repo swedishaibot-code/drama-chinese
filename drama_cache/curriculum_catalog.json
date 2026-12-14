@@ -1,0 +1,1260 @@
+{
+  "curriculum": {
+    "level1": {
+      "code": "level1",
+      "hsk": "HSK 1",
+      "short_zh": "追剧破冰与高频生存",
+      "short_en": "Drama Icebreaker & Daily Survival",
+      "short_sv": "Kom igång & överlevnadsfraser",
+      "name_zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
+      "name_en": "Level 1: Drama Icebreaker & Daily Survival (HSK 1)",
+      "name_sv": "Nivå 1: Kom igång & överlevnadsfraser (HSK 1)",
+      "goal_zh": "听懂剧中最常出现的单字、短句和语气词；掌握基础生存社交，能模仿主角说出最地道的日常短句。",
+      "genre_zh": "现代甜宠剧、校园剧、家庭生活剧中的简单日常片段（语速较慢、画面提示强）",
+      "culture_focus_en": "Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+      "culture_focus_sv": "Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt.",
+      "ai_pedagogy_en": "Keep explanations concrete, friendly, and beginner-accessible (HSK 1). Highlight essential survival chunks, clear word order, and everyday politeness without overwhelming literary jargon.",
+      "discovery_seeds": [
+        "大陆电视剧 校园 甜宠 第1集 FULL 华语情感剧场",
+        "国产剧 青春 校园剧 EP01 FULL 腾讯视频 芒果TV",
+        "大陆 都市 甜宠剧 第1集 中字 FULL NewTV热播剧场"
+      ],
+      "win_size": 4,
+      "ideal_chars": 8.0,
+      "max_speed": 4.2,
+      "topics": [
+        {
+          "no": 1,
+          "slug": "intro",
+          "title_zh": "初次见面与自我介绍",
+          "title_en": "First Meetings & Self-Introduction",
+          "keywords": [
+            "你好",
+            "我叫",
+            "你是",
+            "认识",
+            "名字",
+            "同学"
+          ]
+        },
+        {
+          "no": 2,
+          "slug": "greetings",
+          "title_zh": "打招呼与日常寒暄",
+          "title_en": "Greetings & Daily Small Talk",
+          "keywords": [
+            "吃了吗",
+            "去哪",
+            "好久不见",
+            "早",
+            "干嘛呢",
+            "回来"
+          ]
+        },
+        {
+          "no": 3,
+          "slug": "thanks-sorry",
+          "title_zh": "表达感谢与道歉",
+          "title_en": "Saying Thanks & Apologizing",
+          "keywords": [
+            "谢谢",
+            "不客气",
+            "对不起",
+            "没关系",
+            "不好意思",
+            "抱歉"
+          ]
+        },
+        {
+          "no": 4,
+          "slug": "basic-emotions",
+          "title_zh": "基础情绪表达",
+          "title_en": "Expressing Basic Emotions",
+          "keywords": [
+            "开心",
+            "生气",
+            "难过",
+            "累",
+            "害怕",
+            "高兴",
+            "烦"
+          ]
+        },
+        {
+          "no": 5,
+          "slug": "ordering-food",
+          "title_zh": "点餐与吃货用语",
+          "title_en": "Ordering Food & Foodie Phrases",
+          "keywords": [
+            "想吃",
+            "好吃",
+            "买单",
+            "菜单",
+            "饿",
+            "吃饭",
+            "点菜"
+          ]
+        },
+        {
+          "no": 6,
+          "slug": "milk-tea-coffee",
+          "title_zh": "喝奶茶与咖啡文化",
+          "title_en": "Milk Tea & Coffee Culture",
+          "keywords": [
+            "奶茶",
+            "咖啡",
+            "冰",
+            "热",
+            "少糖",
+            "请客",
+            "喝"
+          ]
+        },
+        {
+          "no": 7,
+          "slug": "yes-no",
+          "title_zh": "确认与否定",
+          "title_en": "Confirming & Denying",
+          "keywords": [
+            "对",
+            "没错",
+            "不是",
+            "不知道",
+            "没问题",
+            "行",
+            "不行"
+          ]
+        },
+        {
+          "no": 8,
+          "slug": "time-dating",
+          "title_zh": "数字、时间与约会",
+          "title_en": "Numbers, Time & Making Plans",
+          "keywords": [
+            "几点",
+            "明天见",
+            "等一下",
+            "今天",
+            "现在",
+            "时间",
+            "分钟"
+          ]
+        },
+        {
+          "no": 9,
+          "slug": "titles-relations",
+          "title_zh": "称呼与人物关系",
+          "title_en": "Titles & Relationships",
+          "keywords": [
+            "爸爸",
+            "妈妈",
+            "哥",
+            "姐",
+            "朋友",
+            "老板",
+            "老师"
+          ]
+        },
+        {
+          "no": 10,
+          "slug": "directions",
+          "title_zh": "问路与出行",
+          "title_en": "Asking Directions & Getting Around",
+          "keywords": [
+            "在哪",
+            "左转",
+            "右转",
+            "打车",
+            "到了",
+            "走",
+            "路"
+          ]
+        },
+        {
+          "no": 11,
+          "slug": "shopping",
+          "title_zh": "购物与讨价还价",
+          "title_en": "Shopping & Bargaining",
+          "keywords": [
+            "多少钱",
+            "太贵",
+            "便宜",
+            "买",
+            "块",
+            "试一下"
+          ]
+        },
+        {
+          "no": 12,
+          "slug": "sick-care",
+          "title_zh": "生病与关心他人",
+          "title_en": "Being Sick & Caring for Others",
+          "keywords": [
+            "怎么了",
+            "多喝热水",
+            "感冒",
+            "没事吧",
+            "舒服",
+            "发烧"
+          ]
+        },
+        {
+          "no": 13,
+          "slug": "phone-wechat",
+          "title_zh": "打电话与发微信",
+          "title_en": "Phone Calls & WeChat",
+          "keywords": [
+            "喂",
+            "在干嘛",
+            "微信",
+            "挂了",
+            "电话",
+            "发消息"
+          ]
+        },
+        {
+          "no": 14,
+          "slug": "compliments",
+          "title_zh": "夸奖与赞美",
+          "title_en": "Giving Compliments",
+          "keywords": [
+            "真棒",
+            "好帅",
+            "好美",
+            "厉害",
+            "漂亮",
+            "好看"
+          ]
+        },
+        {
+          "no": 15,
+          "slug": "goodbye-wishes",
+          "title_zh": "告别与祝福",
+          "title_en": "Goodbyes & Good Wishes",
+          "keywords": [
+            "拜拜",
+            "一路平安",
+            "加油",
+            "晚安",
+            "再见",
+            "小心"
+          ]
+        }
+      ]
+    },
+    "level2": {
+      "code": "level2",
+      "hsk": "HSK 2-3",
+      "short_zh": "都市生活与情感初探",
+      "short_en": "Urban Life & Early Romance",
+      "short_sv": "Stadsliv & romantik",
+      "name_zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+      "name_en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+      "name_sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)",
+      "goal_zh": "能够使用完整句子描述日常活动、表达个人喜好与需求；理解现代剧中常见的社交场景与基础情感互动。",
+      "genre_zh": "都市爱情剧、合租生活剧、青春成长剧中的生活化对话",
+      "culture_focus_en": "Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "culture_focus_sv": "Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört.",
+      "ai_pedagogy_en": "Focus on natural urban conversational flow (HSK 2-3), colloquial phrasing, and how tone particles (啊/吧/呢/嘛) or casual omissions soften requests and express affection or mild complaint.",
+      "discovery_seeds": [
+        "大陆电视剧 都市 爱情 第1集 FULL 华语情感剧场",
+        "国产 都市 生活剧 EP01 FULL 腾讯视频 爱奇艺",
+        "大陆 现代 情感剧 第1集 中字 FULL 陆剧经典"
+      ],
+      "win_size": 4,
+      "ideal_chars": 12.0,
+      "max_speed": 4.8,
+      "topics": [
+        {
+          "no": 1,
+          "slug": "weather-outfit",
+          "title_zh": "讨论天气与季节穿搭",
+          "title_en": "Weather & Seasonal Outfits",
+          "keywords": [
+            "好冷",
+            "下雨",
+            "多穿点",
+            "天气",
+            "热",
+            "衣服",
+            "外套"
+          ]
+        },
+        {
+          "no": 2,
+          "slug": "renting-roommates",
+          "title_zh": "租房、搬家与合租日常",
+          "title_en": "Renting, Moving & Roommate Life",
+          "keywords": [
+            "房子",
+            "房租",
+            "室友",
+            "打扫",
+            "搬家",
+            "合租",
+            "钥匙"
+          ]
+        },
+        {
+          "no": 3,
+          "slug": "hobbies-weekend",
+          "title_zh": "兴趣爱好与周末计划",
+          "title_en": "Hobbies & Weekend Plans",
+          "keywords": [
+            "追剧",
+            "游戏",
+            "逛街",
+            "宅",
+            "周末",
+            "电影",
+            "喜欢"
+          ]
+        },
+        {
+          "no": 4,
+          "slug": "commute-traffic",
+          "title_zh": "交通出行与堵车吐槽",
+          "title_en": "Commuting & Traffic Complaints",
+          "keywords": [
+            "地铁",
+            "高峰",
+            "堵车",
+            "迟到",
+            "公交",
+            "开车",
+            "路上"
+          ]
+        },
+        {
+          "no": 5,
+          "slug": "hospital-symptoms",
+          "title_zh": "去医院看病与描述症状",
+          "title_en": "Hospital Visits & Symptoms",
+          "keywords": [
+            "发烧",
+            "头疼",
+            "吃药",
+            "挂号",
+            "医院",
+            "医生",
+            "打针"
+          ]
+        },
+        {
+          "no": 6,
+          "slug": "delivery-takeout",
+          "title_zh": "网购、快递与外卖文化",
+          "title_en": "Online Shopping, Express & Takeout",
+          "keywords": [
+            "快递",
+            "外卖",
+            "好评",
+            "退货",
+            "下单",
+            "送到"
+          ]
+        },
+        {
+          "no": 7,
+          "slug": "looks-makeup",
+          "title_zh": "颜值评价与外貌描写",
+          "title_en": "Appearance, Makeup & Fitness",
+          "keywords": [
+            "很帅",
+            "素颜",
+            "化妆",
+            "减肥",
+            "瘦",
+            "打扮",
+            "发型"
+          ]
+        },
+        {
+          "no": 8,
+          "slug": "secret-crush",
+          "title_zh": "暗恋与心动瞬间",
+          "title_en": "Secret Crushes & Heart-Fluttering Moments",
+          "keywords": [
+            "喜欢你",
+            "害羞",
+            "心跳",
+            "偷看",
+            "脸红",
+            "心动"
+          ]
+        },
+        {
+          "no": 9,
+          "slug": "confession-dating",
+          "title_zh": "表白与确立关系",
+          "title_en": "Confessing Feelings & Becoming Official",
+          "keywords": [
+            "女朋友",
+            "男朋友",
+            "在一起",
+            "脱单",
+            "答应",
+            "喜欢"
+          ]
+        },
+        {
+          "no": 10,
+          "slug": "parties-drinking",
+          "title_zh": "朋友聚会与喝酒文化",
+          "title_en": "Parties & Drinking Culture",
+          "keywords": [
+            "干杯",
+            "喝醉",
+            "AA",
+            "KTV",
+            "聚会",
+            "喝酒",
+            "敬你"
+          ]
+        },
+        {
+          "no": 11,
+          "slug": "pets-daily",
+          "title_zh": "宠物日常与萌宠互动",
+          "title_en": "Pets & Cute Animal Interactions",
+          "keywords": [
+            "猫",
+            "狗",
+            "可爱",
+            "铲屎官",
+            "喂",
+            "宠物"
+          ]
+        },
+        {
+          "no": 12,
+          "slug": "travel-photos",
+          "title_zh": "旅游打卡与拍照修图",
+          "title_en": "Travel Check-ins & Photo Editing",
+          "keywords": [
+            "旅行",
+            "打卡",
+            "P图",
+            "朋友圈",
+            "拍照",
+            "风景"
+          ]
+        },
+        {
+          "no": 13,
+          "slug": "asking-favors",
+          "title_zh": "表达请求与寻求帮助",
+          "title_en": "Making Requests & Asking for Help",
+          "keywords": [
+            "帮个忙",
+            "借我",
+            "能不能",
+            "麻烦",
+            "帮我",
+            "拜托"
+          ]
+        },
+        {
+          "no": 14,
+          "slug": "comparing-choices",
+          "title_zh": "比较与做选择",
+          "title_en": "Comparing & Making Choices",
+          "keywords": [
+            "更好",
+            "随便",
+            "都行",
+            "纠结",
+            "选",
+            "还是"
+          ]
+        },
+        {
+          "no": 15,
+          "slug": "childhood-memories",
+          "title_zh": "回忆过去与童年趣事",
+          "title_en": "Memories & Childhood Stories",
+          "keywords": [
+            "小时候",
+            "以前",
+            "当年",
+            "怀念",
+            "记得",
+            "长大"
+          ]
+        }
+      ]
+    },
+    "level3": {
+      "code": "level3",
+      "hsk": "HSK 4",
+      "short_zh": "职场交锋与深度社交",
+      "short_en": "Workplace Battles & Deep Socializing",
+      "short_sv": "Arbetsliv & djupare relationer",
+      "name_zh": "Level 3：职场交锋与深度社交 (HSK 4)",
+      "name_en": "Level 3: Workplace Battles & Deep Socializing (HSK 4)",
+      "name_sv": "Nivå 3: Arbetsliv & djupare relationer (HSK 4)",
+      "goal_zh": "掌握连词与复杂句式，能够流畅表达观点、进行逻辑解释；听懂现代职场剧、家庭伦理剧中的情绪张力与言外之意。",
+      "genre_zh": "现代职场剧、都市群像剧、悬疑推理剧（基础案情讨论）",
+      "culture_focus_en": "Pay close attention to workplace register, face-saving pushback (客套话), and emotional subtext—speakers rarely refuse directly, relying on hedging connectors and intonation shifts.",
+      "culture_focus_sv": "Var uppmärksam på arbetsplatsens språknivå, artiga omskrivningar (客套话) och emotionell undertext – talare säger sällan nej rakt ut utan använder nyanserade bindeord.",
+      "ai_pedagogy_en": "Highlight intermediate discourse connectors (其实/到底/不过/凭什么), workplace/family register shifts, face-saving indirectness, and emotional escalation or reconciliation cues (HSK 4).",
+      "discovery_seeds": [
+        "大陆电视剧 职场 都市 第1集 FULL NewTV热播剧场",
+        "国产 家庭 职场剧 EP01 FULL 华语情感剧场 优酷",
+        "大陆 悬疑 都市剧 第1集 中字 FULL 芒果TV 爱奇艺"
+      ],
+      "win_size": 5,
+      "ideal_chars": 16.0,
+      "max_speed": 5.5,
+      "topics": [
+        {
+          "no": 1,
+          "slug": "job-interview",
+          "title_zh": "求职面试与自我推销",
+          "title_en": "Job Interviews & Self-Pitching",
+          "keywords": [
+            "简历",
+            "面试",
+            "竞争力",
+            "试用期",
+            "应聘",
+            "经验",
+            "公司"
+          ]
+        },
+        {
+          "no": 2,
+          "slug": "overtime-office",
+          "title_zh": "职场日常与加班文化",
+          "title_en": "Office Routine & Overtime Culture",
+          "keywords": [
+            "开会",
+            "方案",
+            "加班",
+            "996",
+            "摸鱼",
+            "甩锅",
+            "项目"
+          ]
+        },
+        {
+          "no": 3,
+          "slug": "boss-reporting",
+          "title_zh": "上下级沟通与汇报",
+          "title_en": "Communicating with Bosses & Reporting",
+          "keywords": [
+            "收到",
+            "立刻",
+            "请示",
+            "黑锅",
+            "领导",
+            "汇报",
+            "安排"
+          ]
+        },
+        {
+          "no": 4,
+          "slug": "couple-arguments",
+          "title_zh": "情侣吵架与冷战和好",
+          "title_en": "Couple Arguments & Making Up",
+          "keywords": [
+            "到底",
+            "冷静",
+            "哄",
+            "旧账",
+            "吵架",
+            "生气",
+            "道歉"
+          ]
+        },
+        {
+          "no": 5,
+          "slug": "breakup-healing",
+          "title_zh": "分手、失恋与自我治愈",
+          "title_en": "Breakups, Heartbreak & Healing",
+          "keywords": [
+            "不合适",
+            "前任",
+            "放下",
+            "重新开始",
+            "分手",
+            "难过"
+          ]
+        },
+        {
+          "no": 6,
+          "slug": "family-generation",
+          "title_zh": "婆媳关系与代际冲突",
+          "title_en": "In-Laws & Generational Conflicts",
+          "keywords": [
+            "催婚",
+            "为你好",
+            "代沟",
+            "结婚",
+            "父母",
+            "孩子"
+          ]
+        },
+        {
+          "no": 7,
+          "slug": "besties-venting",
+          "title_zh": "闺蜜/兄弟夜话与吐槽",
+          "title_en": "Late-Night Venting with Besties",
+          "keywords": [
+            "倾诉",
+            "渣男",
+            "绿茶",
+            "站队",
+            "义气",
+            "闺蜜",
+            "兄弟"
+          ]
+        },
+        {
+          "no": 8,
+          "slug": "social-subtext",
+          "title_zh": "社交潜台词与客套话",
+          "title_en": "Social Subtext & Polite Excuses",
+          "keywords": [
+            "改天",
+            "考虑一下",
+            "哪里哪里",
+            "客气",
+            "方便",
+            "有空再约"
+          ]
+        },
+        {
+          "no": 9,
+          "slug": "clearing-misunderstandings",
+          "title_zh": "误会澄清与当面对质",
+          "title_en": "Clearing Misunderstandings & Confrontation",
+          "keywords": [
+            "听我解释",
+            "误会",
+            "不是你想的那样",
+            "眼见为实",
+            "真相",
+            "相信"
+          ]
+        },
+        {
+          "no": 10,
+          "slug": "anger-disappointment",
+          "title_zh": "表达愤怒、失望与绝望",
+          "title_en": "Expressing Anger & Disappointment",
+          "keywords": [
+            "失望",
+            "心寒",
+            "忍无可忍",
+            "太过分",
+            "凭什么",
+            "够了"
+          ]
+        },
+        {
+          "no": 11,
+          "slug": "comforting-support",
+          "title_zh": "安慰他人与提供情绪价值",
+          "title_en": "Comforting Others & Emotional Support",
+          "keywords": [
+            "别往心里去",
+            "有我在",
+            "会好起来的",
+            "别哭",
+            "陪你",
+            "没事的"
+          ]
+        },
+        {
+          "no": 12,
+          "slug": "gossip-trending",
+          "title_zh": "八卦吃瓜与网络热词",
+          "title_en": "Gossip & Internet Buzzwords",
+          "keywords": [
+            "吃瓜",
+            "热搜",
+            "人设",
+            "真香",
+            "八卦",
+            "网上"
+          ]
+        },
+        {
+          "no": 13,
+          "slug": "habits-wellness",
+          "title_zh": "习惯养成与生活方式",
+          "title_en": "Habits, Wellness & Self-Discipline",
+          "keywords": [
+            "熬夜",
+            "养生",
+            "健身",
+            "自律",
+            "早睡",
+            "身体"
+          ]
+        },
+        {
+          "no": 14,
+          "slug": "money-spending",
+          "title_zh": "金钱观与消费观念",
+          "title_en": "Views on Money & Spending",
+          "keywords": [
+            "攒钱",
+            "月光",
+            "投资",
+            "性价比",
+            "花钱",
+            "省钱"
+          ]
+        },
+        {
+          "no": 15,
+          "slug": "future-planning",
+          "title_zh": "制定计划与未来展望",
+          "title_en": "Planning Ahead & Future Outlook",
+          "keywords": [
+            "规划",
+            "目标",
+            "顺其自然",
+            "打算",
+            "未来",
+            "决定"
+          ]
+        }
+      ]
+    },
+    "level4": {
+      "code": "level4",
+      "hsk": "HSK 5",
+      "short_zh": "古装入门与社会议题",
+      "short_en": "Costume Drama Basics & Social Issues",
+      "short_sv": "Historiska dramer & samhällsfrågor",
+      "name_zh": "Level 4：古装入门与社会议题 (HSK 5)",
+      "name_en": "Level 4: Costume Drama Basics & Social Issues (HSK 5)",
+      "name_sv": "Nivå 4: Historiska dramer & samhällsfrågor (HSK 5)",
+      "goal_zh": "跨越现代日常，接触高频成语、俗语以及古装剧基础用语（半文半白）；能够就复杂情节、人性弱点和社会现象展开讨论。",
+      "genre_zh": "轻喜剧古装、现实主义家庭剧、律政医疗剧",
+      "culture_focus_en": "Look closely at four-character idioms (成语), semi-classical forms of address (公子/在下/告辞), and stance-taking rhetoric around social norms, family expectations, and moral dilemmas.",
+      "culture_focus_sv": "Studera fyrteckensidiom (成语), halvklassiska tilltalsformer (公子/在下/告辞) och hur karaktärer argumenterar kring samhällsnormer och moraliska dilemman.",
+      "ai_pedagogy_en": "Analyze upper-intermediate idioms (成语), proverbs, semi-classical costume-drama etiquette terms, and persuasive/argumentative structures used in social, legal, or family debates (HSK 5).",
+      "discovery_seeds": [
+        "大陆电视剧 古装 轻喜剧 第1集 FULL 陆剧经典",
+        "国产 古装 探案剧 EP01 FULL 优酷 腾讯视频",
+        "大陆 律政 现实剧 第1集 中字 FULL NewTV热播剧场"
+      ],
+      "win_size": 5,
+      "ideal_chars": 18.0,
+      "max_speed": 6.0,
+      "topics": [
+        {
+          "no": 1,
+          "slug": "costume-etiquette",
+          "title_zh": "古装称谓与礼仪入门",
+          "title_en": "Costume Drama Titles & Etiquette",
+          "keywords": [
+            "公子",
+            "姑娘",
+            "在下",
+            "告辞",
+            "请安",
+            "夫人",
+            "少爷"
+          ]
+        },
+        {
+          "no": 2,
+          "slug": "jianghu-slang",
+          "title_zh": "古装日常与江湖黑话",
+          "title_en": "Ancient Daily Life & Jianghu Slang",
+          "keywords": [
+            "客官",
+            "住店",
+            "银子",
+            "江湖",
+            "掌柜",
+            "小二",
+            "大侠"
+          ]
+        },
+        {
+          "no": 3,
+          "slug": "proverbs-xiehouyu",
+          "title_zh": "俗语与歇后语的妙用",
+          "title_en": "Proverbs & Two-Part Allegorical Sayings",
+          "keywords": [
+            "曹操",
+            "纸包不住火",
+            "哑巴吃黄连",
+            "俗话说",
+            "说到底"
+          ]
+        },
+        {
+          "no": 4,
+          "slug": "idioms-in-speech",
+          "title_zh": "成语在口语中的自然表达",
+          "title_en": "Using Four-Character Idioms Naturally",
+          "keywords": [
+            "莫名奇妙",
+            "理所当然",
+            "哭笑不得",
+            "不可思议",
+            "一模一样"
+          ]
+        },
+        {
+          "no": 5,
+          "slug": "business-negotiation",
+          "title_zh": "商业谈判与利益博弈",
+          "title_en": "Business Negotiations & Leverage",
+          "keywords": [
+            "双赢",
+            "底线",
+            "合作愉快",
+            "条件",
+            "利益",
+            "谈判",
+            "合同"
+          ]
+        },
+        {
+          "no": 6,
+          "slug": "mystery-deduction",
+          "title_zh": "悬疑推理与案情分析",
+          "title_en": "Mystery Deduction & Case Analysis",
+          "keywords": [
+            "线索",
+            "不在场",
+            "动机",
+            "真相",
+            "凶手",
+            "证据",
+            "怀疑"
+          ]
+        },
+        {
+          "no": 7,
+          "slug": "family-trauma",
+          "title_zh": "原生家庭与心理创伤",
+          "title_en": "Family of Origin & Emotional Healing",
+          "keywords": [
+            "控制",
+            "独立",
+            "和解",
+            "安全感",
+            "原生家庭",
+            "委屈"
+          ]
+        },
+        {
+          "no": 8,
+          "slug": "marriage-reality",
+          "title_zh": "婚姻现实与家庭责任",
+          "title_en": "Marriage Realities & Family Responsibility",
+          "keywords": [
+            "柴米油盐",
+            "门当户对",
+            "责任",
+            "妥协",
+            "婚姻",
+            "家庭"
+          ]
+        },
+        {
+          "no": 9,
+          "slug": "gender-equality",
+          "title_zh": "性别平等与女性独立",
+          "title_en": "Gender Equality & Women's Independence",
+          "keywords": [
+            "偏见",
+            "独立",
+            "标签",
+            "价值",
+            "女性",
+            "尊重"
+          ]
+        },
+        {
+          "no": 10,
+          "slug": "education-involution",
+          "title_zh": "教育焦虑与内卷现象",
+          "title_en": "Education Anxiety & Involution",
+          "keywords": [
+            "起跑线",
+            "躺平",
+            "内卷",
+            "成绩",
+            "补习",
+            "压力"
+          ]
+        },
+        {
+          "no": 11,
+          "slug": "cyberbullying-public-opinion",
+          "title_zh": "网络暴力与舆论风波",
+          "title_en": "Cyberbullying & Public Opinion Storms",
+          "keywords": [
+            "节奏",
+            "网暴",
+            "澄清",
+            "声明",
+            "清者自清",
+            "舆论"
+          ]
+        },
+        {
+          "no": 12,
+          "slug": "crisis-pr",
+          "title_zh": "危机公关与紧急救场",
+          "title_en": "Crisis PR & Emergency Damage Control",
+          "keywords": [
+            "将计就计",
+            "随机应变",
+            "烂摊子",
+            "补救",
+            "公关",
+            "危机"
+          ]
+        },
+        {
+          "no": 13,
+          "slug": "betrayal-revenge",
+          "title_zh": "背叛、信任与复仇心理",
+          "title_en": "Betrayal, Trust & Revenge",
+          "keywords": [
+            "出卖",
+            "信任",
+            "报仇",
+            "两清",
+            "背叛",
+            "代价"
+          ]
+        },
+        {
+          "no": 14,
+          "slug": "cultural-differences",
+          "title_zh": "文化差异与中西碰撞",
+          "title_en": "Cultural Differences & East-West Nuances",
+          "keywords": [
+            "面子",
+            "人情",
+            "含蓄",
+            "规矩",
+            "礼数",
+            "习惯"
+          ]
+        },
+        {
+          "no": 15,
+          "slug": "life-choices",
+          "title_zh": "人生选择与价值观碰撞",
+          "title_en": "Life Choices & Clashing Values",
+          "keywords": [
+            "初心",
+            "现实",
+            "理想",
+            "选择",
+            "值得",
+            "后悔"
+          ]
+        }
+      ]
+    },
+    "level5": {
+      "code": "level5",
+      "hsk": "HSK 6+",
+      "short_zh": "权谋博弈与东方美学",
+      "short_en": "Court Intrigue & Eastern Aesthetics",
+      "short_sv": "Hovintriger & österländsk estetik",
+      "name_zh": "Level 5：权谋博弈与东方美学 (HSK 6+)",
+      "name_en": "Level 5: Court Intrigue & Eastern Aesthetics (HSK 6+)",
+      "name_sv": "Nivå 5: Hovintriger & österländsk estetik (HSK 6+)",
+      "goal_zh": "掌握地道的文言句式、诗词典故、隐喻修辞以及政治/商业黑话；能够无障碍赏析正剧、权谋剧与仙侠剧的深层台词魅力。",
+      "genre_zh": "权谋剧、历史正剧、仙侠/武侠剧、深度年代剧",
+      "culture_focus_en": "Examine classical particles (岂/何必/罢了/足矣), literary allusions, veiled political metaphors (绵里藏针), and philosophical reflections on fate, power, and historical memory.",
+      "culture_focus_sv": "Analysera klassiska partiklar (岂/何必/罢了/足矣), litterära anspelningar, förtäckta maktmetaforer (绵里藏针) och filosofiska resonemang om öde och historia.",
+      "ai_pedagogy_en": "Unpack advanced literary syntax, classical particles (岂/何必/罢了/足矣), poetic imagery, political/strategic subtext (绵里藏针), and philosophical or aesthetic layers (HSK 6+).",
+      "discovery_seeds": [
+        "大陆电视剧 权谋 古装 第1集 FULL 陆剧经典 优酷",
+        "国产 仙侠 武侠剧 EP01 FULL 腾讯视频 爱奇艺",
+        "大陆 历史 年代剧 第1集 中字 FULL NewTV热播剧场"
+      ],
+      "win_size": 5,
+      "ideal_chars": 20.0,
+      "max_speed": 6.5,
+      "topics": [
+        {
+          "no": 1,
+          "slug": "court-intrigue",
+          "title_zh": "朝堂权谋与明争暗斗",
+          "title_en": "Court Intrigue & Power Struggles",
+          "keywords": [
+            "朝堂",
+            "站队",
+            "制衡",
+            "借刀杀人",
+            "明哲保身",
+            "陛下",
+            "殿下"
+          ]
+        },
+        {
+          "no": 2,
+          "slug": "palace-subtext",
+          "title_zh": "宫斗话术与绵里藏针",
+          "title_en": "Palace Politics & Veiled Barbs",
+          "keywords": [
+            "娘娘",
+            "本宫",
+            "敲打",
+            "自保",
+            "步步为营",
+            "规矩",
+            "分寸"
+          ]
+        },
+        {
+          "no": 3,
+          "slug": "classical-particles",
+          "title_zh": "文言高频虚词与句式",
+          "title_en": "Classical Particles & Literary Syntax",
+          "keywords": [
+            "何必",
+            "岂有此理",
+            "足矣",
+            "罢了",
+            "休要",
+            "莫非",
+            "汝"
+          ]
+        },
+        {
+          "no": 4,
+          "slug": "poetry-allusions",
+          "title_zh": "诗词歌赋在台词中的化用",
+          "title_en": "Poetry & Literary Allusions in Dialogue",
+          "keywords": [
+            "明月",
+            "清风",
+            "相思",
+            "意境",
+            "诗",
+            "千古",
+            "山河"
+          ]
+        },
+        {
+          "no": 5,
+          "slug": "xianxia-taoism",
+          "title_zh": "仙侠玄幻与道家哲学",
+          "title_en": "Xianxia Fantasy & Taoist Philosophy",
+          "keywords": [
+            "渡劫",
+            "因果",
+            "执念",
+            "苍生",
+            "天命",
+            "修仙",
+            "三界"
+          ]
+        },
+        {
+          "no": 6,
+          "slug": "wuxia-chivalry",
+          "title_zh": "武侠精神与侠义之道",
+          "title_en": "Wuxia Spirit & Code of Chivalry",
+          "keywords": [
+            "恩怨",
+            "身不由己",
+            "江湖",
+            "侠义",
+            "武功",
+            "门派",
+            "剑"
+          ]
+        },
+        {
+          "no": 7,
+          "slug": "history-patriotism",
+          "title_zh": "历史兴衰与家国情怀",
+          "title_en": "Rise and Fall of Dynasties & Patriotism",
+          "keywords": [
+            "天下",
+            "忠孝",
+            "盛世",
+            "百姓",
+            "江山",
+            "社稷",
+            "大义"
+          ]
+        },
+        {
+          "no": 8,
+          "slug": "sophistry-debate",
+          "title_zh": "高阶辩论与逻辑诡辩",
+          "title_en": "High-Stakes Debate & Rhetorical Strategy",
+          "keywords": [
+            "反客为主",
+            "以退为进",
+            "无懈可击",
+            "荒谬",
+            "试问",
+            "逻辑"
+          ]
+        },
+        {
+          "no": 9,
+          "slug": "officialdom-unspoken",
+          "title_zh": "人情世故与官场潜规则",
+          "title_en": "Unspoken Rules of Officialdom",
+          "keywords": [
+            "圣意",
+            "水至清则无鱼",
+            "余地",
+            "分寸",
+            "体面",
+            "周全"
+          ]
+        },
+        {
+          "no": 10,
+          "slug": "life-death-fate",
+          "title_zh": "生死观与宿命感探讨",
+          "title_en": "Views on Life, Death & Destiny",
+          "keywords": [
+            "生死",
+            "轮回",
+            "释怀",
+            "遗憾",
+            "宿命",
+            "来世",
+            "无悔"
+          ]
+        },
+        {
+          "no": 11,
+          "slug": "tcm-wellness",
+          "title_zh": "中医养生与传统智慧",
+          "title_en": "Traditional Chinese Medicine & Wisdom",
+          "keywords": [
+            "阴阳",
+            "调理",
+            "气血",
+            "药方",
+            "脉象",
+            "大夫",
+            "寒气"
+          ]
+        },
+        {
+          "no": 12,
+          "slug": "intangible-heritage",
+          "title_zh": "非遗文化与传统艺术",
+          "title_en": "Intangible Heritage & Traditional Arts",
+          "keywords": [
+            "茶道",
+            "戏曲",
+            "书法",
+            "古琴",
+            "刺绣",
+            "雅集",
+            "焚香"
+          ]
+        },
+        {
+          "no": 13,
+          "slug": "era-transitions",
+          "title_zh": "年代变迁与时代洪流",
+          "title_en": "Era Transitions & Tides of History",
+          "keywords": [
+            "下海",
+            "时代",
+            "命运",
+            "年代",
+            "改革",
+            "岁月"
+          ]
+        },
+        {
+          "no": 14,
+          "slug": "law-morality",
+          "title_zh": "法律伦理与人性灰度",
+          "title_en": "Law, Ethics & Moral Gray Zones",
+          "keywords": [
+            "法理",
+            "情理",
+            "人性",
+            "救赎",
+            "公道",
+            "律法",
+            "罪"
+          ]
+        },
+        {
+          "no": 15,
+          "slug": "film-critique",
+          "title_zh": "影视鉴赏与深度影评",
+          "title_en": "Cinematography & Deep Drama Critique",
+          "keywords": [
+            "镜头",
+            "演技",
+            "服化道",
+            "立意",
+            "结局",
+            "细节"
+          ]
+        }
+      ]
+    }
+  },
+  "culture_notes": [
+    {
+      "keywords": [
+        "多喝热水",
+        "感冒",
+        "发烧"
+      ],
+      "title_en": "Why 'Drink More Hot Water' (多喝热水)?",
+      "body_en": "In Chinese culture, offering warm water isn't dismissive—it reflects traditional wellness beliefs (养生) that warmth aids circulation and recovery."
+    },
+    {
+      "keywords": [
+        "改天",
+        "考虑一下",
+        "哪里哪里"
+      ],
+      "title_en": "Chinese Polite Subtext (客套话)",
+      "body_en": "Phrases like '改天吃饭' (let's eat another day) or '哪里哪里' (flattered/not at all) are social lubricants for humility and face-saving rather than literal calendar invites."
+    },
+    {
+      "keywords": [
+        "奶茶",
+        "请客",
+        "AA"
+      ],
+      "title_en": "Milk Tea & Treating Culture (请客文化)",
+      "body_en": "Buying milk tea for colleagues or friends is the modern urban equivalent of social bonding—taking turns treating builds 'renqing' (人情) without keeping a strict tab."
+    },
+    {
+      "keywords": [
+        "公子",
+        "姑娘",
+        "在下",
+        "告辞"
+      ],
+      "title_en": "Historical Forms of Address (古装称谓)",
+      "body_en": "'在下' (this humble one) and '告辞' (take one's leave) are classic semi-literary ('半文半白') expressions used in costume dramas to convey modesty and martial-world etiquette."
+    },
+    {
+      "keywords": [
+        "朝堂",
+        "站队",
+        "制衡",
+        "本宫"
+      ],
+      "title_en": "Court Subtext & Face (绵里藏针)",
+      "body_en": "In historical palace/court dramas, direct confrontation is rare; characters rely on historical metaphors, indirect warnings ('敲打'), and rigid honorifics to signal power shifts."
+    }
+  ]
+}
