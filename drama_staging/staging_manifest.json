@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797260532.0323968,
-  "total_staged": 38,
+  "updated_at": 1797260642.5390997,
+  "total_staged": 37,
   "levels": [
     "level1",
     "level2",
@@ -9,27 +9,6 @@
     "level5"
   ],
   "items": [
-    {
-      "id": "level1-t01-intro-800fdb",
-      "level": "level1",
-      "hsk_level": "HSK 1",
-      "topic_no": 1,
-      "topic_zh": "初次见面与自我介绍",
-      "topic_en": "First Meetings & Self-Introduction",
-      "drama_zh": "最好的我们",
-      "drama_en": "With You",
-      "episode": 1,
-      "timestamp": "25:44",
-      "end_timestamp": "26:03",
-      "youtube_video_id": "2jHKkUmhaRo",
-      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1544s",
-      "approval_status": "pending_confirmation",
-      "approved": false,
-      "quality_ok": true,
-      "quality_reasons": [],
-      "gemini_enhanced": false,
-      "staging_path": "drama_staging/level1/level1-t01-intro-800fdb/lesson.json"
-    },
     {
       "id": "level1-t01-intro-8e0e8b",
       "level": "level1",
