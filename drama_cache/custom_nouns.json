@@ -5,6 +5,12 @@
     "pinyin": "",
     "category": "古装宗族"
   },
+  "世惟": {
+    "en": "Shi Wei",
+    "sv": "Shi Wei",
+    "pinyin": "shì wéi",
+    "category": "drama:两京十五日"
+  },
   "丹炉": {
     "en": "alchemy furnace",
     "sv": "alkemiugn",
@@ -191,6 +197,12 @@
     "pinyin": "",
     "category": "文言成语"
   },
+  "初儿": {
+    "en": "Chu'er",
+    "sv": "Chu'er",
+    "pinyin": "chū ér",
+    "category": "drama:两京十五日"
+  },
   "刺客": {
     "en": "assassin",
     "sv": "lönnmördare",
@@ -305,6 +317,12 @@
     "pinyin": "",
     "category": "古装建筑"
   },
+  "堪设": {
+    "en": "Site Planning",
+    "sv": "Planering och utformning",
+    "pinyin": "kān shè",
+    "category": "drama:两京十五日"
+  },
   "墨宝": {
     "en": "calligraphy or painting by a master",
     "sv": "mästerlig kalligrafi",
@@ -400,6 +418,12 @@
     "sv": "trygghetskänsla",
     "pinyin": "",
     "category": "现代情感"
+  },
+  "安神汤": {
+    "en": "Calm-the-Mind Decoction",
+    "sv": "Anshentang",
+    "pinyin": "ān shén tāng",
+    "category": "drama:两京十五日"
   },
   "宗门": {
     "en": "sect / martial or cultivation clan",
