@@ -1,0 +1,16 @@
+{
+  "last_built_at": "2026-12-14 15:00:01 UTC",
+  "count": 2,
+  "lessons": {
+    "level1-t01-intro-3c007d": {
+      "hash": "f077ea13025fa897",
+      "label": "level1-t01-intro-3c007d《赵鹏翔怂恿常征回刑侦》EP01",
+      "path": "drama_fetched/level1/level1-t01-intro-3c007d/lesson.json"
+    },
+    "level2-t03-hobbies-weekend-cc7bc4": {
+      "hash": "6fdc56de9b2cd23f",
+      "label": "level2-t03-hobbies-weekend-cc7bc4《最好的我们》EP01",
+      "path": "drama_fetched/level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
+    }
+  }
+}
