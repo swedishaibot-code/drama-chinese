@@ -10,11 +10,7 @@ venv/
 # 运行期缓存、暂存与生成产物（视需要决定是否保留部分词典/大纲）
 *.zip
 Archive/
-drama_lessons_src/
-drama_staging/
-drama_fetched/
 audio_cache/
-drama_cache/
 site_dist/
 
 # 系统与编辑器文件

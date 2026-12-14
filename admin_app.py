@@ -1,0 +1,658 @@
+#!/usr/bin/env python3
+"""
+Streamlit 后台管理系统入口 (`admin_app.py`)
+===========================================
+集成：
+1. 密钥与 GitHub 持久化同步（每次保存/审核/删除自动提交变更回 GitHub 仓库，防止 Streamlit Cloud 重启丢失数据）
+2. 剧集索引与课程生成（调用 `lesson_generator` 搜索/添加 YouTube 剧集并按级别/话题切片生成草稿）
+3. 课程审核、精细编辑、删除与发布（调用 `lesson_reviewer` 审核 `drama_staging/` 并批准发布至 `drama_fetched/`）
+4. 词库与缓存检查（查看 `drama_cache/` 状态与在线词条管理）
+"""
+
+from __future__ import annotations
+
+import base64
+import json
+import os
+import urllib.error
+import urllib.parse
+import urllib.request
+from pathlib import Path
+from typing import Any, Optional
+
+import streamlit as st
+
+# 将 st.secrets 自动注入 os.environ（适配 Streamlit Community Cloud）
+try:
+    for _k, _v in st.secrets.items():
+        if isinstance(_v, (str, int, float)) and _k not in os.environ:
+            os.environ[_k] = str(_v)
+except Exception:
+    pass
+
+import lesson_generator as lg
+import lesson_reviewer as lr
+
+st.set_page_config(
+    page_title="C-Drama 中文微课后台管理系统",
+    page_icon="🎬",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+
+# ==============================================================================
+# 1. GitHub 仓库持久化同步工具（解决 Streamlit Cloud 临时文件系统重启重置问题）
+# ==============================================================================
+def _github_config() -> tuple[str, str, str]:
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    repo = os.environ.get("GITHUB_REPO", "").strip()  # 格式: "owner/repo"
+    branch = os.environ.get("GITHUB_BRANCH", "main").strip() or "main"
+    return token, repo, branch
+
+
+def github_sync_enabled() -> bool:
+    token, repo, _ = _github_config()
+    return bool(token and repo and "/" in repo)
+
+
+def _github_api_request(
+    method: str,
+    api_path: str,
+    payload: Optional[dict[str, Any]] = None,
+) -> dict[str, Any]:
+    token, repo, _ = _github_config()
+    url = f"https://api.github.com/repos/{repo}/{api_path.lstrip('/')}"
+    data_bytes = json.dumps(payload).encode("utf-8") if payload is not None else None
+    req = urllib.request.Request(
+        url,
+        data=data_bytes,
+        method=method.upper(),
+        headers={
+            "Authorization": f"Bearer {token}",
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+            "User-Agent": "drama-chinese-admin",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        raw = resp.read().decode("utf-8")
+        return json.loads(raw) if raw else {}
+
+
+def github_upsert_file(repo_rel_path: str, local_path: Path, commit_msg: str) -> tuple[bool, str]:
+    """将本地文件新增或更新到 GitHub 仓库指定路径。"""
+    if not github_sync_enabled():
+        return False, "未配置 GITHUB_TOKEN / GITHUB_REPO，仅保存在当前容器本地"
+    if not local_path.exists():
+        return False, f"本地文件不存在: {local_path}"
+
+    _, _, branch = _github_config()
+    rel = repo_rel_path.replace("\\", "/").lstrip("/")
+    encoded_path = "/".join(urllib.parse.quote(p) for p in rel.split("/"))
+
+    sha = None
+    try:
+        existing = _github_api_request(
+            "GET",
+            f"contents/{encoded_path}?ref={urllib.parse.quote(branch)}",
+        )
+        if isinstance(existing, dict):
+            sha = existing.get("sha")
+    except urllib.error.HTTPError as e:
+        if e.code != 404:
+            return False, f"查询 GitHub 文件失败 ({e.code}): {e.reason}"
+    except Exception as e:
+        return False, f"查询 GitHub 文件异常: {e}"
+
+    content_b64 = base64.b64encode(local_path.read_bytes()).decode("ascii")
+    body: dict[str, Any] = {
+        "message": commit_msg,
+        "content": content_b64,
+        "branch": branch,
+    }
+    if sha:
+        body["sha"] = sha
+
+    try:
+        _github_api_request("PUT", f"contents/{encoded_path}", payload=body)
+        return True, f"已同步到 GitHub: {rel}"
+    except Exception as e:
+        return False, f"写入 GitHub 失败 ({rel}): {e}"
+
+
+def github_delete_file(repo_rel_path: str, commit_msg: str) -> tuple[bool, str]:
+    """从 GitHub 仓库删除指定路径的文件（若不存在则跳过）。"""
+    if not github_sync_enabled():
+        return False, "未配置 GitHub 同步"
+
+    _, _, branch = _github_config()
+    rel = repo_rel_path.replace("\\", "/").lstrip("/")
+    encoded_path = "/".join(urllib.parse.quote(p) for p in rel.split("/"))
+
+    try:
+        existing = _github_api_request(
+            "GET",
+            f"contents/{encoded_path}?ref={urllib.parse.quote(branch)}",
+        )
+        sha = existing.get("sha") if isinstance(existing, dict) else None
+        if not sha:
+            return True, f"GitHub 远端无此文件，跳过: {rel}"
+        _github_api_request(
+            "DELETE",
+            f"contents/{encoded_path}",
+            payload={"message": commit_msg, "sha": sha, "branch": branch},
+        )
+        return True, f"已从 GitHub 删除: {rel}"
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return True, f"GitHub 远端无此文件: {rel}"
+        return False, f"删除 GitHub 文件失败 ({e.code}): {e.reason}"
+    except Exception as e:
+        return False, f"删除 GitHub 文件异常: {e}"
+
+
+def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
+    """批量同步存在的文件并清理已删除文件。"""
+    if not github_sync_enabled():
+        return []
+    logs: list[str] = []
+    seen: set[str] = set()
+    for p in paths:
+        rel = p.as_posix()
+        if rel in seen:
+            continue
+        seen.add(rel)
+        if p.exists() and p.is_file():
+            ok, msg = github_upsert_file(rel, p, f"chore(admin): {action_label} - {rel}")
+        else:
+            ok, msg = github_delete_file(rel, f"chore(admin): delete {rel}")
+        logs.append(("✅ " if ok else "⚠️ ") + msg)
+    return logs
+
+
+# ==============================================================================
+# 2. 后台密码鉴权（可选，在 Streamlit Secrets 设置 ADMIN_PASSWORD 即自动启用）
+# ==============================================================================
+def check_admin_auth() -> bool:
+    admin_pwd = os.environ.get("ADMIN_PASSWORD", "").strip()
+    if not admin_pwd:
+        return True
+
+    if st.session_state.get("admin_authenticated"):
+        return True
+
+    st.title("🔐 C-Drama 后台管理系统登录")
+    st.caption("检测到已配置 `ADMIN_PASSWORD`，请输入后台管理密码继续。")
+    pwd_input = st.text_input("管理密码", type="password", key="login_pwd_input")
+    if st.button("登录", type="primary"):
+        if pwd_input == admin_pwd:
+            st.session_state["admin_authenticated"] = True
+            st.rerun()
+        else:
+            st.error("密码错误，请重试。")
+    return False
+
+
+if not check_admin_auth():
+    st.stop()
+
+# 初始化本地词库运行时
+lg._sync_lexicons_into_runtime(ensure_files=True)
+
+
+# ==============================================================================
+# 3. 侧边栏导航与环境状态面板
+# ==============================================================================
+with st.sidebar:
+    st.header("🎬 C-Drama 后台管理")
+    page = st.radio(
+        "功能模块",
+        [
+            "📋 课程审核与发布",
+            "🎥 剧集索引与生成",
+            "📚 词库与缓存状态",
+        ],
+        index=0,
+    )
+
+    st.divider()
+    st.subheader("⚙️ 环境与持久化状态")
+    st.write("GitHub 同步:", "✅ 已启用" if github_sync_enabled() else "⚠️ 未配置（仅本地临时写入）")
+    st.write("Gemini API:", "✅ 已配置" if os.environ.get("GEMINI_API_KEY") else "⚪ 未配置")
+    st.write("DeepL API:", "✅ 已配置" if os.environ.get("DEEPL_API_KEY") else "⚪ 未配置（使用免费回退）")
+    st.write("OpenCC 繁转简:", "✅ 可用" if lg._opencc is not None else "⚠️ 未安装")
+    st.write("Pypinyin 拼音:", "✅ 可用" if lg._pypinyin is not None else "⚠️ 未安装")
+
+    if st.session_state.get("admin_authenticated"):
+        if st.button("退出登录", use_container_width=True):
+            st.session_state["admin_authenticated"] = False
+            st.rerun()
+
+
+# ==============================================================================
+# 页面 1：课程审核、编辑、删除与发布
+# ==============================================================================
+if page == "📋 课程审核与发布":
+    st.title("📋 课程审核、精细编辑与发布")
+
+    scope = st.radio(
+        "选择课程目录",
+        ["待审暂存区 (drama_staging/)", "已发布正式库 (drama_fetched/)"],
+        horizontal=True,
+    )
+    is_staging = scope.startswith("待审")
+    target_root = lr.STAGING_ROOT if is_staging else lr.OUT_ROOT
+
+    col_f1, col_f2, col_f3 = st.columns([1, 1.5, 1.5])
+    with col_f1:
+        levels = ["全部"] + lr.discover_levels()
+        sel_level = st.selectbox("级别筛选", levels)
+    with col_f2:
+        filter_drama = st.text_input("剧名关键字筛选", placeholder="例如：晴天遇暴雨")
+    with col_f3:
+        filter_id = st.text_input("Lesson ID 筛选", placeholder="例如：level3-t04")
+
+    files = lr.find_lesson_files(
+        target_root,
+        lesson_id=filter_id.strip(),
+        level="" if sel_level == "全部" else sel_level,
+        drama_zh=filter_drama.strip(),
+    )
+
+    st.info(f"当前目录 `{target_root}/` 共匹配到 **{len(files)}** 节微课。")
+
+    if not files:
+        st.warning("当前筛选条件下暂无课程文件。你可以切换到「🎥 剧集索引与生成」抓取并生成新草稿。")
+        st.stop()
+
+    # 批量操作区
+    with st.expander("⚡ 批量批准 / 批量删除", expanded=False):
+        options_map: dict[str, Path] = {}
+        for f in files:
+            try:
+                d = json.loads(f.read_text(encoding="utf-8"))
+                dr = d.get("drama") or {}
+                tt = (d.get("topic_title") or {}).get("zh", "")
+                label = f"[{d.get('level')}] {d.get('id')} | 《{dr.get('title_zh', '')}》EP{int(dr.get('episode') or 1):02d} · {tt}"
+            except Exception:
+                label = str(f)
+            options_map[label] = f
+
+        picked_labels = st.multiselect("选择要批量操作的课程", list(options_map.keys()))
+        picked_paths = [options_map[lbl] for lbl in picked_labels]
+
+        b_col1, b_col2 = st.columns(2)
+        with b_col1:
+            if is_staging:
+                if st.button("✅ 批量批准并发布到 drama_fetched/", type="primary", disabled=not picked_paths):
+                    cnt = lr.approve_lesson_files(picked_paths, auto_yes=True)
+                    sync_targets = [
+                        lr.STAGING_MANIFEST_PATH,
+                        lr.OUT_ROOT / "manifest.json",
+                    ]
+                    for p in picked_paths:
+                        lvl_name = p.parent.parent.name
+                        lid_name = p.parent.name
+                        sync_targets.extend([
+                            p,
+                            lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
+                            lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                            lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                        ])
+                    logs = sync_paths_to_github(sync_targets, f"approve {cnt} lessons")
+                    st.success(f"已批准并发布 {cnt} 节课程！")
+                    for lg_line in logs:
+                        st.caption(lg_line)
+                    st.rerun()
+            else:
+                st.caption("已发布课程无需重复批准。")
+
+        with b_col2:
+            confirm_batch_del = st.checkbox("确认永久删除所选课程", key="confirm_batch_del")
+            if st.button("🗑️ 批量永久删除", disabled=(not picked_paths or not confirm_batch_del)):
+                sync_targets = [lr.STAGING_MANIFEST_PATH, lr.OUT_ROOT / "manifest.json"]
+                for p in picked_paths:
+                    lvl_name = p.parent.parent.name
+                    lid_name = p.parent.name
+                    sync_targets.extend([
+                        p,
+                        lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                        lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                    ])
+                del_cnt = lr.delete_lesson_files(picked_paths, auto_yes=True)
+                logs = sync_paths_to_github(sync_targets, f"delete {del_cnt} lessons")
+                st.warning(f"已删除 {del_cnt} 节课程。")
+                for lg_line in logs:
+                    st.caption(lg_line)
+                st.rerun()
+
+    st.divider()
+
+    # 单课详情预览与表单编辑
+    lesson_labels: list[str] = []
+    for f in files:
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            dr = d.get("drama") or {}
+            tt = (d.get("topic_title") or {}).get("zh", "")
+            lesson_labels.append(f"{d.get('id')} — 《{dr.get('title_zh', '')}》EP{int(dr.get('episode') or 1):02d} ({tt})")
+        except Exception:
+            lesson_labels.append(str(f))
+
+    sel_idx = st.selectbox(
+        "选择单节课程进行查看与编辑",
+        range(len(files)),
+        format_func=lambda i: lesson_labels[i],
+    )
+    cur_path = files[sel_idx]
+    lesson_data = json.loads(cur_path.read_text(encoding="utf-8"))
+    drama_obj = lesson_data.setdefault("drama", {})
+
+    # 顶部快捷操作栏
+    top_c1, top_c2, top_c3 = st.columns([1.2, 1.2, 2])
+    with top_c1:
+        if is_staging and st.button("🚀 批准发布此课", type="primary", use_container_width=True):
+            lr.approve_lesson_files([cur_path], auto_yes=True)
+            lvl_name = cur_path.parent.parent.name
+            lid_name = cur_path.parent.name
+            logs = sync_paths_to_github(
+                [
+                    cur_path,
+                    lr.STAGING_MANIFEST_PATH,
+                    lr.OUT_ROOT / "manifest.json",
+                    lr.OUT_ROOT / lvl_name / lid_name / "lesson.json",
+                    lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                    lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                ],
+                f"approve {lid_name}",
+            )
+            st.success("已批准发布！")
+            for lg_line in logs:
+                st.caption(lg_line)
+            st.rerun()
+
+    with top_c2:
+        yt_url = drama_obj.get("youtube_url", "")
+        if yt_url:
+            st.link_button("▶️ 打开 YouTube 原片片段", yt_url, use_container_width=True)
+
+    with top_c3:
+        with st.popover("🗑️ 删除此课程"):
+            st.warning(f"确定从 `{cur_path.parent}/` 永久删除此课程？")
+            if st.button("确认删除", type="primary", key=f"del_one_{lesson_data.get('id')}"):
+                lvl_name = cur_path.parent.parent.name
+                lid_name = cur_path.parent.name
+                sync_targets = [
+                    cur_path,
+                    lr.STAGING_MANIFEST_PATH,
+                    lr.OUT_ROOT / "manifest.json",
+                    lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                    lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                ]
+                lr.delete_lesson_files([cur_path], auto_yes=True)
+                sync_paths_to_github(sync_targets, f"delete {lid_name}")
+                st.rerun()
+
+    # 编辑表单
+    with st.form("edit_lesson_form"):
+        st.subheader("1️⃣ 剧集元数据与场景信息")
+        m1, m2, m3, m4 = st.columns([2, 2, 1, 1.5])
+        new_drama_zh = m1.text_input("中文剧名", value=str(drama_obj.get("title_zh") or ""))
+        new_drama_en = m2.text_input("英文剧名", value=str((drama_obj.get("title") or {}).get("en") or ""))
+        new_episode = m3.number_input("集数", min_value=1, value=int(drama_obj.get("episode") or 1), step=1)
+        new_ts = m4.text_input("起始时间 (MM:SS)", value=str(drama_obj.get("timestamp") or "00:00"))
+
+        ctx_obj = lesson_data.setdefault("context", {"en": "", "sv": ""})
+        c1, c2 = st.columns(2)
+        new_ctx_en = c1.text_area("场景描述 (EN)", value=str(ctx_obj.get("en") or ""), height=80)
+        new_ctx_sv = c2.text_area("场景描述 (SV)", value=str(ctx_obj.get("sv") or ""), height=80)
+
+        st.subheader("2️⃣ 台词对话精校")
+        edited_dialogue = []
+        for idx, line in enumerate(lesson_data.get("dialogue") or []):
+            st.markdown(f"**句 {idx + 1}** (`{line.get('start_sec', 0)}s` ~ `{line.get('end_sec', 0)}s`)")
+            d1, d2, d3 = st.columns([1.3, 1.5, 1.5])
+            zh_val = d1.text_input(f"中文台词 #{idx + 1}", value=str(line.get("zh") or ""), key=f"dlg_zh_{idx}")
+            en_val = d2.text_input(f"英文译文 #{idx + 1}", value=str(line.get("en") or ""), key=f"dlg_en_{idx}")
+            sv_val = d3.text_input(f"瑞文译文 #{idx + 1}", value=str(line.get("sv") or ""), key=f"dlg_sv_{idx}")
+            updated_line = dict(line)
+            updated_line["zh"] = lr.to_simplified_chinese(zh_val.strip())
+            updated_line["pinyin"] = lr.compute_pinyin(updated_line["zh"])
+            updated_line["en"] = en_val.strip()
+            updated_line["sv"] = sv_val.strip()
+            edited_dialogue.append(updated_line)
+
+        st.subheader("3️⃣ 核心词汇表")
+        edited_vocab = []
+        for idx, v in enumerate(lesson_data.get("vocabulary") or []):
+            v1, v2, v3, v4, v5 = st.columns([1.2, 0.9, 1.5, 1.5, 0.6])
+            w_val = v1.text_input(f"词条 #{idx + 1}", value=str(v.get("word") or ""), key=f"voc_w_{idx}")
+            pos_val = v2.text_input(f"词性 #{idx + 1}", value=str(v.get("pos") or "noun"), key=f"voc_pos_{idx}")
+            ven_val = v3.text_input(f"EN #{idx + 1}", value=str(v.get("en") or ""), key=f"voc_en_{idx}")
+            vsv_val = v4.text_input(f"SV #{idx + 1}", value=str(v.get("sv") or ""), key=f"voc_sv_{idx}")
+            keep_val = v5.checkbox("保留", value=True, key=f"voc_keep_{idx}")
+            if keep_val and w_val.strip():
+                w_clean = lr.to_simplified_chinese(w_val.strip())
+                v_item = dict(v)
+                v_item["word"] = w_clean
+                v_item["pos"] = pos_val.strip() or "noun"
+                v_item["pinyin"] = lr.compute_pinyin(w_clean)
+                v_item["en"] = ven_val.strip()
+                v_item["sv"] = vsv_val.strip()
+                edited_vocab.append(v_item)
+
+        n1, n2, n3, n4 = st.columns([1.2, 0.9, 1.5, 1.5])
+        add_w = n1.text_input("➕ 新增词条", value="", placeholder="输入中文词条")
+        add_pos = n2.text_input("新增词性", value="expression")
+        add_en = n3.text_input("新增 EN 释义", value="")
+        add_sv = n4.text_input("新增 SV 释义", value="")
+
+        st.subheader("4️⃣ 文化贴士与测验题")
+        ct_obj = lesson_data.setdefault("culture_tip", {"title": {"en": "", "sv": ""}, "body": {"en": "", "sv": ""}})
+        ct_body = ct_obj.setdefault("body", {"en": "", "sv": ""})
+        ct1, ct2 = st.columns(2)
+        new_ct_en = ct1.text_area("文化贴士 (EN)", value=str(ct_body.get("en") or ""), height=80)
+        new_ct_sv = ct2.text_area("文化贴士 (SV)", value=str(ct_body.get("sv") or ""), height=80)
+
+        quiz_obj = lesson_data.setdefault("quiz", {"question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
+        q_en = st.text_input("测验题干 (EN)", value=str((quiz_obj.get("question") or {}).get("en") or ""))
+        q_sv = st.text_input("测验题干 (SV)", value=str((quiz_obj.get("question") or {}).get("sv") or ""))
+
+        submitted = st.form_submit_button("💾 保存修改（并同步至 GitHub）", type="primary")
+        if submitted:
+            drama_obj["title_zh"] = lr.to_simplified_chinese(new_drama_zh.strip())
+            drama_obj.setdefault("title", {})["en"] = new_drama_en.strip()
+            drama_obj["title"]["sv"] = new_drama_en.strip()
+            drama_obj["episode"] = int(new_episode)
+            drama_obj["timestamp"] = new_ts.strip()
+            ctx_obj["en"] = new_ctx_en.strip()
+            ctx_obj["sv"] = new_ctx_sv.strip()
+            lesson_data["dialogue"] = edited_dialogue
+
+            if add_w.strip():
+                aw_clean = lr.to_simplified_chinese(add_w.strip())
+                edited_vocab.append({
+                    "word": aw_clean,
+                    "pos": add_pos.strip() or "expression",
+                    "pinyin": lr.compute_pinyin(aw_clean),
+                    "en": add_en.strip(),
+                    "sv": add_sv.strip() or add_en.strip(),
+                    "note": {"en": "", "sv": ""},
+                })
+            lesson_data["vocabulary"] = edited_vocab
+
+            ct_body["en"] = new_ct_en.strip()
+            ct_body["sv"] = new_ct_sv.strip()
+            quiz_obj.setdefault("question", {})["en"] = q_en.strip()
+            quiz_obj["question"]["sv"] = q_sv.strip()
+
+            lr.save_lesson_and_sync(cur_path, lesson_data)
+            lvl_name = cur_path.parent.parent.name
+            lid_name = cur_path.parent.name
+            logs = sync_paths_to_github(
+                [
+                    cur_path,
+                    lr.STAGING_MANIFEST_PATH,
+                    lr.OUT_ROOT / "manifest.json",
+                    lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
+                    lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
+                ],
+                f"update {lid_name}",
+            )
+            st.success("保存成功！")
+            for lg_line in logs:
+                st.caption(lg_line)
+
+
+# ==============================================================================
+# 页面 2：剧集索引与生成
+# ==============================================================================
+elif page == "🎥 剧集索引与生成":
+    st.title("🎥 YouTube 剧集索引与微课草稿生成")
+
+    tab_add, tab_gen = st.tabs(["➕ 添加 / 搜索剧集进索引库", "⚙️ 从已索引剧集生成微课草稿"])
+
+    with tab_add:
+        st.subheader("方式 A：通过 YouTube 链接或 11 位 Video ID 添加")
+        a1, a2 = st.columns([2.5, 1.5])
+        url_input = a1.text_input("YouTube 视频链接或 Video ID", placeholder="例如：https://www.youtube.com/watch?v=o1hBPlxyCtE")
+        zh_hint_input = a2.text_input("可选：指定中文剧名", placeholder="例如：晴天遇暴雨")
+        if st.button("抓取字幕并加入剧集索引库", type="primary"):
+            if not url_input.strip():
+                st.error("请先输入 YouTube 链接或 Video ID。")
+            else:
+                with st.spinner("正在抓取元数据与中文字幕并分析可建话题..."):
+                    rec = lg.index_single_drama_by_url(url_input.strip(), drama_zh_hint=zh_hint_input.strip())
+                if rec:
+                    logs = sync_paths_to_github(
+                        [lg.CACHE_ROOT / "drama_index.json"],
+                        f"index drama {rec.get('video_id')}",
+                    )
+                    st.success(f"成功索引《{rec.get('drama_zh')}》EP{rec.get('episode', 1)}（共 {len(rec.get('zh_segments') or [])} 条字幕）")
+                    for lg_line in logs:
+                        st.caption(lg_line)
+                else:
+                    st.error("未能成功抓取字幕或该视频已被过滤，请检查链接或 Cookie 配置。")
+
+        st.divider()
+        st.subheader("方式 B：按关键词自动搜索并新增索引")
+        s1, s2 = st.columns([2.5, 1])
+        seed_q = s1.text_input("搜索关键词（留空使用大纲默认种子词）", placeholder="例如：现代都市爱情剧 第1集 FULL")
+        add_cnt = s2.number_input("新增剧集数量", min_value=1, max_value=10, value=2)
+        if st.button("开始自动搜索并索引"):
+            with st.spinner("正在检索 YouTube 官方频道剧集..."):
+                added = lg.search_and_index_dramas(
+                    target_new_count=int(add_cnt),
+                    custom_seed=seed_q.strip(),
+                    interactive_pick=False,
+                )
+            sync_paths_to_github([lg.CACHE_ROOT / "drama_index.json"], "batch index dramas")
+            st.success(f"检索完成，本次新增索引 {len(added)} 部剧集。")
+
+    with tab_gen:
+        store = lg.load_drama_index()
+        registry = lg.collect_all_existing_registry()
+        dramas = lg.list_indexed_dramas_overview(store, registry)
+
+        if not dramas:
+            st.info("索引库当前为空，请先在左侧标签页添加一部 YouTube 剧集。")
+            st.stop()
+
+        drama_opts = [
+            f"《{d.get('drama_zh')}》EP{int(d.get('episode') or 1):02d} ({d.get('video_id')}) — 字幕 {len(d.get('zh_segments') or [])} 条"
+            for d in dramas
+        ]
+        d_idx = st.selectbox("选择已索引剧集", range(len(dramas)), format_func=lambda i: drama_opts[i])
+        selected_drama = dramas[d_idx]
+        prog = lg.get_drama_progress_summary(selected_drama, registry)
+
+        st.write(
+            f"进度统计：已发布 **{prog['published_count']}** 节 | "
+            f"暂存待审 **{prog['staged_count']}** 节 | "
+            f"剩余可建话题 **{len(prog['remaining_tasks'])}** 个"
+        )
+
+        g1, g2, g3 = st.columns([1.2, 1.5, 1])
+        lvl_choice = g1.selectbox("目标级别", list(lg.CURRICULUM_CATALOG.keys()))
+        topics_in_lvl = lg.CURRICULUM_CATALOG[lvl_choice].get("topics") or []
+        topic_map = {f"#{t['no']:02d} {t['title_zh']} ({t['title_en']})": int(t["no"]) for t in topics_in_lvl}
+        chosen_topic_labels = g2.multiselect("选择话题（可多选）", list(topic_map.keys()))
+        force_overwrite = g3.checkbox("强制覆盖已存在草稿", value=True)
+
+        gen_c1, gen_c2 = st.columns(2)
+        with gen_c1:
+            if st.button("🚀 生成所选话题草稿", type="primary", disabled=not chosen_topic_labels):
+                tasks = [(lvl_choice, topic_map[lbl]) for lbl in chosen_topic_labels]
+                with st.spinner("正在切片、翻译并生成课程草稿..."):
+                    created = lg.build_staged_topics_for_drama(selected_drama, tasks, force=force_overwrite)
+                sync_targets = [
+                    lr.STAGING_MANIFEST_PATH,
+                    lg.CUSTOM_NOUNS_PATH,
+                    lg.AUTO_TRANSLATED_CACHE_PATH,
+                    lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
+                ]
+                for item in created:
+                    lvl_c = item.get("level", lvl_choice)
+                    lid_c = item.get("id", "")
+                    if lid_c:
+                        sync_targets.extend([
+                            lr.STAGING_ROOT / lvl_c / lid_c / "lesson.json",
+                            lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json",
+                        ])
+                logs = sync_paths_to_github(sync_targets, f"generate {len(created)} staged lessons")
+                st.success(f"已生成 {len(created)} 节课程草稿并写入 `drama_staging/`！")
+                for lg_line in logs:
+                    st.caption(lg_line)
+
+        with gen_c2:
+            if st.button("⚡ 一键补全该剧全部剩余话题", disabled=not prog["remaining_tasks"]):
+                tasks = [(t["level"], int(t["topic_no"])) for t in prog["remaining_tasks"]]
+                with st.spinner(f"正在批量生成 {len(tasks)} 个剩余话题草稿..."):
+                    created = lg.build_staged_topics_for_drama(selected_drama, tasks, force=force_overwrite)
+                sync_targets = [
+                    lr.STAGING_MANIFEST_PATH,
+                    lg.CUSTOM_NOUNS_PATH,
+                    lg.AUTO_TRANSLATED_CACHE_PATH,
+                    lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
+                ]
+                for item in created:
+                    lvl_c = item.get("level", "")
+                    lid_c = item.get("id", "")
+                    if lvl_c and lid_c:
+                        sync_targets.extend([
+                            lr.STAGING_ROOT / lvl_c / lid_c / "lesson.json",
+                            lr.SRC_ROOT / "_staging" / lvl_c / f"{lid_c}.json",
+                        ])
+                logs = sync_paths_to_github(sync_targets, f"complete remaining {len(created)} lessons")
+                st.success(f"批量补全完成，共生成 {len(created)} 节草稿！")
+                for lg_line in logs:
+                    st.caption(lg_line)
+
+
+# ==============================================================================
+# 页面 3：词库与缓存状态
+# ==============================================================================
+elif page == "📚 词库与缓存状态":
+    st.title("📚 本地词库与缓存文件概览")
+    cache_files = [
+        lg.CURRICULUM_CATALOG_PATH,
+        lg.BUILTIN_LEXICON_SEEDS_PATH,
+        lg.LOCAL_LEXICON_PATH,
+        lg.CUSTOM_LEXICON_PATH,
+        lg.CUSTOM_NOUNS_PATH,
+        lg.AUTO_TRANSLATED_CACHE_PATH,
+        lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
+        lg.CACHE_ROOT / "drama_index.json",
+    ]
+    rows = []
+    for cf in cache_files:
+        exists = cf.exists()
+        size_kb = round(cf.stat().st_size / 1024, 1) if exists else 0.0
+        rows.append({
+            "文件路径": cf.as_posix(),
+            "状态": "✅ 存在" if exists else "⚪ 未生成",
+            "大小 (KB)": size_kb,
+        })
+    st.table(rows)

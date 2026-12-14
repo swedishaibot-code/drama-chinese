@@ -1,0 +1,10 @@
+streamlit>=1.38.0
+deep-translator>=1.11.4
+opencc-python-reimplemented>=0.1.7
+zhconv>=1.4.3
+pypinyin>=0.51.0
+python-dotenv>=1.0.1
+yt-dlp>=2024.10.7
+youtube-transcript-api>=0.6.2
+requests>=2.32.3
+edge-tts>=6.1.12
