@@ -45,6 +45,42 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+st.markdown(
+    """
+    <style>
+    /* 绿色按钮：批准发布此课 & 保存修改 */
+    .st-key-btn_green_approve button,
+    div[data-testid="stFormSubmitButton"] button {
+        background-color: #16a34a !important;
+        border-color: #16a34a !important;
+        color: #ffffff !important;
+    }
+    .st-key-btn_green_approve button:hover,
+    div[data-testid="stFormSubmitButton"] button:hover {
+        background-color: #15803d !important;
+        border-color: #15803d !important;
+        color: #ffffff !important;
+    }
+
+    /* 红色按钮：删除此课程 & 确认永久删除 */
+    .st-key-btn_red_delete button,
+    .st-key-btn_red_confirm_delete button {
+        background-color: #dc2626 !important;
+        border-color: #dc2626 !important;
+        color: #ffffff !important;
+    }
+    .st-key-btn_red_delete button:hover,
+    .st-key-btn_red_confirm_delete button:hover {
+        background-color: #b91c1c !important;
+        border-color: #b91c1c !important;
+        color: #ffffff !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+
 
 # ==============================================================================
 # 1. GitHub 仓库持久化同步与静态站点构建工具
@@ -695,7 +731,9 @@ if page == "📋 课程审核与发布":
     top_c1, top_c2, top_c3 = st.columns([1.3, 1.3, 1.8])
     with top_c1:
         if is_staging:
-            if st.button("🚀 批准发布此课", type="primary", use_container_width=True, key=f"approve_one_{lesson_scope_key}"):
+            with st.container(key="btn_green_approve"):
+                approve_clicked = st.button("🚀 批准发布此课", use_container_width=True, key=f"approve_one_{lesson_scope_key}")
+            if approve_clicked:
                 with st.spinner("正在批准发布并同步网页产物..."):
                     lr.approve_lesson_files([cur_path], auto_yes=True)
                     lvl_name = cur_path.parent.parent.name
@@ -737,7 +775,9 @@ if page == "📋 课程审核与发布":
     with top_c3:
         if is_staging:
             if st.session_state.get(del_confirm_state_key) != cur_path.as_posix():
-                if st.button("🗑️ 删除此课程", use_container_width=True, key=f"req_del_{lesson_scope_key}"):
+                with st.container(key="btn_red_delete"):
+                    req_del_clicked = st.button("🗑️ 删除此课程", use_container_width=True, key=f"req_del_{lesson_scope_key}")
+                if req_del_clicked:
                     st.session_state[del_confirm_state_key] = cur_path.as_posix()
                     st.rerun()
             else:
@@ -749,7 +789,9 @@ if page == "📋 课程审核与发布":
             st.warning(f"⚠️ 确定要从待审区 `{cur_path.parent}/` 永久删除课程 **{lesson_data.get('id')}** 吗？此操作不可撤销。")
             dc1, dc2, _ = st.columns([1, 1, 2.5])
             with dc1:
-                if st.button("✅ 确认永久删除", type="primary", use_container_width=True, key=f"confirm_del_{lesson_scope_key}"):
+                with st.container(key="btn_red_confirm_delete"):
+                    confirm_del_clicked = st.button("✅ 确认永久删除", use_container_width=True, key=f"confirm_del_{lesson_scope_key}")
+                if confirm_del_clicked:
                     with st.spinner("正在删除课程并同步..."):
                         lvl_name = cur_path.parent.parent.name
                         lid_name = cur_path.parent.name
