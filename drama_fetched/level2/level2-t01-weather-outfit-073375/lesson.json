@@ -1,0 +1,250 @@
+{
+  "id": "level2-t01-weather-outfit-073375",
+  "level": "level2",
+  "hsk_level": "HSK 2-3",
+  "topic_no": 1,
+  "topic_slug": "weather-outfit",
+  "topic_title": {
+    "zh": "讨论天气与季节穿搭",
+    "en": "Weather & Seasonal Outfits"
+  },
+  "level_label": {
+    "zh": "Level 2：都市生活与情感初探 (HSK 2-3)",
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3)"
+  },
+  "drama": {
+    "platform": "youtube",
+    "title": {
+      "en": "With You",
+      "sv": "With You"
+    },
+    "title_zh": "最好的我们",
+    "episode": 1,
+    "timestamp": "123:50",
+    "end_timestamp": "124:07",
+    "youtube_video_id": "3Xg3Q3ACGis",
+    "youtube_start_sec": 7430,
+    "youtube_end_sec": 7447,
+    "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7430s",
+    "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
+    "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
+  },
+  "badge": {
+    "en": "HSK 2-3 · Topic #01 Weather & Seasonal Outfits",
+    "sv": "HSK 2-3 · Ämne #01 Weather & Seasonal Outfits"
+  },
+  "title": {
+    "en": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《最好的我们》)",
+    "sv": "#01 讨论天气与季节穿搭 · Weather & Seasonal Outfits (《最好的我们》)"
+  },
+  "subtitle": {
+    "en": "Level 2: Urban Life & Early Romance (HSK 2-3) · Real C-drama clip (123:50–124:07)",
+    "sv": "Nivå 2: Stadsliv & romantik (HSK 2-3) · Riktigt dramaklipp (123:50–124:07)"
+  },
+  "duration": {
+    "en": "17 sec clip",
+    "sv": "17 sek klipp"
+  },
+  "context": {
+    "en": "[Step 1 · Video Hook] Watch 《最好的我们》 EP01 (123:50–124:07) to see how native speakers handle “Weather & Seasonal Outfits”.",
+    "sv": "[Steg 1 · Video Hook] Titta på 《最好的我们》 avsnitt 01 (123:50–124:07) för att höra autentisk kinesiska kring “Weather & Seasonal Outfits”."
+  },
+  "culture_tip": {
+    "title": {
+      "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+      "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+    },
+    "body": {
+      "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+      "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+    }
+  },
+  "dialogue": [
+    {
+      "speaker": {
+        "en": "Lead A (123:50)",
+        "sv": "Lead A (123:50)"
+      },
+      "gender": "female",
+      "zh": "你是警察",
+      "pinyin": "nǐ shì jǐng chá",
+      "en": "You are police officer",
+      "sv": "Du är polis",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7430.37,
+      "end_sec": 7434.22
+    },
+    {
+      "speaker": {
+        "en": "Lead B (123:56)",
+        "sv": "Lead B (123:56)"
+      },
+      "gender": "male",
+      "zh": "你怎么能动手打人呢",
+      "pinyin": "nǐ zěn me néng dòng shǒu dǎ rén ne",
+      "en": "How could you hit someone?",
+      "sv": "Hur kunde du slå någon?",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7435.72,
+      "end_sec": 7436.72
+    },
+    {
+      "speaker": {
+        "en": "Lead A (123:57)",
+        "sv": "Lead A (123:57)"
+      },
+      "gender": "female",
+      "zh": "我爸忌日当天",
+      "pinyin": "wǒ bà jì rì dàng tiān",
+      "en": "On the day of my father’s death anniversary",
+      "sv": "På årsdagen av min fars död",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7436.72,
+      "end_sec": 7441.08
+    },
+    {
+      "speaker": {
+        "en": "Lead B (124:02)",
+        "sv": "Lead B (124:02)"
+      },
+      "gender": "male",
+      "zh": "那小子往我爸壁葬格上泼脏水",
+      "pinyin": "nà xiǎo zi wǎng wǒ bà bì zàng gé shàng pō zàng shuǐ",
+      "en": "That kid splashed filth all over my father’s niche in the columbarium wall.",
+      "sv": "Den där ungen stänkte ner min fars nisch i kolumbariemuren med smuts.",
+      "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
+      "start_sec": 7442.4,
+      "end_sec": 7447.13
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "动手",
+      "pos": "noun",
+      "pinyin": "dòng shǒu",
+      "en": "Hit someone",
+      "sv": "Slå någon",
+      "note": {
+        "en": "Key expression in《最好的我们》EP01: “但我很喜欢这样热闹的城市氛围”",
+        "sv": "Nyckeluttryck i《最好的我们》avs.01: “但我很喜欢这样热闹的城市氛围”"
+      }
+    },
+    {
+      "word": "忌日",
+      "pos": "noun",
+      "pinyin": "jì rì",
+      "en": "death anniversary",
+      "sv": "Årsdag av dödsfall",
+      "note": {
+        "en": "Key expression in《最好的我们》EP01: “但我很喜欢这样热闹的城市氛围”",
+        "sv": "Nyckeluttryck i《最好的我们》avs.01: “但我很喜欢这样热闹的城市氛围”"
+      }
+    },
+    {
+      "word": "警察",
+      "pos": "noun",
+      "pinyin": "jǐng chá",
+      "en": "Police officer",
+      "sv": "polis",
+      "note": {
+        "en": "Key expression in《最好的我们》EP01: “在交流中我发现了很多有意思的事情”",
+        "sv": "Nyckeluttryck i《最好的我们》avs.01: “在交流中我发现了很多有意思的事情”"
+      }
+    },
+    {
+      "word": "泼脏水",
+      "pos": "figurative expression",
+      "pinyin": "pō zàng shuǐ",
+      "en": "Throwing dirty water",
+      "sv": "Att kasta smutsigt vatten",
+      "note": {
+        "en": "",
+        "sv": ""
+      }
+    }
+  ],
+  "quiz": {
+    "question": {
+      "en": "In this《最好的我们》scene (Weather & Seasonal Outfits), what does the key expression “城市氛围” mean?",
+      "sv": "Vad betyder nyckeluttrycket “城市氛围” i den här scenen ur《最好的我们》(Weather & Seasonal Outfits)?"
+    },
+    "options": [
+      {
+        "en": "A. “城市氛围” (chéng shì fēn wéi) — senior female fellow disciple",
+        "sv": "A. “城市氛围” (chéng shì fēn wéi) — äldre kvinnlig kurskamrat"
+      },
+      {
+        "en": "B. “城市氛围” (chéng shì fēn wéi) — Urban ambience",
+        "sv": "B. “城市氛围” (chéng shì fēn wéi) — Urban atmosfär"
+      },
+      {
+        "en": "C. “城市氛围” (chéng shì fēn wéi) — play it safe to protect oneself",
+        "sv": "C. “城市氛围” (chéng shì fēn wéi) — hålla sig undan för att skydda sig själv"
+      }
+    ],
+    "correct_index": 1,
+    "explanation": {
+      "en": "Correct! “城市氛围” (chéng shì fēn wéi) means “Urban ambience” in this context.",
+      "sv": "Rätt! “城市氛围” (chéng shì fēn wéi) betyder “Urban atmosfär” i det här sammanhanget."
+    },
+    "retry_hint": {
+      "en": "Check the Key Expressions card for “城市氛围” and see how it fits the dialogue.",
+      "sv": "Kolla kortet Viktiga uttryck för “城市氛围” och hur det används i dialogen."
+    }
+  },
+  "_meta": {
+    "source_file": "drama_lessons_src/level2/level2-t01-weather-outfit-073375.json",
+    "fetched_level": "level2",
+    "pipeline": "video-first-5level-75topics"
+  },
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7430s",
+      "start_sec": 7430,
+      "end_sec": 7447
+    },
+    "step2_script_breakdown": {
+      "line_count": 4,
+      "key_vocab_count": 3
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Weather & Seasonal Outfits",
+        "sv": "🏮 Kulturanteckning · Weather & Seasonal Outfits"
+      },
+      "body": {
+        "en": "In Level 2: Urban Life & Early Romance (HSK 2-3) (讨论天气与季节穿搭): Notice conversational contractions, softeners, and sentence-final tone particles (啊/吧/呢/嘛)—in modern urban banter, they signal warmth, teasing, hesitation, or playful flirting.",
+        "sv": "I Nivå 2: Stadsliv & romantik (HSK 2-3) (讨论天气与季节穿搭): Lägg märke till vardagliga förkortningar, mjukgörare och tonpartiklar (啊/吧/呢/嘛) – i modern storstadsdialog visar de värme, skämtsamhet, tvekan eller flört."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Weather & Seasonal Outfits): You are chatting with a Chinese friend in a similar situation—adapt the key line from 123:50.",
+        "scenario_sv": "Situation 1 (Weather & Seasonal Outfits): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 123:50.",
+        "target_pattern": "城市氛围",
+        "sample_zh": "但我很喜欢这样热闹的城市氛围",
+        "sample_pinyin": "dàn wǒ hěn xǐ huān zhè yàng rè nào de chéng shì fēn wéi"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Weather & Seasonal Outfits): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Weather & Seasonal Outfits): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "交流",
+        "sample_zh": "这次的交流一定会成为我珍贵的回忆",
+        "sample_pinyin": "zhè cì de jiāo liú yí dìng huì chéng wéi wǒ zhēn guì de huí yì"
+      }
+    ]
+  },
+  "_approval": {
+    "status": "approved",
+    "approved": true,
+    "approved_at": "2026-12-14T09:03:39",
+    "approved_by": "lesson_reviewer.py",
+    "quality_ok": true,
+    "gemini_enhanced": false
+  }
+}
