@@ -18,8 +18,8 @@
   "drama": {
     "platform": "youtube",
     "title": {
-      "en": "兰香如故",
-      "sv": "兰香如故"
+      "en": "Against the current",
+      "sv": "Against the current"
     },
     "title_zh": "兰香如故",
     "episode": 1,
@@ -146,8 +146,8 @@
   ],
   "quiz": {
     "question": {
-      "en": "Cloze Fill-in (First Meetings & Self-Introduction): Choose the missing key expression to complete this line from《兰香如故》: “如今圣上要让____”",
-      "sv": "Lucktext (First Meetings & Self-Introduction): Välj rätt nyckeluttryck som saknas i repliken ur《兰香如故》: “如今圣上要让____”"
+      "en": "Cloze Fill-in (First Meetings & Self-Introduction): Choose the missing key expression to complete this line from《兰香如故》: “如今圣上要让____做昧心之举”",
+      "sv": "Lucktext (First Meetings & Self-Introduction): Välj rätt nyckeluttryck som saknas i repliken ur《兰香如故》: “如今圣上要让____做昧心之举”"
     },
     "options": [
       {
