@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797238992.970235,
-  "total_staged": 41,
+  "updated_at": 1797239019.2189596,
+  "total_staged": 40,
   "levels": [
     "level1",
     "level2",
@@ -724,27 +724,6 @@
       "quality_reasons": [],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level1/level1-t10-directions-28c0ae/lesson.json"
-    },
-    {
-      "id": "level2-t01-weather-outfit-073375",
-      "level": "level2",
-      "hsk_level": "HSK 2-3",
-      "topic_no": 1,
-      "topic_zh": "讨论天气与季节穿搭",
-      "topic_en": "Weather & Seasonal Outfits",
-      "drama_zh": "最好的我们",
-      "drama_en": "With You",
-      "episode": 1,
-      "timestamp": "123:50",
-      "end_timestamp": "124:07",
-      "youtube_video_id": "3Xg3Q3ACGis",
-      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7430s",
-      "approval_status": "pending_confirmation",
-      "approved": false,
-      "quality_ok": true,
-      "quality_reasons": [],
-      "gemini_enhanced": false,
-      "staging_path": "drama_staging/level2/level2-t01-weather-outfit-073375/lesson.json"
     },
     {
       "id": "level2-t01-weather-outfit-52f855",
