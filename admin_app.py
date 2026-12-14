@@ -14,7 +14,9 @@ Streamlit 后台管理系统入口 (`admin_app.py`)
 from __future__ import annotations
 
 import base64
+import contextlib
 import hashlib
+import io
 import json
 import os
 import re
@@ -229,49 +231,48 @@ def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
     return logs
 
 
-def _resolve_index_file_path() -> Path:
-    """定位剧集索引文件路径；若 lesson_generator 未暴露具体文件名，则回退到 drama_cache/drama_index.json。"""
-    for attr_name in (
-        "DRAMA_INDEX_PATH",
-        "INDEX_PATH",
-        "DRAMA_INDEX_FILE",
+def _index_related_cache_paths() -> list[Path]:
+    """仅返回与剧集索引直接相关的核心缓存文件路径（绝不扫全目录，避免触发大量无关 commit）。"""
+    cache_root = Path(getattr(lg, "CACHE_ROOT", "drama_cache"))
+    paths: list[Path] = []
+    for attr_name, fallback_name in (
+        ("DRAMA_INDEX_PATH", "drama_index.json"),
+        ("DRAMA_CATALOG_INDEX_PATH", "drama_catalog_index.json"),
+        ("DRAMA_BLACKLIST_PATH", "drama_blacklist.json"),
+        ("BAD_VIDEOS_PATH", "bad_videos.json"),
     ):
         val = getattr(lg, attr_name, None)
-        if val:
-            return Path(val)
-    cache_root = Path(getattr(lg, "CACHE_ROOT", "drama_cache"))
-    return cache_root / "drama_index.json"
+        p = Path(val) if val else (cache_root / fallback_name)
+        if p not in paths:
+            paths.append(p)
+    return paths
 
 
-def ensure_and_sync_index_cache(action_label: str = "sync drama index cache") -> list[str]:
-    """
-    确保索引缓存文件存在并同步到 GitHub：
-    - 优先同步真实存在的索引文件；
-    - 若目标索引文件尚未生成，则尝试用 lg.load_drama_index() 或默认结构新建后同步，避免静默漏传。
-    """
-    target_path = _resolve_index_file_path()
-    candidates: list[Path] = []
-    cache_root = Path(getattr(lg, "CACHE_ROOT", "drama_cache"))
+def _snapshot_files_sha256(paths: list[Path]) -> dict[str, str]:
+    snap: dict[str, str] = {}
+    for p in paths:
+        if p.exists() and p.is_file():
+            try:
+                snap[p.as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+            except Exception:
+                pass
+    return snap
 
-    if cache_root.exists() and cache_root.is_dir():
-        for jf in sorted(cache_root.glob("*.json")):
-            if jf.is_file():
-                candidates.append(jf)
 
-    if not target_path.exists():
-        try:
-            idx_data = lg.load_drama_index() if hasattr(lg, "load_drama_index") else {}
-        except Exception:
-            idx_data = {}
-        if not isinstance(idx_data, dict):
-            idx_data = {"dramas": idx_data if isinstance(idx_data, list) else []}
-        target_path.parent.mkdir(parents=True, exist_ok=True)
-        target_path.write_text(json.dumps(idx_data, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    if target_path not in candidates:
-        candidates.insert(0, target_path)
-
-    return sync_paths_to_github(candidates, action_label)
+def sync_changed_index_caches(before_hashes: dict[str, str], action_label: str) -> list[str]:
+    """仅将内容确实发生新增或修改的索引/黑名单文件同步到 GitHub，防止冗余 commit 导致 Streamlit Cloud 反复重启。"""
+    changed: list[Path] = []
+    for p in _index_related_cache_paths():
+        if p.exists() and p.is_file():
+            try:
+                cur_h = hashlib.sha256(p.read_bytes()).hexdigest()
+            except Exception:
+                continue
+            if before_hashes.get(p.as_posix()) != cur_h:
+                changed.append(p)
+    if not changed:
+        return []
+    return sync_paths_to_github(changed, action_label)
 
 
 def _compute_fetched_snapshot() -> dict[str, dict[str, str]]:
@@ -1548,19 +1549,48 @@ elif page == "🎥 剧集索引与生成":
         a1, a2 = st.columns([2.5, 1.5])
         url_input = a1.text_input("YouTube 视频链接或 Video ID", placeholder="例如：https://www.youtube.com/watch?v=o1hBPlxyCtE")
         zh_hint_input = a2.text_input("可选：指定中文剧名", placeholder="例如：晴天遇暴雨")
+        def _extract_drama_map(store_obj: Any) -> dict[str, dict[str, Any]]:
+            if not isinstance(store_obj, dict):
+                return {}
+            # 兼容 {"dramas": {...}}、{"videos": {...}}、{"items": {...}} 或直接 {video_id: {...}}
+            for container_key in ("dramas", "videos", "items", "entries", "records"):
+                sub = store_obj.get(container_key)
+                if isinstance(sub, dict):
+                    return {str(k): v for k, v in sub.items() if isinstance(v, dict)}
+                if isinstance(sub, list):
+                    out: dict[str, dict[str, Any]] = {}
+                    for it in sub:
+                        if isinstance(it, dict):
+                            vid_k = str(it.get("video_id") or it.get("id") or "")
+                            if vid_k:
+                                out[vid_k] = it
+                    return out
+            return {
+                str(k): v
+                for k, v in store_obj.items()
+                if isinstance(v, dict) and any(fld in v for fld in ("drama_zh", "title_zh", "zh_segments", "video_id", "youtube_url"))
+            }
+
         if st.button("抓取字幕并加入剧集索引库", type="primary"):
             if not url_input.strip():
                 st.error("请先输入 YouTube 链接或 Video ID。")
             else:
+                before_hashes = _snapshot_files_sha256(_index_related_cache_paths())
+                stdout_buf = io.StringIO()
                 with st.spinner("正在抓取元数据与中文字幕并分析可建话题..."):
-                    rec = lg.index_single_drama_by_url(url_input.strip(), drama_zh_hint=zh_hint_input.strip())
+                    with contextlib.redirect_stdout(stdout_buf):
+                        rec = lg.index_single_drama_by_url(url_input.strip(), drama_zh_hint=zh_hint_input.strip())
+                raw_log = stdout_buf.getvalue().strip()
                 if rec:
-                    logs = ensure_and_sync_index_cache(f"index drama {rec.get('video_id')}")
+                    logs = sync_changed_index_caches(before_hashes, f"index drama {rec.get('video_id')}")
                     st.success(f"成功索引《{rec.get('drama_zh')}》EP{rec.get('episode', 1)}（共 {len(rec.get('zh_segments') or [])} 条字幕）")
                     for lg_line in logs:
                         st.caption(lg_line)
                 else:
                     st.error("未能成功抓取字幕或该视频已被过滤，请检查链接或 Cookie 配置。")
+                if raw_log:
+                    with st.expander("查看本次抓取过程日志", expanded=not bool(rec)):
+                        st.code(raw_log, language="text")
 
         st.divider()
         st.subheader("方式 B：按关键词自动搜索并新增索引")
@@ -1568,52 +1598,44 @@ elif page == "🎥 剧集索引与生成":
         seed_q = s1.text_input("搜索关键词（留空使用大纲默认种子词）", placeholder="例如：现代都市爱情剧 第1集 FULL")
         add_cnt = s2.number_input("新增剧集数量", min_value=1, max_value=10, value=2)
         if st.button("开始自动搜索并索引"):
-            # 记录检索前的索引库快照，以便精确对比本次新加入了哪些剧集（兼容不同返回类型）
-            before_store = lg.load_drama_index()
-            before_items = before_store.get("dramas") if isinstance(before_store, dict) and isinstance(before_store.get("dramas"), dict) else (before_store if isinstance(before_store, dict) else {})
-            before_keys = set(before_items.keys())
+            before_hashes = _snapshot_files_sha256(_index_related_cache_paths())
+            before_map = _extract_drama_map(lg.load_drama_index())
+            before_keys = set(before_map.keys())
 
+            stdout_buf = io.StringIO()
             with st.spinner("正在检索 YouTube 官方频道剧集并抓取字幕..."):
-                res = lg.search_and_index_dramas(
-                    target_new_count=int(add_cnt),
-                    custom_seed=seed_q.strip(),
-                    interactive_pick=False,
-                )
+                with contextlib.redirect_stdout(stdout_buf):
+                    res = lg.search_and_index_dramas(
+                        target_new_count=int(add_cnt),
+                        custom_seed=seed_q.strip(),
+                        interactive_pick=False,
+                    )
+            raw_log = stdout_buf.getvalue().strip()
 
-            after_store = lg.load_drama_index()
-            after_items = after_store.get("dramas") if isinstance(after_store, dict) and isinstance(after_store.get("dramas"), dict) else (after_store if isinstance(after_store, dict) else {})
-
+            after_map = _extract_drama_map(lg.load_drama_index())
             newly_added_records: list[dict[str, Any]] = []
-            # 1. 优先通过前后 drama_index.json 快照差集获取完整记录
-            for k, v in after_items.items():
-                if k not in before_keys and isinstance(v, dict):
+
+            # 1. 严格通过前后真实剧集字典差集获取本次新增记录
+            for k, v in after_map.items():
+                if k not in before_keys:
                     rec_copy = dict(v)
                     rec_copy.setdefault("video_id", k)
                     newly_added_records.append(rec_copy)
 
-            # 2. 若返回对象本身包含新增字典列表而快照键未变化，则补充解析返回值
+            # 2. 若差集为空，仅当返回值本身明确包含剧集字典/新 ID 时才纳入
             if not newly_added_records and isinstance(res, (list, tuple)):
                 for item in res:
-                    if isinstance(item, dict):
+                    if isinstance(item, dict) and any(fld in item for fld in ("drama_zh", "title_zh", "zh_segments", "video_id")):
                         newly_added_records.append(item)
-                    elif isinstance(item, str) and item in after_items and isinstance(after_items[item], dict):
-                        rec_copy = dict(after_items[item])
+                    elif isinstance(item, str) and item in after_map and item not in before_keys:
+                        rec_copy = dict(after_map[item])
                         rec_copy.setdefault("video_id", item)
                         newly_added_records.append(rec_copy)
-            elif not newly_added_records and isinstance(res, dict):
-                for k, v in res.items():
-                    if isinstance(v, dict):
-                        rec_copy = dict(v)
-                        rec_copy.setdefault("video_id", k)
-                        newly_added_records.append(rec_copy)
 
-            added_count = len(newly_added_records) if newly_added_records else (
-                len(res) if isinstance(res, (list, tuple, set, dict)) else int(res or 0)
-            )
-            logs = ensure_and_sync_index_cache("batch index dramas")
+            logs = sync_changed_index_caches(before_hashes, f"batch index {len(newly_added_records)} dramas")
 
             if newly_added_records:
-                st.success(f"检索完成，本次新增索引 **{len(newly_added_records)}** 部剧集，明细如下：")
+                st.success(f"检索完成，本次真实新增索引 **{len(newly_added_records)}** 部剧集，明细如下：")
                 detail_rows = []
                 for idx_r, rec in enumerate(newly_added_records, start=1):
                     vid = str(rec.get("video_id") or rec.get("id") or "")
@@ -1641,13 +1663,14 @@ elif page == "🎥 剧集索引与生成":
                         "链接": st.column_config.LinkColumn("YouTube 链接", display_text="打开原片"),
                     },
                 )
-            elif added_count > 0:
-                st.success(f"检索完成，本次新增索引 **{added_count}** 部剧集（请切换至右侧「从已索引剧集生成微课草稿」查看最新剧集）。")
             else:
-                st.warning("检索完成，未发现符合条件且带有可用中文字幕的新剧集（可能均已存在或被过滤）。")
+                st.warning("检索完成，本次未新增任何符合条件且带有可用中文字幕的剧集（可能均已存在或被过滤）。")
 
             for lg_line in logs:
                 st.caption(lg_line)
+            if raw_log:
+                with st.expander("查看本次搜索与抓字幕完整日志", expanded=True):
+                    st.code(raw_log, language="text")
 
     with tab_gen:
         store = lg.load_drama_index()
@@ -1771,8 +1794,7 @@ elif page == "📚 词库与缓存状态":
         lg.CUSTOM_NOUNS_PATH,
         lg.AUTO_TRANSLATED_CACHE_PATH,
         lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
-        _resolve_index_file_path(),
-        lg.CACHE_ROOT / "drama_catalog_index.json",
+        *_index_related_cache_paths(),
         SITE_SYNC_STATE_PATH,
     ]
     rows = []
