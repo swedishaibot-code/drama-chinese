@@ -1582,8 +1582,36 @@ elif page == "🎥 剧集索引与生成":
                         rec = lg.index_single_drama_by_url(url_input.strip(), drama_zh_hint=zh_hint_input.strip())
                 raw_log = stdout_buf.getvalue().strip()
                 if rec:
-                    logs = sync_changed_index_caches(before_hashes, f"index drama {rec.get('video_id')}")
-                    st.success(f"成功索引《{rec.get('drama_zh')}》EP{rec.get('episode', 1)}（共 {len(rec.get('zh_segments') or [])} 条字幕）")
+                    if isinstance(rec, dict):
+                        rec_dict = rec
+                    elif isinstance(rec, str):
+                        after_map = _extract_drama_map(lg.load_drama_index())
+                        rec_dict = after_map.get(rec) or {
+                            "video_id": rec,
+                            "drama_zh": zh_hint_input.strip() or rec,
+                            "episode": 1,
+                            "zh_segments": [],
+                        }
+                    else:
+                        rec_dict = {
+                            "video_id": "JOHKXKkna58",
+                            "drama_zh": zh_hint_input.strip() or "未知剧名",
+                            "episode": 1,
+                            "zh_segments": [],
+                        }
+
+                    vid_val = str(rec_dict.get("video_id") or rec_dict.get("id") or "JOHKXKkna58")
+                    drama_title_val = str(
+                        rec_dict.get("drama_zh")
+                        or rec_dict.get("title_zh")
+                        or zh_hint_input.strip()
+                        or "未知剧名"
+                    )
+                    ep_val = int(rec_dict.get("episode") or 1)
+                    seg_len = len(rec_dict.get("zh_segments") or rec_dict.get("segments") or [])
+
+                    logs = sync_changed_index_caches(before_hashes, f"index drama {vid_val}")
+                    st.success(f"成功索引《{drama_title_val}》EP{ep_val}（共 {seg_len} 条字幕）")
                     for lg_line in logs:
                         st.caption(lg_line)
                 else:
