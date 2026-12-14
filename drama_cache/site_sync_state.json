@@ -1,6 +1,6 @@
 {
-  "last_built_at": "2026-12-14 15:16:34 UTC",
-  "count": 4,
+  "last_built_at": "2026-12-14 16:15:41 UTC",
+  "count": 5,
   "lessons": {
     "level1-t01-intro-3c007d": {
       "hash": "f077ea13025fa897",
@@ -21,6 +21,11 @@
       "hash": "6fdc56de9b2cd23f",
       "label": "level2-t03-hobbies-weekend-cc7bc4《最好的我们》EP01",
       "path": "drama_fetched/level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
+    },
+    "level4-t01": {
+      "hash": "f66b8ecf7e6e86b2",
+      "label": "level4-t01《兰香如故》EP01",
+      "path": "drama_fetched/level4/level4-t01/lesson.json"
     }
   }
 }
