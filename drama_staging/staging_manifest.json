@@ -1,13 +1,12 @@
 {
-  "updated_at": 1797359768.8677545,
-  "total_staged": 42,
+  "updated_at": 1797366257.3861756,
+  "total_staged": 41,
   "levels": [
     "level1",
     "level2",
     "level3",
     "level4",
-    "level5",
-    "_staging"
+    "level5"
   ],
   "items": [
     {
@@ -328,27 +327,6 @@
       "quality_reasons": [],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level1/level1-t03-thanks-sorry-d26c45/lesson.json"
-    },
-    {
-      "id": "level1-t04",
-      "level": "level1",
-      "hsk_level": "HSK 1",
-      "topic_no": 4,
-      "topic_zh": "基础情绪表达",
-      "topic_en": "Expressing Basic Emotions",
-      "drama_zh": "盛夏予你",
-      "drama_en": "Seventeen, Once More",
-      "episode": 1,
-      "timestamp": "75:56",
-      "end_timestamp": "76:13",
-      "youtube_video_id": "uUTyf_95alk",
-      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=4556s",
-      "approval_status": "pending_confirmation",
-      "approved": false,
-      "quality_ok": true,
-      "quality_reasons": [],
-      "gemini_enhanced": false,
-      "staging_path": "drama_staging/level1/level1-t04/lesson.json"
     },
     {
       "id": "level1-t04-basic-emotions-20e529",
