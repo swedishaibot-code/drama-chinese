@@ -1832,18 +1832,31 @@ elif page == "🎥 剧集索引与生成":
 
         rem_tasks = list(prog.get("remaining_tasks") or prog.get("remaining") or selected_drama.get("remaining_tasks") or [])
 
-        # 剧集 YouTube 链接展示 + 修改剧集名字并持久化回写索引库与 GitHub
+        # 剧集 YouTube 原片按钮 + 修改剧集名字（支持中文与英文剧名）并持久化回写索引库与 GitHub
         vid_for_link = str(selected_drama.get("video_id") or selected_drama.get("id") or "").strip()
         yt_link_val = str(selected_drama.get("youtube_url") or "").strip()
         if not yt_link_val and vid_for_link:
             yt_link_val = f"https://www.youtube.com/watch?v={vid_for_link}"
 
+        def _extract_drama_en(rec: dict[str, Any]) -> str:
+            for k in ("drama_en", "title_en", "english_title"):
+                v = rec.get(k)
+                if isinstance(v, str) and v.strip():
+                    return v.strip()
+            t_obj = rec.get("title")
+            if isinstance(t_obj, dict):
+                v = t_obj.get("en")
+                if isinstance(v, str) and v.strip():
+                    return v.strip()
+            return ""
+
         cur_drama_zh = str(
             selected_drama.get("drama_zh")
             or selected_drama.get("title_zh")
-            or selected_drama.get("title")
+            or (selected_drama.get("title") if isinstance(selected_drama.get("title"), str) else "")
             or ""
         ).strip()
+        cur_drama_en = _extract_drama_en(selected_drama)
         cur_ep_val = int(selected_drama.get("episode") or 1)
 
         info_c1, info_c2 = st.columns([2.4, 1.2])
@@ -1853,87 +1866,92 @@ elif page == "🎥 剧集索引与生成":
                 f"暂存待审 **{stg_cnt}** 节 | "
                 f"剩余可建话题 **{len(rem_tasks)}** 个"
             )
+            if cur_drama_en:
+                st.caption(f"当前英文剧名：{cur_drama_en}")
         with info_c2:
             if yt_link_val:
                 st.link_button("▶️ 打开 YouTube 原片", yt_link_val, width="stretch")
-            else:
-                st.caption("暂无可用 YouTube 链接")
 
-        if yt_link_val:
-            st.caption(f"YouTube 链接：`{yt_link_val}`")
+        def _apply_drama_names_to_node(node: dict[str, Any], clean_zh: str, clean_en: str) -> None:
+            node["drama_zh"] = clean_zh
+            if "title_zh" in node:
+                node["title_zh"] = clean_zh
+            if clean_en:
+                node["drama_en"] = clean_en
+                if "title_en" in node:
+                    node["title_en"] = clean_en
+                if isinstance(node.get("title"), dict):
+                    node["title"]["en"] = clean_en
+                    if not node["title"].get("sv"):
+                        node["title"]["sv"] = clean_en
+            else:
+                node.pop("drama_en", None)
+                node.pop("title_en", None)
+                if isinstance(node.get("title"), dict):
+                    node["title"]["en"] = ""
 
         def _persist_renamed_drama_title(
             drama_rec: dict[str, Any],
             new_title_zh: str,
+            new_title_en: str = "",
         ) -> tuple[bool, str, list[Path]]:
-            """更新已索引剧集的中文剧名并持久化到索引缓存文件；若 lg 提供保存/重命名函数则优先调用。"""
+            """更新已索引剧集的中英文剧名并持久化到索引缓存文件。"""
             clean_zh = lr.to_simplified_chinese(new_title_zh.strip()) if hasattr(lr, "to_simplified_chinese") else new_title_zh.strip()
+            clean_en = new_title_en.strip()
             if not clean_zh:
-                return False, "剧名不能为空", []
+                return False, "中文剧名不能为空", []
 
             vid = str(drama_rec.get("video_id") or drama_rec.get("id") or "").strip()
             old_zh = str(drama_rec.get("drama_zh") or drama_rec.get("title_zh") or "").strip()
             ep = int(drama_rec.get("episode") or 0)
+            disp_name = f"《{clean_zh}》" + (f" ({clean_en})" if clean_en else "")
 
-            for fn_name in ("rename_indexed_drama", "update_drama_title", "save_drama_index"):
-                fn = getattr(lg, fn_name, None)
-                if callable(fn):
-                    try:
-                        if fn_name == "save_drama_index":
-                            idx_obj = lg.load_drama_index()
-                            updated_any = False
+            save_fn = getattr(lg, "save_drama_index", None)
+            if callable(save_fn):
+                try:
+                    idx_obj = lg.load_drama_index()
+                    updated_any = False
 
-                            def _patch_map(m: Any) -> bool:
-                                nonlocal updated_any
-                                if not isinstance(m, dict):
-                                    return False
-                                hit = False
-                                if vid and vid in m and isinstance(m[vid], dict):
-                                    m[vid]["drama_zh"] = clean_zh
-                                    m[vid]["title_zh"] = clean_zh
+                    def _patch_map(m: Any) -> bool:
+                        nonlocal updated_any
+                        if not isinstance(m, dict):
+                            return False
+                        hit = False
+                        if vid and vid in m and isinstance(m[vid], dict):
+                            _apply_drama_names_to_node(m[vid], clean_zh, clean_en)
+                            hit = True
+                        for k, v in m.items():
+                            if isinstance(v, dict):
+                                v_vid = str(v.get("video_id") or v.get("id") or k).strip()
+                                v_zh = str(v.get("drama_zh") or v.get("title_zh") or "").strip()
+                                v_ep = int(v.get("episode") or 0)
+                                if (vid and v_vid == vid) or (not vid and old_zh and v_zh == old_zh and (ep <= 0 or v_ep <= 0 or v_ep == ep)):
+                                    _apply_drama_names_to_node(v, clean_zh, clean_en)
                                     hit = True
-                                for k, v in m.items():
-                                    if isinstance(v, dict):
-                                        v_vid = str(v.get("video_id") or v.get("id") or k).strip()
-                                        v_zh = str(v.get("drama_zh") or v.get("title_zh") or "").strip()
-                                        v_ep = int(v.get("episode") or 0)
-                                        if (vid and v_vid == vid) or (not vid and old_zh and v_zh == old_zh and (ep <= 0 or v_ep <= 0 or v_ep == ep)):
-                                            v["drama_zh"] = clean_zh
-                                            v["title_zh"] = clean_zh
-                                            hit = True
-                                if hit:
-                                    updated_any = True
-                                return hit
+                        if hit:
+                            updated_any = True
+                        return hit
 
-                            if isinstance(idx_obj, dict):
-                                _patch_map(idx_obj)
-                                for ck in ("dramas", "videos", "items", "entries", "records"):
-                                    if isinstance(idx_obj.get(ck), dict):
-                                        _patch_map(idx_obj[ck])
-                                    elif isinstance(idx_obj.get(ck), list):
-                                        for item in idx_obj[ck]:
-                                            if isinstance(item, dict):
-                                                iv = str(item.get("video_id") or item.get("id") or "").strip()
-                                                iz = str(item.get("drama_zh") or item.get("title_zh") or "").strip()
-                                                if (vid and iv == vid) or (not vid and old_zh and iz == old_zh):
-                                                    item["drama_zh"] = clean_zh
-                                                    item["title_zh"] = clean_zh
-                                                    updated_any = True
-                            if updated_any:
-                                fn(idx_obj)
-                                drama_rec["drama_zh"] = clean_zh
-                                drama_rec["title_zh"] = clean_zh
-                                return True, f"已将剧名更新为《{clean_zh}》", _index_related_cache_paths()
-                        else:
-                            res = fn(vid or old_zh, clean_zh)
-                            if res is not False:
-                                drama_rec["drama_zh"] = clean_zh
-                                drama_rec["title_zh"] = clean_zh
-                                return True, f"已将剧名更新为《{clean_zh}》", _index_related_cache_paths()
-                    except Exception:
-                        pass
+                    if isinstance(idx_obj, dict):
+                        _patch_map(idx_obj)
+                        for ck in ("dramas", "videos", "items", "entries", "records"):
+                            if isinstance(idx_obj.get(ck), dict):
+                                _patch_map(idx_obj[ck])
+                            elif isinstance(idx_obj.get(ck), list):
+                                for item in idx_obj[ck]:
+                                    if isinstance(item, dict):
+                                        iv = str(item.get("video_id") or item.get("id") or "").strip()
+                                        iz = str(item.get("drama_zh") or item.get("title_zh") or "").strip()
+                                        if (vid and iv == vid) or (not vid and old_zh and iz == old_zh):
+                                            _apply_drama_names_to_node(item, clean_zh, clean_en)
+                                            updated_any = True
+                    if updated_any:
+                        save_fn(idx_obj)
+                        _apply_drama_names_to_node(drama_rec, clean_zh, clean_en)
+                        return True, f"已将剧名更新为 {disp_name}", _index_related_cache_paths()
+                except Exception:
+                    pass
 
-            # 直接读写索引缓存 JSON 文件兜底
             patched_files: list[Path] = []
             for cp in _index_related_cache_paths():
                 if not cp.exists() or not cp.is_file():
@@ -1958,9 +1976,7 @@ elif page == "🎥 剧集索引与生成":
                             matched = True
                         if matched:
                             if "drama_zh" in node or "title_zh" in node or "video_id" in node or "zh_segments" in node:
-                                node["drama_zh"] = clean_zh
-                                if "title_zh" in node:
-                                    node["title_zh"] = clean_zh
+                                _apply_drama_names_to_node(node, clean_zh, clean_en)
                                 changed_here = True
                         for v in node.values():
                             _walk_patch(v)
@@ -1973,31 +1989,42 @@ elif page == "🎥 剧集索引与生成":
                     cp.write_text(json.dumps(raw_data, ensure_ascii=False, indent=2), encoding="utf-8")
                     patched_files.append(cp)
 
-            drama_rec["drama_zh"] = clean_zh
-            drama_rec["title_zh"] = clean_zh
+            _apply_drama_names_to_node(drama_rec, clean_zh, clean_en)
             if patched_files:
-                return True, f"已将剧名更新为《{clean_zh}》", patched_files
-            return True, f"已更新当前会话剧名为《{clean_zh}》（未在缓存文件中找到独立剧集条目，已同步当前选择）", _index_related_cache_paths()
+                return True, f"已将剧名更新为 {disp_name}", patched_files
+            return True, f"已更新当前会话剧名为 {disp_name}（未在缓存文件中找到独立剧集条目，已同步当前选择）", _index_related_cache_paths()
 
-        with st.expander("✏️ 修改当前剧集名字", expanded=False):
-            rename_key = f"rename_drama_input_{vid_for_link or d_idx}_{cur_ep_val}"
-            if rename_key not in st.session_state:
-                st.session_state[rename_key] = cur_drama_zh
-            rn_c1, rn_c2 = st.columns([2.6, 1.1])
-            new_drama_name_input = rn_c1.text_input(
-                "新中文剧名",
-                key=rename_key,
-                placeholder="输入修改后的剧集名称",
+        with st.expander("✏️ 修改当前剧集名字（中文 / 英文）", expanded=False):
+            rename_zh_key = f"rename_drama_zh_input_{vid_for_link or d_idx}_{cur_ep_val}"
+            rename_en_key = f"rename_drama_en_input_{vid_for_link or d_idx}_{cur_ep_val}"
+            if rename_zh_key not in st.session_state:
+                st.session_state[rename_zh_key] = cur_drama_zh
+            if rename_en_key not in st.session_state:
+                st.session_state[rename_en_key] = cur_drama_en
+            rn_c1, rn_c2, rn_c3 = st.columns([1.6, 1.6, 1.0])
+            new_drama_zh_input = rn_c1.text_input(
+                "中文剧名",
+                key=rename_zh_key,
+                placeholder="输入修改后的中文剧名",
             )
-            with rn_c2:
+            new_drama_en_input = rn_c2.text_input(
+                "英文剧名（可选，生成微课时优先沿用）",
+                key=rename_en_key,
+                placeholder="例如：Rainstorm on a Sunny Day",
+            )
+            with rn_c3:
                 st.markdown("<div style='height: 1.75rem;'></div>", unsafe_allow_html=True)
-                if st.button("💾 保存新剧名", type="primary", width="stretch", key=f"save_rename_btn_{vid_for_link or d_idx}"):
+                if st.button("💾 保存剧名", type="primary", width="stretch", key=f"save_rename_btn_{vid_for_link or d_idx}"):
                     before_rn_hashes = _snapshot_files_sha256(_index_related_cache_paths())
-                    ok_rn, msg_rn, touch_paths = _persist_renamed_drama_title(selected_drama, new_drama_name_input)
+                    ok_rn, msg_rn, touch_paths = _persist_renamed_drama_title(
+                        selected_drama,
+                        new_drama_zh_input,
+                        new_drama_en_input,
+                    )
                     if ok_rn:
-                        logs_rn = sync_changed_index_caches(before_rn_hashes, f"rename drama {vid_for_link or new_drama_name_input.strip()}")
+                        logs_rn = sync_changed_index_caches(before_rn_hashes, f"rename drama {vid_for_link or new_drama_zh_input.strip()}")
                         if not logs_rn and touch_paths:
-                            logs_rn = sync_paths_to_github(touch_paths, f"rename drama {vid_for_link or new_drama_name_input.strip()}")
+                            logs_rn = sync_paths_to_github(touch_paths, f"rename drama {vid_for_link or new_drama_zh_input.strip()}")
                         st.session_state["last_build_logs"] = logs_rn
                         st.session_state["tab_gen_notice"] = msg_rn
                         st.rerun()
