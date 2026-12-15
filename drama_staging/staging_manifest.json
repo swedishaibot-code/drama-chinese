@@ -1,12 +1,13 @@
 {
-  "updated_at": 1797288246.3674812,
-  "total_staged": 39,
+  "updated_at": 1797359101.4557102,
+  "total_staged": 40,
   "levels": [
     "level1",
     "level2",
     "level3",
     "level4",
-    "level5"
+    "level5",
+    "_staging"
   ],
   "items": [
     {
@@ -579,6 +580,27 @@
       "quality_reasons": [],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level1/level1-t06-milk-tea-coffee-aae987/lesson.json"
+    },
+    {
+      "id": "level1-t07-yes-no-2d2666",
+      "level": "level1",
+      "hsk_level": "HSK 1",
+      "topic_no": 7,
+      "topic_zh": "确认与否定",
+      "topic_en": "Confirming & Denying",
+      "drama_zh": "温情大院",
+      "drama_en": "温情大院",
+      "episode": 1,
+      "timestamp": "15:00",
+      "end_timestamp": "15:15",
+      "youtube_video_id": "gGyWe1dY2bo",
+      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=900s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t07-yes-no-2d2666/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-3a0e54",
