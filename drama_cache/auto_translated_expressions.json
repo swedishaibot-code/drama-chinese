@@ -2343,5 +2343,15 @@
     "en": "Shy",
     "sv": "blyg",
     "pos": "noun"
+  },
+  "舍得": {
+    "en": "Sacrifice and Gain",
+    "sv": "Att kunna ge och ta",
+    "pos": "noun"
+  },
+  "改变": {
+    "en": "Change",
+    "sv": "Förändring",
+    "pos": "noun"
   }
 }
