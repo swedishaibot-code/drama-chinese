@@ -2333,5 +2333,15 @@
     "en": "Chu'er is older",
     "sv": "Chu'er Da",
     "pos": "noun"
+  },
+  "法律": {
+    "en": "Law",
+    "sv": "lagstiftning",
+    "pos": "noun"
+  },
+  "脸皮薄": {
+    "en": "Shy",
+    "sv": "blyg",
+    "pos": "noun"
   }
 }
