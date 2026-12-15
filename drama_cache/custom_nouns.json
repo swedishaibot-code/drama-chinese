@@ -5,6 +5,12 @@
     "pinyin": "",
     "category": "古装宗族"
   },
+  "世惟": {
+    "en": "Shi Wei",
+    "sv": "Shi Wei",
+    "pinyin": "shì wéi",
+    "category": "drama:两京十五日"
+  },
   "丹炉": {
     "en": "alchemy furnace",
     "sv": "alkemiugn",
@@ -22,6 +28,12 @@
     "sv": "akademi / skola",
     "pinyin": "",
     "category": "古装文化"
+  },
+  "于礼貌": {
+    "en": "Yu Limiao",
+    "sv": "Yu Limiao",
+    "pinyin": "yú lǐ mào",
+    "category": "drama:四十而已"
   },
   "人情世故": {
     "en": "social etiquette and worldly wisdom",
@@ -143,6 +155,12 @@
     "pinyin": "",
     "category": "古装军事"
   },
+  "冲著": {
+    "en": "Just for the sake of",
+    "sv": "med sikte på",
+    "pinyin": "chōng zhù",
+    "category": "drama:四十而已"
+  },
   "冷宫": {
     "en": "cold palace",
     "sv": "det kalla palatset",
@@ -178,6 +196,12 @@
     "sv": "rättrådig och omutlig",
     "pinyin": "",
     "category": "文言成语"
+  },
+  "初儿": {
+    "en": "Chu'er",
+    "sv": "Chu'er",
+    "pinyin": "chū ér",
+    "category": "drama:两京十五日"
   },
   "刺客": {
     "en": "assassin",
@@ -245,6 +269,12 @@
     "pinyin": "",
     "category": "现代职场"
   },
+  "同学": {
+    "en": "classmate",
+    "sv": "klasskamrat",
+    "pinyin": "tóng xué",
+    "category": "drama:四十而已"
+  },
   "品牌": {
     "en": "brand",
     "sv": "varumärke",
@@ -287,6 +317,12 @@
     "pinyin": "",
     "category": "古装建筑"
   },
+  "堪设": {
+    "en": "Site Planning",
+    "sv": "Planering och utformning",
+    "pinyin": "kān shè",
+    "category": "drama:两京十五日"
+  },
   "墨宝": {
     "en": "calligraphy or painting by a master",
     "sv": "mästerlig kalligrafi",
@@ -305,11 +341,23 @@
     "pinyin": "",
     "category": "现代生活"
   },
+  "大哥": {
+    "en": "Big Brother",
+    "sv": "Storebrorssamhälle",
+    "pinyin": "dà gē",
+    "category": "drama:温情大院"
+  },
   "大牢": {
     "en": "imperial prison / dungeon",
     "sv": "fängelsehåla",
     "pinyin": "",
     "category": "古装探案"
+  },
+  "大陆": {
+    "en": "Mainland",
+    "sv": "fastlandet",
+    "pinyin": "dà lù",
+    "category": "drama:四十而已"
   },
   "天命": {
     "en": "destiny / Mandate of Heaven",
@@ -377,6 +425,12 @@
     "pinyin": "",
     "category": "现代情感"
   },
+  "安神汤": {
+    "en": "Calm-the-Mind Decoction",
+    "sv": "Anshentang",
+    "pinyin": "ān shén tāng",
+    "category": "drama:两京十五日"
+  },
   "宗门": {
     "en": "sect / martial or cultivation clan",
     "sv": "klan / skola",
@@ -430,6 +484,12 @@
     "sv": "lösenord / kod",
     "pinyin": "",
     "category": "现代生活"
+  },
+  "小学": {
+    "en": "Elementary School",
+    "sv": "Grundskola",
+    "pinyin": "xiǎo xué",
+    "category": "drama:盛夏予你"
   },
   "尘缘": {
     "en": "worldly ties / mortal attachment",
@@ -605,6 +665,12 @@
     "pinyin": "",
     "category": "古装江湖"
   },
+  "改变": {
+    "en": "Change",
+    "sv": "Förändring",
+    "pinyin": "gǎi biàn",
+    "category": "drama:Go Yiyi"
+  },
   "方案": {
     "en": "proposal / plan",
     "sv": "förslag / plan",
@@ -700,6 +766,12 @@
     "sv": "magiskt föremål",
     "pinyin": "",
     "category": "武侠仙侠"
+  },
+  "法律": {
+    "en": "Law",
+    "sv": "lagstiftning",
+    "pinyin": "fǎ lǜ",
+    "category": "drama:温情大院"
   },
   "清名": {
     "en": "clean reputation / good name",
@@ -911,6 +983,12 @@
     "pinyin": "",
     "category": "古装婚嫁"
   },
+  "脸皮薄": {
+    "en": "Shy",
+    "sv": "blyg",
+    "pinyin": "liǎn pí báo",
+    "category": "drama:温情大院"
+  },
   "臣子": {
     "en": "court minister / subject",
     "sv": "hovminister / undersåte",
@@ -922,6 +1000,12 @@
     "sv": "självdisciplin",
     "pinyin": "",
     "category": "现代成长"
+  },
+  "舍得": {
+    "en": "Sacrifice and Gain",
+    "sv": "Att kunna ge och ta",
+    "pinyin": "shě de",
+    "category": "drama:Go Yiyi"
   },
   "花轿": {
     "en": "bridal sedan chair",
@@ -1109,11 +1193,29 @@
     "pinyin": "",
     "category": "现代社交"
   },
+  "陆天琪": {
+    "en": "Lu Tianqi",
+    "sv": "Lu Tianqi",
+    "pinyin": "lù tiān qí",
+    "category": "drama:四十而已"
+  },
+  "青梅竹马": {
+    "en": "Childhood sweethearts",
+    "sv": "barndomsvänner",
+    "pinyin": "qīng méi zhú mǎ",
+    "category": "drama:盛夏予你"
+  },
   "青铜器": {
     "en": "bronze vessel",
     "sv": "bronskärl",
     "pinyin": "",
     "category": "古装器物"
+  },
+  "面子": {
+    "en": "face / reputation",
+    "sv": "anseende / heder",
+    "pinyin": "miàn zi",
+    "category": "drama:温情大院"
   },
   "面试": {
     "en": "job interview",

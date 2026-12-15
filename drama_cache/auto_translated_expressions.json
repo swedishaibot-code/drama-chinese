@@ -2273,5 +2273,85 @@
     "en": "Acting Against One's Conscience",
     "sv": "Att handla mot sitt samvete",
     "pos": "noun"
+  },
+  "冲著": {
+    "en": "Just for the sake of",
+    "sv": "med sikte på",
+    "pos": "noun"
+  },
+  "大陆": {
+    "en": "Mainland",
+    "sv": "fastlandet",
+    "pos": "noun"
+  },
+  "于礼貌": {
+    "en": "Yu Limiao",
+    "sv": "Yu Limiao",
+    "pos": "noun"
+  },
+  "陆天琪": {
+    "en": "Lu Tianqi",
+    "sv": "Lu Tianqi",
+    "pos": "noun"
+  },
+  "青梅竹马": {
+    "en": "Childhood sweethearts",
+    "sv": "barndomsvänner",
+    "pos": "expression"
+  },
+  "小学": {
+    "en": "Elementary School",
+    "sv": "Grundskola",
+    "pos": "noun"
+  },
+  "初儿": {
+    "en": "Chu'er",
+    "sv": "Chu'er",
+    "pos": "noun"
+  },
+  "世惟": {
+    "en": "Shi Wei",
+    "sv": "Shi Wei",
+    "pos": "noun"
+  },
+  "堪设": {
+    "en": "Site Planning",
+    "sv": "Planering och utformning",
+    "pos": "noun"
+  },
+  "安神汤": {
+    "en": "Calm-the-Mind Decoction",
+    "sv": "Anshentang",
+    "pos": "noun"
+  },
+  "道世惟": {
+    "en": "Dao Shi Wei",
+    "sv": "Daoshi Wei",
+    "pos": "noun"
+  },
+  "初儿大": {
+    "en": "Chu'er is older",
+    "sv": "Chu'er Da",
+    "pos": "noun"
+  },
+  "法律": {
+    "en": "Law",
+    "sv": "lagstiftning",
+    "pos": "noun"
+  },
+  "脸皮薄": {
+    "en": "Shy",
+    "sv": "blyg",
+    "pos": "noun"
+  },
+  "舍得": {
+    "en": "Sacrifice and Gain",
+    "sv": "Att kunna ge och ta",
+    "pos": "noun"
+  },
+  "改变": {
+    "en": "Change",
+    "sv": "Förändring",
+    "pos": "noun"
   }
 }
