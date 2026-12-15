@@ -341,6 +341,12 @@
     "pinyin": "",
     "category": "现代生活"
   },
+  "大哥": {
+    "en": "Big Brother",
+    "sv": "Storebrorssamhälle",
+    "pinyin": "dà gē",
+    "category": "drama:温情大院"
+  },
   "大牢": {
     "en": "imperial prison / dungeon",
     "sv": "fängelsehåla",
@@ -755,6 +761,12 @@
     "pinyin": "",
     "category": "武侠仙侠"
   },
+  "法律": {
+    "en": "Law",
+    "sv": "lagstiftning",
+    "pinyin": "fǎ lǜ",
+    "category": "drama:温情大院"
+  },
   "清名": {
     "en": "clean reputation / good name",
     "sv": "gott rykte",
@@ -964,6 +976,12 @@
     "sv": "förlovningsgåvor",
     "pinyin": "",
     "category": "古装婚嫁"
+  },
+  "脸皮薄": {
+    "en": "Shy",
+    "sv": "blyg",
+    "pinyin": "liǎn pí báo",
+    "category": "drama:温情大院"
   },
   "臣子": {
     "en": "court minister / subject",
@@ -1180,6 +1198,12 @@
     "sv": "bronskärl",
     "pinyin": "",
     "category": "古装器物"
+  },
+  "面子": {
+    "en": "face / reputation",
+    "sv": "anseende / heder",
+    "pinyin": "miàn zi",
+    "category": "drama:温情大院"
   },
   "面试": {
     "en": "job interview",
