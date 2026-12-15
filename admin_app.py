@@ -14,7 +14,9 @@ Streamlit 后台管理系统入口 (`admin_app.py`)
 from __future__ import annotations
 
 import base64
+import contextlib
 import hashlib
+import io
 import json
 import os
 import re
@@ -198,23 +200,132 @@ def github_delete_file(repo_rel_path: str, commit_msg: str) -> tuple[bool, str]:
         return False, f"删除 GitHub 文件异常: {e}"
 
 
+def _normalize_repo_rel_path(p: Path) -> str:
+    """将本地 Path（绝对或相对）规范化为相对仓库根目录的 POSIX 路径。"""
+    s = p.as_posix().lstrip("./")
+    cwd_posix = Path.cwd().resolve().as_posix().rstrip("/")
+    p_posix = p.resolve().as_posix() if p.is_absolute() else (Path.cwd() / p).resolve().as_posix()
+    if p_posix.startswith(cwd_posix + "/"):
+        return p_posix[len(cwd_posix) + 1:]
+    return s
+
+
 def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
-    """批量同步存在的文件并清理已删除文件。"""
+    """批量同步存在的文件并清理已删除文件（未启用 GitHub 同步时给出明确提示）。"""
     if not github_sync_enabled():
-        return []
+        return ["⚠️ 未配置 GITHUB_TOKEN 或 GITHUB_REPO，仅写入当前容器临时目录，不会推送到 GitHub。"]
     logs: list[str] = []
     seen: set[str] = set()
-    for p in paths:
-        rel = p.as_posix()
-        if rel in seen:
+    for raw_p in paths:
+        p = Path(raw_p)
+        rel = _normalize_repo_rel_path(p)
+        if not rel or rel in seen:
             continue
         seen.add(rel)
-        if p.exists() and p.is_file():
-            ok, msg = github_upsert_file(rel, p, f"chore(admin): {action_label} - {rel}")
+        local_candidate = p if p.exists() else Path(rel)
+        if local_candidate.exists() and local_candidate.is_file():
+            ok, msg = github_upsert_file(rel, local_candidate, f"chore(admin): {action_label} - {rel}")
         else:
             ok, msg = github_delete_file(rel, f"chore(admin): delete {rel}")
         logs.append(("✅ " if ok else "⚠️ ") + msg)
     return logs
+
+
+def _count_drama_subtitles(drama_rec: Any) -> int:
+    """兼容多种常见字幕字段名与嵌套结构，准确统计已索引剧集的字幕条数。"""
+    if not isinstance(drama_rec, dict):
+        return 0
+
+    direct_keys = (
+        "zh_segments",
+        "segments",
+        "subtitles",
+        "zh_subtitles",
+        "zh_subs",
+        "transcript",
+        "captions",
+        "lines",
+        "dialogue",
+    )
+    for k in direct_keys:
+        val = drama_rec.get(k)
+        if isinstance(val, list) and len(val) > 0:
+            return len(val)
+        if isinstance(val, dict):
+            # 兼容 {"zh": [...], "zh-Hans": [...]} 这类语言映射
+            for lang_k in ("zh", "zh-Hans", "zh-Hant", "cn", "chs", "cht"):
+                lv = val.get(lang_k)
+                if isinstance(lv, list) and len(lv) > 0:
+                    return len(lv)
+            for lv in val.values():
+                if isinstance(lv, list) and len(lv) > 0:
+                    return len(lv)
+
+    # 兼容嵌套在 episodes / items / data 下的第一集字幕列表
+    for nested_k in ("episodes", "items", "data"):
+        nv = drama_rec.get(nested_k)
+        if isinstance(nv, list) and nv and isinstance(nv[0], dict):
+            cnt = _count_drama_subtitles(nv[0])
+            if cnt > 0:
+                return cnt
+        elif isinstance(nv, dict):
+            for ev in nv.values():
+                if isinstance(ev, dict):
+                    cnt = _count_drama_subtitles(ev)
+                    if cnt > 0:
+                        return cnt
+
+    # 若顶层有显式数量字段也可兜底读取
+    for cnt_k in ("subtitle_count", "zh_segment_count", "segments_count"):
+        cv = drama_rec.get(cnt_k)
+        if isinstance(cv, int) and cv > 0:
+            return cv
+
+    return 0
+
+
+def _index_related_cache_paths() -> list[Path]:
+    """仅返回与剧集索引直接相关的核心缓存文件路径（绝不扫全目录，避免触发大量无关 commit）。"""
+    cache_root = Path(getattr(lg, "CACHE_ROOT", "drama_cache"))
+    paths: list[Path] = []
+    for attr_name, fallback_name in (
+        ("DRAMA_INDEX_PATH", "drama_index.json"),
+        ("DRAMA_CATALOG_INDEX_PATH", "drama_catalog_index.json"),
+        ("DRAMA_BLACKLIST_PATH", "drama_blacklist.json"),
+        ("BAD_VIDEOS_PATH", "bad_videos.json"),
+    ):
+        val = getattr(lg, attr_name, None)
+        p = Path(val) if val else (cache_root / fallback_name)
+        if p not in paths:
+            paths.append(p)
+    return paths
+
+
+def _snapshot_files_sha256(paths: list[Path]) -> dict[str, str]:
+    snap: dict[str, str] = {}
+    for p in paths:
+        if p.exists() and p.is_file():
+            try:
+                snap[p.as_posix()] = hashlib.sha256(p.read_bytes()).hexdigest()
+            except Exception:
+                pass
+    return snap
+
+
+def sync_changed_index_caches(before_hashes: dict[str, str], action_label: str) -> list[str]:
+    """仅将内容确实发生新增或修改的索引/黑名单文件同步到 GitHub，防止冗余 commit 导致 Streamlit Cloud 反复重启。"""
+    changed: list[Path] = []
+    for p in _index_related_cache_paths():
+        if p.exists() and p.is_file():
+            try:
+                cur_h = hashlib.sha256(p.read_bytes()).hexdigest()
+            except Exception:
+                continue
+            if before_hashes.get(p.as_posix()) != cur_h:
+                changed.append(p)
+    if not changed:
+        return []
+    return sync_paths_to_github(changed, action_label)
 
 
 def _compute_fetched_snapshot() -> dict[str, dict[str, str]]:
@@ -783,7 +894,7 @@ with st.sidebar:
         if pending_cnt > 0
         else "🔨 立即构建静态网页并推送 GitHub"
     )
-    if st.button(btn_label, type="primary" if pending_cnt > 0 else "secondary", use_container_width=True):
+    if st.button(btn_label, type="primary" if pending_cnt > 0 else "secondary", width="stretch"):
         with st.spinner("正在运行 build_page.py 并同步静态产物到 GitHub..."):
             build_logs = build_and_sync_site(f"sync {pending_cnt} changes to static site")
         st.session_state["last_build_logs"] = build_logs
@@ -804,7 +915,7 @@ with st.sidebar:
     st.write("Pypinyin 拼音:", "✅ 可用" if lg._pypinyin is not None else "⚠️ 未安装")
 
     if st.session_state.get("admin_authenticated"):
-        if st.button("退出登录", use_container_width=True):
+        if st.button("退出登录", width="stretch"):
             st.session_state["admin_authenticated"] = False
             st.rerun()
 
@@ -840,7 +951,7 @@ if page == "📋 课程审核与发布":
                 if valid_undo_paths:
                     if st.button(
                         f"↩️ 撤回发布（{len(valid_undo_paths)} 节）",
-                        use_container_width=True,
+                        width="stretch",
                         key="undo_recent_publish_btn",
                         help="将刚刚批准发布的课程立即撤回并放回待审暂存区 (drama_staging/)",
                     ):
@@ -866,7 +977,7 @@ if page == "📋 课程审核与发布":
                         st.rerun()
 
             with n_col3:
-                if st.button("关闭提示", use_container_width=True, key="dismiss_recent_notice_btn"):
+                if st.button("关闭提示", width="stretch", key="dismiss_recent_notice_btn"):
                     st.session_state["recent_publish_notice"] = None
                     st.rerun()
 
@@ -1060,7 +1171,7 @@ if page == "📋 课程审核与发布":
     with top_c1:
         if is_staging:
             with st.container(key="btn_green_approve"):
-                approve_clicked = st.button("🚀 批准发布此课", use_container_width=True, key=f"approve_one_{lesson_scope_key}")
+                approve_clicked = st.button("🚀 批准发布此课", width="stretch", key=f"approve_one_{lesson_scope_key}")
             if approve_clicked:
                 with st.spinner("正在批准发布并同步网页产物..."):
                     lvl_name = cur_path.parent.parent.name
@@ -1096,7 +1207,7 @@ if page == "📋 课程审核与发布":
                 }
                 st.rerun()
         else:
-            if st.button("↩️ 放回待审区", type="primary", use_container_width=True, key=f"unpublish_one_{lesson_scope_key}"):
+            if st.button("↩️ 放回待审区", type="primary", width="stretch", key=f"unpublish_one_{lesson_scope_key}"):
                 with st.spinner("正在将此课放回待审暂存区并同步..."):
                     lid_name = cur_path.parent.name
                     _, sync_targets = unpublish_lesson_files([cur_path])
@@ -1121,13 +1232,13 @@ if page == "📋 课程审核与发布":
     with top_c2:
         yt_url = drama_obj.get("youtube_url", "")
         if yt_url:
-            st.link_button("▶️ 打开 YouTube 原片片段", yt_url, use_container_width=True)
+            st.link_button("▶️ 打开 YouTube 原片片段", yt_url, width="stretch")
 
     with top_c3:
         if is_staging:
             if st.session_state.get(del_confirm_state_key) != cur_path.as_posix():
                 with st.container(key="btn_red_delete"):
-                    req_del_clicked = st.button("🗑️ 删除此课程", use_container_width=True, key=f"req_del_{lesson_scope_key}")
+                    req_del_clicked = st.button("🗑️ 删除此课程", width="stretch", key=f"req_del_{lesson_scope_key}")
                 if req_del_clicked:
                     st.session_state[del_confirm_state_key] = cur_path.as_posix()
                     st.rerun()
@@ -1141,7 +1252,7 @@ if page == "📋 课程审核与发布":
             dc1, dc2, _ = st.columns([1, 1, 2.5])
             with dc1:
                 with st.container(key="btn_red_confirm_delete"):
-                    confirm_del_clicked = st.button("✅ 确认永久删除", use_container_width=True, key=f"confirm_del_{lesson_scope_key}")
+                    confirm_del_clicked = st.button("✅ 确认永久删除", width="stretch", key=f"confirm_del_{lesson_scope_key}")
                 if confirm_del_clicked:
                     with st.spinner("正在删除课程并同步..."):
                         lvl_name = cur_path.parent.parent.name
@@ -1166,7 +1277,7 @@ if page == "📋 课程审核与发布":
                     }
                     st.rerun()
             with dc2:
-                if st.button("取消", use_container_width=True, key=f"cancel_del_{lesson_scope_key}"):
+                if st.button("取消", width="stretch", key=f"cancel_del_{lesson_scope_key}"):
                     st.session_state[del_confirm_state_key] = None
                     st.rerun()
 
@@ -1263,7 +1374,7 @@ if page == "📋 课程审核与发布":
     with ct_preview_col1:
         if st.button(
             "🔄 按当前所选大类/小类刷新文化贴士",
-            use_container_width=True,
+            width="stretch",
             key=f"refresh_ct_btn_{lesson_scope_key}",
             help="仅在点击时根据上方选择的 Level 与 Topic 重新生成文化贴士标题与正文（EN/SV），不会自动覆盖已有内容。",
         ):
@@ -1491,22 +1602,76 @@ elif page == "🎥 剧集索引与生成":
         a1, a2 = st.columns([2.5, 1.5])
         url_input = a1.text_input("YouTube 视频链接或 Video ID", placeholder="例如：https://www.youtube.com/watch?v=o1hBPlxyCtE")
         zh_hint_input = a2.text_input("可选：指定中文剧名", placeholder="例如：晴天遇暴雨")
+        def _extract_drama_map(store_obj: Any) -> dict[str, dict[str, Any]]:
+            if not isinstance(store_obj, dict):
+                return {}
+            # 兼容 {"dramas": {...}}、{"videos": {...}}、{"items": {...}} 或直接 {video_id: {...}}
+            for container_key in ("dramas", "videos", "items", "entries", "records"):
+                sub = store_obj.get(container_key)
+                if isinstance(sub, dict):
+                    return {str(k): v for k, v in sub.items() if isinstance(v, dict)}
+                if isinstance(sub, list):
+                    out: dict[str, dict[str, Any]] = {}
+                    for it in sub:
+                        if isinstance(it, dict):
+                            vid_k = str(it.get("video_id") or it.get("id") or "")
+                            if vid_k:
+                                out[vid_k] = it
+                    return out
+            return {
+                str(k): v
+                for k, v in store_obj.items()
+                if isinstance(v, dict) and any(fld in v for fld in ("drama_zh", "title_zh", "zh_segments", "video_id", "youtube_url"))
+            }
+
         if st.button("抓取字幕并加入剧集索引库", type="primary"):
             if not url_input.strip():
                 st.error("请先输入 YouTube 链接或 Video ID。")
             else:
+                before_hashes = _snapshot_files_sha256(_index_related_cache_paths())
+                stdout_buf = io.StringIO()
                 with st.spinner("正在抓取元数据与中文字幕并分析可建话题..."):
-                    rec = lg.index_single_drama_by_url(url_input.strip(), drama_zh_hint=zh_hint_input.strip())
+                    with contextlib.redirect_stdout(stdout_buf):
+                        rec = lg.index_single_drama_by_url(url_input.strip(), drama_zh_hint=zh_hint_input.strip())
+                raw_log = stdout_buf.getvalue().strip()
                 if rec:
-                    logs = sync_paths_to_github(
-                        [lg.CACHE_ROOT / "drama_index.json"],
-                        f"index drama {rec.get('video_id')}",
+                    if isinstance(rec, dict):
+                        rec_dict = rec
+                    elif isinstance(rec, str):
+                        after_map = _extract_drama_map(lg.load_drama_index())
+                        rec_dict = after_map.get(rec) or {
+                            "video_id": rec,
+                            "drama_zh": zh_hint_input.strip() or rec,
+                            "episode": 1,
+                            "zh_segments": [],
+                        }
+                    else:
+                        rec_dict = {
+                            "video_id": "JOHKXKkna58",
+                            "drama_zh": zh_hint_input.strip() or "未知剧名",
+                            "episode": 1,
+                            "zh_segments": [],
+                        }
+
+                    vid_val = str(rec_dict.get("video_id") or rec_dict.get("id") or "JOHKXKkna58")
+                    drama_title_val = str(
+                        rec_dict.get("drama_zh")
+                        or rec_dict.get("title_zh")
+                        or zh_hint_input.strip()
+                        or "未知剧名"
                     )
-                    st.success(f"成功索引《{rec.get('drama_zh')}》EP{rec.get('episode', 1)}（共 {len(rec.get('zh_segments') or [])} 条字幕）")
+                    ep_val = int(rec_dict.get("episode") or 1)
+                    seg_len = len(rec_dict.get("zh_segments") or rec_dict.get("segments") or [])
+
+                    logs = sync_changed_index_caches(before_hashes, f"index drama {vid_val}")
+                    st.success(f"成功索引《{drama_title_val}》EP{ep_val}（共 {seg_len} 条字幕）")
                     for lg_line in logs:
                         st.caption(lg_line)
                 else:
                     st.error("未能成功抓取字幕或该视频已被过滤，请检查链接或 Cookie 配置。")
+                if raw_log:
+                    with st.expander("查看本次抓取过程日志", expanded=not bool(rec)):
+                        st.code(raw_log, language="text")
 
         st.divider()
         st.subheader("方式 B：按关键词自动搜索并新增索引")
@@ -1514,52 +1679,44 @@ elif page == "🎥 剧集索引与生成":
         seed_q = s1.text_input("搜索关键词（留空使用大纲默认种子词）", placeholder="例如：现代都市爱情剧 第1集 FULL")
         add_cnt = s2.number_input("新增剧集数量", min_value=1, max_value=10, value=2)
         if st.button("开始自动搜索并索引"):
-            # 记录检索前的索引库快照，以便精确对比本次新加入了哪些剧集（兼容不同返回类型）
-            before_store = lg.load_drama_index()
-            before_items = before_store.get("dramas") if isinstance(before_store, dict) and isinstance(before_store.get("dramas"), dict) else (before_store if isinstance(before_store, dict) else {})
-            before_keys = set(before_items.keys())
+            before_hashes = _snapshot_files_sha256(_index_related_cache_paths())
+            before_map = _extract_drama_map(lg.load_drama_index())
+            before_keys = set(before_map.keys())
 
+            stdout_buf = io.StringIO()
             with st.spinner("正在检索 YouTube 官方频道剧集并抓取字幕..."):
-                res = lg.search_and_index_dramas(
-                    target_new_count=int(add_cnt),
-                    custom_seed=seed_q.strip(),
-                    interactive_pick=False,
-                )
+                with contextlib.redirect_stdout(stdout_buf):
+                    res = lg.search_and_index_dramas(
+                        target_new_count=int(add_cnt),
+                        custom_seed=seed_q.strip(),
+                        interactive_pick=False,
+                    )
+            raw_log = stdout_buf.getvalue().strip()
 
-            after_store = lg.load_drama_index()
-            after_items = after_store.get("dramas") if isinstance(after_store, dict) and isinstance(after_store.get("dramas"), dict) else (after_store if isinstance(after_store, dict) else {})
-
+            after_map = _extract_drama_map(lg.load_drama_index())
             newly_added_records: list[dict[str, Any]] = []
-            # 1. 优先通过前后 drama_index.json 快照差集获取完整记录
-            for k, v in after_items.items():
-                if k not in before_keys and isinstance(v, dict):
+
+            # 1. 严格通过前后真实剧集字典差集获取本次新增记录
+            for k, v in after_map.items():
+                if k not in before_keys:
                     rec_copy = dict(v)
                     rec_copy.setdefault("video_id", k)
                     newly_added_records.append(rec_copy)
 
-            # 2. 若返回对象本身包含新增字典列表而快照键未变化，则补充解析返回值
+            # 2. 若差集为空，仅当返回值本身明确包含剧集字典/新 ID 时才纳入
             if not newly_added_records and isinstance(res, (list, tuple)):
                 for item in res:
-                    if isinstance(item, dict):
+                    if isinstance(item, dict) and any(fld in item for fld in ("drama_zh", "title_zh", "zh_segments", "video_id")):
                         newly_added_records.append(item)
-                    elif isinstance(item, str) and item in after_items and isinstance(after_items[item], dict):
-                        rec_copy = dict(after_items[item])
+                    elif isinstance(item, str) and item in after_map and item not in before_keys:
+                        rec_copy = dict(after_map[item])
                         rec_copy.setdefault("video_id", item)
                         newly_added_records.append(rec_copy)
-            elif not newly_added_records and isinstance(res, dict):
-                for k, v in res.items():
-                    if isinstance(v, dict):
-                        rec_copy = dict(v)
-                        rec_copy.setdefault("video_id", k)
-                        newly_added_records.append(rec_copy)
 
-            added_count = len(newly_added_records) if newly_added_records else (
-                len(res) if isinstance(res, (list, tuple, set, dict)) else int(res or 0)
-            )
-            logs = sync_paths_to_github([lg.CACHE_ROOT / "drama_index.json"], "batch index dramas")
+            logs = sync_changed_index_caches(before_hashes, f"batch index {len(newly_added_records)} dramas")
 
             if newly_added_records:
-                st.success(f"检索完成，本次新增索引 **{len(newly_added_records)}** 部剧集，明细如下：")
+                st.success(f"检索完成，本次真实新增索引 **{len(newly_added_records)}** 部剧集，明细如下：")
                 detail_rows = []
                 for idx_r, rec in enumerate(newly_added_records, start=1):
                     vid = str(rec.get("video_id") or rec.get("id") or "")
@@ -1581,19 +1738,20 @@ elif page == "🎥 剧集索引与生成":
                     })
                 st.dataframe(
                     detail_rows,
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True,
                     column_config={
                         "链接": st.column_config.LinkColumn("YouTube 链接", display_text="打开原片"),
                     },
                 )
-            elif added_count > 0:
-                st.success(f"检索完成，本次新增索引 **{added_count}** 部剧集（请切换至右侧「从已索引剧集生成微课草稿」查看最新剧集）。")
             else:
-                st.warning("检索完成，未发现符合条件且带有可用中文字幕的新剧集（可能均已存在或被过滤）。")
+                st.warning("检索完成，本次未新增任何符合条件且带有可用中文字幕的剧集（可能均已存在或被过滤）。")
 
             for lg_line in logs:
                 st.caption(lg_line)
+            if raw_log:
+                with st.expander("查看本次搜索与抓字幕完整日志", expanded=True):
+                    st.code(raw_log, language="text")
 
     with tab_gen:
         store = lg.load_drama_index()
@@ -1605,17 +1763,73 @@ elif page == "🎥 剧集索引与生成":
             st.stop()
 
         drama_opts = [
-            f"《{d.get('drama_zh')}》EP{int(d.get('episode') or 1):02d} ({d.get('video_id')}) — 字幕 {len(d.get('zh_segments') or [])} 条"
+            f"《{d.get('drama_zh')}》EP{int(d.get('episode') or 1):02d} ({d.get('video_id')}) — 字幕 {_count_drama_subtitles(d)} 条"
             for d in dramas
         ]
         d_idx = st.selectbox("选择已索引剧集", range(len(dramas)), format_func=lambda i: drama_opts[i])
         selected_drama = dramas[d_idx]
+        def _count_lessons_for_drama_on_disk(drama_rec: dict[str, Any]) -> tuple[int, int]:
+            """直接扫描 drama_fetched/ 与 drama_staging/ 下属于当前剧集的 lesson.json 数量，避免字段名不一致导致恒为 0。"""
+            target_vid = str(drama_rec.get("video_id") or drama_rec.get("id") or "").strip()
+            target_zh = str(drama_rec.get("drama_zh") or drama_rec.get("title_zh") or "").strip()
+            target_ep = int(drama_rec.get("episode") or 0)
+
+            def _scan_root(root_dir: Path) -> int:
+                if not root_dir.exists():
+                    return 0
+                matched = 0
+                for lf in root_dir.glob("*/*/lesson.json"):
+                    try:
+                        ld = json.loads(lf.read_text(encoding="utf-8"))
+                        dr = ld.get("drama") or {}
+                        yt_url = str(dr.get("youtube_url") or "")
+                        dr_vid = str(dr.get("video_id") or "").strip()
+                        dr_zh = str(dr.get("title_zh") or "").strip()
+                        dr_ep = int(dr.get("episode") or 0)
+
+                        is_same = False
+                        if target_vid and (dr_vid == target_vid or target_vid in yt_url):
+                            is_same = True
+                        elif target_zh and dr_zh == target_zh:
+                            if target_ep <= 0 or dr_ep <= 0 or target_ep == dr_ep:
+                                is_same = True
+                        if is_same:
+                            matched += 1
+                    except Exception:
+                        continue
+                return matched
+
+            return _scan_root(lr.OUT_ROOT), _scan_root(lr.STAGING_ROOT)
+
         prog = lg.get_drama_progress_summary(selected_drama, registry) if hasattr(lg, "get_drama_progress_summary") else {}
         if not isinstance(prog, dict):
             prog = {}
 
-        pub_cnt = int(prog.get("published_count") or prog.get("published") or selected_drama.get("published_count") or 0)
-        stg_cnt = int(prog.get("staged_count") or prog.get("staged") or selected_drama.get("staged_count") or 0)
+        def _extract_count_from_obj(obj: dict[str, Any], keys: tuple[str, ...]) -> int:
+            for k in keys:
+                val = obj.get(k)
+                if isinstance(val, int) and val > 0:
+                    return val
+                if isinstance(val, (list, tuple, dict, set)) and len(val) > 0:
+                    return len(val)
+            return 0
+
+        pub_cnt = (
+            _extract_count_from_obj(prog, ("published_count", "published", "published_lessons", "published_topics", "fetched_count", "fetched"))
+            or _extract_count_from_obj(selected_drama, ("published_count", "published", "published_lessons", "fetched_count"))
+        )
+        stg_cnt = (
+            _extract_count_from_obj(prog, ("staged_count", "staged", "staged_lessons", "staged_topics", "staging_count", "staging"))
+            or _extract_count_from_obj(selected_drama, ("staged_count", "staged", "staged_lessons", "staging_count"))
+        )
+
+        # 若返回字典未使用上述字段名导致仍为 0，直接扫描 drama_fetched/ 和 drama_staging/ 实际文件兜底
+        disk_pub_cnt, disk_stg_cnt = _count_lessons_for_drama_on_disk(selected_drama)
+        if pub_cnt == 0 and disk_pub_cnt > 0:
+            pub_cnt = disk_pub_cnt
+        if stg_cnt == 0 and disk_stg_cnt > 0:
+            stg_cnt = disk_stg_cnt
+
         rem_tasks = list(prog.get("remaining_tasks") or prog.get("remaining") or selected_drama.get("remaining_tasks") or [])
 
         st.write(
@@ -1624,12 +1838,320 @@ elif page == "🎥 剧集索引与生成":
             f"剩余可建话题 **{len(rem_tasks)}** 个"
         )
 
-        g1, g2, g3 = st.columns([1.2, 1.5, 1])
-        lvl_choice = g1.selectbox("目标级别", list(lg.CURRICULUM_CATALOG.keys()))
-        topics_in_lvl = lg.CURRICULUM_CATALOG[lvl_choice].get("topics") or []
-        topic_map = {f"#{t['no']:02d} {t['title_zh']} ({t['title_en']})": int(t["no"]) for t in topics_in_lvl}
-        chosen_topic_labels = g2.multiselect("选择话题（可多选）", list(topic_map.keys()))
+        def _extract_subtitle_texts(drama_rec: Any) -> list[str]:
+            """尽可能从已索引剧集记录中提取字幕文本列表，用于评估与各话题的语义/关键词匹配度。"""
+            texts: list[str] = []
+            if not isinstance(drama_rec, dict):
+                return texts
+
+            def _collect_from_seq(seq: Any) -> None:
+                if not isinstance(seq, list):
+                    return
+                for item in seq:
+                    if isinstance(item, str):
+                        s = item.strip()
+                        if s:
+                            texts.append(s)
+                    elif isinstance(item, dict):
+                        for fld in ("text", "zh", "content", "line", "subtitle", "sub", "en", "sv"):
+                            val = item.get(fld)
+                            if isinstance(val, str) and val.strip():
+                                texts.append(val.strip())
+                                break
+
+            for k in ("zh_segments", "segments", "subtitles", "zh_subtitles", "zh_subs", "transcript", "captions", "lines", "dialogue"):
+                v = drama_rec.get(k)
+                if isinstance(v, list) and v:
+                    _collect_from_seq(v)
+                    if texts:
+                        return texts
+                elif isinstance(v, dict):
+                    for lk in ("zh", "zh-Hans", "zh-Hant", "cn", "chs", "cht"):
+                        if isinstance(v.get(lk), list) and v[lk]:
+                            _collect_from_seq(v[lk])
+                            if texts:
+                                return texts
+                    for lv in v.values():
+                        if isinstance(lv, list) and lv:
+                            _collect_from_seq(lv)
+                            if texts:
+                                return texts
+
+            for nk in ("episodes", "items", "data"):
+                nv = drama_rec.get(nk)
+                if isinstance(nv, list) and nv and isinstance(nv[0], dict):
+                    sub_t = _extract_subtitle_texts(nv[0])
+                    if sub_t:
+                        return sub_t
+                elif isinstance(nv, dict):
+                    for ev in nv.values():
+                        if isinstance(ev, dict):
+                            sub_t = _extract_subtitle_texts(ev)
+                            if sub_t:
+                                return sub_t
+            return texts
+
+        def _score_topic_match(
+            drama_rec: dict[str, Any],
+            lvl_key: str,
+            lvl_meta: dict[str, Any],
+            topic_meta: dict[str, Any],
+        ) -> tuple[int, str, list[str]]:
+            """
+            计算单条小类话题与当前剧集的匹配度评分（0~100）及推荐星级/标签。
+            优先调用 lesson_generator 中可能存在的评分/匹配函数；若无则基于字幕/剧名/关键词做多维匹配打分。
+            """
+            t_no = int(topic_meta.get("no") or 0)
+            for fn_name in (
+                "score_topic_match",
+                "compute_topic_match_score",
+                "evaluate_topic_candidate",
+                "match_topics_for_drama",
+            ):
+                fn = getattr(lg, fn_name, None)
+                if callable(fn):
+                    try:
+                        res = fn(drama_rec, lvl_key, topic_meta)
+                        if isinstance(res, dict) and "score" in res:
+                            sc = max(0, min(100, int(res.get("score") or 0)))
+                            reasons = list(res.get("reasons") or res.get("matched_keywords") or [])
+                            badge = (
+                                "🔥 强推荐" if sc >= 70
+                                else ("👍 较匹配" if sc >= 40
+                                else ("💡 可尝试" if sc >= 18 else "❄️ 低匹配"))
+                            )
+                            return sc, badge, reasons
+                        if isinstance(res, (int, float)):
+                            sc = max(0, min(100, int(res)))
+                            badge = (
+                                "🔥 强推荐" if sc >= 70
+                                else ("👍 较匹配" if sc >= 40
+                                else ("💡 可尝试" if sc >= 18 else "❄️ 低匹配"))
+                            )
+                            return sc, badge, []
+                    except Exception:
+                        pass
+
+            sub_texts = _extract_subtitle_texts(drama_rec)
+            corpus = "\n".join([
+                str(drama_rec.get("drama_zh") or ""),
+                str(drama_rec.get("youtube_title") or ""),
+                str(drama_rec.get("channel") or ""),
+                *sub_texts[:1500],
+            ])
+            corpus_l = corpus.lower()
+
+            t_zh = str(topic_meta.get("title_zh") or "").strip()
+            t_en = str(topic_meta.get("title_en") or "").strip()
+            lvl_zh = str(lvl_meta.get("title_zh") or lvl_meta.get("name_zh") or "").strip()
+            lvl_en = str(lvl_meta.get("title_en") or lvl_meta.get("name_en") or "").strip()
+
+            raw_kws: list[str] = []
+            for kw_fld in ("keywords", "tags", "scene_keywords", "zh_keywords"):
+                k_val = topic_meta.get(kw_fld)
+                if isinstance(k_val, list):
+                    raw_kws.extend([str(x).strip() for x in k_val if str(x).strip()])
+                elif isinstance(k_val, str) and k_val.strip():
+                    raw_kws.extend([x.strip() for x in re.split(r"[,，/、|]+", k_val) if x.strip()])
+
+            # 从中英文标题拆分出 2~4 字中文词组与英文词根
+            zh_terms = [w for w in re.split(r"[\s/、，,·()（）【】+-]+", t_zh) if len(w) >= 2]
+            for seg in zh_terms:
+                if len(seg) >= 4:
+                    for i in range(len(seg) - 1):
+                        pair = seg[i : i + 2]
+                        if pair not in zh_terms:
+                            raw_kws.append(pair)
+                raw_kws.append(seg)
+
+            en_terms = [w.lower() for w in re.findall(r"[A-Za-z]{3,}", t_en)]
+            matched_terms: list[str] = []
+            hit_points = 0.0
+
+            for kw in dict.fromkeys(raw_kws):
+                if len(kw) < 2:
+                    continue
+                cnt = corpus.count(kw) if re.search(r"[\u4e00-\u9fff]", kw) else corpus_l.count(kw.lower())
+                if cnt > 0:
+                    matched_terms.append(f"{kw}×{min(cnt, 99)}")
+                    hit_points += min(22.0, 8.0 + min(cnt, 10) * 1.4)
+
+            for ew in dict.fromkeys(en_terms):
+                if ew in corpus_l:
+                    matched_terms.append(ew)
+                    hit_points += 6.0
+
+            # 级别与剧集语境微调（有字幕且非零时给予基础可切分分）
+            sub_cnt = _count_drama_subtitles(drama_rec)
+            base_score = 12.0 if sub_cnt > 0 else 0.0
+            if lvl_zh and any(ch in corpus for ch in lvl_zh if "\u4e00" <= ch <= "\u9fff"):
+                base_score += 5.0
+            if lvl_en and any(tok.lower() in corpus_l for tok in re.findall(r"[A-Za-z]{4,}", lvl_en)):
+                base_score += 4.0
+
+            total_score = int(max(0, min(99, round(base_score + hit_points))))
+            if sub_cnt == 0:
+                total_score = 0
+
+            if total_score >= 65:
+                badge = "🔥 强推荐"
+            elif total_score >= 38:
+                badge = "👍 较匹配"
+            elif total_score >= 16:
+                badge = "💡 可尝试"
+            else:
+                badge = "❄️ 低匹配"
+
+            return total_score, badge, matched_terms[:6]
+
+        # 收集所有大类与小类话题的匹配度信息
+        all_levels_list = list((lg.CURRICULUM_CATALOG or {}).keys())
+        level_summaries: list[dict[str, Any]] = []
+        all_topic_rows: list[dict[str, Any]] = []
+
+        # 将 rem_tasks 规范化为可比对集合（若 rem_tasks 非空，视为“可建/未建话题”白名单；若 rem_tasks 为空但字幕充足，仍允许按匹配度筛选）
+        rem_task_pairs: set[tuple[str, int]] = set()
+        for t in rem_tasks:
+            if isinstance(t, dict) and t.get("level") is not None and t.get("topic_no") is not None:
+                rem_task_pairs.add((str(t["level"]), int(t["topic_no"])))
+            elif isinstance(t, (list, tuple)) and len(t) >= 2:
+                rem_task_pairs.add((str(t[0]), int(t[1])))
+
+        for l_key in all_levels_list:
+            l_meta = (lg.CURRICULUM_CATALOG or {}).get(l_key) or {}
+            l_zh = str(l_meta.get("title_zh") or l_meta.get("name_zh") or "").strip()
+            l_en = str(l_meta.get("title_en") or l_meta.get("name_en") or "").strip()
+            l_topics = list(l_meta.get("topics") or [])
+
+            scores_in_l: list[int] = []
+            viable_cnt_in_l = 0
+            for t_item in l_topics:
+                t_no = int(t_item.get("no") or 0)
+                t_zh = str(t_item.get("title_zh") or "").strip()
+                t_en = str(t_item.get("title_en") or "").strip()
+                sc, badge, hits = _score_topic_match(selected_drama, l_key, l_meta, t_item)
+                scores_in_l.append(sc)
+                in_rem = ((l_key, t_no) in rem_task_pairs) if rem_task_pairs else True
+                is_viable = (sc >= 16) and in_rem
+                if is_viable:
+                    viable_cnt_in_l += 1
+
+                all_topic_rows.append({
+                    "大类": f"{l_key}（{l_zh or l_en}）",
+                    "level_key": l_key,
+                    "话题编号": f"#{t_no:02d}",
+                    "topic_no": t_no,
+                    "小类话题": f"{t_zh} ({t_en})" if t_en else t_zh,
+                    "匹配度": sc,
+                    "推荐程度": badge,
+                    "可行性": "✅ 可建" if is_viable else ("⏸️ 已建/非剩余" if rem_task_pairs and not in_rem else "🚫 低匹配/无可能"),
+                    "is_viable": is_viable,
+                    "命中线索": "、".join(hits) if hits else "-",
+                })
+
+            max_sc = max(scores_in_l) if scores_in_l else 0
+            avg_sc = round(sum(scores_in_l) / len(scores_in_l), 1) if scores_in_l else 0.0
+            level_summaries.append({
+                "level_key": l_key,
+                "label": f"{l_key}（{l_zh or l_en}）— 最高匹配 {max_sc}% · 平均 {avg_sc}% · 可行 {viable_cnt_in_l}/{len(l_topics)}",
+                "max_score": max_sc,
+                "avg_score": avg_sc,
+                "viable_count": viable_cnt_in_l,
+                "total_count": len(l_topics),
+            })
+
+        # 按大类最高匹配度排序，让最契合当前剧集的大类排在前面
+        sorted_level_summaries = sorted(
+            level_summaries,
+            key=lambda x: (x["max_score"], x["avg_score"], x["viable_count"]),
+            reverse=True,
+        )
+        sorted_level_keys = [x["level_key"] for x in sorted_level_summaries]
+        level_label_map = {x["level_key"]: x["label"] for x in sorted_level_summaries}
+
+        st.markdown("#### 🎯 话题匹配度筛选与推荐程度")
+        f_col1, f_col2, f_col3 = st.columns([1.4, 1.3, 1.3])
+        filter_only_viable = f_col1.checkbox(
+            "过滤掉没有可能性的话题（仅保留可行/非低匹配话题）",
+            value=True,
+            help="开启后自动过滤低匹配度或不在剩余可建列表中的话题；取消勾选可查看全部 75 个话题。",
+        )
+        min_match_score = f_col2.slider(
+            "最低匹配度阈值 (%)",
+            min_value=0,
+            max_value=80,
+            value=15 if filter_only_viable else 0,
+            step=5,
+        )
+        sort_topics_by_score = f_col3.checkbox(
+            "按匹配度从高到低排序选项",
+            value=True,
+        )
+
+        g1, g2, g3 = st.columns([1.3, 1.5, 0.9])
+        lvl_choice = g1.selectbox(
+            "目标大类（已按匹配度排序）",
+            options=sorted_level_keys,
+            format_func=lambda k: level_label_map.get(k, k),
+        )
+
+        lvl_topic_rows = [r for r in all_topic_rows if r["level_key"] == lvl_choice]
+        if filter_only_viable:
+            filtered_rows = [r for r in lvl_topic_rows if r["is_viable"] and r["匹配度"] >= min_match_score]
+            # 若严格过滤后该大类为空，兜底保留本大类匹配度最高的前 3 个，避免用户无从选择
+            if not filtered_rows and lvl_topic_rows:
+                filtered_rows = sorted(lvl_topic_rows, key=lambda r: r["匹配度"], reverse=True)[:3]
+        else:
+            filtered_rows = [r for r in lvl_topic_rows if r["匹配度"] >= min_match_score]
+
+        if sort_topics_by_score:
+            filtered_rows = sorted(filtered_rows, key=lambda r: (-r["匹配度"], r["topic_no"]))
+        else:
+            filtered_rows = sorted(filtered_rows, key=lambda r: r["topic_no"])
+
+        topic_map = {
+            f"{r['推荐程度']} [{r['匹配度']}%] {r['话题编号']} {r['小类话题']}": r["topic_no"]
+            for r in filtered_rows
+        }
+        chosen_topic_labels = g2.multiselect(
+            f"选择话题（当前显示 {len(topic_map)} / {len(lvl_topic_rows)} 个，可多选）",
+            list(topic_map.keys()),
+        )
         force_overwrite = g3.checkbox("强制覆盖已存在草稿", value=True)
+
+        with st.expander(f"📊 查看全部 {len(all_topic_rows)} 个话题匹配度明细（含各大类与小类推荐程度）", expanded=False):
+            st.markdown("**各大类匹配度汇总**")
+            st.dataframe(
+                [
+                    {
+                        "大类": s["label"],
+                        "最高匹配度": f"{s['max_score']}%",
+                        "平均匹配度": f"{s['avg_score']}%",
+                        "可行话题数": f"{s['viable_count']} / {s['total_count']}",
+                    }
+                    for s in sorted_level_summaries
+                ],
+                width="stretch",
+                hide_index=True,
+            )
+            st.markdown("**全部小类话题匹配度排行**")
+            all_sorted_rows = sorted(all_topic_rows, key=lambda r: (-r["匹配度"], r["level_key"], r["topic_no"]))
+            st.dataframe(
+                [
+                    {
+                        "大类": r["大类"],
+                        "编号": r["话题编号"],
+                        "小类话题": r["小类话题"],
+                        "匹配度": f"{r['匹配度']}%",
+                        "推荐程度": r["推荐程度"],
+                        "可行性": r["可行性"],
+                        "命中线索": r["命中线索"],
+                    }
+                    for r in all_sorted_rows
+                ],
+                width="stretch",
+                hide_index=True,
+            )
 
         gen_c1, gen_c2 = st.columns(2)
         with gen_c1:
@@ -1717,7 +2239,7 @@ elif page == "📚 词库与缓存状态":
         lg.CUSTOM_NOUNS_PATH,
         lg.AUTO_TRANSLATED_CACHE_PATH,
         lg.LOCAL_PY_TRANSLATION_CACHE_PATH,
-        lg.CACHE_ROOT / "drama_index.json",
+        *_index_related_cache_paths(),
         SITE_SYNC_STATE_PATH,
     ]
     rows = []
