@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797359101.4557102,
-  "total_staged": 40,
+  "updated_at": 1797359471.7792504,
+  "total_staged": 41,
   "levels": [
     "level1",
     "level2",
@@ -748,6 +748,27 @@
       "quality_reasons": [],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level2/level2-t01-weather-outfit-52f855/lesson.json"
+    },
+    {
+      "id": "level2-t14-comparing-choices-16b3ae",
+      "level": "level2",
+      "hsk_level": "HSK 2-3",
+      "topic_no": 14,
+      "topic_zh": "比较与做选择",
+      "topic_en": "Comparing & Making Choices",
+      "drama_zh": "Go Yiyi",
+      "drama_en": "Go Yiyi",
+      "episode": 1,
+      "timestamp": "34:14",
+      "end_timestamp": "34:32",
+      "youtube_video_id": "DhpmajQy_U8",
+      "youtube_url": "https://www.youtube.com/watch?v=DhpmajQy_U8&t=2054s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level2/level2-t14-comparing-choices-16b3ae/lesson.json"
     },
     {
       "id": "level3-t01-job-interview-e8a703",
