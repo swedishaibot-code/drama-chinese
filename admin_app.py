@@ -2219,7 +2219,7 @@ elif page == "🎥 剧集索引与生成":
         def _save_min_threshold(val: int) -> list[str]:
             clean_val = max(0, min(80, int(val)))
             st.session_state["saved_min_match_score"] = clean_val
-            st.session_state["min_match_threshold_slider"] = clean_val
+            st.session_state["pending_min_threshold_slider"] = clean_val
             prefs_path.parent.mkdir(parents=True, exist_ok=True)
             payload: dict[str, Any] = {}
             if prefs_path.exists():
@@ -2306,6 +2306,10 @@ elif page == "🎥 剧集索引与生成":
             value=True,
             help="开启后自动过滤低匹配度或不在剩余可建列表中的话题；取消勾选可查看全部 75 个话题。",
         )
+        pending_slider_val = st.session_state.pop("pending_min_threshold_slider", None)
+        if pending_slider_val is not None:
+            st.session_state["min_match_threshold_slider"] = int(pending_slider_val)
+
         min_match_score = f_col2.slider(
             f"最低匹配度阈值 (%)（已保存：{st.session_state['saved_min_match_score']}%）",
             min_value=0,
@@ -2321,7 +2325,21 @@ elif page == "🎥 剧集索引与生成":
         sv_c1, sv_c2 = st.columns([1.2, 2.8])
         with sv_c1:
             if st.button("💾 保存当前阈值", key="save_min_threshold_btn", width="stretch"):
-                th_logs = _save_min_threshold(int(min_match_score))
+                clean_th = max(0, min(80, int(min_match_score)))
+                st.session_state["saved_min_match_score"] = clean_th
+                st.session_state["pending_min_threshold_slider"] = clean_th
+                prefs_path.parent.mkdir(parents=True, exist_ok=True)
+                payload: dict[str, Any] = {}
+                if prefs_path.exists():
+                    try:
+                        existing = json.loads(prefs_path.read_text(encoding="utf-8"))
+                        if isinstance(existing, dict):
+                            payload.update(existing)
+                    except Exception:
+                        pass
+                payload["min_match_score"] = clean_th
+                prefs_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+                th_logs = sync_paths_to_github([prefs_path], f"save min_match_score={clean_th}")
                 st.session_state["last_build_logs"] = th_logs
                 st.session_state["threshold_saved_msg"] = f"已保存最低匹配度阈值为 {int(min_match_score)}%"
                 st.rerun()
