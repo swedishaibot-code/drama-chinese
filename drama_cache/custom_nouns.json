@@ -665,6 +665,12 @@
     "pinyin": "",
     "category": "古装江湖"
   },
+  "改变": {
+    "en": "Change",
+    "sv": "Förändring",
+    "pinyin": "gǎi biàn",
+    "category": "drama:Go Yiyi"
+  },
   "方案": {
     "en": "proposal / plan",
     "sv": "förslag / plan",
@@ -994,6 +1000,12 @@
     "sv": "självdisciplin",
     "pinyin": "",
     "category": "现代成长"
+  },
+  "舍得": {
+    "en": "Sacrifice and Gain",
+    "sv": "Att kunna ge och ta",
+    "pinyin": "shě de",
+    "category": "drama:Go Yiyi"
   },
   "花轿": {
     "en": "bridal sedan chair",
