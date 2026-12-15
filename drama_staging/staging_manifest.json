@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797359471.7792504,
-  "total_staged": 41,
+  "updated_at": 1797359768.8677545,
+  "total_staged": 42,
   "levels": [
     "level1",
     "level2",
@@ -882,6 +882,27 @@
       "quality_reasons": [],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level3/level3-t04-couple-arguments-c7ce60/lesson.json"
+    },
+    {
+      "id": "level3-t06-family-generation-521f34",
+      "level": "level3",
+      "hsk_level": "HSK 4",
+      "topic_no": 6,
+      "topic_zh": "婆媳关系与代际冲突",
+      "topic_en": "In-Laws & Generational Conflicts",
+      "drama_zh": "温情大院",
+      "drama_en": "温情大院",
+      "episode": 1,
+      "timestamp": "03:07",
+      "end_timestamp": "03:24",
+      "youtube_video_id": "gGyWe1dY2bo",
+      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=187s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level3/level3-t06-family-generation-521f34/lesson.json"
     }
   ]
 }

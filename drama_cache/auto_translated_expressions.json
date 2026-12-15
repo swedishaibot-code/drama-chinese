@@ -2353,5 +2353,20 @@
     "en": "Change",
     "sv": "Förändring",
     "pos": "noun"
+  },
+  "做啥": {
+    "en": "What are you doing?",
+    "sv": "Vad ska man göra?",
+    "pos": "noun"
+  },
+  "印章": {
+    "en": "Seal",
+    "sv": "Stämpel",
+    "pos": "noun"
+  },
+  "印章应": {
+    "en": "The seal should",
+    "sv": "Stämpeln ska",
+    "pos": "noun"
   }
 }

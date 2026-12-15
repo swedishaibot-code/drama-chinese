@@ -95,6 +95,12 @@
     "pinyin": "",
     "category": "古装官场"
   },
+  "做啥": {
+    "en": "What are you doing?",
+    "sv": "Vad ska man göra?",
+    "pinyin": "zuò shá",
+    "category": "drama:温情大院"
+  },
   "做昧心": {
     "en": "Acting Against One's Conscience",
     "sv": "Att handla mot sitt samvete",
@@ -232,6 +238,12 @@
     "sv": "mod",
     "pinyin": "",
     "category": "现代成长"
+  },
+  "印章": {
+    "en": "Seal",
+    "sv": "Stämpel",
+    "pinyin": "yìn zhāng",
+    "category": "drama:温情大院"
   },
   "卷宗": {
     "en": "case file / dossier",
