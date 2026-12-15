@@ -1832,11 +1832,180 @@ elif page == "🎥 剧集索引与生成":
 
         rem_tasks = list(prog.get("remaining_tasks") or prog.get("remaining") or selected_drama.get("remaining_tasks") or [])
 
-        st.write(
-            f"进度统计：已发布 **{pub_cnt}** 节 | "
-            f"暂存待审 **{stg_cnt}** 节 | "
-            f"剩余可建话题 **{len(rem_tasks)}** 个"
-        )
+        # 剧集 YouTube 链接展示 + 修改剧集名字并持久化回写索引库与 GitHub
+        vid_for_link = str(selected_drama.get("video_id") or selected_drama.get("id") or "").strip()
+        yt_link_val = str(selected_drama.get("youtube_url") or "").strip()
+        if not yt_link_val and vid_for_link:
+            yt_link_val = f"https://www.youtube.com/watch?v={vid_for_link}"
+
+        cur_drama_zh = str(
+            selected_drama.get("drama_zh")
+            or selected_drama.get("title_zh")
+            or selected_drama.get("title")
+            or ""
+        ).strip()
+        cur_ep_val = int(selected_drama.get("episode") or 1)
+
+        info_c1, info_c2 = st.columns([2.4, 1.2])
+        with info_c1:
+            st.write(
+                f"进度统计：已发布 **{pub_cnt}** 节 | "
+                f"暂存待审 **{stg_cnt}** 节 | "
+                f"剩余可建话题 **{len(rem_tasks)}** 个"
+            )
+        with info_c2:
+            if yt_link_val:
+                st.link_button("▶️ 打开 YouTube 原片", yt_link_val, width="stretch")
+            else:
+                st.caption("暂无可用 YouTube 链接")
+
+        if yt_link_val:
+            st.caption(f"YouTube 链接：`{yt_link_val}`")
+
+        def _persist_renamed_drama_title(
+            drama_rec: dict[str, Any],
+            new_title_zh: str,
+        ) -> tuple[bool, str, list[Path]]:
+            """更新已索引剧集的中文剧名并持久化到索引缓存文件；若 lg 提供保存/重命名函数则优先调用。"""
+            clean_zh = lr.to_simplified_chinese(new_title_zh.strip()) if hasattr(lr, "to_simplified_chinese") else new_title_zh.strip()
+            if not clean_zh:
+                return False, "剧名不能为空", []
+
+            vid = str(drama_rec.get("video_id") or drama_rec.get("id") or "").strip()
+            old_zh = str(drama_rec.get("drama_zh") or drama_rec.get("title_zh") or "").strip()
+            ep = int(drama_rec.get("episode") or 0)
+
+            for fn_name in ("rename_indexed_drama", "update_drama_title", "save_drama_index"):
+                fn = getattr(lg, fn_name, None)
+                if callable(fn):
+                    try:
+                        if fn_name == "save_drama_index":
+                            idx_obj = lg.load_drama_index()
+                            updated_any = False
+
+                            def _patch_map(m: Any) -> bool:
+                                nonlocal updated_any
+                                if not isinstance(m, dict):
+                                    return False
+                                hit = False
+                                if vid and vid in m and isinstance(m[vid], dict):
+                                    m[vid]["drama_zh"] = clean_zh
+                                    m[vid]["title_zh"] = clean_zh
+                                    hit = True
+                                for k, v in m.items():
+                                    if isinstance(v, dict):
+                                        v_vid = str(v.get("video_id") or v.get("id") or k).strip()
+                                        v_zh = str(v.get("drama_zh") or v.get("title_zh") or "").strip()
+                                        v_ep = int(v.get("episode") or 0)
+                                        if (vid and v_vid == vid) or (not vid and old_zh and v_zh == old_zh and (ep <= 0 or v_ep <= 0 or v_ep == ep)):
+                                            v["drama_zh"] = clean_zh
+                                            v["title_zh"] = clean_zh
+                                            hit = True
+                                if hit:
+                                    updated_any = True
+                                return hit
+
+                            if isinstance(idx_obj, dict):
+                                _patch_map(idx_obj)
+                                for ck in ("dramas", "videos", "items", "entries", "records"):
+                                    if isinstance(idx_obj.get(ck), dict):
+                                        _patch_map(idx_obj[ck])
+                                    elif isinstance(idx_obj.get(ck), list):
+                                        for item in idx_obj[ck]:
+                                            if isinstance(item, dict):
+                                                iv = str(item.get("video_id") or item.get("id") or "").strip()
+                                                iz = str(item.get("drama_zh") or item.get("title_zh") or "").strip()
+                                                if (vid and iv == vid) or (not vid and old_zh and iz == old_zh):
+                                                    item["drama_zh"] = clean_zh
+                                                    item["title_zh"] = clean_zh
+                                                    updated_any = True
+                            if updated_any:
+                                fn(idx_obj)
+                                drama_rec["drama_zh"] = clean_zh
+                                drama_rec["title_zh"] = clean_zh
+                                return True, f"已将剧名更新为《{clean_zh}》", _index_related_cache_paths()
+                        else:
+                            res = fn(vid or old_zh, clean_zh)
+                            if res is not False:
+                                drama_rec["drama_zh"] = clean_zh
+                                drama_rec["title_zh"] = clean_zh
+                                return True, f"已将剧名更新为《{clean_zh}》", _index_related_cache_paths()
+                    except Exception:
+                        pass
+
+            # 直接读写索引缓存 JSON 文件兜底
+            patched_files: list[Path] = []
+            for cp in _index_related_cache_paths():
+                if not cp.exists() or not cp.is_file():
+                    continue
+                try:
+                    raw_data = json.loads(cp.read_text(encoding="utf-8"))
+                except Exception:
+                    continue
+
+                changed_here = False
+
+                def _walk_patch(node: Any) -> None:
+                    nonlocal changed_here
+                    if isinstance(node, dict):
+                        n_vid = str(node.get("video_id") or node.get("id") or "").strip()
+                        n_zh = str(node.get("drama_zh") or node.get("title_zh") or "").strip()
+                        n_ep = int(node.get("episode") or 0)
+                        matched = False
+                        if vid and n_vid == vid:
+                            matched = True
+                        elif not vid and old_zh and n_zh == old_zh and (ep <= 0 or n_ep <= 0 or n_ep == ep):
+                            matched = True
+                        if matched:
+                            if "drama_zh" in node or "title_zh" in node or "video_id" in node or "zh_segments" in node:
+                                node["drama_zh"] = clean_zh
+                                if "title_zh" in node:
+                                    node["title_zh"] = clean_zh
+                                changed_here = True
+                        for v in node.values():
+                            _walk_patch(v)
+                    elif isinstance(node, list):
+                        for item in node:
+                            _walk_patch(item)
+
+                _walk_patch(raw_data)
+                if changed_here:
+                    cp.write_text(json.dumps(raw_data, ensure_ascii=False, indent=2), encoding="utf-8")
+                    patched_files.append(cp)
+
+            drama_rec["drama_zh"] = clean_zh
+            drama_rec["title_zh"] = clean_zh
+            if patched_files:
+                return True, f"已将剧名更新为《{clean_zh}》", patched_files
+            return True, f"已更新当前会话剧名为《{clean_zh}》（未在缓存文件中找到独立剧集条目，已同步当前选择）", _index_related_cache_paths()
+
+        with st.expander("✏️ 修改当前剧集名字", expanded=False):
+            rename_key = f"rename_drama_input_{vid_for_link or d_idx}_{cur_ep_val}"
+            if rename_key not in st.session_state:
+                st.session_state[rename_key] = cur_drama_zh
+            rn_c1, rn_c2 = st.columns([2.6, 1.1])
+            new_drama_name_input = rn_c1.text_input(
+                "新中文剧名",
+                key=rename_key,
+                placeholder="输入修改后的剧集名称",
+            )
+            with rn_c2:
+                st.markdown("<div style='height: 1.75rem;'></div>", unsafe_allow_html=True)
+                if st.button("💾 保存新剧名", type="primary", width="stretch", key=f"save_rename_btn_{vid_for_link or d_idx}"):
+                    before_rn_hashes = _snapshot_files_sha256(_index_related_cache_paths())
+                    ok_rn, msg_rn, touch_paths = _persist_renamed_drama_title(selected_drama, new_drama_name_input)
+                    if ok_rn:
+                        logs_rn = sync_changed_index_caches(before_rn_hashes, f"rename drama {vid_for_link or new_drama_name_input.strip()}")
+                        if not logs_rn and touch_paths:
+                            logs_rn = sync_paths_to_github(touch_paths, f"rename drama {vid_for_link or new_drama_name_input.strip()}")
+                        st.session_state["last_build_logs"] = logs_rn
+                        st.session_state["tab_gen_notice"] = msg_rn
+                        st.rerun()
+                    else:
+                        st.error(msg_rn)
+
+        if st.session_state.get("tab_gen_notice"):
+            st.success(st.session_state.pop("tab_gen_notice"))
 
         def _extract_subtitle_texts(drama_rec: Any) -> list[str]:
             """尽可能从已索引剧集记录中提取字幕文本列表，用于评估与各话题的语义/关键词匹配度。"""
@@ -1954,7 +2123,6 @@ elif page == "🎥 剧集索引与生成":
                 elif isinstance(k_val, str) and k_val.strip():
                     raw_kws.extend([x.strip() for x in re.split(r"[,，/、|]+", k_val) if x.strip()])
 
-            # 从中英文标题拆分出 2~4 字中文词组与英文词根
             zh_terms = [w for w in re.split(r"[\s/、，,·()（）【】+-]+", t_zh) if len(w) >= 2]
             for seg in zh_terms:
                 if len(seg) >= 4:
@@ -1981,7 +2149,6 @@ elif page == "🎥 剧集索引与生成":
                     matched_terms.append(ew)
                     hit_points += 6.0
 
-            # 级别与剧集语境微调（有字幕且非零时给予基础可切分分）
             sub_cnt = _count_drama_subtitles(drama_rec)
             base_score = 12.0 if sub_cnt > 0 else 0.0
             if lvl_zh and any(ch in corpus for ch in lvl_zh if "\u4e00" <= ch <= "\u9fff"):
@@ -2004,12 +2171,49 @@ elif page == "🎥 剧集索引与生成":
 
             return total_score, badge, matched_terms[:6]
 
-        # 收集所有大类与小类话题的匹配度信息
+        # 最低匹配度阈值持久化加载与保存
+        prefs_path = Path(getattr(lg, "CACHE_ROOT", "drama_cache")) / "admin_ui_prefs.json"
+
+        def _load_saved_min_threshold() -> int:
+            if isinstance(st.session_state.get("saved_min_match_score"), int):
+                return max(0, min(80, int(st.session_state["saved_min_match_score"])))
+            if prefs_path.exists():
+                try:
+                    p_data = json.loads(prefs_path.read_text(encoding="utf-8"))
+                    if isinstance(p_data, dict) and "min_match_score" in p_data:
+                        val = max(0, min(80, int(p_data["min_match_score"])))
+                        st.session_state["saved_min_match_score"] = val
+                        return val
+                except Exception:
+                    pass
+            st.session_state["saved_min_match_score"] = 15
+            return 15
+
+        def _save_min_threshold(val: int) -> list[str]:
+            clean_val = max(0, min(80, int(val)))
+            st.session_state["saved_min_match_score"] = clean_val
+            st.session_state["min_match_threshold_slider"] = clean_val
+            prefs_path.parent.mkdir(parents=True, exist_ok=True)
+            payload: dict[str, Any] = {}
+            if prefs_path.exists():
+                try:
+                    existing = json.loads(prefs_path.read_text(encoding="utf-8"))
+                    if isinstance(existing, dict):
+                        payload.update(existing)
+                except Exception:
+                    pass
+            payload["min_match_score"] = clean_val
+            prefs_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+            return sync_paths_to_github([prefs_path], f"save min_match_score={clean_val}")
+
+        saved_threshold = _load_saved_min_threshold()
+        if "min_match_threshold_slider" not in st.session_state:
+            st.session_state["min_match_threshold_slider"] = saved_threshold
+
         all_levels_list = list((lg.CURRICULUM_CATALOG or {}).keys())
         level_summaries: list[dict[str, Any]] = []
         all_topic_rows: list[dict[str, Any]] = []
 
-        # 将 rem_tasks 规范化为可比对集合（若 rem_tasks 非空，视为“可建/未建话题”白名单；若 rem_tasks 为空但字幕充足，仍允许按匹配度筛选）
         rem_task_pairs: set[tuple[str, int]] = set()
         for t in rem_tasks:
             if isinstance(t, dict) and t.get("level") is not None and t.get("topic_no") is not None:
@@ -2060,7 +2264,6 @@ elif page == "🎥 剧集索引与生成":
                 "total_count": len(l_topics),
             })
 
-        # 按大类最高匹配度排序，让最契合当前剧集的大类排在前面
         sorted_level_summaries = sorted(
             level_summaries,
             key=lambda x: (x["max_score"], x["avg_score"], x["viable_count"]),
@@ -2070,23 +2273,36 @@ elif page == "🎥 剧集索引与生成":
         level_label_map = {x["level_key"]: x["label"] for x in sorted_level_summaries}
 
         st.markdown("#### 🎯 话题匹配度筛选与推荐程度")
-        f_col1, f_col2, f_col3 = st.columns([1.4, 1.3, 1.3])
+        f_col1, f_col2, f_col3 = st.columns([1.4, 1.4, 1.2])
         filter_only_viable = f_col1.checkbox(
             "过滤掉没有可能性的话题（仅保留可行/非低匹配话题）",
             value=True,
             help="开启后自动过滤低匹配度或不在剩余可建列表中的话题；取消勾选可查看全部 75 个话题。",
         )
         min_match_score = f_col2.slider(
-            "最低匹配度阈值 (%)",
+            f"最低匹配度阈值 (%)（已保存：{st.session_state['saved_min_match_score']}%）",
             min_value=0,
             max_value=80,
-            value=15 if filter_only_viable else 0,
             step=5,
+            key="min_match_threshold_slider",
         )
         sort_topics_by_score = f_col3.checkbox(
             "按匹配度从高到低排序选项",
             value=True,
         )
+
+        sv_c1, sv_c2 = st.columns([1.2, 2.8])
+        with sv_c1:
+            if st.button("💾 保存当前阈值", key="save_min_threshold_btn", width="stretch"):
+                th_logs = _save_min_threshold(int(min_match_score))
+                st.session_state["last_build_logs"] = th_logs
+                st.session_state["threshold_saved_msg"] = f"已保存最低匹配度阈值为 {int(min_match_score)}%"
+                st.rerun()
+        with sv_c2:
+            if st.session_state.get("threshold_saved_msg"):
+                st.caption(f"✅ {st.session_state.pop('threshold_saved_msg')}（已写入 `drama_cache/admin_ui_prefs.json` 并同步 GitHub）")
+            else:
+                st.caption(f"当前已保存阈值：**{st.session_state['saved_min_match_score']}%**（切换剧集或刷新页面自动保留）")
 
         g1, g2, g3 = st.columns([1.3, 1.5, 0.9])
         lvl_choice = g1.selectbox(
@@ -2098,7 +2314,6 @@ elif page == "🎥 剧集索引与生成":
         lvl_topic_rows = [r for r in all_topic_rows if r["level_key"] == lvl_choice]
         if filter_only_viable:
             filtered_rows = [r for r in lvl_topic_rows if r["is_viable"] and r["匹配度"] >= min_match_score]
-            # 若严格过滤后该大类为空，兜底保留本大类匹配度最高的前 3 个，避免用户无从选择
             if not filtered_rows and lvl_topic_rows:
                 filtered_rows = sorted(lvl_topic_rows, key=lambda r: r["匹配度"], reverse=True)[:3]
         else:
