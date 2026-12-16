@@ -167,8 +167,8 @@
       "word": "知道",
       "pos": "noun",
       "pinyin": "zhī dào",
-      "en": "Just for the sake of",
-      "sv": "med sikte på",
+      "en": "know",
+      "sv": "vet",
       "note": {
         "en": "Key expression in《四十而已》EP01: “我知道很多同学都冲著我来的啊”",
         "sv": "Nyckeluttryck i《四十而已》avs.01: “我知道很多同学都冲著我来的啊”"
@@ -197,11 +197,11 @@
       }
     },
     {
-      "word": "同学",
+      "word": "名字",
       "pos": "noun",
-      "pinyin": "tóng xué",
-      "en": "classmate",
-      "sv": "klasskamrat",
+      "pinyin": "míng zì",
+      "en": "name",
+      "sv": "namn",
       "note": {
         "en": "Used in《四十而已》EP01: “我知道很多同学都冲著我来的啊”",
         "sv": "Används i《四十而已》avs.01: “我知道很多同学都冲著我来的啊”"
