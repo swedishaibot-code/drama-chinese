@@ -164,9 +164,9 @@
   ],
   "vocabulary": [
     {
-      "word": "冲著",
+      "word": "知道",
       "pos": "noun",
-      "pinyin": "chōng zhù",
+      "pinyin": "zhī dào",
       "en": "Just for the sake of",
       "sv": "med sikte på",
       "note": {
@@ -186,11 +186,11 @@
       }
     },
     {
-      "word": "于礼貌",
+      "word": "礼貌",
       "pos": "noun",
-      "pinyin": "yú lǐ mào",
-      "en": "Yu Limiao",
-      "sv": "Yu Limiao",
+      "pinyin": "lǐ mào",
+      "en": "politeness",
+      "sv": "hövlighet",
       "note": {
         "en": "Key expression in《四十而已》EP01: “但出于礼貌”",
         "sv": "Nyckeluttryck i《四十而已》avs.01: “但出于礼貌”"
