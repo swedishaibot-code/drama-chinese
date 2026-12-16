@@ -206,6 +206,17 @@
         "en": "Used in《四十而已》EP01: “我知道很多同学都冲著我来的啊”",
         "sv": "Används i《四十而已》avs.01: “我知道很多同学都冲著我来的啊”"
       }
+    },
+    {
+      "word": "写",
+      "pos": "verb",
+      "pinyin": "xiě",
+      "en": "write",
+      "sv": "skriver",
+      "note": {
+        "en": "",
+        "sv": ""
+      }
     }
   ],
   "quiz": {
