@@ -1,5 +1,5 @@
 {
-  "count": 45,
+  "count": 47,
   "lessons": [
     {
       "id": "level1-t01-intro-1957b1",
@@ -1036,6 +1036,33 @@
       "path": "level2/level2-t01-weather-outfit-52f855/lesson.json"
     },
     {
+      "id": "level2-t03-hobbies-weekend-cc7bc4",
+      "level": "level2",
+      "topic_no": 3,
+      "topic_title": {
+        "zh": "兴趣爱好与周末计划",
+        "en": "Hobbies & Weekend Plans"
+      },
+      "drama": {
+        "platform": "youtube",
+        "title": {
+          "en": "最好的我们",
+          "sv": "最好的我们"
+        },
+        "title_zh": "最好的我们",
+        "episode": 1,
+        "timestamp": "128:17",
+        "end_timestamp": "128:33",
+        "youtube_video_id": "3Xg3Q3ACGis",
+        "youtube_start_sec": 7697,
+        "youtube_end_sec": 7713,
+        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
+        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
+      },
+      "path": "level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
+    },
+    {
       "id": "level2-t14-comparing-choices-16b3ae",
       "level": "level2",
       "topic_no": 14,
@@ -1223,6 +1250,35 @@
         "source_video_title": "FULL🏠【温情大院】生逢其时 EP01 In my prime | 关晓彤×王子奇一墙隔两家🏠刘琳护姐妹太霸气！四个孩子齐上阵，大闹百货商店😂 | 爱奇艺华语剧场 #王子奇 #关晓彤"
       },
       "path": "level3/level3-t06-family-generation-521f34/lesson.json"
+    },
+    {
+      "id": "level4-t08",
+      "level": "level4",
+      "topic_no": 8,
+      "topic_title": {
+        "zh": "婚姻现实与家庭责任",
+        "pinyin": "hūn yīn xiàn shí yǔ jiā tíng zé rèn",
+        "en": "Marriage Realities & Family Responsibility",
+        "sv": "Marriage Realities & Family Responsibility"
+      },
+      "drama": {
+        "platform": "youtube",
+        "title": {
+          "en": "Against the current",
+          "sv": "Against the current"
+        },
+        "title_zh": "兰香如故",
+        "episode": 1,
+        "timestamp": "21:56",
+        "end_timestamp": "22:12",
+        "youtube_video_id": "38lrqfiVulg",
+        "youtube_start_sec": 1316,
+        "youtube_end_sec": 1332,
+        "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1316s",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
+        "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
+      },
+      "path": "level4/level4-t08/lesson.json"
     }
   ]
 }
