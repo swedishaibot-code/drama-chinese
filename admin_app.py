@@ -433,7 +433,7 @@ def _detect_site_output_paths() -> list[Path]:
     自动探测 build_page.py 生成的静态站点产物（优先匹配 site_dist / dist，兼容根目录 index.html）。
     仅同步网页与静态资源文件，跳过体积较大的音频缓存（若需同步音频可自行扩展后缀）。
     """
-    allowed_exts = {".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".ico", ".txt", ".xml"}
+    allowed_exts = {".html", ".css", ".js", ".json", ".svg", ".png", ".jpg", ".jpeg", ".webp", ".ico", ".txt", ".xml", ".mp3", ".wav", ".ogg", ".m4a"}
     for candidate_dir in (Path("site_dist"), Path("dist")):
         if candidate_dir.exists() and candidate_dir.is_dir():
             files = [
@@ -448,6 +448,12 @@ def _detect_site_output_paths() -> list[Path]:
         p = Path(name)
         if p.exists() and p.is_file():
             root_files.append(p)
+    # 兼容根目录下的 audio/ 静态音频目录
+    audio_dir = Path("audio")
+    if audio_dir.exists() and audio_dir.is_dir():
+        for af in sorted(audio_dir.rglob("*")):
+            if af.is_file() and af.suffix.lower() in {".mp3", ".wav", ".ogg", ".m4a"}:
+                root_files.append(af)
     return root_files
 
 
@@ -579,6 +585,14 @@ def _rebuild_manifests_safely() -> None:
         manifest_path.write_text(json.dumps(manifest_obj, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def _collect_lesson_dir_files(lesson_json_path: Path) -> list[Path]:
+    """收集课程目录下的 lesson.json 以及所有附属文件（如 .mp3/.wav/.ogg/.m4a 音频片段等）。"""
+    lesson_dir = lesson_json_path.parent
+    if not lesson_dir.exists() or not lesson_dir.is_dir():
+        return [lesson_json_path]
+    return [f for f in sorted(lesson_dir.rglob("*")) if f.is_file()]
+
+
 def unpublish_lesson_files(fetched_paths: list[Path]) -> tuple[int, list[Path]]:
     """
     将已发布正式库 (drama_fetched/) 中的课程撤回放回待审暂存区 (drama_staging/)：
@@ -618,6 +632,7 @@ def unpublish_lesson_files(fetched_paths: list[Path]) -> tuple[int, list[Path]]:
         sync_targets.extend([
             f_path,
             staging_lesson_path,
+            *_collect_lesson_dir_files(staging_lesson_path),
             src_fetched,
             src_staging,
         ])
@@ -712,6 +727,7 @@ def save_or_migrate_lesson(
     sync_targets.extend([
         cur_path,
         new_path,
+        *_collect_lesson_dir_files(new_path),
         old_src_staging,
         old_src_fetched,
         lr.SRC_ROOT / "_staging" / new_level / f"{new_lid}.json",
@@ -1031,10 +1047,14 @@ if page == "📋 课程审核与发布":
                 label = str(f)
             options_map[label] = f
 
+        batch_key = f"batch_picked_{'staging' if is_staging else 'fetched'}"
+        pending_clear_key = f"pending_clear_{batch_key}"
+        if st.session_state.pop(pending_clear_key, False):
+            st.session_state[batch_key] = []
         picked_labels = st.multiselect(
             "选择要批量操作的课程",
             list(options_map.keys()),
-            key=f"batch_picked_{'staging' if is_staging else 'fetched'}",
+            key=batch_key,
         )
         picked_paths = [options_map[lbl] for lbl in picked_labels]
 
@@ -1057,6 +1077,7 @@ if page == "📋 课程审核与发布":
                             published_short_labels.append(lid_name)
                             sync_targets.extend([
                                 p,
+                                *_collect_lesson_dir_files(p),
                                 fetched_target,
                                 lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
                                 lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
@@ -1065,7 +1086,7 @@ if page == "📋 课程审核与发布":
                         logs = sync_paths_to_github(sync_targets, f"approve {cnt} lessons")
                         if auto_build_on_publish and cnt > 0:
                             logs.extend(build_and_sync_site(f"build site after approving {cnt} lessons"))
-                    st.session_state["batch_picked_staging"] = []
+                    st.session_state["pending_clear_batch_staging"] = True
                     st.session_state["last_build_logs"] = logs
                     html_note = (
                         "✅ 已自动运行 build_page.py 更新静态网页并同步到 GitHub。"
@@ -1084,6 +1105,8 @@ if page == "📋 课程审核与发布":
             with b_col2:
                 # 若未选中任何课程，自动重置二次确认状态，避免残留在勾选态
                 if not picked_paths and st.session_state.get("confirm_batch_del"):
+                    st.session_state["pending_reset_confirm_batch_del"] = True
+                if st.session_state.pop("pending_reset_confirm_batch_del", False):
                     st.session_state["confirm_batch_del"] = False
                 confirm_batch_del = st.checkbox(
                     "确认永久删除所选课程",
@@ -1122,7 +1145,7 @@ if page == "📋 课程审核与发布":
                     logs = sync_paths_to_github(sync_targets, f"unpublish {moved_cnt} lessons to staging")
                     if auto_build_on_publish and moved_cnt > 0:
                         logs.extend(build_and_sync_site(f"rebuild site after unpublishing {moved_cnt} lessons"))
-                st.session_state["batch_picked_fetched"] = []
+                st.session_state["pending_clear_batch_fetched"] = True
                 st.session_state["last_build_logs"] = logs
                 html_note = (
                     "✅ 已自动重新构建静态网页并同步到 GitHub。"
@@ -1184,6 +1207,7 @@ if page == "📋 课程审核与发布":
                             lr.STAGING_MANIFEST_PATH,
                             lr.OUT_ROOT / "manifest.json",
                             fetched_target,
+                            *_collect_lesson_dir_files(fetched_target),
                             lr.SRC_ROOT / "_staging" / lvl_name / f"{lid_name}.json",
                             lr.SRC_ROOT / lvl_name / f"{lid_name}.json",
                         ],
