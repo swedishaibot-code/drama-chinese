@@ -1,35 +1,6 @@
 {
-  "count": 3,
+  "count": 2,
   "lessons": [
-    {
-      "id": "level1-t01-intro-800fdb",
-      "level": "level1",
-      "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
-        "en": "First Meetings & Self-Introduction",
-        "sv": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "With You",
-          "sv": "With You"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "25:44",
-        "end_timestamp": "26:03",
-        "youtube_video_id": "2jHKkUmhaRo",
-        "youtube_start_sec": 1544,
-        "youtube_end_sec": 1563,
-        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1544s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
-        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
-      },
-      "path": "level1/level1-t01-intro-800fdb/lesson.json"
-    },
     {
       "id": "level2-t03-hobbies-weekend-cc7bc4",
       "level": "level2",
