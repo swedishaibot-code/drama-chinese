@@ -457,13 +457,120 @@ def _detect_site_output_paths() -> list[Path]:
     return root_files
 
 
+def _ensure_audio_cache_for_fetched_lessons() -> list[str]:
+    """
+    在运行 build_page.py 前自动确保 audio_cache/ 存在，并为缺失的课程音频做一次轻量合成兜底
+    （优先复用已有缓存；若 edge-tts/gTTS 均不可用则不阻塞构建）。
+    """
+    logs: list[str] = []
+    audio_cache_root = Path("audio_cache")
+    audio_cache_root.mkdir(parents=True, exist_ok=True)
+
+    fetched_root = getattr(lr, "OUT_ROOT", Path("drama_fetched"))
+    if not fetched_root.exists():
+        return logs
+
+    lesson_files = sorted(fetched_root.glob("*/*/lesson.json"))
+    if not lesson_files:
+        return logs
+
+    missing_items: list[tuple[str, str, list[dict], Path, Path]] = []
+    for lf in lesson_files:
+        try:
+            data = json.loads(lf.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        lid = str(data.get("id") or lf.parent.name)
+        lvl = str(data.get("level") or lf.parent.parent.name)
+        dialogue = data.get("dialogue") or []
+        if not lid or not lvl or not dialogue:
+            continue
+        c_norm = audio_cache_root / lvl / lid / "normal.mp3"
+        c_slow = audio_cache_root / lvl / lid / "slow.mp3"
+        if not (c_norm.exists() and c_norm.stat().st_size > 0) or not (c_slow.exists() and c_slow.stat().st_size > 0):
+            missing_items.append((lid, lvl, dialogue, c_norm, c_slow))
+
+    if not missing_items:
+        return logs
+
+    edge_ok = False
+    try:
+        import edge_tts  # type: ignore
+        import asyncio
+
+        async def _synth_all() -> tuple[int, int]:
+            ok_cnt = 0
+            fail_cnt = 0
+            voice_map = {"male": "zh-CN-YunxiNeural", "female": "zh-CN-XiaoxiaoNeural"}
+            for lid, lvl, dialogue, c_norm, c_slow in missing_items:
+                for out_p, rate in ((c_norm, "+0%"), (c_slow, "-20%")):
+                    if out_p.exists() and out_p.stat().st_size > 0:
+                        continue
+                    try:
+                        chunks = bytearray()
+                        for line in dialogue:
+                            zh = str((line or {}).get("zh") or "").strip()
+                            if not zh:
+                                continue
+                            voice = voice_map.get((line or {}).get("gender"), "zh-CN-XiaoxiaoNeural")
+                            comm = edge_tts.Communicate(text=zh, voice=voice, rate=rate)
+                            async for chunk in comm.stream():
+                                if chunk.get("type") == "audio":
+                                    chunks.extend(chunk["data"])
+                        if chunks:
+                            out_p.parent.mkdir(parents=True, exist_ok=True)
+                            out_p.write_bytes(bytes(chunks))
+                            ok_cnt += 1
+                        else:
+                            fail_cnt += 1
+                    except Exception:
+                        fail_cnt += 1
+                        break
+            return ok_cnt, fail_cnt
+
+        ok_cnt, fail_cnt = asyncio.run(_synth_all())
+        edge_ok = ok_cnt > 0
+        if ok_cnt:
+            logs.append(f"🔊 已自动补齐 {ok_cnt} 个音频缓存文件至 audio_cache/")
+        if fail_cnt:
+            logs.append(f"⚠️ {fail_cnt} 个音频未能在线合成（将由 build_page.py 回退或跳过）")
+    except Exception:
+        logs.append("⚠️ 当前环境未安装 edge-tts，已跳过预合成，交由 build_page.py 处理")
+
+    if not edge_ok:
+        try:
+            from gtts import gTTS  # type: ignore
+            g_cnt = 0
+            for lid, lvl, dialogue, c_norm, c_slow in missing_items:
+                lines = [str((ln or {}).get("zh") or "").strip() for ln in dialogue if str((ln or {}).get("zh") or "").strip()]
+                if not lines:
+                    continue
+                txt = "。".join(lines)
+                for out_p, slow_flag in ((c_norm, False), (c_slow, True)):
+                    if out_p.exists() and out_p.stat().st_size > 0:
+                        continue
+                    try:
+                        out_p.parent.mkdir(parents=True, exist_ok=True)
+                        gTTS(text=txt, lang="zh-CN", slow=slow_flag).save(str(out_p))
+                        if out_p.exists() and out_p.stat().st_size > 0:
+                            g_cnt += 1
+                    except Exception:
+                        pass
+            if g_cnt:
+                logs.append(f"🔊 已通过 gTTS 补齐 {g_cnt} 个音频缓存文件至 audio_cache/")
+        except Exception:
+            pass
+
+    return logs
+
+
 def build_and_sync_site(action_label: str = "build static site") -> list[str]:
     """运行 build_page.py 生成 index.html 等静态页面，记录同步快照，并将产物同步至 GitHub 供 Cloudflare Pages 部署。"""
     build_script = Path("build_page.py")
     if not build_script.exists():
         return ["⚠️ 未找到 build_page.py，跳过静态网页构建。"]
 
-    logs: list[str] = []
+    logs: list[str] = _ensure_audio_cache_for_fetched_lessons()
     try:
         proc = subprocess.run(
             [sys.executable, str(build_script)],
