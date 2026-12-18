@@ -1,12 +1,7 @@
 {
-  "last_built_at": "2026-12-18 18:15:51 UTC",
-  "count": 3,
+  "last_built_at": "2026-12-18 18:16:26 UTC",
+  "count": 2,
   "lessons": {
-    "level1-t01-intro-800fdb": {
-      "hash": "932cf596e1297203",
-      "label": "level1-t01-intro-800fdb《最好的我们》EP01",
-      "path": "drama_fetched/level1/level1-t01-intro-800fdb/lesson.json"
-    },
     "level2-t03-hobbies-weekend-cc7bc4": {
       "hash": "6fdc56de9b2cd23f",
       "label": "level2-t03-hobbies-weekend-cc7bc4《最好的我们》EP01",
