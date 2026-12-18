@@ -1,1284 +1,989 @@
 {
-  "count": 47,
-  "lessons": [
+  "updated_at": 1797619316.6038501,
+  "total_staged": 46,
+  "levels": [
+    "level1",
+    "level2",
+    "level3",
+    "level4",
+    "level5"
+  ],
+  "items": [
     {
       "id": "level1-t01-intro-1957b1",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
-        "en": "First Meetings & Self-Introduction",
-        "sv": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "四十而已",
-          "sv": "四十而已"
-        },
-        "title_zh": "四十而已",
-        "episode": 1,
-        "timestamp": "56:38",
-        "end_timestamp": "56:57",
-        "youtube_video_id": "cTver_mh9XQ",
-        "youtube_start_sec": 3398,
-        "youtube_end_sec": 3417,
-        "youtube_url": "https://www.youtube.com/watch?v=cTver_mh9XQ&t=3398s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%9B%9B%E5%8D%81%E8%80%8C%E5%B7%B2%20%E5%9B%9B%E5%8D%81%E8%80%8C%E5%B7%B2%20EP01",
-        "source_video_title": "都市情感剧【四十而已】01 | 全职太太被丈夫嫌弃没文化提离婚，一气之下考进大学，不料竟被教授告白，开启新生活（梅婷、雷佳音）"
-      },
-      "path": "level1/level1-t01-intro-1957b1/lesson.json"
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "四十而已",
+      "drama_en": "四十而已",
+      "episode": 1,
+      "timestamp": "56:38",
+      "end_timestamp": "56:57",
+      "youtube_video_id": "cTver_mh9XQ",
+      "youtube_url": "https://www.youtube.com/watch?v=cTver_mh9XQ&t=3398s",
+      "approval_status": "approved",
+      "approved": true,
+      "quality_ok": false,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-1957b1/lesson.json"
     },
     {
       "id": "level1-t01-intro-1ceaf6",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "en": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "盛夏予你",
-          "sv": "盛夏予你"
-        },
-        "title_zh": "盛夏予你",
-        "episode": 1,
-        "timestamp": "64:42",
-        "end_timestamp": "65:00",
-        "youtube_video_id": "uUTyf_95alk",
-        "youtube_start_sec": 3882,
-        "youtube_end_sec": 3900,
-        "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3882s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
-        "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
-      },
-      "path": "level1/level1-t01-intro-1ceaf6/lesson.json"
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "64:42",
+      "end_timestamp": "65:00",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3882s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": false,
+      "quality_reasons": [
+        "疑似截断/错切词条: 同学"
+      ],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-1ceaf6/lesson.json"
     },
     {
       "id": "level1-t01-intro-3c007d",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "en": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "赵鹏翔怂恿常征回刑侦",
-          "sv": "赵鹏翔怂恿常征回刑侦"
-        },
-        "title_zh": "赵鹏翔怂恿常征回刑侦",
-        "episode": 1,
-        "timestamp": "19:10",
-        "end_timestamp": "19:25",
-        "youtube_video_id": "mqEo-lS9J-8",
-        "youtube_start_sec": 1150,
-        "youtube_end_sec": 1165,
-        "youtube_url": "https://www.youtube.com/watch?v=mqEo-lS9J-8&t=1150s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%B5%B5%E9%B9%8F%E7%BF%94%E6%80%82%E6%81%BF%E5%B8%B8%E5%BE%81%E5%9B%9E%E5%88%91%E4%BE%A6%20%E8%B5%B5%E9%B9%8F%E7%BF%94%E6%80%82%E6%81%BF%E5%B8%B8%E5%BE%81%E5%9B%9E%E5%88%91%E4%BE%A6%20EP01",
-        "source_video_title": "【FULL】赵鹏翔怂恿常征回刑侦  | 罚罪 EP01 Chasing the Undercurrent | 黄景瑜 杨祐宁 李幼斌 | 悬疑罪案剧 | 爱奇艺华语剧场"
-      },
-      "path": "level1/level1-t01-intro-3c007d/lesson.json"
-    },
-    {
-      "id": "level1-t01-intro-642011",
-      "level": "level1",
-      "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "en": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "09:57",
-        "end_timestamp": "10:14",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 597,
-        "youtube_end_sec": 614,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=597s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t01-intro-642011/lesson.json"
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "赵鹏翔怂恿常征回刑侦",
+      "drama_en": "赵鹏翔怂恿常征回刑侦",
+      "episode": 1,
+      "timestamp": "19:10",
+      "end_timestamp": "19:25",
+      "youtube_video_id": "mqEo-lS9J-8",
+      "youtube_url": "https://www.youtube.com/watch?v=mqEo-lS9J-8&t=1150s",
+      "approval_status": "approved",
+      "approved": true,
+      "quality_ok": false,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-3c007d/lesson.json"
     },
     {
       "id": "level1-t01-intro-7a69db",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "en": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "晴天遇暴雨",
-          "sv": "晴天遇暴雨"
-        },
-        "title_zh": "晴天遇暴雨",
-        "episode": 1,
-        "timestamp": "29:08",
-        "end_timestamp": "29:23",
-        "youtube_video_id": "o1hBPlxyCtE",
-        "youtube_start_sec": 1748,
-        "youtube_end_sec": 1763,
-        "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1748s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
-        "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
-      },
-      "path": "level1/level1-t01-intro-7a69db/lesson.json"
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "晴天遇暴雨",
+      "drama_en": "晴天遇暴雨",
+      "episode": 1,
+      "timestamp": "29:08",
+      "end_timestamp": "29:23",
+      "youtube_video_id": "o1hBPlxyCtE",
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1748s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-7a69db/lesson.json"
     },
     {
       "id": "level1-t01-intro-800fdb",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
-        "en": "First Meetings & Self-Introduction",
-        "sv": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "With You",
-          "sv": "With You"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "25:44",
-        "end_timestamp": "26:03",
-        "youtube_video_id": "2jHKkUmhaRo",
-        "youtube_start_sec": 1544,
-        "youtube_end_sec": 1563,
-        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1544s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
-        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
-      },
-      "path": "level1/level1-t01-intro-800fdb/lesson.json"
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "最好的我们",
+      "drama_en": "With You",
+      "episode": 1,
+      "timestamp": "25:44",
+      "end_timestamp": "26:03",
+      "youtube_video_id": "2jHKkUmhaRo",
+      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1544s",
+      "approval_status": "approved",
+      "approved": true,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-800fdb/lesson.json"
     },
     {
       "id": "level1-t01-intro-f1f81c",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
-        "en": "First Meetings & Self-Introduction",
-        "sv": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "盛夏予你",
-          "sv": "盛夏予你"
-        },
-        "title_zh": "盛夏予你",
-        "episode": 1,
-        "timestamp": "05:10",
-        "end_timestamp": "05:27",
-        "youtube_video_id": "uUTyf_95alk",
-        "youtube_start_sec": 310,
-        "youtube_end_sec": 327,
-        "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=310s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
-        "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
-      },
-      "path": "level1/level1-t01-intro-f1f81c/lesson.json"
+      "topic_zh": "初次见面与自我介绍",
+      "topic_en": "First Meetings & Self-Introduction",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "05:10",
+      "end_timestamp": "05:27",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=310s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t01-intro-f1f81c/lesson.json"
     },
     {
       "id": "level1-t02-greetings-1fc997",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 2,
-      "topic_title": {
-        "zh": "打招呼与日常寒暄",
-        "en": "Greetings & Daily Small Talk"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "最好的我们",
-          "sv": "最好的我们"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "160:48",
-        "end_timestamp": "161:11",
-        "youtube_video_id": "3Xg3Q3ACGis",
-        "youtube_start_sec": 9648,
-        "youtube_end_sec": 9671,
-        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=9648s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
-        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
-      },
-      "path": "level1/level1-t02-greetings-1fc997/lesson.json"
+      "topic_zh": "打招呼与日常寒暄",
+      "topic_en": "Greetings & Daily Small Talk",
+      "drama_zh": "最好的我们",
+      "drama_en": "最好的我们",
+      "episode": 1,
+      "timestamp": "160:48",
+      "end_timestamp": "161:11",
+      "youtube_video_id": "3Xg3Q3ACGis",
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=9648s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t02-greetings-1fc997/lesson.json"
     },
     {
       "id": "level1-t02-greetings-59bc78",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 2,
-      "topic_title": {
-        "zh": "打招呼与日常寒暄",
-        "en": "Greetings & Daily Small Talk"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "海王许子诠飞机搭讪漂亮白领唐",
-          "sv": "海王许子诠飞机搭讪漂亮白领唐"
-        },
-        "title_zh": "海王许子诠飞机搭讪漂亮白领唐",
-        "episode": 1,
-        "timestamp": "19:36",
-        "end_timestamp": "19:53",
-        "youtube_video_id": "9UlOeShMxv4",
-        "youtube_start_sec": 1176,
-        "youtube_end_sec": 1193,
-        "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=1176s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20EP01",
-        "source_video_title": "【MULTI SUB】EP1 ✈️海王许子诠飞机搭讪漂亮白领唐影😎｜#装腔启示录 Fake It Till You Make It｜#蔡文静 #韩东君 极限互撩 ｜MangoTV Monsoon"
-      },
-      "path": "level1/level1-t02-greetings-59bc78/lesson.json"
+      "topic_zh": "打招呼与日常寒暄",
+      "topic_en": "Greetings & Daily Small Talk",
+      "drama_zh": "海王许子诠飞机搭讪漂亮白领唐",
+      "drama_en": "海王许子诠飞机搭讪漂亮白领唐",
+      "episode": 1,
+      "timestamp": "19:36",
+      "end_timestamp": "19:53",
+      "youtube_video_id": "9UlOeShMxv4",
+      "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=1176s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t02-greetings-59bc78/lesson.json"
     },
     {
       "id": "level1-t02-greetings-cf3203",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 2,
-      "topic_title": {
-        "zh": "打招呼与日常寒暄",
-        "en": "Greetings & Daily Small Talk"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "24:23",
-        "end_timestamp": "24:40",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 1463,
-        "youtube_end_sec": 1480,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1463s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t02-greetings-cf3203/lesson.json"
+      "topic_zh": "打招呼与日常寒暄",
+      "topic_en": "Greetings & Daily Small Talk",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "24:23",
+      "end_timestamp": "24:40",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1463s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t02-greetings-cf3203/lesson.json"
     },
     {
       "id": "level1-t02-greetings-d70d9c",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 2,
-      "topic_title": {
-        "zh": "打招呼与日常寒暄",
-        "en": "Greetings & Daily Small Talk"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "温情大院",
-          "sv": "温情大院"
-        },
-        "title_zh": "温情大院",
-        "episode": 1,
-        "timestamp": "14:15",
-        "end_timestamp": "14:31",
-        "youtube_video_id": "gGyWe1dY2bo",
-        "youtube_start_sec": 855,
-        "youtube_end_sec": 871,
-        "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=855s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20EP01",
-        "source_video_title": "FULL🏠【温情大院】生逢其时 EP01 In my prime | 关晓彤×王子奇一墙隔两家🏠刘琳护姐妹太霸气！四个孩子齐上阵，大闹百货商店😂 | 爱奇艺华语剧场 #王子奇 #关晓彤"
-      },
-      "path": "level1/level1-t02-greetings-d70d9c/lesson.json"
+      "topic_zh": "打招呼与日常寒暄",
+      "topic_en": "Greetings & Daily Small Talk",
+      "drama_zh": "温情大院",
+      "drama_en": "温情大院",
+      "episode": 1,
+      "timestamp": "14:15",
+      "end_timestamp": "14:31",
+      "youtube_video_id": "gGyWe1dY2bo",
+      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=855s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t02-greetings-d70d9c/lesson.json"
     },
     {
       "id": "level1-t02-greetings-d9ede3",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 2,
-      "topic_title": {
-        "zh": "打招呼与日常寒暄",
-        "en": "Greetings & Daily Small Talk"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "With You",
-          "sv": "With You"
-        },
-        "title_zh": "With You",
-        "episode": 1,
-        "timestamp": "07:48",
-        "end_timestamp": "08:05",
-        "youtube_video_id": "2jHKkUmhaRo",
-        "youtube_start_sec": 468,
-        "youtube_end_sec": 485,
-        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=468s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
-        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
-      },
-      "path": "level1/level1-t02-greetings-d9ede3/lesson.json"
+      "topic_zh": "打招呼与日常寒暄",
+      "topic_en": "Greetings & Daily Small Talk",
+      "drama_zh": "With You",
+      "drama_en": "With You",
+      "episode": 1,
+      "timestamp": "07:48",
+      "end_timestamp": "08:05",
+      "youtube_video_id": "2jHKkUmhaRo",
+      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=468s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t02-greetings-d9ede3/lesson.json"
     },
     {
       "id": "level1-t03-thanks-sorry-0e4a95",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "表达感谢与道歉",
-        "en": "Saying Thanks & Apologizing"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "盛夏予你",
-          "sv": "盛夏予你"
-        },
-        "title_zh": "盛夏予你",
-        "episode": 1,
-        "timestamp": "62:41",
-        "end_timestamp": "62:58",
-        "youtube_video_id": "uUTyf_95alk",
-        "youtube_start_sec": 3761,
-        "youtube_end_sec": 3778,
-        "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3761s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
-        "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
-      },
-      "path": "level1/level1-t03-thanks-sorry-0e4a95/lesson.json"
+      "topic_zh": "表达感谢与道歉",
+      "topic_en": "Saying Thanks & Apologizing",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "62:41",
+      "end_timestamp": "62:58",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3761s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t03-thanks-sorry-0e4a95/lesson.json"
     },
     {
       "id": "level1-t03-thanks-sorry-207493",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "表达感谢与道歉",
-        "en": "Saying Thanks & Apologizing"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "53:51",
-        "end_timestamp": "54:07",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 3231,
-        "youtube_end_sec": 3247,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=3231s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t03-thanks-sorry-207493/lesson.json"
+      "topic_zh": "表达感谢与道歉",
+      "topic_en": "Saying Thanks & Apologizing",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "53:51",
+      "end_timestamp": "54:07",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=3231s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t03-thanks-sorry-207493/lesson.json"
     },
     {
       "id": "level1-t03-thanks-sorry-4830e5",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "表达感谢与道歉",
-        "en": "Saying Thanks & Apologizing"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "温情大院",
-          "sv": "温情大院"
-        },
-        "title_zh": "温情大院",
-        "episode": 1,
-        "timestamp": "37:20",
-        "end_timestamp": "37:36",
-        "youtube_video_id": "gGyWe1dY2bo",
-        "youtube_start_sec": 2240,
-        "youtube_end_sec": 2256,
-        "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=2240s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20EP01",
-        "source_video_title": "FULL🏠【温情大院】生逢其时 EP01 In my prime | 关晓彤×王子奇一墙隔两家🏠刘琳护姐妹太霸气！四个孩子齐上阵，大闹百货商店😂 | 爱奇艺华语剧场 #王子奇 #关晓彤"
-      },
-      "path": "level1/level1-t03-thanks-sorry-4830e5/lesson.json"
+      "topic_zh": "表达感谢与道歉",
+      "topic_en": "Saying Thanks & Apologizing",
+      "drama_zh": "温情大院",
+      "drama_en": "温情大院",
+      "episode": 1,
+      "timestamp": "37:20",
+      "end_timestamp": "37:36",
+      "youtube_video_id": "gGyWe1dY2bo",
+      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=2240s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t03-thanks-sorry-4830e5/lesson.json"
     },
     {
       "id": "level1-t03-thanks-sorry-c5cab4",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "表达感谢与道歉",
-        "en": "Saying Thanks & Apologizing"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "海王许子诠飞机搭讪漂亮白领唐",
-          "sv": "海王许子诠飞机搭讪漂亮白领唐"
-        },
-        "title_zh": "海王许子诠飞机搭讪漂亮白领唐",
-        "episode": 1,
-        "timestamp": "03:06",
-        "end_timestamp": "03:24",
-        "youtube_video_id": "9UlOeShMxv4",
-        "youtube_start_sec": 186,
-        "youtube_end_sec": 204,
-        "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=186s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20EP01",
-        "source_video_title": "【MULTI SUB】EP1 ✈️海王许子诠飞机搭讪漂亮白领唐影😎｜#装腔启示录 Fake It Till You Make It｜#蔡文静 #韩东君 极限互撩 ｜MangoTV Monsoon"
-      },
-      "path": "level1/level1-t03-thanks-sorry-c5cab4/lesson.json"
+      "topic_zh": "表达感谢与道歉",
+      "topic_en": "Saying Thanks & Apologizing",
+      "drama_zh": "海王许子诠飞机搭讪漂亮白领唐",
+      "drama_en": "海王许子诠飞机搭讪漂亮白领唐",
+      "episode": 1,
+      "timestamp": "03:06",
+      "end_timestamp": "03:24",
+      "youtube_video_id": "9UlOeShMxv4",
+      "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=186s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t03-thanks-sorry-c5cab4/lesson.json"
     },
     {
       "id": "level1-t03-thanks-sorry-cb2d15",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "表达感谢与道歉",
-        "en": "Saying Thanks & Apologizing"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "最好的我们",
-          "sv": "最好的我们"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "64:56",
-        "end_timestamp": "65:14",
-        "youtube_video_id": "3Xg3Q3ACGis",
-        "youtube_start_sec": 3896,
-        "youtube_end_sec": 3914,
-        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=3896s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
-        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
-      },
-      "path": "level1/level1-t03-thanks-sorry-cb2d15/lesson.json"
+      "topic_zh": "表达感谢与道歉",
+      "topic_en": "Saying Thanks & Apologizing",
+      "drama_zh": "最好的我们",
+      "drama_en": "最好的我们",
+      "episode": 1,
+      "timestamp": "64:56",
+      "end_timestamp": "65:14",
+      "youtube_video_id": "3Xg3Q3ACGis",
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=3896s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t03-thanks-sorry-cb2d15/lesson.json"
     },
     {
       "id": "level1-t03-thanks-sorry-d26c45",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "表达感谢与道歉",
-        "en": "Saying Thanks & Apologizing"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "With You",
-          "sv": "With You"
-        },
-        "title_zh": "With You",
-        "episode": 1,
-        "timestamp": "39:07",
-        "end_timestamp": "39:23",
-        "youtube_video_id": "2jHKkUmhaRo",
-        "youtube_start_sec": 2347,
-        "youtube_end_sec": 2363,
-        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=2347s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
-        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
-      },
-      "path": "level1/level1-t03-thanks-sorry-d26c45/lesson.json"
+      "topic_zh": "表达感谢与道歉",
+      "topic_en": "Saying Thanks & Apologizing",
+      "drama_zh": "With You",
+      "drama_en": "With You",
+      "episode": 1,
+      "timestamp": "39:07",
+      "end_timestamp": "39:23",
+      "youtube_video_id": "2jHKkUmhaRo",
+      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=2347s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t03-thanks-sorry-d26c45/lesson.json"
     },
     {
       "id": "level1-t04-basic-emotions-20e529",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 4,
-      "topic_title": {
-        "zh": "基础情绪表达",
-        "en": "Expressing Basic Emotions"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "海王许子诠飞机搭讪漂亮白领唐",
-          "sv": "海王许子诠飞机搭讪漂亮白领唐"
-        },
-        "title_zh": "海王许子诠飞机搭讪漂亮白领唐",
-        "episode": 1,
-        "timestamp": "27:37",
-        "end_timestamp": "27:53",
-        "youtube_video_id": "9UlOeShMxv4",
-        "youtube_start_sec": 1657,
-        "youtube_end_sec": 1673,
-        "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=1657s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20EP01",
-        "source_video_title": "【MULTI SUB】EP1 ✈️海王许子诠飞机搭讪漂亮白领唐影😎｜#装腔启示录 Fake It Till You Make It｜#蔡文静 #韩东君 极限互撩 ｜MangoTV Monsoon"
-      },
-      "path": "level1/level1-t04-basic-emotions-20e529/lesson.json"
+      "topic_zh": "基础情绪表达",
+      "topic_en": "Expressing Basic Emotions",
+      "drama_zh": "海王许子诠飞机搭讪漂亮白领唐",
+      "drama_en": "海王许子诠飞机搭讪漂亮白领唐",
+      "episode": 1,
+      "timestamp": "27:37",
+      "end_timestamp": "27:53",
+      "youtube_video_id": "9UlOeShMxv4",
+      "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=1657s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t04-basic-emotions-20e529/lesson.json"
     },
     {
       "id": "level1-t04-basic-emotions-2b2d86",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 4,
-      "topic_title": {
-        "zh": "基础情绪表达",
-        "en": "Expressing Basic Emotions"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "最好的我们",
-          "sv": "最好的我们"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "05:08",
-        "end_timestamp": "05:26",
-        "youtube_video_id": "3Xg3Q3ACGis",
-        "youtube_start_sec": 308,
-        "youtube_end_sec": 326,
-        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=308s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
-        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
-      },
-      "path": "level1/level1-t04-basic-emotions-2b2d86/lesson.json"
+      "topic_zh": "基础情绪表达",
+      "topic_en": "Expressing Basic Emotions",
+      "drama_zh": "最好的我们",
+      "drama_en": "最好的我们",
+      "episode": 1,
+      "timestamp": "05:08",
+      "end_timestamp": "05:26",
+      "youtube_video_id": "3Xg3Q3ACGis",
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=308s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t04-basic-emotions-2b2d86/lesson.json"
     },
     {
       "id": "level1-t04-basic-emotions-7b04b7",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 4,
-      "topic_title": {
-        "zh": "基础情绪表达",
-        "en": "Expressing Basic Emotions"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "盛夏予你",
-          "sv": "盛夏予你"
-        },
-        "title_zh": "盛夏予你",
-        "episode": 1,
-        "timestamp": "79:43",
-        "end_timestamp": "79:59",
-        "youtube_video_id": "uUTyf_95alk",
-        "youtube_start_sec": 4783,
-        "youtube_end_sec": 4799,
-        "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=4783s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
-        "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
-      },
-      "path": "level1/level1-t04-basic-emotions-7b04b7/lesson.json"
+      "topic_zh": "基础情绪表达",
+      "topic_en": "Expressing Basic Emotions",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "79:43",
+      "end_timestamp": "79:59",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=4783s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t04-basic-emotions-7b04b7/lesson.json"
     },
     {
       "id": "level1-t04-basic-emotions-969536",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 4,
-      "topic_title": {
-        "zh": "基础情绪表达",
-        "en": "Expressing Basic Emotions"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "37:01",
-        "end_timestamp": "37:22",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 2221,
-        "youtube_end_sec": 2242,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2221s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t04-basic-emotions-969536/lesson.json"
+      "topic_zh": "基础情绪表达",
+      "topic_en": "Expressing Basic Emotions",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "37:01",
+      "end_timestamp": "37:22",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2221s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t04-basic-emotions-969536/lesson.json"
     },
     {
       "id": "level1-t04-basic-emotions-b757f7",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 4,
-      "topic_title": {
-        "zh": "基础情绪表达",
-        "en": "Expressing Basic Emotions"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "With You",
-          "sv": "With You"
-        },
-        "title_zh": "With You",
-        "episode": 1,
-        "timestamp": "36:26",
-        "end_timestamp": "36:42",
-        "youtube_video_id": "2jHKkUmhaRo",
-        "youtube_start_sec": 2186,
-        "youtube_end_sec": 2202,
-        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=2186s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
-        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
-      },
-      "path": "level1/level1-t04-basic-emotions-b757f7/lesson.json"
+      "topic_zh": "基础情绪表达",
+      "topic_en": "Expressing Basic Emotions",
+      "drama_zh": "With You",
+      "drama_en": "With You",
+      "episode": 1,
+      "timestamp": "36:26",
+      "end_timestamp": "36:42",
+      "youtube_video_id": "2jHKkUmhaRo",
+      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=2186s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t04-basic-emotions-b757f7/lesson.json"
     },
     {
       "id": "level1-t05-ordering-food-33e9d8",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 5,
-      "topic_title": {
-        "zh": "点餐与吃货用语",
-        "en": "Ordering Food & Foodie Phrases"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "16:45",
-        "end_timestamp": "17:01",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 1005,
-        "youtube_end_sec": 1021,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1005s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t05-ordering-food-33e9d8/lesson.json"
+      "topic_zh": "点餐与吃货用语",
+      "topic_en": "Ordering Food & Foodie Phrases",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "16:45",
+      "end_timestamp": "17:01",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1005s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t05-ordering-food-33e9d8/lesson.json"
     },
     {
       "id": "level1-t05-ordering-food-86630d",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 5,
-      "topic_title": {
-        "zh": "点餐与吃货用语",
-        "en": "Ordering Food & Foodie Phrases"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "With You",
-          "sv": "With You"
-        },
-        "title_zh": "With You",
-        "episode": 1,
-        "timestamp": "31:44",
-        "end_timestamp": "32:00",
-        "youtube_video_id": "2jHKkUmhaRo",
-        "youtube_start_sec": 1904,
-        "youtube_end_sec": 1920,
-        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1904s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
-        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
-      },
-      "path": "level1/level1-t05-ordering-food-86630d/lesson.json"
+      "topic_zh": "点餐与吃货用语",
+      "topic_en": "Ordering Food & Foodie Phrases",
+      "drama_zh": "With You",
+      "drama_en": "With You",
+      "episode": 1,
+      "timestamp": "31:44",
+      "end_timestamp": "32:00",
+      "youtube_video_id": "2jHKkUmhaRo",
+      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1904s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t05-ordering-food-86630d/lesson.json"
     },
     {
       "id": "level1-t05-ordering-food-945b38",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 5,
-      "topic_title": {
-        "zh": "点餐与吃货用语",
-        "en": "Ordering Food & Foodie Phrases"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "海王许子诠飞机搭讪漂亮白领唐",
-          "sv": "海王许子诠飞机搭讪漂亮白领唐"
-        },
-        "title_zh": "海王许子诠飞机搭讪漂亮白领唐",
-        "episode": 1,
-        "timestamp": "49:08",
-        "end_timestamp": "49:24",
-        "youtube_video_id": "9UlOeShMxv4",
-        "youtube_start_sec": 2948,
-        "youtube_end_sec": 2964,
-        "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=2948s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20%E6%B5%B7%E7%8E%8B%E8%AE%B8%E5%AD%90%E8%AF%A0%E9%A3%9E%E6%9C%BA%E6%90%AD%E8%AE%AA%E6%BC%82%E4%BA%AE%E7%99%BD%E9%A2%86%E5%94%90%20EP01",
-        "source_video_title": "【MULTI SUB】EP1 ✈️海王许子诠飞机搭讪漂亮白领唐影😎｜#装腔启示录 Fake It Till You Make It｜#蔡文静 #韩东君 极限互撩 ｜MangoTV Monsoon"
-      },
-      "path": "level1/level1-t05-ordering-food-945b38/lesson.json"
+      "topic_zh": "点餐与吃货用语",
+      "topic_en": "Ordering Food & Foodie Phrases",
+      "drama_zh": "海王许子诠飞机搭讪漂亮白领唐",
+      "drama_en": "海王许子诠飞机搭讪漂亮白领唐",
+      "episode": 1,
+      "timestamp": "49:08",
+      "end_timestamp": "49:24",
+      "youtube_video_id": "9UlOeShMxv4",
+      "youtube_url": "https://www.youtube.com/watch?v=9UlOeShMxv4&t=2948s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t05-ordering-food-945b38/lesson.json"
     },
     {
       "id": "level1-t05-ordering-food-b72b32",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 5,
-      "topic_title": {
-        "zh": "点餐与吃货用语",
-        "en": "Ordering Food & Foodie Phrases"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "最好的我们",
-          "sv": "最好的我们"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "120:56",
-        "end_timestamp": "121:13",
-        "youtube_video_id": "3Xg3Q3ACGis",
-        "youtube_start_sec": 7256,
-        "youtube_end_sec": 7273,
-        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7256s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
-        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
-      },
-      "path": "level1/level1-t05-ordering-food-b72b32/lesson.json"
+      "topic_zh": "点餐与吃货用语",
+      "topic_en": "Ordering Food & Foodie Phrases",
+      "drama_zh": "最好的我们",
+      "drama_en": "最好的我们",
+      "episode": 1,
+      "timestamp": "120:56",
+      "end_timestamp": "121:13",
+      "youtube_video_id": "3Xg3Q3ACGis",
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7256s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t05-ordering-food-b72b32/lesson.json"
     },
     {
       "id": "level1-t05-ordering-food-e9ddc8",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 5,
-      "topic_title": {
-        "zh": "点餐与吃货用语",
-        "en": "Ordering Food & Foodie Phrases"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "盛夏予你",
-          "sv": "盛夏予你"
-        },
-        "title_zh": "盛夏予你",
-        "episode": 1,
-        "timestamp": "17:45",
-        "end_timestamp": "18:00",
-        "youtube_video_id": "uUTyf_95alk",
-        "youtube_start_sec": 1065,
-        "youtube_end_sec": 1080,
-        "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=1065s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
-        "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
-      },
-      "path": "level1/level1-t05-ordering-food-e9ddc8/lesson.json"
+      "topic_zh": "点餐与吃货用语",
+      "topic_en": "Ordering Food & Foodie Phrases",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "17:45",
+      "end_timestamp": "18:00",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=1065s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t05-ordering-food-e9ddc8/lesson.json"
     },
     {
       "id": "level1-t06-milk-tea-coffee-aae987",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 6,
-      "topic_title": {
-        "zh": "喝奶茶与咖啡文化",
-        "en": "Milk Tea & Coffee Culture"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "48:26",
-        "end_timestamp": "48:43",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 2906,
-        "youtube_end_sec": 2923,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2906s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t06-milk-tea-coffee-aae987/lesson.json"
+      "topic_zh": "喝奶茶与咖啡文化",
+      "topic_en": "Milk Tea & Coffee Culture",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "48:26",
+      "end_timestamp": "48:43",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2906s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t06-milk-tea-coffee-aae987/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-2d2666",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 7,
-      "topic_title": {
-        "zh": "确认与否定",
-        "en": "Confirming & Denying"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "温情大院",
-          "sv": "温情大院"
-        },
-        "title_zh": "温情大院",
-        "episode": 1,
-        "timestamp": "15:00",
-        "end_timestamp": "15:15",
-        "youtube_video_id": "gGyWe1dY2bo",
-        "youtube_start_sec": 900,
-        "youtube_end_sec": 915,
-        "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=900s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20EP01",
-        "source_video_title": "FULL🏠【温情大院】生逢其时 EP01 In my prime | 关晓彤×王子奇一墙隔两家🏠刘琳护姐妹太霸气！四个孩子齐上阵，大闹百货商店😂 | 爱奇艺华语剧场 #王子奇 #关晓彤"
-      },
-      "path": "level1/level1-t07-yes-no-2d2666/lesson.json"
+      "topic_zh": "确认与否定",
+      "topic_en": "Confirming & Denying",
+      "drama_zh": "温情大院",
+      "drama_en": "温情大院",
+      "episode": 1,
+      "timestamp": "15:00",
+      "end_timestamp": "15:15",
+      "youtube_video_id": "gGyWe1dY2bo",
+      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=900s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t07-yes-no-2d2666/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-3a0e54",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 7,
-      "topic_title": {
-        "zh": "确认与否定",
-        "en": "Confirming & Denying"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "晴天遇暴雨",
-          "sv": "晴天遇暴雨"
-        },
-        "title_zh": "晴天遇暴雨",
-        "episode": 1,
-        "timestamp": "19:11",
-        "end_timestamp": "19:30",
-        "youtube_video_id": "o1hBPlxyCtE",
-        "youtube_start_sec": 1151,
-        "youtube_end_sec": 1170,
-        "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1151s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
-        "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
-      },
-      "path": "level1/level1-t07-yes-no-3a0e54/lesson.json"
+      "topic_zh": "确认与否定",
+      "topic_en": "Confirming & Denying",
+      "drama_zh": "晴天遇暴雨",
+      "drama_en": "晴天遇暴雨",
+      "episode": 1,
+      "timestamp": "19:11",
+      "end_timestamp": "19:30",
+      "youtube_video_id": "o1hBPlxyCtE",
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1151s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t07-yes-no-3a0e54/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-4625d9",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 7,
-      "topic_title": {
-        "zh": "确认与否定",
-        "en": "Confirming & Denying"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "29:56",
-        "end_timestamp": "30:14",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 1796,
-        "youtube_end_sec": 1814,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1796s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t07-yes-no-4625d9/lesson.json"
+      "topic_zh": "确认与否定",
+      "topic_en": "Confirming & Denying",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "29:56",
+      "end_timestamp": "30:14",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=1796s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t07-yes-no-4625d9/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-64cd16",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 7,
-      "topic_title": {
-        "zh": "确认与否定",
-        "pinyin": "què rèn yǔ fǒu dìng",
-        "en": "Confirming & Denying",
-        "sv": "Confirming & Denying"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "Yunchu's Vengeance",
-          "sv": "Yunchu's Vengeance"
-        },
-        "title_zh": "云初令",
-        "episode": 1,
-        "timestamp": "16:15",
-        "end_timestamp": "16:34",
-        "youtube_video_id": "JOHKXKkna58",
-        "youtube_start_sec": 975,
-        "youtube_end_sec": 994,
-        "youtube_url": "https://www.youtube.com/watch?v=JOHKXKkna58&t=975s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%20%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%20EP01",
-        "source_video_title": "😱 Killed by His Own Father?! His Past Sins Finally Catch Up With Him|Yunchu's Vengeance云初令|iQIYI"
-      },
-      "path": "level1/level1-t07-yes-no-64cd16/lesson.json"
+      "topic_zh": "确认与否定",
+      "topic_en": "Confirming & Denying",
+      "drama_zh": "云初令",
+      "drama_en": "Yunchu's Vengeance",
+      "episode": 1,
+      "timestamp": "16:15",
+      "end_timestamp": "16:34",
+      "youtube_video_id": "JOHKXKkna58",
+      "youtube_url": "https://www.youtube.com/watch?v=JOHKXKkna58&t=975s",
+      "approval_status": "approved",
+      "approved": true,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t07-yes-no-64cd16/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-efa375",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 7,
-      "topic_title": {
-        "zh": "确认与否定",
-        "en": "Confirming & Denying"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "盛夏予你",
-          "sv": "盛夏予你"
-        },
-        "title_zh": "盛夏予你",
-        "episode": 1,
-        "timestamp": "61:07",
-        "end_timestamp": "61:24",
-        "youtube_video_id": "uUTyf_95alk",
-        "youtube_start_sec": 3667,
-        "youtube_end_sec": 3684,
-        "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3667s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
-        "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
-      },
-      "path": "level1/level1-t07-yes-no-efa375/lesson.json"
+      "topic_zh": "确认与否定",
+      "topic_en": "Confirming & Denying",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "61:07",
+      "end_timestamp": "61:24",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3667s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t07-yes-no-efa375/lesson.json"
     },
     {
       "id": "level1-t08-time-dating-1b3ad8",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 8,
-      "topic_title": {
-        "zh": "数字、时间与约会",
-        "en": "Numbers, Time & Making Plans"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "45:54",
-        "end_timestamp": "46:21",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 2754,
-        "youtube_end_sec": 2781,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2754s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t08-time-dating-1b3ad8/lesson.json"
+      "topic_zh": "数字、时间与约会",
+      "topic_en": "Numbers, Time & Making Plans",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "45:54",
+      "end_timestamp": "46:21",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2754s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t08-time-dating-1b3ad8/lesson.json"
     },
     {
       "id": "level1-t09-titles-relations-3655ee",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 9,
-      "topic_title": {
-        "zh": "称呼与人物关系",
-        "en": "Titles & Relationships"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "39:31",
-        "end_timestamp": "39:48",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 2371,
-        "youtube_end_sec": 2388,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2371s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t09-titles-relations-3655ee/lesson.json"
+      "topic_zh": "称呼与人物关系",
+      "topic_en": "Titles & Relationships",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "39:31",
+      "end_timestamp": "39:48",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=2371s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t09-titles-relations-3655ee/lesson.json"
     },
     {
       "id": "level1-t10-directions-28c0ae",
       "level": "level1",
+      "hsk_level": "HSK 1",
       "topic_no": 10,
-      "topic_title": {
-        "zh": "问路与出行",
-        "en": "Asking Directions & Getting Around"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "51:25",
-        "end_timestamp": "51:48",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 3085,
-        "youtube_end_sec": 3108,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=3085s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t10-directions-28c0ae/lesson.json"
+      "topic_zh": "问路与出行",
+      "topic_en": "Asking Directions & Getting Around",
+      "drama_zh": "蓝色风车",
+      "drama_en": "蓝色风车",
+      "episode": 1,
+      "timestamp": "51:25",
+      "end_timestamp": "51:48",
+      "youtube_video_id": "B00HPwjo6oA",
+      "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=3085s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level1/level1-t10-directions-28c0ae/lesson.json"
     },
     {
       "id": "level2-t01-weather-outfit-52f855",
       "level": "level2",
+      "hsk_level": "HSK 2-3",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "讨论天气与季节穿搭",
-        "en": "Weather & Seasonal Outfits"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "盛夏予你",
-          "sv": "盛夏予你"
-        },
-        "title_zh": "盛夏予你",
-        "episode": 1,
-        "timestamp": "29:42",
-        "end_timestamp": "29:57",
-        "youtube_video_id": "uUTyf_95alk",
-        "youtube_start_sec": 1782,
-        "youtube_end_sec": 1797,
-        "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=1782s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20%E7%9B%9B%E5%A4%8F%E4%BA%88%E4%BD%A0%20EP01",
-        "source_video_title": "2026青春爱情剧【盛夏予你】01 | 木讷少年目睹青梅女神出嫁，意外获得时光回溯之力，重返校园弥补青春遗憾（陈都灵、张凌赫）"
-      },
-      "path": "level2/level2-t01-weather-outfit-52f855/lesson.json"
+      "topic_zh": "讨论天气与季节穿搭",
+      "topic_en": "Weather & Seasonal Outfits",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "29:42",
+      "end_timestamp": "29:57",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=1782s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level2/level2-t01-weather-outfit-52f855/lesson.json"
     },
     {
       "id": "level2-t03-hobbies-weekend-cc7bc4",
       "level": "level2",
+      "hsk_level": "HSK 2-3",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "兴趣爱好与周末计划",
-        "en": "Hobbies & Weekend Plans"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "最好的我们",
-          "sv": "最好的我们"
-        },
-        "title_zh": "最好的我们",
-        "episode": 1,
-        "timestamp": "128:17",
-        "end_timestamp": "128:33",
-        "youtube_video_id": "3Xg3Q3ACGis",
-        "youtube_start_sec": 7697,
-        "youtube_end_sec": 7713,
-        "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20%E6%9C%80%E5%A5%BD%E7%9A%84%E6%88%91%E4%BB%AC%20EP01",
-        "source_video_title": "【Multi | FULL】With You 最好的我们 | FULL 01 Liu Haoran & Tan Songyun☀️Healing Youth! |iQIYI"
-      },
-      "path": "level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
+      "topic_zh": "兴趣爱好与周末计划",
+      "topic_en": "Hobbies & Weekend Plans",
+      "drama_zh": "最好的我们",
+      "drama_en": "最好的我们",
+      "episode": 1,
+      "timestamp": "128:17",
+      "end_timestamp": "128:33",
+      "youtube_video_id": "3Xg3Q3ACGis",
+      "youtube_url": "https://www.youtube.com/watch?v=3Xg3Q3ACGis&t=7697s",
+      "approval_status": "approved",
+      "approved": true,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level2/level2-t03-hobbies-weekend-cc7bc4/lesson.json"
     },
     {
       "id": "level2-t14-comparing-choices-16b3ae",
       "level": "level2",
+      "hsk_level": "HSK 2-3",
       "topic_no": 14,
-      "topic_title": {
-        "zh": "比较与做选择",
-        "en": "Comparing & Making Choices"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "Go Yiyi",
-          "sv": "Go Yiyi"
-        },
-        "title_zh": "Go Yiyi",
-        "episode": 1,
-        "timestamp": "34:14",
-        "end_timestamp": "34:32",
-        "youtube_video_id": "DhpmajQy_U8",
-        "youtube_start_sec": 2054,
-        "youtube_end_sec": 2072,
-        "youtube_url": "https://www.youtube.com/watch?v=DhpmajQy_U8&t=2054s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=Go%20Yiyi%20Go%20Yiyi%20EP01",
-        "source_video_title": "Go Yiyi 01丨Huo Jianhua💖Tong Lei Enemies turned into lovers, progress is rapid💕"
-      },
-      "path": "level2/level2-t14-comparing-choices-16b3ae/lesson.json"
+      "topic_zh": "比较与做选择",
+      "topic_en": "Comparing & Making Choices",
+      "drama_zh": "Go Yiyi",
+      "drama_en": "Go Yiyi",
+      "episode": 1,
+      "timestamp": "34:14",
+      "end_timestamp": "34:32",
+      "youtube_video_id": "DhpmajQy_U8",
+      "youtube_url": "https://www.youtube.com/watch?v=DhpmajQy_U8&t=2054s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level2/level2-t14-comparing-choices-16b3ae/lesson.json"
     },
     {
       "id": "level3-t01-job-interview-e8a703",
       "level": "level3",
+      "hsk_level": "HSK 4",
       "topic_no": 1,
-      "topic_title": {
-        "zh": "求职面试与自我推销",
-        "en": "Job Interviews & Self-Pitching"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "晴天遇暴雨",
-          "sv": "晴天遇暴雨"
-        },
-        "title_zh": "晴天遇暴雨",
-        "episode": 1,
-        "timestamp": "22:37",
-        "end_timestamp": "22:52",
-        "youtube_video_id": "o1hBPlxyCtE",
-        "youtube_start_sec": 1357,
-        "youtube_end_sec": 1372,
-        "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1357s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
-        "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
-      },
-      "path": "level3/level3-t01-job-interview-e8a703/lesson.json"
+      "topic_zh": "求职面试与自我推销",
+      "topic_en": "Job Interviews & Self-Pitching",
+      "drama_zh": "晴天遇暴雨",
+      "drama_en": "晴天遇暴雨",
+      "episode": 1,
+      "timestamp": "22:37",
+      "end_timestamp": "22:52",
+      "youtube_video_id": "o1hBPlxyCtE",
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1357s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": false,
+      "quality_reasons": [
+        "有 5/5 句台词本地翻译未命中（待精译）"
+      ],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level3/level3-t01-job-interview-e8a703/lesson.json"
     },
     {
       "id": "level3-t02-overtime-office-f57c83",
       "level": "level3",
+      "hsk_level": "HSK 4",
       "topic_no": 2,
-      "topic_title": {
-        "zh": "职场日常与加班文化",
-        "en": "Office Routine & Overtime Culture"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "晴天遇暴雨",
-          "sv": "晴天遇暴雨"
-        },
-        "title_zh": "晴天遇暴雨",
-        "episode": 1,
-        "timestamp": "08:19",
-        "end_timestamp": "08:37",
-        "youtube_video_id": "o1hBPlxyCtE",
-        "youtube_start_sec": 499,
-        "youtube_end_sec": 517,
-        "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=499s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
-        "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
-      },
-      "path": "level3/level3-t02-overtime-office-f57c83/lesson.json"
+      "topic_zh": "职场日常与加班文化",
+      "topic_en": "Office Routine & Overtime Culture",
+      "drama_zh": "晴天遇暴雨",
+      "drama_en": "晴天遇暴雨",
+      "episode": 1,
+      "timestamp": "08:19",
+      "end_timestamp": "08:37",
+      "youtube_video_id": "o1hBPlxyCtE",
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=499s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": false,
+      "quality_reasons": [
+        "有 5/5 句台词本地翻译未命中（待精译）"
+      ],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level3/level3-t02-overtime-office-f57c83/lesson.json"
     },
     {
       "id": "level3-t03-boss-reporting-001c1f",
       "level": "level3",
+      "hsk_level": "HSK 4",
       "topic_no": 3,
-      "topic_title": {
-        "zh": "上下级沟通与汇报",
-        "en": "Communicating with Bosses & Reporting"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "晴天遇暴雨",
-          "sv": "晴天遇暴雨"
-        },
-        "title_zh": "晴天遇暴雨",
-        "episode": 1,
-        "timestamp": "74:34",
-        "end_timestamp": "74:55",
-        "youtube_video_id": "o1hBPlxyCtE",
-        "youtube_start_sec": 4474,
-        "youtube_end_sec": 4495,
-        "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=4474s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
-        "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
-      },
-      "path": "level3/level3-t03-boss-reporting-001c1f/lesson.json"
+      "topic_zh": "上下级沟通与汇报",
+      "topic_en": "Communicating with Bosses & Reporting",
+      "drama_zh": "晴天遇暴雨",
+      "drama_en": "晴天遇暴雨",
+      "episode": 1,
+      "timestamp": "74:34",
+      "end_timestamp": "74:55",
+      "youtube_video_id": "o1hBPlxyCtE",
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=4474s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": false,
+      "quality_reasons": [
+        "有 5/5 句台词本地翻译未命中（待精译）"
+      ],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level3/level3-t03-boss-reporting-001c1f/lesson.json"
     },
     {
       "id": "level3-t04-couple-arguments-1e1fb4",
       "level": "level3",
+      "hsk_level": "HSK 4",
       "topic_no": 4,
-      "topic_title": {
-        "zh": "情侣吵架与冷战和好",
-        "en": "Couple Arguments & Making Up"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "晴天遇暴雨",
-          "sv": "晴天遇暴雨"
-        },
-        "title_zh": "晴天遇暴雨",
-        "episode": 1,
-        "timestamp": "26:46",
-        "end_timestamp": "27:04",
-        "youtube_video_id": "o1hBPlxyCtE",
-        "youtube_start_sec": 1606,
-        "youtube_end_sec": 1624,
-        "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1606s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
-        "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
-      },
-      "path": "level3/level3-t04-couple-arguments-1e1fb4/lesson.json"
+      "topic_zh": "情侣吵架与冷战和好",
+      "topic_en": "Couple Arguments & Making Up",
+      "drama_zh": "晴天遇暴雨",
+      "drama_en": "晴天遇暴雨",
+      "episode": 1,
+      "timestamp": "26:46",
+      "end_timestamp": "27:04",
+      "youtube_video_id": "o1hBPlxyCtE",
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1606s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": false,
+      "quality_reasons": [
+        "疑似截断/错切词条: 生活"
+      ],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level3/level3-t04-couple-arguments-1e1fb4/lesson.json"
     },
     {
       "id": "level3-t04-couple-arguments-c7ce60",
       "level": "level3",
+      "hsk_level": "HSK 4",
       "topic_no": 4,
-      "topic_title": {
-        "zh": "情侣吵架与冷战和好",
-        "en": "Couple Arguments & Making Up"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "晴天遇暴雨",
-          "sv": "晴天遇暴雨"
-        },
-        "title_zh": "晴天遇暴雨",
-        "episode": 1,
-        "timestamp": "21:21",
-        "end_timestamp": "21:37",
-        "youtube_video_id": "o1hBPlxyCtE",
-        "youtube_start_sec": 1281,
-        "youtube_end_sec": 1297,
-        "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1281s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20%E6%99%B4%E5%A4%A9%E9%81%87%E6%9A%B4%E9%9B%A8%20EP01",
-        "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
-      },
-      "path": "level3/level3-t04-couple-arguments-c7ce60/lesson.json"
+      "topic_zh": "情侣吵架与冷战和好",
+      "topic_en": "Couple Arguments & Making Up",
+      "drama_zh": "晴天遇暴雨",
+      "drama_en": "晴天遇暴雨",
+      "episode": 1,
+      "timestamp": "21:21",
+      "end_timestamp": "21:37",
+      "youtube_video_id": "o1hBPlxyCtE",
+      "youtube_url": "https://www.youtube.com/watch?v=o1hBPlxyCtE&t=1281s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level3/level3-t04-couple-arguments-c7ce60/lesson.json"
     },
     {
       "id": "level3-t06-family-generation-521f34",
       "level": "level3",
+      "hsk_level": "HSK 4",
       "topic_no": 6,
-      "topic_title": {
-        "zh": "婆媳关系与代际冲突",
-        "en": "In-Laws & Generational Conflicts"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "温情大院",
-          "sv": "温情大院"
-        },
-        "title_zh": "温情大院",
-        "episode": 1,
-        "timestamp": "03:07",
-        "end_timestamp": "03:24",
-        "youtube_video_id": "gGyWe1dY2bo",
-        "youtube_start_sec": 187,
-        "youtube_end_sec": 204,
-        "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=187s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20%E6%B8%A9%E6%83%85%E5%A4%A7%E9%99%A2%20EP01",
-        "source_video_title": "FULL🏠【温情大院】生逢其时 EP01 In my prime | 关晓彤×王子奇一墙隔两家🏠刘琳护姐妹太霸气！四个孩子齐上阵，大闹百货商店😂 | 爱奇艺华语剧场 #王子奇 #关晓彤"
-      },
-      "path": "level3/level3-t06-family-generation-521f34/lesson.json"
+      "topic_zh": "婆媳关系与代际冲突",
+      "topic_en": "In-Laws & Generational Conflicts",
+      "drama_zh": "温情大院",
+      "drama_en": "温情大院",
+      "episode": 1,
+      "timestamp": "03:07",
+      "end_timestamp": "03:24",
+      "youtube_video_id": "gGyWe1dY2bo",
+      "youtube_url": "https://www.youtube.com/watch?v=gGyWe1dY2bo&t=187s",
+      "approval_status": "pending_confirmation",
+      "approved": false,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level3/level3-t06-family-generation-521f34/lesson.json"
     },
     {
       "id": "level4-t08",
       "level": "level4",
+      "hsk_level": "HSK 1",
       "topic_no": 8,
-      "topic_title": {
-        "zh": "婚姻现实与家庭责任",
-        "pinyin": "hūn yīn xiàn shí yǔ jiā tíng zé rèn",
-        "en": "Marriage Realities & Family Responsibility",
-        "sv": "Marriage Realities & Family Responsibility"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "Against the current",
-          "sv": "Against the current"
-        },
-        "title_zh": "兰香如故",
-        "episode": 1,
-        "timestamp": "21:56",
-        "end_timestamp": "22:12",
-        "youtube_video_id": "38lrqfiVulg",
-        "youtube_start_sec": 1316,
-        "youtube_end_sec": 1332,
-        "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1316s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20%E5%85%B0%E9%A6%99%E5%A6%82%E6%95%85%20EP01",
-        "source_video_title": "《兰香如故》Against The Current EP01｜刘学义、谭松韵｜结善缘！命运齿轮开始转动｜MULTI SUB"
-      },
-      "path": "level4/level4-t08/lesson.json"
+      "topic_zh": "婚姻现实与家庭责任",
+      "topic_en": "Marriage Realities & Family Responsibility",
+      "drama_zh": "兰香如故",
+      "drama_en": "Against the current",
+      "episode": 1,
+      "timestamp": "21:56",
+      "end_timestamp": "22:12",
+      "youtube_video_id": "38lrqfiVulg",
+      "youtube_url": "https://www.youtube.com/watch?v=38lrqfiVulg&t=1316s",
+      "approval_status": "approved",
+      "approved": true,
+      "quality_ok": true,
+      "quality_reasons": [],
+      "gemini_enhanced": false,
+      "staging_path": "drama_staging/level4/level4-t08/lesson.json"
     }
   ]
 }
