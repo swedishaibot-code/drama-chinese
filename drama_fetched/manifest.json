@@ -23,6 +23,23 @@
       "youtube_video_id": "B00HPwjo6oA",
       "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=597s",
       "output_path": "drama_fetched/level1/level1-t01-intro-642011/lesson.json"
+    },
+    {
+      "id": "level1-t07-yes-no-64cd16",
+      "level": "level1",
+      "hsk_level": "HSK 1",
+      "topic_no": 7,
+      "topic_zh": "确认与否定",
+      "topic_en": "Confirming & Denying",
+      "drama_zh": "云初令",
+      "drama_en": "Yunchu's Vengeance",
+      "episode": 1,
+      "timestamp": "16:15",
+      "end_timestamp": "16:34",
+      "platform": "youtube",
+      "youtube_video_id": "JOHKXKkna58",
+      "youtube_url": "https://www.youtube.com/watch?v=JOHKXKkna58&t=975s",
+      "output_path": "drama_fetched/level1/level1-t07-yes-no-64cd16/lesson.json"
     }
   ]
 }
