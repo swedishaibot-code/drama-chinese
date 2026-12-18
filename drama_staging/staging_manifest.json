@@ -1,5 +1,5 @@
 {
-  "count": 43,
+  "count": 44,
   "lessons": [
     {
       "id": "level1-t01-intro-1957b1",
@@ -83,6 +83,33 @@
         "source_video_title": "【FULL】赵鹏翔怂恿常征回刑侦  | 罚罪 EP01 Chasing the Undercurrent | 黄景瑜 杨祐宁 李幼斌 | 悬疑罪案剧 | 爱奇艺华语剧场"
       },
       "path": "level1/level1-t01-intro-3c007d/lesson.json"
+    },
+    {
+      "id": "level1-t01-intro-642011",
+      "level": "level1",
+      "topic_no": 1,
+      "topic_title": {
+        "zh": "初次见面与自我介绍",
+        "en": "First Meetings & Self-Introduction"
+      },
+      "drama": {
+        "platform": "youtube",
+        "title": {
+          "en": "蓝色风车",
+          "sv": "蓝色风车"
+        },
+        "title_zh": "蓝色风车",
+        "episode": 1,
+        "timestamp": "09:57",
+        "end_timestamp": "10:14",
+        "youtube_video_id": "B00HPwjo6oA",
+        "youtube_start_sec": 597,
+        "youtube_end_sec": 614,
+        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=597s",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
+        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
+      },
+      "path": "level1/level1-t01-intro-642011/lesson.json"
     },
     {
       "id": "level1-t01-intro-7a69db",
