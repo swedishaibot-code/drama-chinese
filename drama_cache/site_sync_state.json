@@ -1,16 +1,11 @@
 {
-  "last_built_at": "2026-12-18 18:53:52 UTC",
-  "count": 2,
+  "last_built_at": "2026-12-18 18:55:21 UTC",
+  "count": 1,
   "lessons": {
     "level1-t01-intro-642011": {
       "hash": "0af354b92778b9c5",
       "label": "level1-t01-intro-642011《蓝色风车》EP01",
       "path": "drama_fetched/level1/level1-t01-intro-642011/lesson.json"
-    },
-    "level1-t07-yes-no-64cd16": {
-      "hash": "f4f094a6d6503b96",
-      "label": "level1-t07-yes-no-64cd16《云初令》EP01",
-      "path": "drama_fetched/level1/level1-t07-yes-no-64cd16/lesson.json"
     }
   }
 }
