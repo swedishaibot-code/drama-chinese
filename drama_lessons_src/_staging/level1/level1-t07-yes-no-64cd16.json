@@ -6,7 +6,9 @@
   "topic_slug": "yes-no",
   "topic_title": {
     "zh": "确认与否定",
-    "en": "Confirming & Denying"
+    "pinyin": "què rèn yǔ fǒu dìng",
+    "en": "Confirming & Denying",
+    "sv": "Confirming & Denying"
   },
   "level_label": {
     "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
@@ -192,47 +194,6 @@
       }
     }
   ],
-  "lesson_loop": {
-    "step1_video_hook": {
-      "youtube_url": "https://www.youtube.com/watch?v=JOHKXKkna58&t=975s",
-      "start_sec": 975,
-      "end_sec": 994
-    },
-    "step2_script_breakdown": {
-      "line_count": 6,
-      "key_vocab_count": 4
-    },
-    "step3_culture_note": {
-      "title": {
-        "en": "🏮 C-Drama Culture Note · Confirming & Denying",
-        "sv": "🏮 Kulturanteckning · Confirming & Denying"
-      },
-      "body": {
-        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (确认与否定): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
-        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (确认与否定): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
-      }
-    },
-    "step4_shadowing_roleplay": {
-      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
-      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
-    },
-    "step5_real_life_transfer": [
-      {
-        "scenario_en": "Real-life Situation 1 (Confirming & Denying): You are chatting with a Chinese friend in a similar situation—adapt the key line from 16:15.",
-        "scenario_sv": "Situation 1 (Confirming & Denying): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 16:15.",
-        "target_pattern": "初儿",
-        "sample_zh": "是我让初儿给世惟送的安神汤",
-        "sample_pinyin": "shì wǒ ràng chū ér gěi shì wéi sòng de ān shén tāng"
-      },
-      {
-        "scenario_en": "Real-life Situation 2 (Confirming & Denying): Respond naturally using the follow-up expression from this scene.",
-        "scenario_sv": "Situation 2 (Confirming & Denying): Svara naturligt med uppföljningsuttrycket från den här scenen.",
-        "target_pattern": "安神汤",
-        "sample_zh": "都是我这个做父亲的错",
-        "sample_pinyin": "dōu shì wǒ zhè ge zuò fù qīn de cuò"
-      }
-    ]
-  },
   "quiz": {
     "question": {
       "en": "In this《两京十五日》scene (Confirming & Denying), what does the key expression “初儿” mean?",
@@ -279,5 +240,59 @@
       "en": "Check the Key Expressions card for “初儿” and see how it fits the dialogue.",
       "sv": "Kolla kortet Viktiga uttryck för “初儿” och hur det används i dialogen."
     }
+  },
+  "_meta": {
+    "source_file": "drama_lessons_src/_staging/level1/level1-t07-yes-no-64cd16.json",
+    "fetched_level": "level1",
+    "pipeline": "video-first-5level-75topics"
+  },
+  "lesson_loop": {
+    "step1_video_hook": {
+      "youtube_url": "https://www.youtube.com/watch?v=JOHKXKkna58&t=975s",
+      "start_sec": 975,
+      "end_sec": 994
+    },
+    "step2_script_breakdown": {
+      "line_count": 6,
+      "key_vocab_count": 4
+    },
+    "step3_culture_note": {
+      "title": {
+        "en": "🏮 C-Drama Culture Note · Confirming & Denying",
+        "sv": "🏮 Kulturanteckning · Confirming & Denying"
+      },
+      "body": {
+        "en": "In Level 1: Drama Icebreaker & Daily Survival (HSK 1) (确认与否定): Focus on high-frequency survival greetings, polite requests, and core sentence rhythm so beginners can catch literal meaning and reply naturally in daily life.",
+        "sv": "I Nivå 1: Kom igång & överlevnadsfraser (HSK 1) (确认与否定): Fokusera på högfrekventa vardagshälsningar, artiga fraser och grundläggande meningsrytm så att nybörjare lätt förstår och kan svara naturligt."
+      }
+    },
+    "step4_shadowing_roleplay": {
+      "en": "Mute original audio after 2 listens and voice-act Lead A / Lead B matching their emotional pacing.",
+      "sv": "Stäng av originalljudet efter 2 lyssningar och dubba Lead A / Lead B i samma tempo."
+    },
+    "step5_real_life_transfer": [
+      {
+        "scenario_en": "Real-life Situation 1 (Confirming & Denying): You are chatting with a Chinese friend in a similar situation—adapt the key line from 16:15.",
+        "scenario_sv": "Situation 1 (Confirming & Denying): Du pratar med en kinesisk vän i en liknande situation—anpassa nyckelrepliken från 16:15.",
+        "target_pattern": "初儿",
+        "sample_zh": "是我让初儿给世惟送的安神汤",
+        "sample_pinyin": "shì wǒ ràng chū ér gěi shì wéi sòng de ān shén tāng"
+      },
+      {
+        "scenario_en": "Real-life Situation 2 (Confirming & Denying): Respond naturally using the follow-up expression from this scene.",
+        "scenario_sv": "Situation 2 (Confirming & Denying): Svara naturligt med uppföljningsuttrycket från den här scenen.",
+        "target_pattern": "安神汤",
+        "sample_zh": "都是我这个做父亲的错",
+        "sample_pinyin": "dōu shì wǒ zhè ge zuò fù qīn de cuò"
+      }
+    ]
+  },
+  "_approval": {
+    "status": "approved",
+    "approved": true,
+    "approved_at": "2026-12-14T22:44:06",
+    "approved_by": "lesson_reviewer.py",
+    "quality_ok": true,
+    "gemini_enhanced": false
   }
 }
