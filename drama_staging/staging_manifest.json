@@ -1,5 +1,5 @@
 {
-  "count": 42,
+  "count": 43,
   "lessons": [
     {
       "id": "level1-t01-intro-1957b1",
@@ -814,6 +814,35 @@
         "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
       },
       "path": "level1/level1-t07-yes-no-4625d9/lesson.json"
+    },
+    {
+      "id": "level1-t07-yes-no-64cd16",
+      "level": "level1",
+      "topic_no": 7,
+      "topic_title": {
+        "zh": "确认与否定",
+        "pinyin": "què rèn yǔ fǒu dìng",
+        "en": "Confirming & Denying",
+        "sv": "Confirming & Denying"
+      },
+      "drama": {
+        "platform": "youtube",
+        "title": {
+          "en": "Yunchu's Vengeance",
+          "sv": "Yunchu's Vengeance"
+        },
+        "title_zh": "云初令",
+        "episode": 1,
+        "timestamp": "16:15",
+        "end_timestamp": "16:34",
+        "youtube_video_id": "JOHKXKkna58",
+        "youtube_start_sec": 975,
+        "youtube_end_sec": 994,
+        "youtube_url": "https://www.youtube.com/watch?v=JOHKXKkna58&t=975s",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%20%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%20EP01",
+        "source_video_title": "😱 Killed by His Own Father?! His Past Sins Finally Catch Up With Him|Yunchu's Vengeance云初令|iQIYI"
+      },
+      "path": "level1/level1-t07-yes-no-64cd16/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-efa375",
