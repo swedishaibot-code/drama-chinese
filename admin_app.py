@@ -123,7 +123,7 @@ def _github_api_request(
             "User-Agent": "drama-chinese-admin",
         },
     )
-    with urllib.request.urlopen(req, timeout=20) as resp:
+    with urllib.request.urlopen(req, timeout=45) as resp:
         raw = resp.read().decode("utf-8")
         return json.loads(raw) if raw else {}
 
@@ -211,12 +211,27 @@ def _normalize_repo_rel_path(p: Path) -> str:
 
 
 def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
-    """批量同步存在的文件并清理已删除文件（未启用 GitHub 同步时给出明确提示）。"""
+    """批量同步存在的文件并清理已删除文件（优先同步 index.html/json/css/js，避免大音频阻塞）。"""
     if not github_sync_enabled():
         return ["⚠️ 未配置 GITHUB_TOKEN 或 GITHUB_REPO，仅写入当前容器临时目录，不会推送到 GitHub。"]
     logs: list[str] = []
     seen: set[str] = set()
+
+    ordered_paths: list[Path] = []
+    audio_paths: list[Path] = []
     for raw_p in paths:
+        p = Path(raw_p)
+        if p.suffix.lower() in {".mp3", ".wav", ".ogg", ".m4a"}:
+            audio_paths.append(p)
+        else:
+            ordered_paths.append(p)
+    ordered_paths.extend(audio_paths)
+
+    ok_cnt = 0
+    fail_cnt = 0
+    failed_items: list[str] = []
+
+    for raw_p in ordered_paths:
         p = Path(raw_p)
         rel = _normalize_repo_rel_path(p)
         if not rel or rel in seen:
@@ -224,10 +239,26 @@ def sync_paths_to_github(paths: list[Path], action_label: str) -> list[str]:
         seen.add(rel)
         local_candidate = p if p.exists() else Path(rel)
         if local_candidate.exists() and local_candidate.is_file():
+            # 跳过超过 25MB 的单文件，防止 GitHub Contents API 拒绝
+            if local_candidate.stat().st_size > 25 * 1024 * 1024:
+                fail_cnt += 1
+                failed_items.append(f"{rel} (>25MB)")
+                logs.append(f"⚠️ 跳过超大文件 (>25MB): {rel}")
+                continue
             ok, msg = github_upsert_file(rel, local_candidate, f"chore(admin): {action_label} - {rel}")
         else:
             ok, msg = github_delete_file(rel, f"chore(admin): delete {rel}")
+        if ok:
+            ok_cnt += 1
+        else:
+            fail_cnt += 1
+            failed_items.append(rel)
         logs.append(("✅ " if ok else "⚠️ ") + msg)
+
+    summary = f"📊 GitHub 同步汇总：成功 {ok_cnt} 个，失败/跳过 {fail_cnt} 个"
+    if failed_items:
+        summary += f"（{', '.join(failed_items[:5])}）"
+    logs.insert(0, summary)
     return logs
 
 
@@ -600,14 +631,23 @@ def build_and_sync_site(action_label: str = "build static site") -> list[str]:
         logs.append("⚠️ build_page.py 已运行，但未在 site_dist/、dist/ 或根目录检测到 index.html。")
         return logs
 
-    # 记录已同步到 HTML 的正式库课程快照，并连同快照文件一起推至 GitHub
-    record_site_sync_snapshot()
     sync_list = list(site_files)
-    if SITE_SYNC_STATE_PATH.exists():
-        sync_list.append(SITE_SYNC_STATE_PATH)
-
     logs.append(f"📦 检测到 {len(site_files)} 个静态页面产物，正在同步到 GitHub...")
-    logs.extend(sync_paths_to_github(sync_list, action_label))
+    sync_logs = sync_paths_to_github(sync_list, action_label)
+    logs.extend(sync_logs)
+
+    has_failures = any(ln.startswith("⚠️") for ln in sync_logs)
+    if not has_failures:
+        record_site_sync_snapshot()
+        if SITE_SYNC_STATE_PATH.exists():
+            ok_s, msg_s = github_upsert_file(
+                _normalize_repo_rel_path(SITE_SYNC_STATE_PATH),
+                SITE_SYNC_STATE_PATH,
+                f"chore(admin): {action_label} - record sync state",
+            )
+            logs.append(("✅ " if ok_s else "⚠️ ") + msg_s)
+    else:
+        logs.append("⚠️ 部分静态产物同步失败，暂不更新同步快照，请重试或检查 GitHub API 限制。")
     return logs
 
 
