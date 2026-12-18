@@ -315,7 +315,7 @@
   "_approval": {
     "status": "approved",
     "approved": true,
-    "approved_at": "2026-12-18T18:22:54",
+    "approved_at": "2026-12-18T18:32:46",
     "approved_by": "lesson_reviewer.py",
     "quality_ok": false,
     "gemini_enhanced": false
