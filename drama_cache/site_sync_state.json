@@ -1,12 +1,7 @@
 {
-  "last_built_at": "2026-12-18 18:07:21 UTC",
-  "count": 4,
+  "last_built_at": "2026-12-18 18:15:51 UTC",
+  "count": 3,
   "lessons": {
-    "level1-t01-intro-642011": {
-      "hash": "4bd566f886fc2fc0",
-      "label": "level1-t01-intro-642011《蓝色风车》EP01",
-      "path": "drama_fetched/level1/level1-t01-intro-642011/lesson.json"
-    },
     "level1-t01-intro-800fdb": {
       "hash": "932cf596e1297203",
       "label": "level1-t01-intro-800fdb《最好的我们》EP01",
