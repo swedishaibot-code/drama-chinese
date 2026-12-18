@@ -1,5 +1,5 @@
 {
-  "count": 44,
+  "count": 45,
   "lessons": [
     {
       "id": "level1-t01-intro-1957b1",
@@ -137,6 +137,35 @@
         "source_video_title": "2026都市情感剧【晴天遇暴雨】01 | 富家千金为追梦加入警队，第一天就扒了冷面上司的裤子，欢喜冤家爆笑同居，开局即高能（黄景瑜、李一桐）"
       },
       "path": "level1/level1-t01-intro-7a69db/lesson.json"
+    },
+    {
+      "id": "level1-t01-intro-800fdb",
+      "level": "level1",
+      "topic_no": 1,
+      "topic_title": {
+        "zh": "初次见面与自我介绍",
+        "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
+        "en": "First Meetings & Self-Introduction",
+        "sv": "First Meetings & Self-Introduction"
+      },
+      "drama": {
+        "platform": "youtube",
+        "title": {
+          "en": "With You",
+          "sv": "With You"
+        },
+        "title_zh": "最好的我们",
+        "episode": 1,
+        "timestamp": "25:44",
+        "end_timestamp": "26:03",
+        "youtube_video_id": "2jHKkUmhaRo",
+        "youtube_start_sec": 1544,
+        "youtube_end_sec": 1563,
+        "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=1544s",
+        "youtube_search_url": "https://www.youtube.com/results?search_query=With%20You%20With%20You%20EP01",
+        "source_video_title": "《With You》EP01 Liu Haoran x Tan Songyun: A High School Crush Begins! | iQIYI青春剧场"
+      },
+      "path": "level1/level1-t01-intro-800fdb/lesson.json"
     },
     {
       "id": "level1-t01-intro-f1f81c",
