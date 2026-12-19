@@ -80,6 +80,11 @@ st.markdown(
         border-color: #b91c1c !important;
         color: #ffffff !important;
     }
+    /* 让单节课程选择器标签更醒目 */
+    div[class*="st-key-lesson_picker_"] label p {
+        font-size: 1.08rem !important;
+        font-weight: 800 !important;
+    }
     </style>
     """,
     unsafe_allow_html=True,
@@ -1158,12 +1163,29 @@ if page == "📋 课程审核与发布":
     is_staging = scope.startswith("待审暂存区")
     target_root = lr.STAGING_ROOT if is_staging else lr.OUT_ROOT
 
-    col_f1, col_f2, col_f3 = st.columns([1, 1.5, 1.5])
+    # 预先扫描当前目录所有剧名，供顶部剧名下拉框使用
+    dir_drama_titles: set[str] = set()
+    if target_root.exists():
+        for _lf in sorted(target_root.glob("*/*/lesson.json")):
+            try:
+                _ld = json.loads(_lf.read_text(encoding="utf-8"))
+                _dz = str((_ld.get("drama") or {}).get("title_zh") or "").strip()
+                if _dz:
+                    dir_drama_titles.add(_dz)
+            except Exception:
+                pass
+    drama_filter_options = ["全部剧集"] + sorted(dir_drama_titles)
+
+    col_f1, col_f2, col_f3 = st.columns([1, 1.6, 1.4])
     with col_f1:
         levels = ["全部"] + lr.discover_levels()
         sel_level = st.selectbox("级别筛选", levels)
     with col_f2:
-        filter_drama = st.text_input("剧名关键字筛选", placeholder="例如：晴天遇暴雨")
+        sel_drama_filter = st.selectbox(
+            "剧名筛选",
+            options=drama_filter_options,
+            key=f"top_drama_select_{'staging' if is_staging else 'fetched'}",
+        )
     with col_f3:
         filter_id = st.text_input("Lesson ID 筛选", placeholder="例如：level3-t04")
 
@@ -1171,7 +1193,7 @@ if page == "📋 课程审核与发布":
         target_root,
         lesson_id=filter_id.strip(),
         level="" if sel_level == "全部" else sel_level,
-        drama_zh=filter_drama.strip(),
+        drama_zh="" if sel_drama_filter == "全部剧集" else sel_drama_filter,
     )
 
     st.info(f"当前目录 `{target_root}/` 共匹配到 **{len(files)}** 节微课。")
@@ -1381,22 +1403,25 @@ if page == "📋 课程审核与发布":
     st.markdown(
         f"""
         <div style="
-            background: linear-gradient(90deg, rgba(22,163,74,0.14), rgba(37,99,235,0.12));
-            border-left: 5px solid #16a34a;
-            border-radius: 8px;
-            padding: 12px 16px;
-            margin: 8px 0 14px 0;
+            background: #fef3c7;
+            color: #111827;
+            border: 2px solid #d97706;
+            border-left: 8px solid #b45309;
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin: 10px 0 16px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
         ">
-            <div style="font-size: 12px; opacity: 0.85; margin-bottom: 4px;">
-                📍 当前正在编辑的剧集与课程（请核对后再修改/发布）
+            <div style="font-size: 13px; font-weight: 700; color: #92400e; margin-bottom: 4px;">
+                🚨 当前正在编辑的剧集（修改/发布前请务必核对）
             </div>
-            <div style="font-size: 18px; font-weight: 700;">
-                《{cur_drama_title_zh}》 <span style="font-weight: 500;">EP{cur_ep_num:02d}</span>
-                <span style="font-size: 13px; font-weight: 600; margin-left: 10px; padding: 2px 8px; border-radius: 999px; background: rgba(22,163,74,0.2);">
+            <div style="font-size: 22px; font-weight: 900; color: #111827; line-height: 1.3;">
+                《{cur_drama_title_zh}》 EP{cur_ep_num:02d}
+                <span style="font-size: 14px; font-weight: 800; margin-left: 10px; padding: 3px 10px; border-radius: 999px; background: #16a34a; color: #ffffff;">
                     {cur_lvl_name}
                 </span>
             </div>
-            <div style="font-size: 13px; opacity: 0.9; margin-top: 4px;">
+            <div style="font-size: 14px; font-weight: 600; color: #1f2937; margin-top: 6px;">
                 课程 ID：<code>{lesson_data.get('id')}</code> · 话题：{cur_topic_zh or '-'} · 目录：<code>{cur_path.parent.as_posix()}</code>
             </div>
         </div>
