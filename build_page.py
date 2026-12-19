@@ -2172,18 +2172,10 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
                 isWord: /[\u4e00-\u9fffA-Za-z0-9]/.test(ch)
             }));
         }
-        const escaped = targets.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
-        const re = new RegExp(
-          "(" +
-            [
-              ...escaped,
-              "[\\u4e00-\\u9fff]",
-              "[A-Za-z0-9]+",
-              "[^\\u4e00-\\u9fffA-Za-z0-9]+"
-            ].join("|") +
-          ")",
-          "g"
-        );
+        const patternParts = targets
+            .map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+            .concat(["[\\u4e00-\\u9fff]", "[A-Za-z0-9]+", "[^\\u4e00-\\u9fffA-Za-z0-9]+"]);
+        const re = new RegExp("(" + patternParts.join("|") + ")", "g");
         const tokens = [];
         let m;
         while ((m = re.exec(sentence)) !== null) {
