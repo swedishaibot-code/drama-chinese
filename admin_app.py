@@ -91,8 +91,8 @@ st.markdown(
 )
 
 SITE_SYNC_STATE_PATH = Path("drama_cache") / "site_sync_state.json"
-APP_VERSION = "v20"
-APP_RELEASE_TIME = "2026-12-19 10:26 CET"
+APP_VERSION = "v21"
+APP_RELEASE_TIME = "2026-12-19 10:46 CET"
 
 
 def _get_app_release_info() -> tuple[str, str]:
@@ -1648,6 +1648,25 @@ if page == "📋 课程审核与发布":
         if st.session_state.get(f"{lesson_scope_key}_ct_refreshed_msg"):
             st.info(st.session_state[f"{lesson_scope_key}_ct_refreshed_msg"])
 
+    # 题型选择（放在 form 外，切换时即时联动下方表单，且保留原有选择题数据）
+    quiz_obj_pre = lesson_data.get("quiz") if isinstance(lesson_data.get("quiz"), dict) else {}
+    cur_quiz_type = str(quiz_obj_pre.get("type") or "multiple_choice").strip()
+    if cur_quiz_type not in ("multiple_choice", "vocab_pick"):
+        cur_quiz_type = "multiple_choice"
+
+    quiz_type_state_key = f"{lesson_scope_key}_quiz_type"
+    if quiz_type_state_key not in st.session_state:
+        st.session_state[quiz_type_state_key] = cur_quiz_type
+
+    st.subheader("🧩 测验题型配置")
+    selected_quiz_type = st.radio(
+        "选择本课测验题型",
+        options=["multiple_choice", "vocab_pick"],
+        format_func=lambda t: "选择题（保留现有题干/选项/答案）" if t == "multiple_choice" else "段落词汇点选（全文中文作题干，点选核心词即时变色）",
+        horizontal=True,
+        key=quiz_type_state_key,
+    )
+
     # 编辑表单
     with st.form("edit_lesson_form"):
         st.subheader("1️⃣ 剧集元数据与场景信息")
@@ -1720,63 +1739,113 @@ if page == "📋 课程审核与发布":
         new_ct_en = ct1.text_area("文化贴士正文 (EN)", height=80, key=f"{lesson_scope_key}_ct_en")
         new_ct_sv = ct2.text_area("文化贴士正文 (SV)", height=80, key=f"{lesson_scope_key}_ct_sv")
 
-        quiz_obj = lesson_data.setdefault("quiz", {"question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
-        q_en = st.text_input("测验题干 (EN)", value=str((quiz_obj.get("question") or {}).get("en") or ""), key=f"{lesson_scope_key}_q_en")
-        q_sv = st.text_input("测验题干 (SV)", value=str((quiz_obj.get("question") or {}).get("sv") or ""), key=f"{lesson_scope_key}_q_sv")
-
+        quiz_obj = lesson_data.setdefault("quiz", {"type": "multiple_choice", "question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
         raw_options = list(quiz_obj.get("options") or [])
-        num_opts = st.number_input(
-            "测验选项数量",
-            min_value=2,
-            max_value=6,
-            value=max(2, min(6, len(raw_options) if raw_options else 4)),
-            step=1,
-            key=f"{lesson_scope_key}_num_opts",
-        )
-
         edited_options: list[dict[str, Any]] = []
         opt_choice_labels: list[str] = []
-        for o_idx in range(int(num_opts)):
-            existing_opt = raw_options[o_idx] if o_idx < len(raw_options) and isinstance(raw_options[o_idx], dict) else {}
-            opt_zh_init = str(existing_opt.get("zh") or "")
-            opt_en_init = str(existing_opt.get("en") or "")
-            opt_sv_init = str(existing_opt.get("sv") or "")
-            opt_exp_en_init = str((existing_opt.get("explain") or {}).get("en") if isinstance(existing_opt.get("explain"), dict) else (existing_opt.get("explain_en") or ""))
-            opt_exp_sv_init = str((existing_opt.get("explain") or {}).get("sv") if isinstance(existing_opt.get("explain"), dict) else (existing_opt.get("explain_sv") or ""))
+        q_en = str((quiz_obj.get("question") or {}).get("en") or "")
+        q_sv = str((quiz_obj.get("question") or {}).get("sv") or "")
+        new_correct_index = int(quiz_obj.get("correct_index") or 0)
+        vp_passage_custom = ""
+        vp_prompt_en = ""
+        vp_prompt_sv = ""
+        vp_target_words: list[str] = []
 
-            st.markdown(f"**选项 {chr(65 + o_idx)}（第 {o_idx + 1} 项）**")
-            oc1, oc2, oc3 = st.columns([1.2, 1.5, 1.5])
-            o_zh = oc1.text_input(f"选项 {chr(65 + o_idx)} 中文", value=opt_zh_init, key=f"{lesson_scope_key}_quiz_opt_zh_{o_idx}")
-            o_en = oc2.text_input(f"选项 {chr(65 + o_idx)} 英文", value=opt_en_init, key=f"{lesson_scope_key}_quiz_opt_en_{o_idx}")
-            o_sv = oc3.text_input(f"选项 {chr(65 + o_idx)} 瑞文", value=opt_sv_init, key=f"{lesson_scope_key}_quiz_opt_sv_{o_idx}")
+        if selected_quiz_type == "multiple_choice":
+            q_en = st.text_input("测验题干 (EN)", value=q_en, key=f"{lesson_scope_key}_q_en")
+            q_sv = st.text_input("测验题干 (SV)", value=q_sv, key=f"{lesson_scope_key}_q_sv")
 
-            oe1, oe2 = st.columns(2)
-            o_exp_en = oe1.text_input(f"选项 {chr(65 + o_idx)} 解析 (EN)", value=opt_exp_en_init, key=f"{lesson_scope_key}_quiz_exp_en_{o_idx}")
-            o_exp_sv = oe2.text_input(f"选项 {chr(65 + o_idx)} 解析 (SV)", value=opt_exp_sv_init, key=f"{lesson_scope_key}_quiz_exp_sv_{o_idx}")
+            num_opts = st.number_input(
+                "测验选项数量",
+                min_value=2,
+                max_value=6,
+                value=max(2, min(6, len(raw_options) if raw_options else 4)),
+                step=1,
+                key=f"{lesson_scope_key}_num_opts",
+            )
 
-            o_zh_clean = lr.to_simplified_chinese(o_zh.strip())
-            opt_payload = dict(existing_opt)
-            opt_payload["zh"] = o_zh_clean
-            opt_payload["pinyin"] = lr.compute_pinyin(o_zh_clean) if o_zh_clean else ""
-            opt_payload["en"] = o_en.strip()
-            opt_payload["sv"] = o_sv.strip()
-            opt_payload["explain"] = {"en": o_exp_en.strip(), "sv": o_exp_sv.strip()}
-            edited_options.append(opt_payload)
+            for o_idx in range(int(num_opts)):
+                existing_opt = raw_options[o_idx] if o_idx < len(raw_options) and isinstance(raw_options[o_idx], dict) else {}
+                opt_zh_init = str(existing_opt.get("zh") or "")
+                opt_en_init = str(existing_opt.get("en") or "")
+                opt_sv_init = str(existing_opt.get("sv") or "")
+                opt_exp_en_init = str((existing_opt.get("explain") or {}).get("en") if isinstance(existing_opt.get("explain"), dict) else (existing_opt.get("explain_en") or ""))
+                opt_exp_sv_init = str((existing_opt.get("explain") or {}).get("sv") if isinstance(existing_opt.get("explain"), dict) else (existing_opt.get("explain_sv") or ""))
 
-            preview_txt = o_zh_clean or o_en.strip() or o_sv.strip() or "(空选项)"
-            opt_choice_labels.append(f"选项 {chr(65 + o_idx)}：{preview_txt}")
+                st.markdown(f"**选项 {chr(65 + o_idx)}（第 {o_idx + 1} 项）**")
+                oc1, oc2, oc3 = st.columns([1.2, 1.5, 1.5])
+                o_zh = oc1.text_input(f"选项 {chr(65 + o_idx)} 中文", value=opt_zh_init, key=f"{lesson_scope_key}_quiz_opt_zh_{o_idx}")
+                o_en = oc2.text_input(f"选项 {chr(65 + o_idx)} 英文", value=opt_en_init, key=f"{lesson_scope_key}_quiz_opt_en_{o_idx}")
+                o_sv = oc3.text_input(f"选项 {chr(65 + o_idx)} 瑞文", value=opt_sv_init, key=f"{lesson_scope_key}_quiz_opt_sv_{o_idx}")
 
-        cur_correct = int(quiz_obj.get("correct_index") or 0)
-        if cur_correct < 0 or cur_correct >= len(opt_choice_labels):
-            cur_correct = 0
+                oe1, oe2 = st.columns(2)
+                o_exp_en = oe1.text_input(f"选项 {chr(65 + o_idx)} 解析 (EN)", value=opt_exp_en_init, key=f"{lesson_scope_key}_quiz_exp_en_{o_idx}")
+                o_exp_sv = oe2.text_input(f"选项 {chr(65 + o_idx)} 解析 (SV)", value=opt_exp_sv_init, key=f"{lesson_scope_key}_quiz_exp_sv_{o_idx}")
 
-        selected_correct_label = st.selectbox(
-            "✅ 正确答案",
-            options=opt_choice_labels,
-            index=cur_correct,
-            key=f"{lesson_scope_key}_correct_idx",
-        )
-        new_correct_index = opt_choice_labels.index(selected_correct_label)
+                o_zh_clean = lr.to_simplified_chinese(o_zh.strip())
+                opt_payload = dict(existing_opt)
+                opt_payload["zh"] = o_zh_clean
+                opt_payload["pinyin"] = lr.compute_pinyin(o_zh_clean) if o_zh_clean else ""
+                opt_payload["en"] = o_en.strip()
+                opt_payload["sv"] = o_sv.strip()
+                opt_payload["explain"] = {"en": o_exp_en.strip(), "sv": o_exp_sv.strip()}
+                edited_options.append(opt_payload)
+
+                preview_txt = o_zh_clean or o_en.strip() or o_sv.strip() or "(空选项)"
+                opt_choice_labels.append(f"选项 {chr(65 + o_idx)}：{preview_txt}")
+
+            cur_correct = new_correct_index
+            if cur_correct < 0 or cur_correct >= len(opt_choice_labels):
+                cur_correct = 0
+
+            selected_correct_label = st.selectbox(
+                "✅ 正确答案",
+                options=opt_choice_labels,
+                index=cur_correct,
+                key=f"{lesson_scope_key}_correct_idx",
+            )
+            new_correct_index = opt_choice_labels.index(selected_correct_label)
+        else:
+            vp_obj = quiz_obj.get("vocab_pick") if isinstance(quiz_obj.get("vocab_pick"), dict) else {}
+            auto_passage_zh = " ".join(
+                str((ln or {}).get("zh") or "").strip()
+                for ln in (lesson_data.get("dialogue") or [])
+                if str((ln or {}).get("zh") or "").strip()
+            )
+            auto_passage_zh = lr.to_simplified_chinese(auto_passage_zh)
+            core_words = [
+                lr.to_simplified_chinese(str((vw or {}).get("word") or "").strip())
+                for vw in (lesson_data.get("vocabulary") or [])
+                if str((vw or {}).get("word") or "").strip()
+            ]
+            core_words = list(dict.fromkeys(core_words))
+
+            st.info(
+                "前端交互规则：以本课全部中文台词作为题干段落；学习者直接点击段内词汇，"
+                "命中核心词汇变绿、未命中变红，可随时重选，无需提交按钮。"
+            )
+            vp_prompt_en = st.text_input(
+                "引导说明 (EN)",
+                value=str(vp_obj.get("prompt_en") or "Tap any core vocabulary word in the Chinese passage below."),
+                key=f"{lesson_scope_key}_vp_prompt_en",
+            )
+            vp_prompt_sv = st.text_input(
+                "引导说明 (SV)",
+                value=str(vp_obj.get("prompt_sv") or "Tryck på ett kärnord i den kinesiska texten nedan."),
+                key=f"{lesson_scope_key}_vp_prompt_sv",
+            )
+            vp_passage_custom = st.text_area(
+                "题干中文段落（留空则自动拼接本课全部中文台词）",
+                value=str(vp_obj.get("passage_zh") or ""),
+                placeholder=auto_passage_zh or "暂无台词中文",
+                height=100,
+                key=f"{lesson_scope_key}_vp_passage_zh",
+            )
+            st.caption(
+                f"核心词汇库（共 {len(core_words)} 个，自动同步第 3 节「核心词汇表」）："
+                + ("、".join(core_words) if core_words else "（当前暂无核心词汇）")
+            )
+            vp_target_words = core_words
 
         submitted = st.form_submit_button("💾 保存修改（并同步至 GitHub）", type="primary")
         if submitted:
@@ -1807,10 +1876,33 @@ if page == "📋 课程审核与发布":
                 ct_body["en"] = new_ct_en.strip()
                 ct_body["sv"] = new_ct_sv.strip()
 
-                quiz_obj.setdefault("question", {})["en"] = q_en.strip()
-                quiz_obj["question"]["sv"] = q_sv.strip()
-                quiz_obj["options"] = edited_options
-                quiz_obj["correct_index"] = int(new_correct_index)
+                quiz_obj["type"] = selected_quiz_type
+                if selected_quiz_type == "multiple_choice":
+                    quiz_obj.setdefault("question", {})["en"] = q_en.strip()
+                    quiz_obj["question"]["sv"] = q_sv.strip()
+                    quiz_obj["options"] = edited_options
+                    quiz_obj["correct_index"] = int(new_correct_index)
+                else:
+                    auto_passage_zh_save = lr.to_simplified_chinese(
+                        " ".join(
+                            str((ln or {}).get("zh") or "").strip()
+                            for ln in edited_dialogue
+                            if str((ln or {}).get("zh") or "").strip()
+                        )
+                    )
+                    core_words_save = list(dict.fromkeys(
+                        lr.to_simplified_chinese(str((vw or {}).get("word") or "").strip())
+                        for vw in edited_vocab
+                        if str((vw or {}).get("word") or "").strip()
+                    ))
+                    passage_save = lr.to_simplified_chinese(vp_passage_custom.strip()) if vp_passage_custom.strip() else auto_passage_zh_save
+                    quiz_obj["vocab_pick"] = {
+                        "prompt_en": vp_prompt_en.strip(),
+                        "prompt_sv": vp_prompt_sv.strip(),
+                        "passage_zh": passage_save,
+                        "target_words": core_words_save,
+                    }
+                    # 保留原有选择题字段，方便随时切回选择题不丢数据
 
                 migrated_path, final_lid, sync_targets = save_or_migrate_lesson(
                     cur_path=cur_path,

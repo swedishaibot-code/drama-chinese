@@ -1175,6 +1175,58 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
             transition: background 0.15s ease, border-color 0.15s ease;
         }
         .quiz-opt:hover { background: #eff6ff; border-color: #93c5fd; }
+        .vp-passage {
+            font-size: 18px;
+            line-height: 2.25;
+            padding: 16px;
+            border-radius: 12px;
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            user-select: none;
+            word-break: break-word;
+        }
+        .vp-token {
+            display: inline-block;
+            padding: 2px 6px;
+            margin: 1px 2px;
+            border-radius: 7px;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+        }
+        .vp-token:hover { background: #e2e8f0; }
+        .vp-token.hit {
+            background: #dcfce7 !important;
+            border-color: #16a34a !important;
+            color: #14532d !important;
+            font-weight: 700;
+        }
+        .vp-token.miss {
+            background: #fee2e2 !important;
+            border-color: #dc2626 !important;
+            color: #7f1d1d !important;
+            font-weight: 700;
+        }
+        .vp-meta {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+        .vp-reset-btn {
+            padding: 5px 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--text);
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
         .quiz-feedback {
             margin-top: 12px;
             padding: 12px 14px;
