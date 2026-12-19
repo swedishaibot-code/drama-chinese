@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797666594.377342,
-  "total_staged": 43,
+  "updated_at": 1797666644.6624045,
+  "total_staged": 42,
   "levels": [
     "level1",
     "level2",
@@ -598,27 +598,6 @@
       "quality_reasons": [],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level1/level1-t07-yes-no-4625d9/lesson.json"
-    },
-    {
-      "id": "level1-t07-yes-no-64cd16",
-      "level": "level1",
-      "hsk_level": "HSK 1",
-      "topic_no": 7,
-      "topic_zh": "确认与否定",
-      "topic_en": "Confirming & Denying",
-      "drama_zh": "云初令",
-      "drama_en": "Yunchu's Vengeance",
-      "episode": 1,
-      "timestamp": "16:15",
-      "end_timestamp": "16:34",
-      "youtube_video_id": "JOHKXKkna58",
-      "youtube_url": "https://www.youtube.com/watch?v=JOHKXKkna58&t=975s",
-      "approval_status": "approved",
-      "approved": true,
-      "quality_ok": true,
-      "quality_reasons": [],
-      "gemini_enhanced": false,
-      "staging_path": "drama_staging/level1/level1-t07-yes-no-64cd16/lesson.json"
     },
     {
       "id": "level1-t07-yes-no-efa375",
