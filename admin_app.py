@@ -1310,27 +1310,99 @@ if page == "📋 课程审核与发布":
 
     st.divider()
 
-    # 单课详情预览与表单编辑
-    lesson_labels: list[str] = []
+    # 单课详情预览与表单编辑（增强：按剧名 + Level 二次过滤 + 醒目当前剧集/课程横幅）
+    lesson_meta_rows: list[dict[str, Any]] = []
     for f in files:
         try:
             d = json.loads(f.read_text(encoding="utf-8"))
             dr = d.get("drama") or {}
             tt = (d.get("topic_title") or {}).get("zh", "")
-            lesson_labels.append(f"{d.get('id')} — 《{dr.get('title_zh', '')}》EP{int(dr.get('episode') or 1):02d} ({tt})")
+            d_zh = str(dr.get("title_zh") or "未知剧名")
+            ep_i = int(dr.get("episode") or 1)
+            lvl_s = str(d.get("level") or f.parent.parent.name)
+            lid_s = str(d.get("id") or f.parent.name)
+            label = f"[{lvl_s}] 《{d_zh}》EP{ep_i:02d} · {lid_s} ({tt})"
         except Exception:
-            lesson_labels.append(str(f))
+            d_zh = "未知剧名"
+            ep_i = 1
+            lvl_s = f.parent.parent.name
+            lid_s = f.parent.name
+            label = str(f)
+        lesson_meta_rows.append({
+            "path": f,
+            "drama_zh": d_zh,
+            "episode": ep_i,
+            "level": lvl_s,
+            "id": lid_s,
+            "label": label,
+        })
 
-    sel_idx = st.selectbox(
-        "选择单节课程进行查看与编辑",
-        range(len(files)),
-        format_func=lambda i: lesson_labels[i],
+    st.subheader("🎯 快速定位与选择单节课程")
+    scope_tag = "staging" if is_staging else "fetched"
+    qf1, qf2, qf3 = st.columns([1.4, 1.2, 2.4])
+    drama_choices = ["全部剧集"] + sorted({r["drama_zh"] for r in lesson_meta_rows})
+    picked_drama_filter = qf1.selectbox(
+        "按剧名快速过滤",
+        options=drama_choices,
+        key=f"quick_drama_filter_{scope_tag}",
     )
-    cur_path = files[sel_idx]
+    level_choices = ["全部 Level"] + sorted({r["level"] for r in lesson_meta_rows})
+    picked_level_filter = qf2.selectbox(
+        "按 Level 快速过滤",
+        options=level_choices,
+        key=f"quick_level_filter_{scope_tag}",
+    )
+
+    filtered_lesson_rows = [
+        r for r in lesson_meta_rows
+        if (picked_drama_filter == "全部剧集" or r["drama_zh"] == picked_drama_filter)
+        and (picked_level_filter == "全部 Level" or r["level"] == picked_level_filter)
+    ]
+    if not filtered_lesson_rows:
+        st.warning("当前二次过滤条件下没有匹配的课程，已自动回退显示全部匹配课程。")
+        filtered_lesson_rows = lesson_meta_rows
+
+    sel_idx = qf3.selectbox(
+        f"选择单节课程进行查看与编辑（匹配 {len(filtered_lesson_rows)} / {len(lesson_meta_rows)} 节）",
+        range(len(filtered_lesson_rows)),
+        format_func=lambda i: filtered_lesson_rows[i]["label"],
+        key=f"lesson_picker_{scope_tag}_{picked_drama_filter}_{picked_level_filter}",
+    )
+    cur_path = filtered_lesson_rows[sel_idx]["path"]
     lesson_data = json.loads(cur_path.read_text(encoding="utf-8"))
     drama_obj = lesson_data.setdefault("drama", {})
     lesson_scope_key = f"{cur_path.as_posix()}::{lesson_data.get('id', sel_idx)}"
-    cur_short_desc = f"{lesson_data.get('id')}《{drama_obj.get('title_zh', '')}》EP{int(drama_obj.get('episode') or 1):02d}"
+    cur_drama_title_zh = str(drama_obj.get("title_zh") or "未知剧名")
+    cur_ep_num = int(drama_obj.get("episode") or 1)
+    cur_lvl_name = str(lesson_data.get("level") or cur_path.parent.parent.name)
+    cur_topic_zh = str((lesson_data.get("topic_title") or {}).get("zh") or "")
+    cur_short_desc = f"{lesson_data.get('id')}《{cur_drama_title_zh}》EP{cur_ep_num:02d}"
+
+    st.markdown(
+        f"""
+        <div style="
+            background: linear-gradient(90deg, rgba(22,163,74,0.14), rgba(37,99,235,0.12));
+            border-left: 5px solid #16a34a;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin: 8px 0 14px 0;
+        ">
+            <div style="font-size: 12px; opacity: 0.85; margin-bottom: 4px;">
+                📍 当前正在编辑的剧集与课程（请核对后再修改/发布）
+            </div>
+            <div style="font-size: 18px; font-weight: 700;">
+                《{cur_drama_title_zh}》 <span style="font-weight: 500;">EP{cur_ep_num:02d}</span>
+                <span style="font-size: 13px; font-weight: 600; margin-left: 10px; padding: 2px 8px; border-radius: 999px; background: rgba(22,163,74,0.2);">
+                    {cur_lvl_name}
+                </span>
+            </div>
+            <div style="font-size: 13px; opacity: 0.9; margin-top: 4px;">
+                课程 ID：<code>{lesson_data.get('id')}</code> · 话题：{cur_topic_zh or '-'} · 目录：<code>{cur_path.parent.as_posix()}</code>
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
 
     # 顶部快捷操作栏（待审区支持批准与二次确认删除；已发布正式库仅支持放回待审区，不显示删除按钮）
     del_confirm_state_key = "pending_delete_lesson_path"
