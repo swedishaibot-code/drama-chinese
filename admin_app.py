@@ -633,6 +633,17 @@ def build_and_sync_site(action_label: str = "build static site") -> list[str]:
             check=True,
         )
         logs.append("✅ 已执行 build_page.py 重新生成静态网页")
+            # index.html 语法自检：防止未转义换行/正则字面量导致线上白屏
+            for _cand in (Path("site_dist/index.html"), Path("dist/index.html"), Path("index.html")):
+                if _cand.exists():
+                    _raw = _cand.read_text(encoding="utf-8", errors="ignore")
+                    _bad_lines = [
+                        i + 1 for i, ln in enumerate(_raw.splitlines())
+                        if "match(/[^" in ln and "]/g)" not in ln
+                    ]
+                    if _bad_lines:
+                        logs.append(f"⚠️ 检测到 {_cand} 存在跨行正则字面量 (行号: {_bad_lines[:5]})，请检查 build_page.py")
+                    break
         stdout_lines = [ln.strip() for ln in proc.stdout.splitlines() if ln.strip()]
         if stdout_lines:
             logs.append(f"📄 构建日志: {stdout_lines[-1]}")
