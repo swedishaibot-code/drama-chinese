@@ -1648,6 +1648,23 @@ if page == "📋 课程审核与发布":
         if st.session_state.get(f"{lesson_scope_key}_ct_refreshed_msg"):
             st.info(st.session_state[f"{lesson_scope_key}_ct_refreshed_msg"])
 
+    # 题型切换放在 form 外，切换时立即重绘并联动下方表单
+    quiz_obj_pre = lesson_data.get("quiz") if isinstance(lesson_data.get("quiz"), dict) else {}
+    cur_quiz_type = str(quiz_obj_pre.get("type") or "multiple_choice").strip()
+    if cur_quiz_type not in ("multiple_choice", "vocab_pick"):
+        cur_quiz_type = "multiple_choice"
+    quiz_type_state_key = f"{lesson_scope_key}_quiz_type"
+    if quiz_type_state_key not in st.session_state:
+        st.session_state[quiz_type_state_key] = cur_quiz_type
+    st.markdown("**🧩 测验题型配置（切换后立即联动下方表单）**")
+    selected_quiz_type = st.radio(
+        "选择本课测验题型",
+        options=["multiple_choice", "vocab_pick"],
+        format_func=lambda t: "选择题（保留现有题干/选项/答案）" if t == "multiple_choice" else "段落词汇点选（逐句中文带标点，点选核心词即时变色）",
+        horizontal=True,
+        key=quiz_type_state_key,
+    )
+
     # 编辑表单
     with st.form("edit_lesson_form"):
         st.subheader("1️⃣ 剧集元数据与场景信息")
@@ -1722,21 +1739,8 @@ if page == "📋 课程审核与发布":
 
         st.divider()
         st.subheader("5️⃣ 测验题")
-        quiz_obj_pre = lesson_data.get("quiz") if isinstance(lesson_data.get("quiz"), dict) else {}
-        cur_quiz_type = str(quiz_obj_pre.get("type") or "multiple_choice").strip()
-        if cur_quiz_type not in ("multiple_choice", "vocab_pick"):
-            cur_quiz_type = "multiple_choice"
         quiz_type_state_key = f"{lesson_scope_key}_quiz_type"
-        if quiz_type_state_key not in st.session_state:
-            st.session_state[quiz_type_state_key] = cur_quiz_type
-        st.markdown("**🧩 测验题型配置**")
-        selected_quiz_type = st.radio(
-            "选择本课测验题型",
-            options=["multiple_choice", "vocab_pick"],
-            format_func=lambda t: "选择题（保留现有题干/选项/答案）" if t == "multiple_choice" else "段落词汇点选（逐句中文带标点，点选核心词即时变色）",
-            horizontal=True,
-            key=quiz_type_state_key,
-        )
+        selected_quiz_type = st.session_state.get(quiz_type_state_key, cur_quiz_type)
         st.caption(f"当前测验题型配置：**{'段落词汇点选' if selected_quiz_type == 'vocab_pick' else '选择题'}**（可在上方「🧩 测验题型配置」切换）")
 
         quiz_obj = lesson_data.setdefault("quiz", {"type": "multiple_choice", "question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
