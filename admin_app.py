@@ -91,6 +91,23 @@ st.markdown(
 )
 
 SITE_SYNC_STATE_PATH = Path("drama_cache") / "site_sync_state.json"
+APP_VERSION = "v19"
+APP_RELEASE_TIME = "2026-12-19 10:17 CET"
+
+
+def _get_app_release_info() -> tuple[str, str]:
+    """返回后台版本号与发布时间（优先读取环境变量/文件时间戳，回退内置常量）。"""
+    ver = os.environ.get("ADMIN_APP_VERSION", "").strip() or APP_VERSION
+    rel_env = os.environ.get("ADMIN_APP_RELEASE_TIME", "").strip()
+    if rel_env:
+        return ver, rel_env
+    try:
+        mtime = Path(__file__).stat().st_mtime
+        from datetime import datetime, timezone, timedelta
+        dt_cet = datetime.fromtimestamp(mtime, tz=timezone(timedelta(hours=1)))
+        return ver, f"{dt_cet.strftime('%Y-%m-%d %H:%M')} CET"
+    except Exception:
+        return ver, APP_RELEASE_TIME
 
 
 # ==============================================================================
@@ -1014,6 +1031,8 @@ lg._sync_lexicons_into_runtime(ensure_files=True)
 # ==============================================================================
 with st.sidebar:
     st.header("🎬 C-Drama 后台管理")
+    _app_ver, _app_rel = _get_app_release_info()
+    st.caption(f"版本：`{_app_ver}` · 发布时间：`{_app_rel}`")
     page = st.radio(
         "功能模块",
         [
