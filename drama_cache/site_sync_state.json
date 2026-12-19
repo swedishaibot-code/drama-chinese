@@ -1,16 +1,11 @@
 {
-  "last_built_at": "2026-12-19 10:37:17 UTC",
-  "count": 2,
+  "last_built_at": "2026-12-19 10:37:58 UTC",
+  "count": 1,
   "lessons": {
     "level1-t01-intro-642011": {
       "hash": "974e022785979346",
       "label": "level1-t01-intro-642011《蓝色风车》EP01",
       "path": "drama_fetched/level1/level1-t01-intro-642011/lesson.json"
-    },
-    "level4-t08": {
-      "hash": "d46aae62fce07bf9",
-      "label": "level4-t08《兰香如故》EP01",
-      "path": "drama_fetched/level4/level4-t08/lesson.json"
     }
   }
 }
