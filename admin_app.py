@@ -91,8 +91,8 @@ st.markdown(
 )
 
 SITE_SYNC_STATE_PATH = Path("drama_cache") / "site_sync_state.json"
-APP_VERSION = "v19"
-APP_RELEASE_TIME = "2026-12-19 10:17 CET"
+APP_VERSION = "v20"
+APP_RELEASE_TIME = "2026-12-19 10:26 CET"
 
 
 def _get_app_release_info() -> tuple[str, str]:
@@ -1182,38 +1182,7 @@ if page == "📋 课程审核与发布":
     is_staging = scope.startswith("待审暂存区")
     target_root = lr.STAGING_ROOT if is_staging else lr.OUT_ROOT
 
-    # 预先扫描当前目录所有剧名，供顶部剧名下拉框使用
-    dir_drama_titles: set[str] = set()
-    if target_root.exists():
-        for _lf in sorted(target_root.glob("*/*/lesson.json")):
-            try:
-                _ld = json.loads(_lf.read_text(encoding="utf-8"))
-                _dz = str((_ld.get("drama") or {}).get("title_zh") or "").strip()
-                if _dz:
-                    dir_drama_titles.add(_dz)
-            except Exception:
-                pass
-    drama_filter_options = ["全部剧集"] + sorted(dir_drama_titles)
-
-    col_f1, col_f2, col_f3 = st.columns([1, 1.6, 1.4])
-    with col_f1:
-        levels = ["全部"] + lr.discover_levels()
-        sel_level = st.selectbox("级别筛选", levels)
-    with col_f2:
-        sel_drama_filter = st.selectbox(
-            "剧名筛选",
-            options=drama_filter_options,
-            key=f"top_drama_select_{'staging' if is_staging else 'fetched'}",
-        )
-    with col_f3:
-        filter_id = st.text_input("Lesson ID 筛选", placeholder="例如：level3-t04")
-
-    files = lr.find_lesson_files(
-        target_root,
-        lesson_id=filter_id.strip(),
-        level="" if sel_level == "全部" else sel_level,
-        drama_zh="" if sel_drama_filter == "全部剧集" else sel_drama_filter,
-    )
+    files = lr.find_lesson_files(target_root)
 
     st.info(f"当前目录 `{target_root}/` 共匹配到 **{len(files)}** 节微课。")
 
@@ -1404,7 +1373,7 @@ if page == "📋 课程审核与发布":
         filtered_lesson_rows = lesson_meta_rows
 
     sel_idx = qf3.selectbox(
-        f"选择单节课程进行查看与编辑（匹配 {len(filtered_lesson_rows)} / {len(lesson_meta_rows)} 节）",
+        f"选择单节课程（{len(filtered_lesson_rows)} / {len(lesson_meta_rows)}）",
         range(len(filtered_lesson_rows)),
         format_func=lambda i: filtered_lesson_rows[i]["label"],
         key=f"lesson_picker_{scope_tag}_{picked_drama_filter}_{picked_level_filter}",
