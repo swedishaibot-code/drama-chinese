@@ -264,6 +264,19 @@
     "retry_hint": {
       "en": "Read the Scene Context and dialogue lines again to match the situation.",
       "sv": "Läs Scenbakgrunden och dialogen igen för att hitta rätt replik."
+    },
+    "type": "vocab_pick",
+    "vocab_pick": {
+      "prompt_en": "Tap any core vocabulary word in the Chinese passage below.",
+      "prompt_sv": "Tryck på ett kärnord i den kinesiska texten nedan.",
+      "passage_zh": "是 我知道很多同学都冲著我来的啊 但出于礼貌 我还是写一下我的名字 我叫什么 陆天琪 大陆的陆",
+      "target_words": [
+        "知道",
+        "大陆",
+        "礼貌",
+        "名字",
+        "写"
+      ]
     }
   },
   "_meta": {
