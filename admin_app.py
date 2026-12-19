@@ -1648,25 +1648,6 @@ if page == "📋 课程审核与发布":
         if st.session_state.get(f"{lesson_scope_key}_ct_refreshed_msg"):
             st.info(st.session_state[f"{lesson_scope_key}_ct_refreshed_msg"])
 
-    # 题型选择（放在 form 外，切换时即时联动下方表单，且保留原有选择题数据）
-    quiz_obj_pre = lesson_data.get("quiz") if isinstance(lesson_data.get("quiz"), dict) else {}
-    cur_quiz_type = str(quiz_obj_pre.get("type") or "multiple_choice").strip()
-    if cur_quiz_type not in ("multiple_choice", "vocab_pick"):
-        cur_quiz_type = "multiple_choice"
-
-    quiz_type_state_key = f"{lesson_scope_key}_quiz_type"
-    if quiz_type_state_key not in st.session_state:
-        st.session_state[quiz_type_state_key] = cur_quiz_type
-
-    st.subheader("🧩 测验题型配置")
-    selected_quiz_type = st.radio(
-        "选择本课测验题型",
-        options=["multiple_choice", "vocab_pick"],
-        format_func=lambda t: "选择题（保留现有题干/选项/答案）" if t == "multiple_choice" else "段落词汇点选（全文中文作题干，点选核心词即时变色）",
-        horizontal=True,
-        key=quiz_type_state_key,
-    )
-
     # 编辑表单
     with st.form("edit_lesson_form"):
         st.subheader("1️⃣ 剧集元数据与场景信息")
@@ -1721,7 +1702,7 @@ if page == "📋 课程审核与发布":
         add_en = n3.text_input("新增 EN 释义", value="", key=f"{lesson_scope_key}_add_en")
         add_sv = n4.text_input("新增 SV 释义", value="", key=f"{lesson_scope_key}_add_sv")
 
-        st.subheader("4️⃣ 文化贴士与测验题")
+        st.subheader("4️⃣ 文化贴士")
         ct_obj = lesson_data.setdefault("culture_tip", {"title": {"en": "", "sv": ""}, "body": {"en": "", "sv": ""}})
         ct_title = ct_obj.setdefault("title", {"en": "", "sv": ""})
         ct_body = ct_obj.setdefault("body", {"en": "", "sv": ""})
@@ -1738,6 +1719,25 @@ if page == "📋 课程审核与发布":
         ct1, ct2 = st.columns(2)
         new_ct_en = ct1.text_area("文化贴士正文 (EN)", height=80, key=f"{lesson_scope_key}_ct_en")
         new_ct_sv = ct2.text_area("文化贴士正文 (SV)", height=80, key=f"{lesson_scope_key}_ct_sv")
+
+        st.divider()
+        st.subheader("5️⃣ 测验题")
+        quiz_obj_pre = lesson_data.get("quiz") if isinstance(lesson_data.get("quiz"), dict) else {}
+        cur_quiz_type = str(quiz_obj_pre.get("type") or "multiple_choice").strip()
+        if cur_quiz_type not in ("multiple_choice", "vocab_pick"):
+            cur_quiz_type = "multiple_choice"
+        quiz_type_state_key = f"{lesson_scope_key}_quiz_type"
+        if quiz_type_state_key not in st.session_state:
+            st.session_state[quiz_type_state_key] = cur_quiz_type
+        st.markdown("**🧩 测验题型配置**")
+        selected_quiz_type = st.radio(
+            "选择本课测验题型",
+            options=["multiple_choice", "vocab_pick"],
+            format_func=lambda t: "选择题（保留现有题干/选项/答案）" if t == "multiple_choice" else "段落词汇点选（逐句中文带标点，点选核心词即时变色）",
+            horizontal=True,
+            key=quiz_type_state_key,
+        )
+        st.caption(f"当前测验题型配置：**{'段落词汇点选' if selected_quiz_type == 'vocab_pick' else '选择题'}**（可在上方「🧩 测验题型配置」切换）")
 
         quiz_obj = lesson_data.setdefault("quiz", {"type": "multiple_choice", "question": {"en": "", "sv": ""}, "options": [], "correct_index": 0})
         raw_options = list(quiz_obj.get("options") or [])
@@ -1807,12 +1807,16 @@ if page == "📋 课程审核与发布":
             new_correct_index = opt_choice_labels.index(selected_correct_label)
         else:
             vp_obj = quiz_obj.get("vocab_pick") if isinstance(quiz_obj.get("vocab_pick"), dict) else {}
-            auto_passage_zh = " ".join(
+            raw_lines_zh = [
                 str((ln or {}).get("zh") or "").strip()
                 for ln in (lesson_data.get("dialogue") or [])
                 if str((ln or {}).get("zh") or "").strip()
-            )
-            auto_passage_zh = lr.to_simplified_chinese(auto_passage_zh)
+            ]
+            split_sents: list[str] = []
+            for rl in raw_lines_zh:
+                parts = re.findall(r"[^。！？!?；;\n]+[。！？!?；;\n]?", rl)
+                split_sents.extend([p.strip() for p in parts if p.strip()])
+            auto_passage_zh = lr.to_simplified_chinese("\n".join(split_sents or raw_lines_zh))
             core_words = [
                 lr.to_simplified_chinese(str((vw or {}).get("word") or "").strip())
                 for vw in (lesson_data.get("vocabulary") or [])
@@ -1883,13 +1887,16 @@ if page == "📋 课程审核与发布":
                     quiz_obj["options"] = edited_options
                     quiz_obj["correct_index"] = int(new_correct_index)
                 else:
-                    auto_passage_zh_save = lr.to_simplified_chinese(
-                        " ".join(
-                            str((ln or {}).get("zh") or "").strip()
-                            for ln in edited_dialogue
-                            if str((ln or {}).get("zh") or "").strip()
-                        )
-                    )
+                    raw_save_lines = [
+                        str((ln or {}).get("zh") or "").strip()
+                        for ln in edited_dialogue
+                        if str((ln or {}).get("zh") or "").strip()
+                    ]
+                    save_sents: list[str] = []
+                    for rl in raw_save_lines:
+                        parts = re.findall(r"[^。！？!?；;\n]+[。！？!?；;\n]?", rl)
+                        save_sents.extend([p.strip() for p in parts if p.strip()])
+                    auto_passage_zh_save = lr.to_simplified_chinese("\n".join(save_sents or raw_save_lines))
                     core_words_save = list(dict.fromkeys(
                         lr.to_simplified_chinese(str((vw or {}).get("word") or "").strip())
                         for vw in edited_vocab

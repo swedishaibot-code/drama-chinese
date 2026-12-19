@@ -1176,14 +1176,34 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
         }
         .quiz-opt:hover { background: #eff6ff; border-color: #93c5fd; }
         .vp-passage {
-            font-size: 18px;
-            line-height: 2.25;
-            padding: 16px;
+            font-size: 17px;
+            line-height: 2.05;
+            padding: 14px 16px;
             border-radius: 12px;
             background: #f8fafc;
             border: 1px solid var(--border);
             user-select: none;
             word-break: break-word;
+        }
+        .vp-line {
+            padding: 6px 0;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+        .vp-line:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .vp-line-no {
+            display: inline-block;
+            min-width: 24px;
+            color: var(--muted);
+            font-size: 13px;
+            font-weight: 700;
+            margin-right: 4px;
+        }
+        .vp-punct {
+            color: #475569;
+            margin: 0 2px;
         }
         .vp-token {
             display: inline-block;
@@ -2102,12 +2122,7 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
         `).join("");
 
         document.getElementById("sec-quiz-title").innerText = t.quizTitle;
-        document.getElementById("quiz-question").innerText = getLoc(lesson.quiz.question);
-        document.getElementById("quiz-options").innerHTML = lesson.quiz.options.map((opt, idx) => `
-            <button class="quiz-opt" onclick="checkAnswer(${idx})">${escapeHtml(getLoc(opt))}</button>
-        `).join("");
-
-        renderQuizFeedback(lesson);
+        renderQuizSection(lesson);
     }
 
     function renderQuizFeedback(lesson) {
@@ -2137,6 +2152,171 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
         if (which === "pinyin") showPinyin = !showPinyin;
         if (which === "trans") showTrans = !showTrans;
         renderAll();
+    }
+
+    function splitSentencesWithPunct(text) {
+        const s = String(text || "").trim();
+        if (!s) return [];
+        const parts = s.match(/[^。！？!?；;\n]+[。！？!?；;\n]?/g);
+        return (parts || [s]).map(x => x.trim()).filter(Boolean);
+    }
+
+    function tokenizeSentence(sentence, targetWords) {
+        const targets = Array.from(
+            new Set((targetWords || []).map(w => String(w || "").trim()).filter(Boolean))
+        ).sort((a, b) => b.length - a.length);
+        if (!sentence) return [];
+        if (!targets.length) {
+            return Array.from(sentence).map(ch => ({
+                text: ch,
+                isWord: /[\u4e00-\u9fffA-Za-z0-9]/.test(ch)
+            }));
+        }
+        const escaped = targets.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+        const re = new RegExp(`(${escaped.join("|")}|[\u4e00-\u9fff]|[A-Za-z0-9]+|[^\u4e00-\u9fffA-Za-z0-9]+)`, "g");
+        const tokens = [];
+        let m;
+        while ((m = re.exec(sentence)) !== null) {
+            const tok = m[0];
+            tokens.push({
+                text: tok,
+                isWord: /[\u4e00-\u9fffA-Za-z0-9]/.test(tok)
+            });
+        }
+        return tokens;
+    }
+
+    function renderQuizSection(lesson) {
+        const qEl = document.getElementById("quiz-question");
+        const optsEl = document.getElementById("quiz-options");
+        const fbEl = document.getElementById("quiz-feedback");
+        const quiz = (lesson && lesson.quiz) || {};
+        const qType = String(quiz.type || "multiple_choice").trim();
+
+        if (qType === "vocab_pick") {
+            fbEl.style.display = "none";
+            const vp = (quiz.vocab_pick && typeof quiz.vocab_pick === "object") ? quiz.vocab_pick : {};
+            const dialogue = Array.isArray(lesson.dialogue) ? lesson.dialogue : [];
+            const autoPassage = dialogue
+                .map(ln => String((ln && ln.zh) || "").trim())
+                .filter(Boolean)
+                .join("\n");
+            const passage = String(vp.passage_zh || "").trim() || autoPassage;
+            const sentences = splitSentencesWithPunct(passage);
+
+            const vocabList = Array.isArray(lesson.vocabulary) ? lesson.vocabulary : [];
+            const fallbackTargets = vocabList
+                .map(v => String((v && v.word) || "").trim())
+                .filter(Boolean);
+            const rawTargets = Array.isArray(vp.target_words) && vp.target_words.length > 0
+                ? vp.target_words
+                : fallbackTargets;
+            const targetSet = new Set(rawTargets.map(w => String(w || "").trim()).filter(Boolean));
+
+            const promptText = (currentLang === "sv" ? vp.prompt_sv : vp.prompt_en)
+                || vp.prompt_en
+                || vp.prompt_sv
+                || (currentLang === "zh"
+                    ? "逐句点击下方中文台词中的词汇，判断是否为核心词（命中变绿、未命中变红，可随时重选，无需提交）。"
+                    : (currentLang === "sv"
+                        ? "Tryck på ord rad för rad för att hitta kärnord (grönt = rätt, rött = fel, ingen inlämning krävs)."
+                        : "Tap words line by line to pick core vocabulary (green = hit, red = miss, no submit needed)."));
+
+            qEl.innerText = promptText;
+            optsEl.innerHTML = `
+                <div id="vp-passage" class="vp-passage"></div>
+                <div class="vp-meta">
+                    <span id="vp-status"></span>
+                    <button type="button" id="vp-reset-btn" class="vp-reset-btn">${
+                        currentLang === "zh" ? "清除高亮" : (currentLang === "sv" ? "Rensa markering" : "Clear highlights")
+                    }</button>
+                </div>
+            `;
+
+            const passageEl = document.getElementById("vp-passage");
+            const statusEl = document.getElementById("vp-status");
+            const resetBtn = document.getElementById("vp-reset-btn");
+            const tokenStates = new Map();
+            let tokenCounter = 0;
+
+            const updateStatus = () => {
+                let hits = 0;
+                let misses = 0;
+                tokenStates.forEach(st => {
+                    if (st === "hit") hits += 1;
+                    else if (st === "miss") misses += 1;
+                });
+                if (currentLang === "zh") {
+                    statusEl.innerText = `已命中核心词 ${hits} 个 · 未命中 ${misses} 个（核心词库共 ${targetSet.size} 个，可随时重选）`;
+                } else if (currentLang === "sv") {
+                    statusEl.innerText = `Träffade kärnord: ${hits} · Missade: ${misses} (${targetSet.size} kärnord totalt, byt fritt)`;
+                } else {
+                    statusEl.innerText = `Core hits: ${hits} · Misses: ${misses} (${targetSet.size} core words, tap anytime to re-pick)`;
+                }
+            };
+
+            sentences.forEach((sent, sIdx) => {
+                const lineDiv = document.createElement("div");
+                lineDiv.className = "vp-line";
+                const noLabel = document.createElement("span");
+                noLabel.className = "vp-line-no";
+                noLabel.textContent = `${sIdx + 1}.`;
+                lineDiv.appendChild(noLabel);
+
+                const tokens = tokenizeSentence(sent, Array.from(targetSet));
+                tokens.forEach(tok => {
+                    if (!tok.isWord) {
+                        const pSpan = document.createElement("span");
+                        pSpan.className = "vp-punct";
+                        pSpan.textContent = tok.text;
+                        lineDiv.appendChild(pSpan);
+                        return;
+                    }
+                    const key = tokenCounter++;
+                    const span = document.createElement("span");
+                    span.className = "vp-token";
+                    span.textContent = tok.text;
+                    span.addEventListener("click", () => {
+                        const isCore = targetSet.has(tok.text);
+                        const prev = tokenStates.get(key);
+                        if (isCore) {
+                            span.classList.remove("miss");
+                            span.classList.add("hit");
+                            tokenStates.set(key, "hit");
+                        } else {
+                            if (prev === "miss") {
+                                span.classList.remove("miss");
+                                tokenStates.delete(key);
+                            } else {
+                                span.classList.remove("hit");
+                                span.classList.add("miss");
+                                tokenStates.set(key, "miss");
+                            }
+                        }
+                        updateStatus();
+                    });
+                    lineDiv.appendChild(span);
+                });
+                passageEl.appendChild(lineDiv);
+            });
+
+            if (resetBtn) {
+                resetBtn.addEventListener("click", () => {
+                    tokenStates.clear();
+                    passageEl.querySelectorAll(".vp-token").forEach(el => el.classList.remove("hit", "miss"));
+                    updateStatus();
+                });
+            }
+            updateStatus();
+            return;
+        }
+
+        qEl.innerText = getLoc(quiz.question);
+        const options = Array.isArray(quiz.options) ? quiz.options : [];
+        optsEl.innerHTML = options.map((opt, idx) => `
+            <button class="quiz-opt" onclick="checkAnswer(${idx})">${escapeHtml(getLoc(opt))}</button>
+        `).join("");
+        renderQuizFeedback(lesson);
     }
 
     function checkAnswer(selected) {
