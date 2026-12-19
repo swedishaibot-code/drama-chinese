@@ -69,7 +69,7 @@
       "gender": "female",
       "zh": "站住",
       "pinyin": "zhàn zhù",
-      "en": "Hey student, which class are you in I",
+      "en": "Hey student,",
       "sv": "Hej student, vilken klass går du i?",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 597.97,
@@ -97,7 +97,7 @@
       "gender": "female",
       "zh": "你是哪个班的呀",
       "pinyin": "nǐ shì nǎ ge bān de ya",
-      "en": "do n't care",
+      "en": "which class are you in?",
       "sv": "bryr mig inte",
       "acting_cue": "Listen to original emotion first, then shadow at 1.0x speed.",
       "start_sec": 607.33,
@@ -224,6 +224,16 @@
     "retry_hint": {
       "en": "Check the Key Expressions card for “老师” and see how it fits the dialogue.",
       "sv": "Kolla kortet Viktiga uttryck för “老师” och hur det används i dialogen."
+    },
+    "type": "vocab_pick",
+    "vocab_pick": {
+      "prompt_en": "Tap any core vocabulary word in the Chinese passage below.",
+      "prompt_sv": "Tryck på ett kärnord i den kinesiska texten nedan.",
+      "passage_zh": "站住\n这位同学啊\n你是哪个班的呀\n老师我这不要看着呢吗\n我不管你是哪个班的",
+      "target_words": [
+        "老师",
+        "同学"
+      ]
     }
   }
 }
