@@ -1,12 +1,7 @@
 {
-  "last_built_at": "2026-12-19 14:32:25 UTC",
-  "count": 2,
+  "last_built_at": "2026-12-19 14:35:27 UTC",
+  "count": 1,
   "lessons": {
-    "level1-t01-intro-1957b1": {
-      "hash": "0dfdec1342734d40",
-      "label": "level1-t01-intro-1957b1《四十而已》EP01",
-      "path": "drama_fetched/level1/level1-t01-intro-1957b1/lesson.json"
-    },
     "level1-t01-intro-642011": {
       "hash": "974e022785979346",
       "label": "level1-t01-intro-642011《蓝色风车》EP01",
