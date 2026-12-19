@@ -2349,9 +2349,9 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
 </script>
 </body>
 </html>
-""".replace("__LESSONS_JSON__", lessons_json_str.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
-        .replace("__LEVELS_JSON__", levels_json_str.replace("<", "\\u003c"))
-        .replace("__TOPIC_CATALOG_JSON__", topic_catalog_json_str.replace("<", "\\u003c"))
+""".replace("__LESSONS_JSON__", lessons_json_str.replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")) \
+.replace("__LEVELS_JSON__", levels_json_str.replace("<", "\\u003c")) \
+.replace("__TOPIC_CATALOG_JSON__", topic_catalog_json_str.replace("<", "\\u003c"))
 
     output_html.parent.mkdir(parents=True, exist_ok=True)
     with open(output_html, "w", encoding="utf-8") as f:
