@@ -240,7 +240,7 @@
   "_approval": {
     "status": "approved",
     "approved": true,
-    "approved_at": "2026-12-14T16:15:20",
+    "approved_at": "2026-12-19T10:22:16",
     "approved_by": "lesson_reviewer.py",
     "quality_ok": true,
     "gemini_enhanced": false
