@@ -2157,7 +2157,7 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
     function splitSentencesWithPunct(text) {
         const s = String(text || "").trim();
         if (!s) return [];
-        const parts = s.match(/[^。！？!?；;\r\n]+[。！？!?；;\r\n]?/g);
+        const parts = s.match(new RegExp("[^。！？!?；;\\r\\n]+[。！？!?；;\\r\\n]?", "g"));
         return (parts || [s]).map(x => x.trim()).filter(Boolean);
     }
 
@@ -2166,14 +2166,26 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
             new Set((targetWords || []).map(w => String(w || "").trim()).filter(Boolean))
         ).sort((a, b) => b.length - a.length);
         if (!sentence) return [];
+        const wordRe = new RegExp("[\\u4e00-\\u9fffA-Za-z0-9]");
         if (!targets.length) {
             return Array.from(sentence).map(ch => ({
                 text: ch,
-                isWord: /[\u4e00-\u9fffA-Za-z0-9]/.test(ch)
+                isWord: wordRe.test(ch)
             }));
         }
+        const bs = String.fromCharCode(92);
+        const special = "-/\\^$*+?.()|[]{}";
+        const escapeRegExp = s => {
+            const str = String(s);
+            let out = "";
+            for (let i = 0; i < str.length; i++) {
+                const ch = str[i];
+                out += (special.indexOf(ch) !== -1 ? bs : "") + ch;
+            }
+            return out;
+        };
         const patternParts = targets
-            .map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+            .map(t => escapeRegExp(t))
             .concat(["[\\u4e00-\\u9fff]", "[A-Za-z0-9]+", "[^\\u4e00-\\u9fffA-Za-z0-9]+"]);
         const re = new RegExp("(" + patternParts.join("|") + ")", "g");
         const tokens = [];
@@ -2182,7 +2194,7 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
             const tok = m[0];
             tokens.push({
                 text: tok,
-                isWord: /[\u4e00-\u9fffA-Za-z0-9]/.test(tok)
+                isWord: wordRe.test(tok)
             });
         }
         return tokens;
@@ -2202,7 +2214,7 @@ def build_html(lessons: list, levels: list, audio_map: dict, output_html: Path):
             const autoPassage = dialogue
                 .map(ln => String((ln && ln.zh) || "").trim())
                 .filter(Boolean)
-                .join("\n");
+                .join(String.fromCharCode(10));
             const passage = String(vp.passage_zh || "").trim() || autoPassage;
             const sentences = splitSentencesWithPunct(passage);
 
