@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797674103.6375334,
-  "total_staged": 37,
+  "updated_at": 1797674110.3760395,
+  "total_staged": 36,
   "levels": [
     "level1",
     "level2",
@@ -9,27 +9,6 @@
     "level5"
   ],
   "items": [
-    {
-      "id": "level1-t01-intro-1957b1",
-      "level": "level1",
-      "hsk_level": "HSK 1",
-      "topic_no": 1,
-      "topic_zh": "初次见面与自我介绍",
-      "topic_en": "First Meetings & Self-Introduction",
-      "drama_zh": "四十而已",
-      "drama_en": "四十而已",
-      "episode": 1,
-      "timestamp": "56:38",
-      "end_timestamp": "56:57",
-      "youtube_video_id": "cTver_mh9XQ",
-      "youtube_url": "https://www.youtube.com/watch?v=cTver_mh9XQ&t=3398s",
-      "approval_status": "approved",
-      "approved": true,
-      "quality_ok": false,
-      "quality_reasons": [],
-      "gemini_enhanced": false,
-      "staging_path": "drama_staging/level1/level1-t01-intro-1957b1/lesson.json"
-    },
     {
       "id": "level1-t01-intro-800fdb",
       "level": "level1",
