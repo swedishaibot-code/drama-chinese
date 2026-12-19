@@ -1,6 +1,6 @@
 {
-  "updated_at": 1797666549.1965995,
-  "total_staged": 44,
+  "updated_at": 1797666594.377342,
+  "total_staged": 43,
   "levels": [
     "level1",
     "level2",
@@ -178,27 +178,6 @@
       "quality_reasons": [],
       "gemini_enhanced": false,
       "staging_path": "drama_staging/level1/level1-t02-greetings-d70d9c/lesson.json"
-    },
-    {
-      "id": "level1-t02-greetings-d9ede3",
-      "level": "level1",
-      "hsk_level": "HSK 1",
-      "topic_no": 2,
-      "topic_zh": "打招呼与日常寒暄",
-      "topic_en": "Greetings & Daily Small Talk",
-      "drama_zh": "With You",
-      "drama_en": "With You",
-      "episode": 1,
-      "timestamp": "07:48",
-      "end_timestamp": "08:05",
-      "youtube_video_id": "2jHKkUmhaRo",
-      "youtube_url": "https://www.youtube.com/watch?v=2jHKkUmhaRo&t=468s",
-      "approval_status": "pending_confirmation",
-      "approved": false,
-      "quality_ok": true,
-      "quality_reasons": [],
-      "gemini_enhanced": false,
-      "staging_path": "drama_staging/level1/level1-t02-greetings-d9ede3/lesson.json"
     },
     {
       "id": "level1-t03-thanks-sorry-0e4a95",
