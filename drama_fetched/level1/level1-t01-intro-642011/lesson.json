@@ -6,7 +6,9 @@
   "topic_slug": "intro",
   "topic_title": {
     "zh": "初次见面与自我介绍",
-    "en": "First Meetings & Self-Introduction"
+    "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
+    "en": "First Meetings & Self-Introduction",
+    "sv": "First Meetings & Self-Introduction"
   },
   "level_label": {
     "zh": "Level 1：追剧破冰与高频生存 (HSK 1)",
@@ -183,6 +185,16 @@
     "retry_hint": {
       "en": "Check the Key Expressions card for “老师” and see how it fits the dialogue.",
       "sv": "Kolla kortet Viktiga uttryck för “老师” och hur det används i dialogen."
+    },
+    "type": "vocab_pick",
+    "vocab_pick": {
+      "prompt_en": "Tap any core vocabulary word in the Chinese passage below.",
+      "prompt_sv": "Tryck på ett kärnord i den kinesiska texten nedan.",
+      "passage_zh": "站住\n这位同学啊\n你是哪个班的呀\n老师我这不要看着呢吗\n我不管你是哪个班的",
+      "target_words": [
+        "老师",
+        "同学"
+      ]
     }
   },
   "_meta": {
