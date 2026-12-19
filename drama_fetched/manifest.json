@@ -1,34 +1,28 @@
 {
-  "count": 1,
-  "lessons": [
+  "levels": [
+    "level1",
+    "level2",
+    "level3",
+    "level4",
+    "level5"
+  ],
+  "items": [
     {
-      "id": "level1-t01-intro-642011",
+      "id": "level1-t03-thanks-sorry-0e4a95",
       "level": "level1",
-      "topic_no": 1,
-      "topic_title": {
-        "zh": "初次见面与自我介绍",
-        "pinyin": "chū cì jiàn miàn yǔ zì wǒ jiè shào",
-        "en": "First Meetings & Self-Introduction",
-        "sv": "First Meetings & Self-Introduction"
-      },
-      "drama": {
-        "platform": "youtube",
-        "title": {
-          "en": "蓝色风车",
-          "sv": "蓝色风车"
-        },
-        "title_zh": "蓝色风车",
-        "episode": 1,
-        "timestamp": "09:57",
-        "end_timestamp": "10:14",
-        "youtube_video_id": "B00HPwjo6oA",
-        "youtube_start_sec": 597,
-        "youtube_end_sec": 614,
-        "youtube_url": "https://www.youtube.com/watch?v=B00HPwjo6oA&t=597s",
-        "youtube_search_url": "https://www.youtube.com/results?search_query=%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20%E8%93%9D%E8%89%B2%E9%A3%8E%E8%BD%A6%20EP01",
-        "source_video_title": "2026青春校园剧【蓝色风车】01 | 纯情学霸为追校园女神立下北大之约，谁料半路杀出痞帅情敌，上演青春期悸动三角恋（周翊然、赵露思）"
-      },
-      "path": "level1/level1-t01-intro-642011/lesson.json"
+      "hsk_level": "HSK 1",
+      "topic_no": 3,
+      "topic_zh": "表达感谢与道歉",
+      "topic_en": "Saying Thanks & Apologizing",
+      "drama_zh": "盛夏予你",
+      "drama_en": "盛夏予你",
+      "episode": 1,
+      "timestamp": "62:41",
+      "end_timestamp": "62:58",
+      "platform": "youtube",
+      "youtube_video_id": "uUTyf_95alk",
+      "youtube_url": "https://www.youtube.com/watch?v=uUTyf_95alk&t=3761s",
+      "output_path": "drama_fetched/level1/level1-t03-thanks-sorry-0e4a95/lesson.json"
     }
   ]
 }
